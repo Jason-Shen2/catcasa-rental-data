@@ -1,5 +1,6 @@
 """Build the static documentation from the checked aggregate tables. Python 3.9+."""
 import json
+import campus_map
 from itertools import combinations
 from html import escape as esc
 from pathlib import Path
@@ -13,11 +14,13 @@ ORG = {"@type": "Organization", "name": "CatCasa", "url": "https://catcasa.io/"}
 DATE = "2026-12-17"
 TITLE = "Monthly asking rents in 36 markets and Milan campus and metro searches"
 DESC = ("CatCasa counted long-term rental ads by city, housing type and monthly budget. "
-        "Six CSV files include asking rent ranges, budget counts and overlapping searches in Milan.")
+        "Eight CSV files include asking rent ranges, budget counts and overlapping searches in Milan.")
 FILES = {
     "asking-rents": ("Monthly asking rents", "109 rows of price ranges and sample sizes. Medians appear from five ads."),
     "budget-counts": ("Counts at each budget", "769 rows for 83 groups with five or more observations. The ceiling is inclusive."),
     "milan-line-pairs": ("Two-line searches by budget", "100 combinations of metro pairs and rent ceilings. Includes shared and distinct counts."),
+    "campus-pairs": ("Two-campus overlap", "78 full comparisons and 450 budget pairs across 13 campus searches."),
+    "campus-coverage": ("All campuses against the city", "11 comparisons of matches, distinct IDs and room ads outside every campus search."),
     "line-sets": ("Exact Milan line sets", "Each room ad contributes to a single set of lines, regardless of its price."),
     "common-ads": ("Milan overlap matrix", "The diagonal is the number of room ads on each line. Other cells show overlaps."),
     "campus-and-line": ("Milan campuses and lines", "13 campus filters crossed with five metro filters. Columns can overlap."),
@@ -60,6 +63,7 @@ def page(filename, title, description, body, language="en", schema=None):
         current = ' aria-current="page"' if path == target else ""
         return f'<a href="{path}"{current}>{label}</a>'
     og_type = "article" if schema["@type"] == "Article" else "website"
+    atlas_css = '\n<link rel="stylesheet" href="campus.css">' if filename == "milan-campus-map.html" else ""
     content = f"""<!doctype html>
 <html lang="{language}">
 <head>
@@ -74,7 +78,7 @@ def page(filename, title, description, body, language="en", schema=None):
 <meta property="og:url" content="{url}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(description)}">
-<link rel="stylesheet" href="data.css">
+<link rel="stylesheet" href="data.css">{atlas_css}
 <script type="application/ld+json">{as_json(schema)}</script>
 </head>
 <body>
@@ -104,7 +108,27 @@ def article_table(note):
     kind = note.get("kind", "ceiling")
     heads = [note["head"]]
     rows = []
-    if kind == "coverage":
+    if kind == "schoolCoverage":
+        src = "campus-coverage"
+        heads.extend(["Milan", "Filter hits", "Distinct in areas", "Outside"])
+        numbers = {r["ceiling_eur"]: r for r in read(src)}
+        for c in note["caps"]:
+            r = numbers[str(c)]
+            rows.append([money(c) if c != "all" else "All rents"]
+                        + [r[k] for k in ("city_room_ads", "filter_hits", "in_any", "outside_all")])
+    elif kind in ("schoolPair", "three"):
+        src = "campus-pairs"
+        heads.extend(note["columns"])
+        pairs = {(r["campus_a"], r["campus_b"], r["ceiling_eur"]): r for r in read(src)}
+        if kind == "three":
+            groups = [(a, b, "all", label) for a, b, label in note["groups"]]
+        else:
+            a, b = note["groups"]
+            groups = [(a, b, str(c), money(c, lang)) for c in note["caps"]]
+        for a, b, c, title in groups:
+            r = pairs[a, b, c]
+            rows.append([title] + [r[k] for k in ("hits_a", "hits_b", "both", "distinct_ids")])
+    elif kind == "coverage":
         heads.extend(["Highest coverage", "Ads", "Missed"])
         src = "line-sets"
         exact = [(set(r["exact_line_set"].split("+")), int(r["distinct_room_ads"])) for r in read(src)]
@@ -205,6 +229,10 @@ def article(note):
     for heading, *paragraphs in note["sections"]:
         text.append(f"<h2>{esc(heading)}</h2>")
         text.extend(f"<p>{esc(paragraph)}</p>" for paragraph in paragraphs)
+    if "mapLink" in note:
+        a, b, cap, label = note["mapLink"]
+        link = f"milan-campus-map.html#first={a}&amp;second={b}&amp;cap={cap}"
+        text.append(f'<p><a href="{link}" hreflang="en">{esc(label)}</a></p>')
     source, href = note["source"]
     body = f"""<article class="reading">
 <header><p class="kicker"><strong>{fields}</strong><span>CatCasa</span><time datetime="{DATE}">{date}</time></p>
@@ -281,7 +309,8 @@ def home():
 <h1>How far does a rent budget go?</h1>
 <p class="lede">In Milan, 27 of 56 room ads asked €650 a month or less. In Rome, 16 of 41 did. Explore monthly asking rents from 870 ads in 36 markets in CatCasa’s public catalogue.</p>
 <a class="primary" href="explore.html">Compare budgets <span aria-hidden="true">→</span></a>
-<p class="smallprint"><a href="workbook.html">Compare two offers in the student rental workbook</a>. The free six-page PDF includes a fillable worksheet and viewing checklist.</p></div>
+<p class="smallprint"><a href="milan-campus-map.html">Map 13 Milan campuses</a> and check how many room ads appear in two areas.</p>
+<p><a href="workbook.html">Compare two offers in the student rental workbook</a>. The free six-page PDF includes a fillable worksheet and viewing checklist.</p></div>
 <figure class="bars">
 <h2>Rooms at €650 or less per month</h2>
 <p class="sub">Matching ads / room ads in each sample</p>
@@ -293,7 +322,7 @@ def home():
 <p>Each study links to its data table and a reference for further reading. <a href="studies.xml">Subscribe via Atom</a>.</p>
 <ul class="articles">{''.join(studies)}</ul></section>
 <section id="files" class="block"><h2>Download the data</h2>
-<p>Six aggregate tables in UTF-8. <a href="methods.html">Read the methods and limitations</a> before combining rows.</p>
+<p>Eight aggregate tables in UTF-8. <a href="methods.html">Read the methods and limitations</a> before combining rows.</p>
 <dl class="downloads">{files}</dl>
 <p>CatCasa published this snapshot from its own rental search catalogue. Listings come from Spacest and XROSS HOUSE. The samples cannot establish citywide prices or current availability.</p>
 <a href="{REPO}/blob/main/verify.py">Verify the tables with Python ↗</a></section>"""
@@ -341,6 +370,11 @@ def methods():
 <p>A campus filter covers a straight-line radius of two kilometres from one reference point. A line filter follows the platform’s nearby-station search. Both serve as starting points for checking actual trips. Neither measures door-to-door time.</p>
 <p>The five line searches found 109 room matches across 56 distinct listing IDs. In <code>line-sets.csv</code>, each ID belongs to exactly one set. In <code>common-ads.csv</code>, each intersection includes IDs that also matched other lines. In <code>campus-and-line.csv</code>, each line column counts the IDs shared with that campus filter, including small counts for overlap checks.</p>
 <p>For two lines at the same budget, add <code>hits_a</code> and <code>hits_b</code>, then subtract <code>both</code> once. The result is <code>distinct_ids</code>. The extra ads from adding line B are <code>hits_b − both</code>. The overlap changes with the price limit. See the <a href="milan-metro-overlap.html">M1 and M5 example</a>.</p>
+<h2 id="campus-pairs">Comparing two campus areas</h2>
+<p>At 20:27–20:28 UTC CatCasa read the 13 campus results again to measure overlap. A second pass at 20:28 counted the contributions of each Milan room ID to every pair. Both methods agreed on all 528 pair rows and 11 city comparisons. The listing ID set, the campus sizes, the campus and line intersections and the 100 line comparisons matched the earlier passes.</p>
+<p>The <a href="data/campus-pairs.csv" download>campus table</a> covers all 78 unordered pairs without a price limit. For the 45 pairs where each full room sample had at least five ads it includes ten rent ceilings. Within a row, <code>both</code> counts the intersection and <code>distinct_ids</code> the union. Subtract <code>both</code> from <code>hits_b</code> to see how many IDs the second search adds. The label <code>all</code> removes the rent cap.</p>
+<p>The <a href="data/campus-coverage.csv" download>city comparison</a> always uses all 13 campuses. <code>filter_hits</code> counts appearances across searches. Each eligible ID contributes once to <code>one_campus</code>, <code>multiple_campuses</code> or <code>outside_all</code>. The first two groups sum to <code>in_any</code>. These counts come from the underlying sets. Adding pairwise overlap counts would count some IDs several times.</p>
+<p>The <a href="milan-campus-map.html">campus diagram</a> locates the search centres and displays the matched counts. Campus coordinates © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>. Metro paths © <a href="https://dati.comune.milano.it/dataset/ds539_atm-percorsi-linee-metropolitane">Comune di Milano / AMAT</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, grouped by line, rounded and cropped. Campus coordinates do not disclose home locations.</p>
 <h2>Verify and cite the release</h2>
 <p>The <a href="{REPO}">project repository</a> contains an offline checker for internal consistency, including exact line sets, the overlap matrix, budget counts, and bounds on campus intersections. It checks the published aggregates. The files contain no individual IDs, addresses or raw listings, so they cannot reproduce historical search results from scratch.</p>
 <p>Earlier notes include the <a href="https://gist.github.com/Jason-Shen2/cf9908034abbd803813e433dec019b11">public city searches</a> and the <a href="https://gist.github.com/Jason-Shen2/e0e6fd77d8a7e7436948458c9ebc89de">Milan intersection check</a>. The <a href="https://docs.google.com/spreadsheets/d/e/2PACX-1vTzDsnSzQclZ1efu97SRE_pbQN3cIhlLNZO074k5tWHthpSHX0cUBGA4R80puGoY5DmdJObNpt8fMmO/pubhtml">read-only tables</a> also show the 109 price groups.</p>
@@ -477,6 +511,7 @@ if __name__ == "__main__":
     methods()
     explore()
     workbook()
+    campus_map.publish(page, read, CAPS, as_json, BASE, ORG)
     for item in NOTES:
         article(item)
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']

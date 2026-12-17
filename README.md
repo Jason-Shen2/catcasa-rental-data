@@ -4,6 +4,12 @@
 
 CatCasa counted advertised monthly rents in its public long-term rental catalogue on 17 December 2026 UTC. This repository publishes aggregate CSV tables, an offline checker and the source for the project documentation.
 
+## Milan campus map
+
+[Compare any two campuses](https://jason-shen2.github.io/catcasa-rental-data/milan-campus-map.html). The map uses local SVG and requires no account, trackers, external tiles or API keys. All 13 campus areas together returned 82 matches for 40 distinct ad IDs. Another 16 room ads appeared outside all 13 areas. The tables distinguish hits, ads in either search and ads in both searches.
+
+[Campus marker file](docs/data/milan-campus-rooms.geojson) · [Map app file](docs/data/milan-campus-rooms.kml). Search centres only. Coordinates © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). [Metro lines](docs/data/milan-transit.json) regrouped, rounded and cropped for the map, © [Comune di Milano / AMAT](https://dati.comune.milano.it/dataset/ds539_atm-percorsi-linee-metropolitane), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). These licences apply to the specified geographic data.
+
 ## Student worksheet
 
 [Compare two offers over five months](https://jason-shen2.github.io/catcasa-rental-data/workbook.html) or [download the fillable PDF](https://jason-shen2.github.io/catcasa-rental-data/catcasa-student-rental-workbook.pdf). The six pages include a worked example, a blank worksheet, two data examples and a viewing checklist. The PDF is a separate publication. The renderer builds its web page.
@@ -24,6 +30,8 @@ CatCasa counted advertised monthly rents in its public long-term rental catalogu
 | [line-sets.csv](docs/data/line-sets.csv) | Exact set of Milan metro lines matched by a room ad |
 | [common-ads.csv](docs/data/common-ads.csv) | Overlap of two lines regardless of price |
 | [campus-and-line.csv](docs/data/campus-and-line.csv) | Room ads per campus and their intersection with each line |
+| [campus-pairs.csv](docs/data/campus-pairs.csv) | Each pair of campuses with no limit and eligible pairs at ten budget ceilings |
+| [campus-coverage.csv](docs/data/campus-coverage.csv) | City room count, total matches, unique ads in the campus areas and outside |
 
 The city table covers 870 ads across 36 markets. A range needs at least three ads. Medians and budget counts need five. The overlapping Milan views must never be added to the city totals. Prices in the Tokyo rows are in JPY, all others in EUR. The tables contain no individual listings.
 
@@ -39,7 +47,7 @@ python3 -B verify.py metro M5 room
 python3 -B render.py
 ```
 
-The checker tests sample thresholds, coverage, ranges, median bounds, monotonic budget counts and intersections. It recomputes the unfiltered line matrix from the exact line sets and checks both sides and unions of all 100 budgeted pairs. It only checks bounds on campus intersections. It cannot regenerate a historic listing feed. The renderer uses [notes.json](notes.json) and the CSV files to generate the static documentation in [docs](docs).
+The checker tests sample thresholds, coverage, ranges, median bounds, monotonic budget counts and intersections. It recomputes the unfiltered line matrix from the exact line sets and checks both sides and unions of all 100 budgeted pairs. The checker confirms campus totals, minimum sample sizes, radii, 528 pair and budget rows, 11 city-wide counts and the two map formats. It checks bounds on the intersections. It cannot regenerate a historic listing feed. The renderer uses [notes.json](notes.json) and the CSV files to generate the static documentation in [docs](docs).
 
 ## Interpretation
 

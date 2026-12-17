@@ -826,5 +826,234 @@
     ],
     "limit": "数据来自 2026 年 12 月 17 日 CatCasa 公开的 Spacest 长租挂牌，只取以欧元计价、明确标注为单间且同城样本至少 10 条的城市。两种算法都无法推断整个城市的市场租金或实际空置率。",
     "updated": "2026-12-17T19:26:00Z"
+  },
+  {
+    "slug": "milan-campus-coverage",
+    "lang": "en",
+    "kind": "schoolCoverage",
+    "place": "Milan / 13 campuses",
+    "topic": "Room search coverage",
+    "title": "How much of Milan does a campus room search miss?",
+    "intro": "CatCasa found 27 room ads in Milan at €650 a month or less. Searching all 13 campus areas would have returned just 13 distinct ad IDs. The other 14 lay outside those searches. A student with a strict €650 limit has a reason to try the citywide filter early.",
+    "head": "Monthly cap",
+    "caption": "Room ads in the city sample and in at least one of the 13 campus searches",
+    "caps": [
+      500,
+      600,
+      650,
+      700,
+      750,
+      800,
+      900,
+      "all"
+    ],
+    "sections": [
+      [
+        "A search radius can filter out half the affordable ads",
+        "At €650, the campus searches produced 22 matches for 13 IDs. Eight IDs appeared in a single search and five appeared in several. Adding 22 to the 14 citywide ads outside these searches would count some rooms more than once.",
+        "When the cap rose from €650 to €700, the citywide count rose from 27 to 38. Ten of those 11 additional IDs appeared within at least one campus circle. The eleventh was outside all 13. For this specific increase, most of the extra leads were in campus areas."
+      ],
+      [
+        "Why 82 matches become 40 leads",
+        "Taking the price limit off produced 82 matches. Twenty IDs matched one campus and another 20 matched multiple campuses. Together they gave 40 distinct IDs. The gap of 42 is a count of extra appearances. It would be wrong to call that number the count of duplicated ads.",
+        "The citywide sample contained 56 IDs, so the remaining 16 appeared in none of the campus searches. Those 16 may still be useful to someone with a direct transport connection. Distance to a reference point alone cannot answer that question."
+      ],
+      [
+        "A practical second search",
+        "Take the building where the earliest class meets and set a maximum door-to-door time. Search the city at the same rent cap. Mark the IDs already seen in the campus results and compare the remaining addresses with a transport map. A nearby line can suggest a route, but the walking legs and timetable decide whether the trip works.",
+        "For a single school, the 13-campus total is an upper bound. The number of ads near any one campus can be considerably smaller."
+      ]
+    ],
+    "source": [
+      "ATM Milano · metro network map",
+      "https://www.atm.it/it/AltriServizi/Trasporto/Documents/schema_rete_metro.pdf"
+    ],
+    "limit": "CatCasa counted public long-term Spacest room ads on 17 December 2026 UTC, using a 2 km straight-line radius at each campus. A match is one ID in one area. City and area sets count each ad ID once within that set. Different ads can describe one home. Current availability and total charges are unknown.",
+    "mapLink": [
+      "bocconi",
+      "statale",
+      650,
+      "Compare any two Milan campuses at the same rent cap"
+    ],
+    "updated": "2026-12-17T20:40:20Z"
+  },
+  {
+    "slug": "bovisa-villa-simonetta",
+    "lang": "it",
+    "kind": "schoolPair",
+    "place": "Milano / Bovisa e Villa Simonetta",
+    "topic": "Due sedi",
+    "title": "Una stanza fra Bovisa e Villa Simonetta. Conviene allargare la ricerca o il budget?",
+    "intro": "Con 650 € al mese CatCasa ha trovato sette annunci di stanza nell’area di Bovisa. Tre rientravano anche nella ricerca intorno a Villa Simonetta. Aumentando il tetto a 700 € si aggiunge una sola stanza comune alle due ricerche.",
+    "head": "Limite",
+    "caption": "Annunci con canone mensile entro il limite. La colonna “Entrambe” conta i codici comuni",
+    "groups": [
+      "civica-simonetta",
+      "polimi-bovisa"
+    ],
+    "columns": [
+      "Villa Simonetta",
+      "Bovisa",
+      "Entrambe",
+      "In totale"
+    ],
+    "caps": [
+      500,
+      550,
+      600,
+      650,
+      675,
+      700,
+      750
+    ],
+    "sections": [
+      [
+        "Da quale sede parte la ricerca?",
+        "A 650 € la ricerca su Villa Simonetta comprende tre codici. Aggiungere Bovisa ne porta altri quattro. Nel senso opposto, partendo dai sette di Bovisa, Villa Simonetta non aggiunge alcun codice. Il risultato finale è identico. Cambia il lavoro da fare per completare la lista.",
+        "Tutti e cinque gli annunci di Villa Simonetta senza limite di prezzo compaiono anche fra gli undici di Bovisa. Il motivo per controllare entrambe le ricerche è distinguere i tre candidati a 650 € che soddisfano il doppio criterio dagli altri quattro."
+      ],
+      [
+        "Quando 50 € in più servono a un solo tragitto",
+        "Passando da 600 a 650 €, Bovisa passa da quattro a sette annunci, mentre il numero in comune rimane tre. Con un limite di 675 € la situazione non cambia. Solo a 700 € compare un quarto annuncio che rientra in entrambi i cerchi.",
+        "Se i 700 € coprono anche le utenze e si mettono da parte 50 € per le bollette, il tetto per il canone torna a 650 €. È un esempio di bilancio. La spesa reale va chiesta prima di fissare una visita."
+      ],
+      [
+        "La sede giusta sul calendario",
+        "La Civica Scuola di Musica Claudio Abbado indica Villa Simonetta in via Stilicone 36 e distingue le attività ospitate nelle sue sedi. Conviene controllare la sede della propria lezione. Al Politecnico occorre scegliere l’ingresso effettivo di Bovisa prima di stimare i due tragitti.",
+        "Per ogni annuncio rimasto, prova il percorso all’ora della prima lezione e quello del rientro dopo le prove. Due chilometri in linea d’aria non danno il tempo di percorrenza."
+      ]
+    ],
+    "source": [
+      "Civica Scuola di Musica Claudio Abbado · Sedi e strutture",
+      "https://musica.fondazionemilano.eu/sedi-strutture"
+    ],
+    "limit": "Campione CatCasa del 17 dicembre 2026 UTC. Annunci Spacest di stanza per soggiorni lunghi entro 2 km in linea d’aria dai due punti di ricerca. Il limite è incluso. Ogni codice è contato una sola volta nel totale. Disponibilità e spese vanno verificate.",
+    "mapLink": [
+      "civica-simonetta",
+      "polimi-bovisa",
+      650,
+      "Apri i due cerchi sulla mappa a 650 € (in inglese)"
+    ],
+    "updated": "2026-12-17T20:40:20Z"
+  },
+  {
+    "slug": "bocconi-naba",
+    "lang": "zh-Hans",
+    "kind": "schoolPair",
+    "place": "米兰 / 博科尼与 NABA",
+    "topic": "双校区找房",
+    "title": "在博科尼和 NABA 之间找房，每月多留 50 欧元能多看几间？",
+    "intro": "如果希望单间同时落在两所学校的搜索范围内，月租上限从 750 欧元增至 800 欧元，候选数仍是 3 条。如果只要求靠近其中一所，候选数则从 4 条增至 5 条。差别来自选房条件。",
+    "head": "月租上限",
+    "caption": "博科尼与 NABA 各自匹配的单间挂牌、共同匹配数和去重总数",
+    "groups": [
+      "bocconi",
+      "naba"
+    ],
+    "columns": [
+      "博科尼",
+      "NABA",
+      "两边都匹配",
+      "合计去重"
+    ],
+    "caps": [
+      650,
+      700,
+      750,
+      800,
+      850,
+      900
+    ],
+    "sections": [
+      [
+        "四条加三条，合起来为什么还是四条？",
+        "在 CatCasa 的这批挂牌里，月租不超过 750 欧元时，博科尼的搜索结果有 4 个不同编号。NABA 的 3 个编号全部在前面这 4 个里面。从博科尼的结果开始，补搜 NABA 不会增加候选，但能指出其中 3 条也落在 NABA 的搜索范围内。",
+        "没有设租金上限时，博科尼有 9 条，NABA 有 7 条，仍然有 7 条重合。这个包含关系只对这次取得的编号成立。不能据此推断两个圆在地理上完全重合，也不能说以后每套靠近 NABA 的房都会靠近博科尼。"
+      ],
+      [
+        "两门课都要赶早八，预算该放在哪里？",
+        "若每周两天要去 NABA，另外三天要去博科尼，可以先看共同匹配的 3 条。把上限从 750 加到 800 欧元，增加的那个编号只出现在博科尼一侧。到 850 欧元，两边都匹配的编号才会多 1 个。",
+        "拿到门牌后，分别试一次上课前的路线。NABA 公布的米兰校址在 Via Carlo Darwin 20。博科尼一侧应使用课表上的具体楼栋。再把两条路线的往返时间分别乘以每周到校天数，合计后与租金一起比较。"
+      ],
+      [
+        "两个人合住还要再问一句",
+        "表里统计的是单间广告。同一编号靠近两所学校，并不说明它能住两人。计划合住的同学需要先确认可入住人数、每人还是整间计费、合同日期和附加费用，再决定要不要看房。"
+      ]
+    ],
+    "source": [
+      "NABA 官方校区地址",
+      "https://www.naba.it/it/faq/proposta-accademica/campus-naba-sedi"
+    ],
+    "limit": "数据取自 2026 年 12 月 17 日 UTC 的 CatCasa 公开目录，只统计 Spacest 长租单间广告。以两个参考点各自直线 2 公里为范围，月租上限含等值，按挂牌编号去重。不同编号仍可能指向相同住房。",
+    "mapLink": [
+      "bocconi",
+      "naba",
+      750,
+      "查看每月 750 欧元时的两个搜索圈（英文地图）"
+    ],
+    "updated": "2026-12-17T20:40:20Z"
+  },
+  {
+    "slug": "milan-trois-ecoles",
+    "lang": "fr",
+    "kind": "three",
+    "place": "Milan / design et musique",
+    "topic": "Trois écoles",
+    "title": "À Milan, trois recherches près des écoles donnent 21 résultats. Combien reste-t-il d’annonces ?",
+    "intro": "Dans le relevé de CatCasa, les filtres IED Sciesa, Marangoni Design et Conservatorio Giuseppe Verdi renvoient respectivement huit, sept et six annonces de chambre. Après suppression des doublons, il reste neuf identifiants. Six figurent dans les trois recherches.",
+    "head": "Écoles",
+    "caption": "Annonces de chambre sans plafond de loyer. Chaque ligne compare deux recherches",
+    "groups": [
+      [
+        "conservatorio-verdi",
+        "ied-sciesa",
+        "Verdi et IED"
+      ],
+      [
+        "conservatorio-verdi",
+        "marangoni-design",
+        "Verdi et Marangoni"
+      ],
+      [
+        "ied-sciesa",
+        "marangoni-design",
+        "IED et Marangoni"
+      ]
+    ],
+    "columns": [
+      "École 1",
+      "École 2",
+      "En commun",
+      "Total distinct"
+    ],
+    "sections": [
+      [
+        "Pourquoi les trois lignes suffisent ici",
+        "Les six annonces de la recherche Verdi apparaissent toutes dans la liste IED. Elles se trouvent aussi dans la liste Marangoni. Or IED et Marangoni n’en partagent que six. Les six identifiants de Verdi constituent donc exactement la partie commune aux trois listes.",
+        "Le calcul devient simple. Deux annonces apparaissent uniquement chez IED, une uniquement chez Marangoni et six dans les trois listes. Le total est de neuf. En additionnant les résultats bruts, on compterait chacune des six annonces communes trois fois."
+      ],
+      [
+        "Ce qui change avec un plafond de 800 €",
+        "À 800 € par mois, il reste quatre annonces pour IED et deux pour Marangoni. Toutes deux apparaissent aussi dans la recherche Verdi. Il y a donc quatre identifiants à vérifier au total, dont deux qui conviennent aux trois critères géographiques.",
+        "Un étudiant qui alterne entre trois bâtiments a intérêt à commencer par ces deux adresses. Si un seul site est fréquenté chaque semaine, la liste de quatre peut aussi être utile. Les charges et le trajet doivent être vérifiés pour chaque offre."
+      ],
+      [
+        "Pourquoi cette méthode a ses limites",
+        "Avec trois listes quelconques, connaître la taille de chaque paire ne suffit généralement pas à déduire le nombre d’éléments communs aux trois. Ici, la plus petite liste est entièrement incluse dans chacune des deux autres. Cette propriété rend le calcul possible.",
+        "Le filtre IED porte sur le site Sciesa. Il faut confirmer le bâtiment de cours dans le programme de l’école avant de comparer les temps de marche. Le relevé ne localise aucune chambre sur la carte."
+      ]
+    ],
+    "source": [
+      "IED Milano · sites et formations",
+      "https://www.ied.it/milano"
+    ],
+    "limit": "CatCasa a relevé les annonces publiques de chambres Spacest pour des séjours longs le 17 décembre 2026 UTC. Les filtres couvrent un rayon de 2 km à vol d’oiseau. Deux identifiants distincts peuvent désigner le même logement. Le relevé ne mesure pas les disponibilités actuelles.",
+    "mapLink": [
+      "ied-sciesa",
+      "marangoni-design",
+      800,
+      "Comparer IED et Marangoni à 800 € sur la carte (en anglais)"
+    ],
+    "updated": "2026-12-17T20:40:20Z"
   }
 ]

@@ -17,6 +17,76 @@ def key(row):
     return row["scope"], row["area"], row["unit"]
 
 
+def verify_campuses(totals, caps):
+    from math import sin, cos, asin, sqrt, radians
+    from json import loads
+    from xml.etree import ElementTree
+    source = loads((DATA / "milan-campus-rooms.geojson").read_text(encoding="utf-8"))
+    pins = {v["properties"]["campus"]: v for v in source["features"]}
+    names = {k: v["properties"]["area"] for k, v in pins.items()}
+    points = {k: v["geometry"]["coordinates"] for k, v in pins.items()}
+    markers = ElementTree.parse(DATA / "milan-campus-rooms.kml").findall(".//{*}Placemark")
+    kml = {m.find("{*}name").text: list(map(float, m.find("{*}Point/{*}coordinates").text.split(",")[:2])) for m in markers}
+    rows = {r["campus_filter"]: r for r in read("campus-and-line")}
+    assert len(set(names.values())) == len(pins) == len(rows) == len(kml) == len(markers) == 13
+    sizes = {k: int(v["distinct_room_ads"]) for k, v in rows.items()}
+    for key, value in pins.items():
+        p = value["properties"]
+        assert kml[p["name"]] == points[key]
+        assert p["radius_metres"] == 2000 and p["date_utc"] == "2026-12-17"
+        assert p["room_ads"] == sizes[key] and value["geometry"]["type"] == "Point"
+        assert all(p[line+"_shared_ads"] == int(rows[key][line]) for line in ["M1", "M2", "M3", "M4", "M5"])
+        k = ("campus", names[key], "room")
+        for col in ("minimum", "median", "maximum"):
+            price = totals.get(k, {}).get(col)
+            assert (float(price) if price else None) == p[col + "_eur"]
+        assert caps.get(k, {}).get(750) == p["up_to_750_eur"]
+        assert (k in totals) == (sizes[key] >= 3)
+        if k in totals:
+            assert sizes[key] == int(totals[k]["ads"])
+    def metres(a, b):
+        x, y = map(radians, points[a])
+        u, v = map(radians, points[b])
+        h = sin((v-y) / 2)**2 + cos(y)*cos(v)*sin((u-x) / 2)**2
+        return 12742000 * asin(sqrt(h))
+    budget = caps["city", "Milan", "room"]
+    lookup = {}
+    for row in read("campus-pairs"):
+        a, b, n = row["campus_a"], row["campus_b"], row["ceiling_eur"]
+        left, right, both, union = map(int, (row["hits_a"], row["hits_b"], row["both"], row["distinct_ids"]))
+        assert a < b and (a, b, n) not in lookup
+        lookup[a, b, n] = both
+        expected = [sizes[i] if n == "all" else caps["campus", names[i], "room"][int(n)] for i in (a, b)]
+        assert [left, right] == expected
+        assert 0 <= both <= min(left, right) and union == left + right - both
+        assert union <= (56 if n == "all" else budget[int(n)])
+        if both:
+            assert metres(a, b) <= 4002
+    all_pairs = list(combinations(sorted(pins), 2))
+    for a, b in all_pairs:
+        if min(sizes[a], sizes[b]) < 5:
+            assert [n for i, j, n in lookup if (i, j) == (a, b)] == ["all"]
+        else:
+            ns = [lookup[a, b, str(n)] for n in sorted(budget)] + [lookup[a, b, "all"]]
+            assert sorted(ns) == ns
+    assert len(lookup) == 528 and len(all_pairs) == 78
+    coverage = read("campus-coverage")
+    assert [row["ceiling_eur"] for row in coverage] == ["all"] + [str(n) for n in sorted(budget)]
+    for row in coverage:
+        n = row["ceiling_eur"]
+        city, hits, covered, one, many, outside = (int(row[col]) for col in
+            ("city_room_ads", "filter_hits", "in_any", "one_campus", "multiple_campuses", "outside_all"))
+        assert city == (56 if n == "all" else budget[int(n)])
+        assert one + many == covered and covered + outside == city and hits >= one + 2*many
+        assert 0 <= outside <= city and 0 <= one <= covered and 0 <= many <= covered
+        if n == "all":
+            assert hits == sum(sizes.values())
+        else:
+            qualified = sum(caps["campus", names[k], "room"][int(n)] for k in pins if sizes[k] >= 5)
+            assert qualified <= hits <= qualified + sum(s for s in sizes.values() if s < 5)
+    print(f"Verified {len(lookup)} campus pairs and ceilings, {len(coverage)} coverage rows and {len(pins)} map markers.")
+
+
 def verify():
     rents = read("asking-rents")
     ceilings = read("budget-counts")
@@ -92,6 +162,7 @@ def verify():
         assert union <= caps["city", "Milan", "room"][amount]
     assert seen == {(a, b, c) for a, b in combinations(lines, 2) for c in caps["city", "Milan", "room"]}
     print(f"Verified {len(rents)} rent rows, {len(ceilings)} budget rows and {len(pairs)} line-pair rows.")
+    verify_campuses(totals, caps)
     return totals, caps
 
 

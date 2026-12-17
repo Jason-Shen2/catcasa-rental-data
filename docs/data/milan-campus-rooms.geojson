@@ -1,0 +1,381 @@
+{
+  "type": "FeatureCollection",
+  "name": "Milan campus room searches by CatCasa",
+  "description": "CatCasa · Milan student room searches within 2 km of 13 campuses · Spacest room ads on 17 Dec 2026 UTC. Areas overlap. Counts refer to ads, not vacancies. Each campus marker is the centre of a search. Ranges start at 3 room ads. Medians and budget counts start at 5. No homes are mapped.",
+  "attribution": "Campus reference points © OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright",
+  "coordinate_license": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "source": "https://jason-shen2.github.io/catcasa-rental-data/methods.html",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Accademia di Brera",
+        "campus": "brera-academy",
+        "area": "Brera - Palazzo",
+        "date_utc": "2026-12-17",
+        "radius_metres": 2000,
+        "room_ads": 1,
+        "minimum_eur": null,
+        "maximum_eur": null,
+        "median_eur": null,
+        "up_to_750_eur": null,
+        "catalogue": "https://catcasa.io/explore?location=brera-academy&lang=en",
+        "M1_shared_ads": 1,
+        "M2_shared_ads": 0,
+        "M3_shared_ads": 1,
+        "M4_shared_ads": 1,
+        "M5_shared_ads": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.187732,
+          45.471948
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bocconi",
+        "campus": "bocconi",
+        "area": "Bocconi",
+        "date_utc": "2026-12-17",
+        "radius_metres": 2000,
+        "room_ads": 9,
+        "minimum_eur": 700.0,
+        "maximum_eur": 950.0,
+        "median_eur": 800.0,
+        "up_to_750_eur": 4,
+        "catalogue": "https://catcasa.io/explore?location=bocconi&lang=en",
+        "M1_shared_ads": 2,
+        "M2_shared_ads": 7,
+        "M3_shared_ads": 5,
+        "M4_shared_ads": 3,
+        "M5_shared_ads": 0,
+        "study": "https://jason-shen2.github.io/catcasa-rental-data/bocconi-budget.html"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.189968,
+          45.448483
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cattolica Milano",
+        "campus": "cattolica",
+        "area": "Cattolica - Milan",
+        "date_utc": "2026-12-17",
+        "radius_metres": 2000,
+        "room_ads": 3,
+        "minimum_eur": 700.0,
+        "maximum_eur": 950.0,
+        "median_eur": null,
+        "up_to_750_eur": null,
+        "catalogue": "https://catcasa.io/explore?location=cattolica&lang=en",
+        "M1_shared_ads": 2,
+        "M2_shared_ads": 3,
+        "M3_shared_ads": 3,
+        "M4_shared_ads": 3,
+        "M5_shared_ads": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.176702,
+          45.462872
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Civica · Jazz e CEM",
+        "campus": "civica-jazz",
+        "area": "Civica - Jazz and CEM",
+        "date_utc": "2026-12-17",
+        "radius_metres": 2000,
+        "room_ads": 6,
+        "minimum_eur": 550.0,
+        "maximum_eur": 900.0,
+        "median_eur": 785.0,
+        "up_to_750_eur": 2,
+        "catalogue": "https://catcasa.io/explore?location=civica-jazz&lang=en",
+        "M1_shared_ads": 0,
+        "M2_shared_ads": 0,
+        "M3_shared_ads": 4,
+        "M4_shared_ads": 5,
+        "M5_shared_ads": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.240578,
+          45.460929
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Civica · Villa Simonetta",
+        "campus": "civica-simonetta",
+        "area": "Civica - Villa Simonetta",
+        "date_utc": "2026-12-17",
+        "radius_metres": 2000,
+        "room_ads": 5,
+        "minimum_eur": 500.0,
+        "maximum_eur": 750.0,
+        "median_eur": 600.0,
+        "up_to_750_eur": 5,
+        "catalogue": "https://catcasa.io/explore?location=civica-simonetta&lang=en",
+        "M1_shared_ads": 0,
+        "M2_shared_ads": 0,
+        "M3_shared_ads": 1,
+        "M4_shared_ads": 0,
+        "M5_shared_ads": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.168307,
+          45.491115
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Conservatorio Giuseppe Verdi",
+        "campus": "conservatorio-verdi",
+        "area": "Conservatorio Giuseppe Verdi",
+        "date_utc": "2026-12-17",
+        "radius_metres": 2000,
+        "room_ads": 6,
+        "minimum_eur": 450.0,
+        "maximum_eur": 1100.0,
+        "median_eur": 885.0,
+        "up_to_750_eur": 1,
+        "catalogue": "https://catcasa.io/explore?location=conservatorio-verdi&lang=en",
+        "M1_shared_ads": 3,
+        "M2_shared_ads": 0,
+        "M3_shared_ads": 6,
+        "M4_shared_ads": 6,
+        "M5_shared_ads": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.203199,
+          45.465002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "IED Sciesa",
+        "campus": "ied-sciesa",
+        "area": "IED - Sciesa",
+        "date_utc": "2026-12-17",
+        "radius_metres": 2000,
+        "room_ads": 8,
+        "minimum_eur": 450.0,
+        "maximum_eur": 1100.0,
+        "median_eur": 835.0,
+        "up_to_750_eur": 2,
+        "catalogue": "https://catcasa.io/explore?location=ied-sciesa&lang=en",
+        "M1_shared_ads": 3,
+        "M2_shared_ads": 0,
+        "M3_shared_ads": 6,
+        "M4_shared_ads": 8,
+        "M5_shared_ads": 0,
+        "study": "https://jason-shen2.github.io/catcasa-rental-data/milan-design-rooms.html"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.209387,
+          45.461524
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Marangoni Design",
+        "campus": "marangoni-design",
+        "area": "Marangoni - Design",
+        "date_utc": "2026-12-17",
+        "radius_metres": 2000,
+        "room_ads": 7,
+        "minimum_eur": 450.0,
+        "maximum_eur": 1100.0,
+        "median_eur": 900.0,
+        "up_to_750_eur": 1,
+        "catalogue": "https://catcasa.io/explore?location=marangoni-design&lang=en",
+        "M1_shared_ads": 4,
+        "M2_shared_ads": 1,
+        "M3_shared_ads": 7,
+        "M4_shared_ads": 7,
+        "M5_shared_ads": 0,
+        "study": "https://jason-shen2.github.io/catcasa-rental-data/milan-design-rooms.html"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19925,
+          45.464815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Milano-Bicocca",
+        "campus": "bicocca",
+        "area": "Milano-Bicocca",
+        "date_utc": "2026-12-17",
+        "radius_metres": 2000,
+        "room_ads": 4,
+        "minimum_eur": 500.0,
+        "maximum_eur": 700.0,
+        "median_eur": null,
+        "up_to_750_eur": null,
+        "catalogue": "https://catcasa.io/explore?location=bicocca&lang=en",
+        "M1_shared_ads": 3,
+        "M2_shared_ads": 0,
+        "M3_shared_ads": 0,
+        "M4_shared_ads": 0,
+        "M5_shared_ads": 4,
+        "study": "https://jason-shen2.github.io/catcasa-rental-data/bicocca-linee.html"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.213755,
+          45.518298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "NABA Milano",
+        "campus": "naba",
+        "area": "NABA Milan",
+        "date_utc": "2026-12-17",
+        "radius_metres": 2000,
+        "room_ads": 7,
+        "minimum_eur": 700.0,
+        "maximum_eur": 950.0,
+        "median_eur": 850.0,
+        "up_to_750_eur": 3,
+        "catalogue": "https://catcasa.io/explore?location=naba&lang=en",
+        "M1_shared_ads": 2,
+        "M2_shared_ads": 7,
+        "M3_shared_ads": 3,
+        "M4_shared_ads": 3,
+        "M5_shared_ads": 0,
+        "study": "https://jason-shen2.github.io/catcasa-rental-data/milan-design-rooms.html"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.174392,
+          45.445544
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Politecnico · Bovisa",
+        "campus": "polimi-bovisa",
+        "area": "Polimi - Bovisa",
+        "date_utc": "2026-12-17",
+        "radius_metres": 2000,
+        "room_ads": 11,
+        "minimum_eur": 500.0,
+        "maximum_eur": 750.0,
+        "median_eur": 625.0,
+        "up_to_750_eur": 11,
+        "catalogue": "https://catcasa.io/explore?location=polimi-bovisa&lang=en",
+        "M1_shared_ads": 0,
+        "M2_shared_ads": 0,
+        "M3_shared_ads": 7,
+        "M4_shared_ads": 0,
+        "M5_shared_ads": 4,
+        "study": "https://jason-shen2.github.io/catcasa-rental-data/polimi-bovisa-leonardo.html"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.164282,
+          45.50414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Politecnico · Leonardo",
+        "campus": "polimi-leonardo",
+        "area": "Polimi - Leonardo",
+        "date_utc": "2026-12-17",
+        "radius_metres": 2000,
+        "room_ads": 9,
+        "minimum_eur": 650.0,
+        "maximum_eur": 800.0,
+        "median_eur": 680.0,
+        "up_to_750_eur": 7,
+        "catalogue": "https://catcasa.io/explore?location=polimi-leonardo&lang=en",
+        "M1_shared_ads": 7,
+        "M2_shared_ads": 7,
+        "M3_shared_ads": 7,
+        "M4_shared_ads": 7,
+        "M5_shared_ads": 2,
+        "study": "https://jason-shen2.github.io/catcasa-rental-data/polimi-bovisa-leonardo.html"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.227247,
+          45.477808
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Statale · Ca’ Granda",
+        "campus": "statale",
+        "area": "University of Milan - Central",
+        "date_utc": "2026-12-17",
+        "radius_metres": 2000,
+        "room_ads": 6,
+        "minimum_eur": 450.0,
+        "maximum_eur": 1100.0,
+        "median_eur": 925.0,
+        "up_to_750_eur": 2,
+        "catalogue": "https://catcasa.io/explore?location=statale&lang=en",
+        "M1_shared_ads": 5,
+        "M2_shared_ads": 3,
+        "M3_shared_ads": 6,
+        "M4_shared_ads": 6,
+        "M5_shared_ads": 0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.193987,
+          45.460386
+        ]
+      }
+    }
+  ]
+}

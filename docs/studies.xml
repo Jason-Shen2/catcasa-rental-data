@@ -5,7 +5,39 @@
 <link href="https://jason-shen2.github.io/catcasa-rental-data/studies.xml" rel="self" type="application/atom+xml"/>
 <link href="https://jason-shen2.github.io/catcasa-rental-data/" rel="alternate" type="text/html"/>
 <author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
-<updated>2026-12-17T20:07:40Z</updated>
+<updated>2026-12-17T20:40:20Z</updated>
+<entry xml:lang="fr">
+<id>https://jason-shen2.github.io/catcasa-rental-data/milan-trois-ecoles.html</id>
+<title>À Milan, trois recherches près des écoles donnent 21 résultats. Combien reste-t-il d’annonces ?</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/milan-trois-ecoles.html"/>
+<updated>2026-12-17T20:40:20Z</updated>
+<published>2026-12-17T20:40:20Z</published>
+<summary>Dans le relevé de CatCasa, les filtres IED Sciesa, Marangoni Design et Conservatorio Giuseppe Verdi renvoient respectivement huit, sept et six annonces de chambre. Après suppression des doublons, il reste neuf identifiants. Six figurent dans les trois recherches. CatCasa a relevé les annonces publiques de chambres Spacest pour des séjours longs le 17 décembre 2026 UTC. Les filtres couvrent un rayon de 2 km à vol d’oiseau. Deux identifiants distincts peuvent désigner le même logement. Le relevé ne mesure pas les disponibilités actuelles.</summary>
+</entry>
+<entry xml:lang="zh-Hans">
+<id>https://jason-shen2.github.io/catcasa-rental-data/bocconi-naba.html</id>
+<title>在博科尼和 NABA 之间找房，每月多留 50 欧元能多看几间？</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/bocconi-naba.html"/>
+<updated>2026-12-17T20:40:20Z</updated>
+<published>2026-12-17T20:40:20Z</published>
+<summary>如果希望单间同时落在两所学校的搜索范围内，月租上限从 750 欧元增至 800 欧元，候选数仍是 3 条。如果只要求靠近其中一所，候选数则从 4 条增至 5 条。差别来自选房条件。 数据取自 2026 年 12 月 17 日 UTC 的 CatCasa 公开目录，只统计 Spacest 长租单间广告。以两个参考点各自直线 2 公里为范围，月租上限含等值，按挂牌编号去重。不同编号仍可能指向相同住房。</summary>
+</entry>
+<entry xml:lang="it">
+<id>https://jason-shen2.github.io/catcasa-rental-data/bovisa-villa-simonetta.html</id>
+<title>Una stanza fra Bovisa e Villa Simonetta. Conviene allargare la ricerca o il budget?</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/bovisa-villa-simonetta.html"/>
+<updated>2026-12-17T20:40:20Z</updated>
+<published>2026-12-17T20:40:20Z</published>
+<summary>Con 650 € al mese CatCasa ha trovato sette annunci di stanza nell’area di Bovisa. Tre rientravano anche nella ricerca intorno a Villa Simonetta. Aumentando il tetto a 700 € si aggiunge una sola stanza comune alle due ricerche. Campione CatCasa del 17 dicembre 2026 UTC. Annunci Spacest di stanza per soggiorni lunghi entro 2 km in linea d’aria dai due punti di ricerca. Il limite è incluso. Ogni codice è contato una sola volta nel totale. Disponibilità e spese vanno verificate.</summary>
+</entry>
+<entry xml:lang="en">
+<id>https://jason-shen2.github.io/catcasa-rental-data/milan-campus-coverage.html</id>
+<title>How much of Milan does a campus room search miss?</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/milan-campus-coverage.html"/>
+<updated>2026-12-17T20:40:20Z</updated>
+<published>2026-12-17T20:40:20Z</published>
+<summary>CatCasa found 27 room ads in Milan at €650 a month or less. Searching all 13 campus areas would have returned just 13 distinct ad IDs. The other 14 lay outside those searches. A student with a strict €650 limit has a reason to try the citywide filter early. CatCasa counted public long-term Spacest room ads on 17 December 2026 UTC, using a 2 km straight-line radius at each campus. A match is one ID in one area. City and area sets count each ad ID once within that set. Different ads can describe one home. Current availability and total charges are unknown.</summary>
+</entry>
 <entry xml:lang="zh-Hans">
 <id>https://jason-shen2.github.io/catcasa-rental-data/city-weights.html</id>
 <title>650 欧元够租单间吗？七个城市的挂牌该怎么算</title>
