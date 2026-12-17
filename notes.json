@@ -92,13 +92,18 @@
       [
         "Prima di alzare il limite",
         "Su cinque mensilità, 50 € in più al mese diventano 250 €. Chiedi se riscaldamento e condominio sono compresi e quante mensilità sono obbligatorie. Un annuncio che chiede sei mesi per un corso di cinque cambia il confronto."
+      ],
+      [
+        "Perché un’altra tabella riporta 10 e 13 stanze?",
+        "Un primo conteggio di CatCasa comprendeva tutti gli annunci di stanza restituiti dal filtro geografico. Erano 10 a Leonardo e 13 a Bovisa. Questa ricerca richiede anche che il campo della città corrisponda a Milano e che l’annuncio compaia nella mappa pubblica del sito. Restano 9 e 11 annunci. Le mediane rimangono rispettivamente 680 e 625 € al mese."
       ]
     ],
     "source": [
       "Politecnico di Milano · Portinerie e accessi",
       "https://www.polimi.it/campus-e-servizi/spazi-e-aule-studio/spazi/portinerie"
     ],
-    "limit": "CatCasa ha contato i codici degli annunci Spacest per soggiorni lunghi presenti nel suo catalogo pubblico il 17 dicembre 2026. Le aree possono sovrapporsi. Gli importi richiesti e i tempi di percorrenza vanno verificati sul singolo alloggio."
+    "limit": "CatCasa ha contato i codici degli annunci Spacest per soggiorni lunghi presenti nel suo catalogo pubblico il 17 dicembre 2026. Le aree possono sovrapporsi. Gli importi richiesti e i tempi di percorrenza vanno verificati sul singolo alloggio.",
+    "revised": "2026-12-17T20:07:40Z"
   },
   {
     "slug": "tokyo-room-budget",
@@ -144,13 +149,18 @@
       [
         "物件タイプが不明な募集の扱い",
         "同じ時点の東京の検索結果には、募集タイプを確認できないものが984件ありました。CatCasaはそれらを個室にも相部屋にも含めていません。この点を無視して件数から東京全体の個室の割合を推定することはできません。"
+      ],
+      [
+        "同じ日でも個室が7件と73件の資料があるのはなぜ？",
+        "12月17日16時09分（UTC）に公開された別の資料は、長期募集34件のうち個室7件を集計し、中央値は4万8千円でした。今回の集計では、同日16時42分から43分（UTC）に確認した1,078件のうち、個室と明記された73件を比較しています。対象が違うため、空室が66件増えたとも、相場が千円下がったとも言えません。"
       ]
     ],
     "source": [
       "Study in Japan · 住居に関する案内",
       "https://www.studyinjapan.go.jp/en/life/accomodation/"
     ],
-    "limit": "2026年12月17日にCatCasaが公開していたXROSS HOUSEの長期募集が対象です。金額は募集家賃で、契約後の総支払額や現在の空室を示すものではありません。"
+    "limit": "2026年12月17日にCatCasaが公開していたXROSS HOUSEの長期募集が対象です。金額は募集家賃で、契約後の総支払額や現在の空室を示すものではありません。",
+    "revised": "2026-12-17T20:07:40Z"
   },
   {
     "slug": "porto-lisboa",
@@ -632,6 +642,10 @@
         "Rebuild all 31 combinations",
         "Take the rows in line-sets.csv. To try M1 and M3, select any row whose exact line set contains M1 or M3, including rows with both. Add the counts once per selected row. Repeat for every nonempty subset of the five lines. The table keeps the highest count at each size and retains ties.",
         "The same calculation works on a personal shortlist. Put one ad ID on each row, then add one yes-or-no column per acceptable route. A row with at least one yes counts once."
+      ],
+      [
+        "Why the M2 count differs from an earlier guide",
+        "The M2 filter returned 17 room ads before checking the city field. Requiring an explicit Milan match and an ID in the listing sitemap leaves 16, the count used in these line combinations. Both samples had a median monthly asking rent of €700. Changing the filter changes the count even when the median stays the same."
       ]
     ],
     "source": [
@@ -639,7 +653,8 @@
       "https://www.atm.it/it/AltriServizi/Trasporto/Documents/schema_rete_metro.pdf"
     ],
     "limit": "All prices combined. CatCasa counted public long-term room ads supplied by Spacest on 17 December 2026. A match means an ad appeared in a nearby-station filter. Counts concern IDs and give no indication of service frequency or vacancies.",
-    "updated": "2026-12-17T19:26:00Z"
+    "updated": "2026-12-17T19:26:00Z",
+    "revised": "2026-12-17T20:07:40Z"
   },
   {
     "slug": "bicocca-linee",

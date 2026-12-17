@@ -5,7 +5,7 @@
 <link href="https://jason-shen2.github.io/catcasa-rental-data/studies.xml" rel="self" type="application/atom+xml"/>
 <link href="https://jason-shen2.github.io/catcasa-rental-data/" rel="alternate" type="text/html"/>
 <author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
-<updated>2026-12-17T19:26:00Z</updated>
+<updated>2026-12-17T20:07:40Z</updated>
 <entry xml:lang="zh-Hans">
 <id>https://jason-shen2.github.io/catcasa-rental-data/city-weights.html</id>
 <title>650 欧元够租单间吗？七个城市的挂牌该怎么算</title>
@@ -34,7 +34,7 @@
 <id>https://jason-shen2.github.io/catcasa-rental-data/milan-line-coverage.html</id>
 <title>Which two Milan metro searches covered the most room ads?</title>
 <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/milan-line-coverage.html"/>
-<updated>2026-12-17T19:26:00Z</updated>
+<updated>2026-12-17T20:07:40Z</updated>
 <published>2026-12-17T19:26:00Z</published>
 <summary>M1 and M3 together reached 44 of the 56 distinct room ads in CatCasa’s Milan sample. M3 and M5 came second with 42. The busiest individual filters do not tell a renter how much two lists overlap. All prices combined. CatCasa counted public long-term room ads supplied by Spacest on 17 December 2026. A match means an ad appeared in a nearby-station filter. Counts concern IDs and give no indication of service frequency or vacancies.</summary>
 </entry>
@@ -114,7 +114,7 @@
 <id>https://jason-shen2.github.io/catcasa-rental-data/tokyo-room-budget.html</id>
 <title>東京の個室探し、月4万5千円から5万円にすると何件増える？</title>
 <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/tokyo-room-budget.html"/>
-<updated>2026-12-17T18:52:41Z</updated>
+<updated>2026-12-17T20:07:40Z</updated>
 <published>2026-12-17T18:52:41Z</published>
 <summary>CatCasaの東京の募集データでは、個室73件のうち月4万5千円以内は31件、5万円以内は55件でした。上限を5千円上げると、候補は24件増えます。 2026年12月17日にCatCasaが公開していたXROSS HOUSEの長期募集が対象です。金額は募集家賃で、契約後の総支払額や現在の空室を示すものではありません。</summary>
 </entry>
@@ -122,7 +122,7 @@
 <id>https://jason-shen2.github.io/catcasa-rental-data/polimi-bovisa-leonardo.html</id>
 <title>Al Politecnico, cosa cambia passando da 650 a 700 € al mese?</title>
 <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/polimi-bovisa-leonardo.html"/>
-<updated>2026-12-17T18:52:41Z</updated>
+<updated>2026-12-17T20:07:40Z</updated>
 <published>2026-12-17T18:52:41Z</published>
 <summary>Entro 650 € rientrano 7 degli 11 annunci di stanza vicino a Bovisa e 2 dei 9 vicino a Leonardo. Con altri 50 € al mese la lista di Leonardo cresce di cinque annunci, quella di Bovisa di due. CatCasa ha contato i codici degli annunci Spacest per soggiorni lunghi presenti nel suo catalogo pubblico il 17 dicembre 2026. Le aree possono sovrapporsi. Gli importi richiesti e i tempi di percorrenza vanno verificati sul singolo alloggio.</summary>
 </entry>

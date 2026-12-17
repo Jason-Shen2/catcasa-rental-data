@@ -221,7 +221,8 @@ def article(note):
     page(filename, note["title"], note["intro"], body, language, {
         "@type": "Article", "headline": note["title"], "author": ORG,
         "mainEntityOfPage": BASE + filename, "isBasedOn": BASE + "data/" + src + ".csv",
-        "citation": href, "articleSection": note["topic"]
+        "citation": href, "articleSection": note["topic"],
+        **({"dateModified": note["revised"]} if "revised" in note else {})
     })
 
 
@@ -322,6 +323,16 @@ def methods():
 <p>Each retained ad had a positive monthly price, a city and an explicit accommodation type. Missing currency values defaulted to EUR. Tokyo used JPY. The study excluded demo records, IDs outside the public sitemap, and types outside room, shared-room, studio and apartment. In Tokyo, 984 additional ads lacked a clear type and were excluded.</p>
 <p>At three or four observations the study publishes only a range and count. At five or more it also publishes the median and budget counts. The median is the middle asking price, or the mean of two middle prices when the count is even. An omitted group is below the reporting threshold or has no eligible ads. A blank median is never a zero.</p>
 <p>The 57 city and type groups contain 870 ads across 36 markets. Of those, 35 groups covering 792 ads meet the five-ad threshold. Milan adds 52 overlapping campus and metro views, 48 of which meet that threshold. Never add those views to city totals.</p>
+<h2 id="sample-versions">Why do earlier CatCasa counts differ?</h2>
+<p><strong>Tokyo.</strong> A <a href="https://gist.github.com/Jason-Shen2/bcf3ff8fed3c97babac916c6152ecd5b">table published at 16:09 UTC</a> reported 34 XROSS HOUSE ads, including seven private rooms with a median asking rent of ¥48,000. At 16:42–16:43 UTC the public results covered a different pool. Of 1,078 eligible XROSS HOUSE IDs before checking the type, 73 explicitly described a private room and 21 a shared bedroom. The private-room median in this second sample was ¥47,000. The remaining 984 lacked a type. A missing studio row in the later table cannot establish that no studios were offered.</p>
+<p><strong>Milan.</strong> An <a href="https://gist.github.com/Jason-Shen2/02749d37334d9b6a8644934f914f170c">earlier table</a> counted all the room ads that matched each geographic filter. The study here also requires the city field to match Milan and the ID to appear in the listing sitemap. A check at 20:06 UTC on 17 December 2026 reproduced both sets of counts by applying these filters to the same results. Some rows in each geographic search did not have a matching city field.</p>
+<div class="scroll" role="region" aria-label="Comparison of Milan sample rules" tabindex="0"><table>
+<caption>Room ads in the two Milan samples, 17 December 2026</caption>
+<thead><tr><th scope="col">Filter</th><th scope="col">All matches</th><th scope="col">Study</th><th scope="col">Median in both</th></tr></thead>
+<tbody><tr><th scope="row">Leonardo</th><td>10</td><td>9</td><td>€680</td></tr>
+<tr><th scope="row">Bovisa</th><td>13</td><td>11</td><td>€625</td></tr>
+<tr><th scope="row">M2</th><td>17</td><td>16</td><td>€700</td></tr></tbody></table></div>
+<p>Use one release consistently. Any difference across the Tokyo samples may reflect catalogue coverage or classification. The two releases cannot show a change in market prices or vacancies. Both Paris samples contained four studio ads and four apartment ads with the same price ranges.</p>
 <h2>Reading the columns</h2>
 <p><code>scope</code> identifies city, campus or metro. <code>area</code> names the filter. <code>unit</code> describes how the provider categorised the accommodation. An apartment price applies to the advertised unit. It provides no bedroom or occupancy guarantee. A shared room involves sharing sleeping space.</p>
 <p><code>ads</code> counts eligible IDs. <code>minimum</code>, <code>median</code> and <code>maximum</code> use the indicated currency per month. The number in <code>at_or_below</code> includes an ad priced exactly at <code>monthly_ceiling</code>. Each budget row reuses the full sample, so never sum rows at different ceilings. Divide by <code>ads</code> for the share.</p>
@@ -439,7 +450,7 @@ def atom_feed():
     """Emit full canonical URLs and stable IDs for the editorial articles only."""
     feed_url = BASE + "studies.xml"
     first_release = "2026-12-17T18:52:41Z"
-    revised = "2026-12-17T19:26:00Z"
+    revised = max(i.get("revised", i.get("updated", first_release)) for i in NOTES)
     parts = ['<?xml version="1.0" encoding="utf-8"?>',
              '<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">',
              f'<id>{BASE}#studies</id>',
@@ -450,11 +461,12 @@ def atom_feed():
              f'<updated>{revised}</updated>']
     for item in reversed(NOTES):
         stamp = item.get("updated", first_release)
+        change = item.get("revised", stamp)
         url = BASE + item["slug"] + ".html"
         parts.extend([f'<entry xml:lang="{item["lang"]}">', f'<id>{url}</id>',
                       f'<title>{esc(item["title"])}</title>',
                       f'<link rel="alternate" type="text/html" href="{url}"/>',
-                      f'<updated>{stamp}</updated>', f'<published>{stamp}</published>',
+                      f'<updated>{change}</updated>', f'<published>{stamp}</published>',
                       f'<summary>{esc(item["intro"] + " " + item["limit"])}</summary>', '</entry>'])
     parts.append("</feed>")
     (DOCS / "studies.xml").write_text("\n".join(parts) + "\n", encoding="utf-8")
