@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+<id>https://jason-shen2.github.io/catcasa-rental-data/#studies</id>
+<title>CatCasa Rental Data · Studies</title>
+<link href="https://jason-shen2.github.io/catcasa-rental-data/studies.xml" rel="self" type="application/atom+xml"/>
+<link href="https://jason-shen2.github.io/catcasa-rental-data/" rel="alternate" type="text/html"/>
+<author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
+<updated>2026-12-17T19:26:00Z</updated>
+<entry xml:lang="zh-Hans">
+<id>https://jason-shen2.github.io/catcasa-rental-data/city-weights.html</id>
+<title>650 欧元够租单间吗？七个城市的挂牌该怎么算</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/city-weights.html"/>
+<updated>2026-12-17T19:26:00Z</updated>
+<published>2026-12-17T19:26:00Z</published>
+<summary>在 CatCasa 样本中，七个城市共有 173 条单间挂牌，其中 82 条月租不超过 650 欧元，占 47.4%。先算每个城市符合预算的比例，再给七个城市相同权重，结果是 49.8%。两个数字回答的是不同问题。 数据来自 2026 年 12 月 17 日 CatCasa 公开的 Spacest 长租挂牌，只取以欧元计价、明确标注为单间且同城样本至少 10 条的城市。两种算法都无法推断整个城市的市场租金或实际空置率。</summary>
+</entry>
+<entry xml:lang="es">
+<id>https://jason-shen2.github.io/catcasa-rental-data/valencia-habitaciones.html</id>
+<title>En Valencia, ¿qué deja fuera un filtro de 500 € por habitación?</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/valencia-habitaciones.html"/>
+<updated>2026-12-17T19:26:00Z</updated>
+<published>2026-12-17T19:26:00Z</published>
+<summary>Con un tope de 500 € al mes entraban cinco de ocho anuncios de habitación de Valencia. Subir el límite a 550 € no añadía ninguno. A 600 € aparecía uno más. En Madrid, ninguno de los once anuncios de la muestra entraba siquiera en esos 600 €. Las cifras corresponden a anuncios de larga duración de Spacest en el catálogo público de CatCasa el 17 de diciembre de 2026. Los límites incluyen las cantidades iguales al tope. Las muestras son pequeñas y no miden la oferta total de la ciudad.</summary>
+</entry>
+<entry xml:lang="it">
+<id>https://jason-shen2.github.io/catcasa-rental-data/bicocca-linee.html</id>
+<title>Bicocca e M5. Quanti annunci di stanza si ritrovano in entrambe le ricerche?</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/bicocca-linee.html"/>
+<updated>2026-12-17T19:26:00Z</updated>
+<published>2026-12-17T19:26:00Z</published>
+<summary>Tutti e quattro gli annunci di stanza trovati da CatCasa nell’area della Bicocca comparivano anche nella ricerca M5. La ricerca M5 ne comprendeva 17 in tutta Milano. Invertendo il punto di partenza, solo quattro di quei 17 rientravano nel raggio dell’ateneo. Rilevazione CatCasa del 17 dicembre 2026 su annunci di stanza Spacest per soggiorni lunghi. Il filtro per campus usa un raggio di due chilometri in linea d’aria. Le colonne si sovrappongono. Le quattro osservazioni della Bicocca sono troppo poche per pubblicare una mediana con questo metodo.</summary>
+</entry>
+<entry xml:lang="en">
+<id>https://jason-shen2.github.io/catcasa-rental-data/milan-line-coverage.html</id>
+<title>Which two Milan metro searches covered the most room ads?</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/milan-line-coverage.html"/>
+<updated>2026-12-17T19:26:00Z</updated>
+<published>2026-12-17T19:26:00Z</published>
+<summary>M1 and M3 together reached 44 of the 56 distinct room ads in CatCasa’s Milan sample. M3 and M5 came second with 42. The busiest individual filters do not tell a renter how much two lists overlap. All prices combined. CatCasa counted public long-term room ads supplied by Spacest on 17 December 2026. A match means an ad appeared in a nearby-station filter. Counts concern IDs and give no indication of service frequency or vacancies.</summary>
+</entry>
+<entry xml:lang="it">
+<id>https://jason-shen2.github.io/catcasa-rental-data/bocconi-budget.html</id>
+<title>Una stanza a 750 € vicino alla Bocconi. Cosa significa “vicino”?</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/bocconi-budget.html"/>
+<updated>2026-12-17T18:52:41Z</updated>
+<published>2026-12-17T18:52:41Z</published>
+<summary>Nel catalogo pubblico di CatCasa, 43 annunci di stanza su 56 a Milano chiedevano al massimo 750 € al mese. Limitando la ricerca a due chilometri in linea d’aria dal punto di riferimento della Bocconi, rientravano nel budget 4 annunci su 9. Rilevazione CatCasa del 17 dicembre 2026 su annunci Spacest per soggiorni lunghi. Un codice identifica un annuncio. Gli importi sono richiesti dai fornitori e non garantiscono che una stanza sia libera.</summary>
+</entry>
+<entry xml:lang="en">
+<id>https://jason-shen2.github.io/catcasa-rental-data/porto-studio.html</id>
+<title>When the Porto studio median hides half the shortlist</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/porto-studio.html"/>
+<updated>2026-12-17T18:52:41Z</updated>
+<published>2026-12-17T18:52:41Z</published>
+<summary>CatCasa’s Porto studio sample has a median asking rent of €910. With a hard €900 ceiling, five of its ten studio ads still qualify. A median above a budget does not rule out the category. Long-stay Spacest ads listed in CatCasa’s Porto catalogue on 17 December 2026. The data contain ten studio ads. Lease terms, exclusive use and final charges must be checked separately.</summary>
+</entry>
+<entry xml:lang="zh-Hans">
+<id>https://jason-shen2.github.io/catcasa-rental-data/florence-padua-rome.html</id>
+<title>每月多出 50 欧元，在佛罗伦萨、帕多瓦和罗马能多看几间房？</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/florence-padua-rome.html"/>
+<updated>2026-12-17T18:52:41Z</updated>
+<published>2026-12-17T18:52:41Z</published>
+<summary>把单间月租上限从 750 提到 800 欧元，CatCasa 样本里佛罗伦萨多出 7 条挂牌，帕多瓦多出 1 条，罗马多出 12 条。对租五个月的学生来说，这一步意味着最多再留出 250 欧元。 CatCasa 于 2026 年 12 月 17 日统计了平台公开的 Spacest 长租挂牌。每个城市只计算房型标为单间的记录，同一个挂牌编号只计一次。不同编号仍可能对应同一间房。</summary>
+</entry>
+<entry xml:lang="en">
+<id>https://jason-shen2.github.io/catcasa-rental-data/italy-flatmates.html</id>
+<title>Can two flatmates rent for €750 each in Turin, Bologna or Florence?</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/italy-flatmates.html"/>
+<updated>2026-12-17T18:52:41Z</updated>
+<published>2026-12-17T18:52:41Z</published>
+<summary>Two equal contributions of €750 give a combined rent ceiling of €1,500. CatCasa found 13 of 17 apartment ads at or below that amount in Turin, 14 of 23 in Bologna and 11 of 24 in Florence. The next filter is whether two people can actually use the space. The figures describe Spacest apartment ads in CatCasa’s public long-stay catalogue on 17 December 2026. The contributions and bills are examples. The rows contain no information about approval for flatmates or bedroom count.</summary>
+</entry>
+<entry xml:lang="fr">
+<id>https://jason-shen2.github.io/catcasa-rental-data/paris-petit-echantillon.html</id>
+<title>Quatre studios à Paris suffisent-ils pour comparer deux loyers ?</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/paris-petit-echantillon.html"/>
+<updated>2026-12-17T18:52:41Z</updated>
+<published>2026-12-17T18:52:41Z</published>
+<summary>Les quatre studios parisiens de l’échantillon CatCasa étaient affichés entre 1 200 et 2 000 € par mois. Avec les deux extrêmes et le nombre d’annonces, impossible de savoir combien de studios coûtaient au plus 1 500 €. Relevé du 17 décembre 2026. CatCasa a retenu les annonces Spacest pour des locations de longue durée. Les prix affichés ne suffisent pas à établir un loyer de marché. Les simulations de loyers et de charges sont fictives.</summary>
+</entry>
+<entry xml:lang="zh-Hans">
+<id>https://jason-shen2.github.io/catcasa-rental-data/milan-design-rooms.html</id>
+<title>米兰学设计，单间预算从 800 欧元加到 850 欧元有多大用？</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/milan-design-rooms.html"/>
+<updated>2026-12-17T18:52:41Z</updated>
+<published>2026-12-17T18:52:41Z</published>
+<summary>按 CatCasa 的挂牌样本，预算增加 50 欧元，NABA 附近多出 1 条单间，IED Sciesa 附近没有增加，马兰欧尼设计学院和威尔第音乐学院附近各多出 1 条。四个搜索区域会重叠，不能把新增数直接相加。 数据来自 CatCasa 于 2026 年 12 月 17 日公开展示的 Spacest 长租挂牌。每个搜索内按挂牌编号去重。样本较小，具体房间是否可租、费用包含哪些项目，需要逐条确认。</summary>
+</entry>
+<entry xml:lang="de">
+<id>https://jason-shen2.github.io/catcasa-rental-data/berlin-warmmiete.html</id>
+<title>Was findet sich in Berlin bei 1.200 Euro fürs Studio samt Nebenkosten?</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/berlin-warmmiete.html"/>
+<updated>2026-12-17T18:52:41Z</updated>
+<published>2026-12-17T18:52:41Z</published>
+<summary>Von sechs Berliner Studioangeboten im öffentlichen Katalog von CatCasa lagen zwei bei höchstens 1.200 Euro. Wer 100 Euro für zusätzliche Kosten reserviert und deshalb bei 1.100 Euro sucht, findet in derselben Stichprobe nur ein Angebot. Stand 17. Dezember 2026. Die Daten stammen aus langfristigen Spacest-Angeboten bei CatCasa. Die Tabelle verwendet die veröffentlichten Preise ohne Anpassung der enthaltenen Leistungen. Die 100 Euro Reserve sind ein Rechenbeispiel.</summary>
+</entry>
+<entry xml:lang="en">
+<id>https://jason-shen2.github.io/catcasa-rental-data/milan-metro-overlap.html</id>
+<title>How many room ads does a second metro search add in Milan?</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/milan-metro-overlap.html"/>
+<updated>2026-12-17T18:52:41Z</updated>
+<published>2026-12-17T18:52:41Z</published>
+<summary>At a €600 rent ceiling, 13 room ads matched Milan’s M1 and 10 matched M5. Seven IDs appeared in both searches. The combined shortlist had 16 distinct IDs, so checking M5 after M1 added three. CatCasa counted long-term room ads supplied by Spacest on 17 December 2026. An ID identifies an advert. Different adverts can cover the same physical room. A nearby station match gives no guarantee about walking time.</summary>
+</entry>
+<entry xml:lang="pt">
+<id>https://jason-shen2.github.io/catcasa-rental-data/porto-lisboa.html</id>
+<title>Até 600 € por mês, quantos quartos aparecem no Porto e em Lisboa?</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/porto-lisboa.html"/>
+<updated>2026-12-17T18:52:41Z</updated>
+<published>2026-12-17T18:52:41Z</published>
+<summary>No levantamento da CatCasa, 11 de 12 anúncios de quarto no Porto e 13 de 20 em Lisboa tinham uma renda anunciada até 600 €. A maior proporção aparece no Porto, mas a lista de Lisboa ainda tem mais dois anúncios dentro desse limite. A CatCasa contou anúncios da Spacest para arrendamentos de longa duração no seu catálogo público, a 17 de dezembro de 2026. A amostra é pequena e não representa a oferta total das duas cidades.</summary>
+</entry>
+<entry xml:lang="ja">
+<id>https://jason-shen2.github.io/catcasa-rental-data/tokyo-room-budget.html</id>
+<title>東京の個室探し、月4万5千円から5万円にすると何件増える？</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/tokyo-room-budget.html"/>
+<updated>2026-12-17T18:52:41Z</updated>
+<published>2026-12-17T18:52:41Z</published>
+<summary>CatCasaの東京の募集データでは、個室73件のうち月4万5千円以内は31件、5万円以内は55件でした。上限を5千円上げると、候補は24件増えます。 2026年12月17日にCatCasaが公開していたXROSS HOUSEの長期募集が対象です。金額は募集家賃で、契約後の総支払額や現在の空室を示すものではありません。</summary>
+</entry>
+<entry xml:lang="it">
+<id>https://jason-shen2.github.io/catcasa-rental-data/polimi-bovisa-leonardo.html</id>
+<title>Al Politecnico, cosa cambia passando da 650 a 700 € al mese?</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/polimi-bovisa-leonardo.html"/>
+<updated>2026-12-17T18:52:41Z</updated>
+<published>2026-12-17T18:52:41Z</published>
+<summary>Entro 650 € rientrano 7 degli 11 annunci di stanza vicino a Bovisa e 2 dei 9 vicino a Leonardo. Con altri 50 € al mese la lista di Leonardo cresce di cinque annunci, quella di Bovisa di due. CatCasa ha contato i codici degli annunci Spacest per soggiorni lunghi presenti nel suo catalogo pubblico il 17 dicembre 2026. Le aree possono sovrapporsi. Gli importi richiesti e i tempi di percorrenza vanno verificati sul singolo alloggio.</summary>
+</entry>
+<entry xml:lang="es">
+<id>https://jason-shen2.github.io/catcasa-rental-data/madrid-roma.html</id>
+<title>Madrid y Roma. ¿Cuántas habitaciones quedan al reservar 75 € para gastos?</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/madrid-roma.html"/>
+<updated>2026-12-17T18:52:41Z</updated>
+<published>2026-12-17T18:52:41Z</published>
+<summary>Con un límite de 750 € de alquiler al mes entran 6 de 11 anuncios de habitación en Madrid y 22 de 41 en Roma. Al bajar el tope a 675 €, quedan 2 en Madrid y 16 en Roma. Muestra de anuncios de larga estancia de CatCasa, con datos de Spacest del 17 de diciembre de 2026. Un anuncio puede incluir gastos distintos. El recuento no garantiza disponibilidad ni representa toda la oferta de cada ciudad.</summary>
+</entry>
+</feed>

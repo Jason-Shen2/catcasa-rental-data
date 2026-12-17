@@ -605,5 +605,211 @@
       "https://www.unibocconi.it/en/campus/buildings-and-classrooms/how-reach-bocconi-campus"
     ],
     "limit": "Rilevazione CatCasa del 17 dicembre 2026 su annunci Spacest per soggiorni lunghi. Un codice identifica un annuncio. Gli importi sono richiesti dai fornitori e non garantiscono che una stanza sia libera."
+  },
+  {
+    "slug": "milan-line-coverage",
+    "lang": "en",
+    "kind": "coverage",
+    "place": "Milan / All five lines",
+    "topic": "Search coverage",
+    "title": "Which two Milan metro searches covered the most room ads?",
+    "intro": "M1 and M3 together reached 44 of the 56 distinct room ads in CatCasa’s Milan sample. M3 and M5 came second with 42. The busiest individual filters do not tell a renter how much two lists overlap.",
+    "caption": "Largest observed union for each number of Milan line filters",
+    "head": "Lines",
+    "groups": [],
+    "sections": [
+      [
+        "When the smaller list adds more",
+        "M1 had 29 room ads, M3 had 28 and M5 had 17. A renter starting on M3 might expect a much longer list after adding M1 instead of M5. The difference is only two ads. Thirteen of the M1 ads were already on M3, while just three M5 ads were on M3.",
+        "With M1 and M3 checked, adding M2 brings the total to 49. M5 also brings it to 49. Those totals are a tie, but they describe different shortlists. Five ads appeared only on M2 and another five only on M5. The two students could have ten different ads to discuss."
+      ],
+      [
+        "The two ads left out by four lines",
+        "The largest four-line combination leaves out M4. Of the 19 ads in the M4 filter, only two were absent from all the other lines. For someone with classes near an M4 station, those two ads may deserve a look first. Maximising the number of ads is only useful after identifying which routes work.",
+        "This comparison has no price cap. A renter with a hard monthly ceiling needs to check the budget-specific intersections. The order here need not survive a price filter."
+      ],
+      [
+        "Rebuild all 31 combinations",
+        "Take the rows in line-sets.csv. To try M1 and M3, select any row whose exact line set contains M1 or M3, including rows with both. Add the counts once per selected row. Repeat for every nonempty subset of the five lines. The table keeps the highest count at each size and retains ties.",
+        "The same calculation works on a personal shortlist. Put one ad ID on each row, then add one yes-or-no column per acceptable route. A row with at least one yes counts once."
+      ]
+    ],
+    "source": [
+      "ATM Milano · metro network map",
+      "https://www.atm.it/it/AltriServizi/Trasporto/Documents/schema_rete_metro.pdf"
+    ],
+    "limit": "All prices combined. CatCasa counted public long-term room ads supplied by Spacest on 17 December 2026. A match means an ad appeared in a nearby-station filter. Counts concern IDs and give no indication of service frequency or vacancies.",
+    "updated": "2026-12-17T19:26:00Z"
+  },
+  {
+    "slug": "bicocca-linee",
+    "lang": "it",
+    "kind": "campus",
+    "place": "Milano / Bicocca",
+    "topic": "Università e metro",
+    "title": "Bicocca e M5. Quanti annunci di stanza si ritrovano in entrambe le ricerche?",
+    "intro": "Tutti e quattro gli annunci di stanza trovati da CatCasa nell’area della Bicocca comparivano anche nella ricerca M5. La ricerca M5 ne comprendeva 17 in tutta Milano. Invertendo il punto di partenza, solo quattro di quei 17 rientravano nel raggio dell’ateneo.",
+    "caption": "Annunci per area e annunci della stessa area che compaiono anche su una linea",
+    "head": "Area",
+    "groups": [
+      [
+        "bicocca",
+        "Bicocca"
+      ],
+      [
+        "polimi-bovisa",
+        "Bovisa"
+      ],
+      [
+        "polimi-leonardo",
+        "Leonardo"
+      ],
+      [
+        "bocconi",
+        "Bocconi"
+      ],
+      [
+        "naba",
+        "NABA"
+      ]
+    ],
+    "sections": [
+      [
+        "La domanda cambia il denominatore",
+        "Partendo dal campus, il filtro M5 conserva 4 annunci su 4. Partendo dalla M5, il vincolo dei due chilometri ne conserva 4 su 17, circa il 24%. La prima percentuale interessa a chi ha già deciso di abitare vicino alla sede. La seconda serve a chi sta valutando tutta la linea.",
+        "A Bovisa il punto di partenza è diverso. Solo 4 annunci su 11 compaiono anche sulla M5. Selezionare sempre quella linea perché funziona per una sede potrebbe far perdere sette annunci a chi frequenta l’altra."
+      ],
+      [
+        "Lo stesso numero non identifica le stesse stanze",
+        "Vicino a Leonardo la tabella riporta sette incroci con la M1 e sette con la M2 su nove annunci complessivi. Almeno cinque annunci devono comparire in entrambe le colonne. Il numero esatto potrebbe essere cinque, sei o sette se si guarda solo a questa riga.",
+        "Per programmare due visite è quindi utile conservare il codice dell’annuncio e scrivere accanto tutte le fermate utilizzabili. Due percorsi possono condurre allo stesso portone."
+      ],
+      [
+        "Prima di concordare una visita",
+        "Per l’edificio U16, prova il percorso dalla fermata Ponale. Per U1–U5, controlla anche l’arrivo in treno a Milano Greco Pirelli. Le indicazioni pubblicate dall’ateneo permettono di scegliere l’ingresso prima di confrontare la durata del viaggio.",
+        "Il filtro ferroviario e quello della metropolitana rispondono a domande diverse. La tabella riguarda solo le cinque linee della metropolitana e non conta i treni suburbani."
+      ]
+    ],
+    "source": [
+      "Università degli Studi di Milano-Bicocca · Come raggiungerci",
+      "https://www.unimib.it/dove-siamo/come-raggiungerci"
+    ],
+    "limit": "Rilevazione CatCasa del 17 dicembre 2026 su annunci di stanza Spacest per soggiorni lunghi. Il filtro per campus usa un raggio di due chilometri in linea d’aria. Le colonne si sovrappongono. Le quattro osservazioni della Bicocca sono troppo poche per pubblicare una mediana con questo metodo.",
+    "updated": "2026-12-17T19:26:00Z"
+  },
+  {
+    "slug": "valencia-habitaciones",
+    "lang": "es",
+    "place": "Valencia / Madrid",
+    "topic": "Habitaciones",
+    "title": "En Valencia, ¿qué deja fuera un filtro de 500 € por habitación?",
+    "intro": "Con un tope de 500 € al mes entraban cinco de ocho anuncios de habitación de Valencia. Subir el límite a 550 € no añadía ninguno. A 600 € aparecía uno más. En Madrid, ninguno de los once anuncios de la muestra entraba siquiera en esos 600 €.",
+    "unit": "room",
+    "groups": [
+      [
+        "city",
+        "Valencia"
+      ],
+      [
+        "city",
+        "Madrid"
+      ]
+    ],
+    "caps": [
+      500,
+      550,
+      600,
+      650,
+      675,
+      700
+    ],
+    "head": "Tope",
+    "caption": "Anuncios de habitación hasta el tope mensual, sobre el total de cada muestra",
+    "sections": [
+      [
+        "El precio que falta entre dos filas",
+        "La horquilla observada por CatCasa en Valencia va de 430 a 660 €. El séptimo anuncio entra al pasar de 600 a 650 €. Eso permite situarlo por encima de 600 € y como máximo en 650 €. La tabla no indica si con 620 € ya se tendría acceso a ese anuncio.",
+        "El último caso sí se puede precisar. Hay ocho anuncios en total y siete entran con 650 €. Como el máximo es 660 €, el octavo pide exactamente 660 €. Quien pueda dedicar 660 € al alquiler no necesita llegar a 675 € solo porque ese sea el siguiente escalón de la tabla."
+      ],
+      [
+        "El coste de apartar dinero para el trayecto",
+        "Supongamos un límite de 650 € al mes para habitación y desplazamientos. Al reservar 50 € para transporte quedan 600 € para la renta. En Valencia se pasa de siete anuncios a seis. En Madrid se pasa de dos a ninguno. Los 50 € sirven para ilustrar la cuenta, sin suponer una tarifa real.",
+        "Un resultado de cero solo describe los once anuncios considerados en Madrid. Otro proveedor, otras fechas o una nueva publicación podrían cambiar la lista."
+      ],
+      [
+        "El nombre de la universidad no basta",
+        "El directorio de la Universitat de València sitúa la Facultad de Economía en Tarongers y la Escuela Técnica Superior de Ingeniería en Burjassot/Paterna. Conviene probar la ruta desde cada dirección hasta el centro concreto y preguntar si la habitación estará libre durante todo el semestre."
+      ]
+    ],
+    "source": [
+      "Universitat de València · Directorio de facultades y escuelas",
+      "https://www.uv.es/uvweb/universidad/es/directorio/facultades-escuelas-1285846794920.html"
+    ],
+    "limit": "Las cifras corresponden a anuncios de larga duración de Spacest en el catálogo público de CatCasa el 17 de diciembre de 2026. Los límites incluyen las cantidades iguales al tope. Las muestras son pequeñas y no miden la oferta total de la ciudad.",
+    "updated": "2026-12-17T19:26:00Z"
+  },
+  {
+    "slug": "city-weights",
+    "lang": "zh-Hans",
+    "kind": "weighted",
+    "place": "七个城市 / 统计方法",
+    "topic": "单间预算",
+    "title": "650 欧元够租单间吗？七个城市的挂牌该怎么算",
+    "intro": "在 CatCasa 样本中，七个城市共有 173 条单间挂牌，其中 82 条月租不超过 650 欧元，占 47.4%。先算每个城市符合预算的比例，再给七个城市相同权重，结果是 49.8%。两个数字回答的是不同问题。",
+    "head": "城市",
+    "caption": "各城市月租不超过 650 欧元的单间挂牌数和占比",
+    "groups": [
+      [
+        "Porto",
+        "波尔图"
+      ],
+      [
+        "Lisbon",
+        "里斯本"
+      ],
+      [
+        "Padua",
+        "帕多瓦"
+      ],
+      [
+        "Milan",
+        "米兰"
+      ],
+      [
+        "Rome",
+        "罗马"
+      ],
+      [
+        "Florence",
+        "佛罗伦萨"
+      ],
+      [
+        "Madrid",
+        "马德里"
+      ]
+    ],
+    "sections": [
+      [
+        "每条挂牌算一次，还是每座城市算一次？",
+        "把面前的 173 条单间挂牌混在一起，按 650 欧元筛选，会留下 82 条。此时米兰在全部挂牌中占 56/173，约 32%。马德里只有 11 条，占约 6%。城市样本越大，对合并结果的影响越大。",
+        "另一种做法是每座城市只给一票。先用波尔图的 11 除以 12，用里斯本的 14 除以 20，其他城市也这样算。七个未经四舍五入的比例相加再除以 7，得到 49.8%。此时米兰和马德里各占七分之一。"
+      ],
+      [
+        "申请交换时，哪个比例更有用？",
+        "假设交换生只能在罗马和帕多瓦之间选择。如果想先看看两地有多少条挂牌值得问，可以直接看 16 条和 6 条。若想知道同一预算在每份样本中筛掉了多少，就比较罗马的 16/41 和帕多瓦的 6/11。罗马留下的条数更多，帕多瓦留下的比例更高。",
+        "一旦学校分配了城市，就可以跳过跨城平均值，按当地样本、可入住日期和课程地点逐条检查。看房数量也不等于申请成功概率。"
+      ],
+      [
+        "如何复算，同时避开重复挂牌",
+        "在 budget-counts.csv 中保留 scope 为 city、unit 为 room、currency 为 EUR、ads 至少为 10、monthly_ceiling 等于 650 的行。只剩七行。把 at_or_below 求和后除以 ads 的总和，得到第一种比例。把每行 at_or_below 除以 ads，再对七个结果求平均，得到第二种比例。",
+        "米兰校区和线路筛选与全城记录重叠。把这些区域行也放进表里，通勤选择较多的挂牌会被重复计算。"
+      ]
+    ],
+    "source": [
+      "美国国家标准与技术研究院 · 加权平均数的计算（PDF）",
+      "https://www.itl.nist.gov/div898/software/dataplot/refman2/ch2/weigmean.pdf"
+    ],
+    "limit": "数据来自 2026 年 12 月 17 日 CatCasa 公开的 Spacest 长租挂牌，只取以欧元计价、明确标注为单间且同城样本至少 10 条的城市。两种算法都无法推断整个城市的市场租金或实际空置率。",
+    "updated": "2026-12-17T19:26:00Z"
   }
 ]

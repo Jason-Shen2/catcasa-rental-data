@@ -6,6 +6,7 @@
 <title>Monthly asking rents in 36 markets and Milan campus and metro searches · CatCasa Rental Data</title>
 <meta name="description" content="CatCasa counted long-term rental ads by city, housing type and monthly budget. Six CSV files include asking rent ranges, budget counts and overlapping searches in Milan.">
 <link rel="canonical" href="https://jason-shen2.github.io/catcasa-rental-data/">
+<link rel="alternate" type="application/atom+xml" href="https://jason-shen2.github.io/catcasa-rental-data/studies.xml" title="CatCasa Rental Data · Atom">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="CatCasa Rental Data">
 <meta property="og:url" content="https://jason-shen2.github.io/catcasa-rental-data/">
@@ -35,7 +36,7 @@
 </figure></section>
 <section id="studies" class="block">
 <h2>Studies by city and campus</h2>
-<p>Each study links to its data table and a local source for checking the next step.</p>
+<p>Each study links to its data table and a reference for further reading. <a href="studies.xml">Subscribe via Atom</a>.</p>
 <ul class="articles"><li lang="es"><a href="madrid-roma.html">
 <small><span>Madrid / Roma</span>Español</small>
 <h3>Madrid y Roma. ¿Cuántas habitaciones quedan al reservar 75 € para gastos?</h3><p>Con un límite de 750 € de alquiler al mes entran 6 de 11 anuncios de habitación en Madrid y 22 de 41 en Roma. Al bajar el tope a 675 €, quedan 2 en Madrid y 16 en Roma.</p></a></li><li lang="it"><a href="polimi-bovisa-leonardo.html">
@@ -60,12 +61,20 @@
 <small><span>Porto</span>English</small>
 <h3>When the Porto studio median hides half the shortlist</h3><p>CatCasa’s Porto studio sample has a median asking rent of €910. With a hard €900 ceiling, five of its ten studio ads still qualify. A median above a budget does not rule out the category.</p></a></li><li lang="it"><a href="bocconi-budget.html">
 <small><span>Milano / Bocconi</span>Italiano</small>
-<h3>Una stanza a 750 € vicino alla Bocconi. Cosa significa “vicino”?</h3><p>Nel catalogo pubblico di CatCasa, 43 annunci di stanza su 56 a Milano chiedevano al massimo 750 € al mese. Limitando la ricerca a due chilometri in linea d’aria dal punto di riferimento della Bocconi, rientravano nel budget 4 annunci su 9.</p></a></li></ul></section>
+<h3>Una stanza a 750 € vicino alla Bocconi. Cosa significa “vicino”?</h3><p>Nel catalogo pubblico di CatCasa, 43 annunci di stanza su 56 a Milano chiedevano al massimo 750 € al mese. Limitando la ricerca a due chilometri in linea d’aria dal punto di riferimento della Bocconi, rientravano nel budget 4 annunci su 9.</p></a></li><li lang="en"><a href="milan-line-coverage.html">
+<small><span>Milan / All five lines</span>English</small>
+<h3>Which two Milan metro searches covered the most room ads?</h3><p>M1 and M3 together reached 44 of the 56 distinct room ads in CatCasa’s Milan sample. M3 and M5 came second with 42. The busiest individual filters do not tell a renter how much two lists overlap.</p></a></li><li lang="it"><a href="bicocca-linee.html">
+<small><span>Milano / Bicocca</span>Italiano</small>
+<h3>Bicocca e M5. Quanti annunci di stanza si ritrovano in entrambe le ricerche?</h3><p>Tutti e quattro gli annunci di stanza trovati da CatCasa nell’area della Bicocca comparivano anche nella ricerca M5. La ricerca M5 ne comprendeva 17 in tutta Milano. Invertendo il punto di partenza, solo quattro di quei 17 rientravano nel raggio dell’ateneo.</p></a></li><li lang="es"><a href="valencia-habitaciones.html">
+<small><span>Valencia / Madrid</span>Español</small>
+<h3>En Valencia, ¿qué deja fuera un filtro de 500 € por habitación?</h3><p>Con un tope de 500 € al mes entraban cinco de ocho anuncios de habitación de Valencia. Subir el límite a 550 € no añadía ninguno. A 600 € aparecía uno más. En Madrid, ninguno de los once anuncios de la muestra entraba siquiera en esos 600 €.</p></a></li><li lang="zh-Hans"><a href="city-weights.html">
+<small><span>七个城市 / 统计方法</span>中文</small>
+<h3>650 欧元够租单间吗？七个城市的挂牌该怎么算</h3><p>在 CatCasa 样本中，七个城市共有 173 条单间挂牌，其中 82 条月租不超过 650 欧元，占 47.4%。先算每个城市符合预算的比例，再给七个城市相同权重，结果是 49.8%。两个数字回答的是不同问题。</p></a></li></ul></section>
 <section id="files" class="block"><h2>Download the data</h2>
 <p>Six aggregate tables in UTF-8. <a href="methods.html">Read the methods and limitations</a> before combining rows.</p>
 <dl class="downloads"><div><dt><a href="data/asking-rents.csv" download>Monthly asking rents ↓ CSV</a></dt><dd>109 rows of price ranges and sample sizes. Medians appear from five ads.</dd></div><div><dt><a href="data/budget-counts.csv" download>Counts at each budget ↓ CSV</a></dt><dd>769 rows for 83 groups with five or more observations. The ceiling is inclusive.</dd></div><div><dt><a href="data/milan-line-pairs.csv" download>Two-line searches by budget ↓ CSV</a></dt><dd>100 combinations of metro pairs and rent ceilings. Includes shared and distinct counts.</dd></div><div><dt><a href="data/line-sets.csv" download>Exact Milan line sets ↓ CSV</a></dt><dd>Each room ad contributes to a single set of lines, regardless of its price.</dd></div><div><dt><a href="data/common-ads.csv" download>Milan overlap matrix ↓ CSV</a></dt><dd>The diagonal is the number of room ads on each line. Other cells show overlaps.</dd></div><div><dt><a href="data/campus-and-line.csv" download>Milan campuses and lines ↓ CSV</a></dt><dd>13 campus filters crossed with five metro filters. Columns can overlap.</dd></div></dl>
 <p>CatCasa published this snapshot from its own rental search catalogue. Listings come from Spacest and XROSS HOUSE. The samples cannot establish citywide prices or current availability.</p>
 <a href="https://github.com/Jason-Shen2/catcasa-rental-data/blob/main/verify.py">Verify the tables with Python ↗</a></section></main>
 <footer><span>CatCasa · <time datetime="2026-12-17">17 Dec 2026</time></span>
-<a href="./#studies">Studies</a><a href="methods.html">Methods</a><a href="https://github.com/Jason-Shen2/catcasa-rental-data">GitHub ↗</a></footer>
+<a href="./#studies">Studies</a><a href="methods.html">Methods</a><a href="studies.xml">Atom</a><a href="https://github.com/Jason-Shen2/catcasa-rental-data">GitHub ↗</a></footer>
 </body></html>

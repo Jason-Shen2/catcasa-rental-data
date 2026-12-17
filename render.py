@@ -1,5 +1,6 @@
 """Build the static documentation from the checked aggregate tables. Python 3.9+."""
 import json
+from itertools import combinations
 from html import escape as esc
 from pathlib import Path
 from verify import verify, read
@@ -67,6 +68,7 @@ def page(filename, title, description, body, language="en", schema=None):
 <title>{esc(title)} · CatCasa Rental Data</title>
 <meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{url}">
+<link rel="alternate" type="application/atom+xml" href="{BASE}studies.xml" title="CatCasa Rental Data · Atom">
 <meta property="og:type" content="{og_type}">
 <meta property="og:site_name" content="CatCasa Rental Data">
 <meta property="og:url" content="{url}">
@@ -82,7 +84,7 @@ def page(filename, title, description, body, language="en", schema=None):
 </nav>
 <main>{body}</main>
 <footer><span>CatCasa · <time datetime="{DATE}">{date}</time></span>
-<a href="./#studies">{studies}</a><a href="methods.html">{methods}</a><a href="{REPO}">GitHub ↗</a></footer>
+<a href="./#studies">{studies}</a><a href="methods.html">{methods}</a><a href="studies.xml">Atom</a><a href="{REPO}">GitHub ↗</a></footer>
 </body></html>
 """
     (DOCS / filename).write_text(content, encoding="utf-8")
@@ -102,7 +104,41 @@ def article_table(note):
     kind = note.get("kind", "ceiling")
     heads = [note["head"]]
     rows = []
-    if kind == "pair":
+    if kind == "coverage":
+        heads.extend(["Highest coverage", "Ads", "Missed"])
+        src = "line-sets"
+        exact = [(set(r["exact_line_set"].split("+")), int(r["distinct_room_ads"])) for r in read(src)]
+        possible = sorted(set().union(*(s for s, _ in exact)))
+        n = sum(count for _, count in exact)
+        for size in range(1, len(possible) + 1):
+            scores = {choice: sum(count for group, count in exact if group.intersection(choice))
+                      for choice in combinations(possible, size)}
+            best = max(scores.values())
+            for choice, hits in scores.items():
+                if hits == best:
+                    rows.append([str(size), " + ".join(choice), str(hits), str(n - hits)])
+        assert [int(r[2]) for r in rows] == [29, 44, 49, 49, 54, 56]
+    elif kind == "campus":
+        src = "campus-and-line"
+        campus = {r["campus_filter"]: r for r in read(src)}
+        lines = ["M1", "M2", "M3", "M4", "M5"]
+        heads.extend(["Tutti"] + lines)
+        for code, label in note["groups"]:
+            r = campus[code]
+            rows.append([label, r["distinct_room_ads"]] + [r[line] for line in lines])
+    elif kind == "weighted":
+        src = "budget-counts"
+        heads.extend(["符合预算", "样本数", "占比"])
+        qualified = {k[1] for k in CAPS if k[0] == "city" and k[2] == "room"
+                     and int(RENTS[k]["ads"]) >= 10 and RENTS[k]["currency"] == "EUR"}
+        assert qualified == {name for name, label in note["groups"]}
+        for name, label in note["groups"]:
+            k = ("city", name, "room")
+            hits, n = CAPS[k][650], int(RENTS[k]["ads"])
+            rows.append([label, str(hits), str(n), f"{hits/n:.1%}"])
+        assert sum(int(r[1]) for r in rows) == 82 and sum(int(r[2]) for r in rows) == 173
+        assert round(100 * sum(int(r[1])/int(r[2]) for r in rows)/len(rows), 1) == 49.8
+    elif kind == "pair":
         a, b = note["groups"]
         heads.extend([a, b, "Both", "Distinct"])
         for amount in note["caps"]:
@@ -140,12 +176,28 @@ def article_table(note):
 <div class="scroll" role="region" aria-label="{title}" tabindex="0">
 <table><caption>{title}</caption><thead><tr>{header}</tr></thead><tbody>{body}</tbody></table>
 </div><figcaption>{esc(note['limit'])}</figcaption></figure>"""
+    if kind == "coverage":
+        all_rows = []
+        for size in range(1, len(possible) + 1):
+            for choice in combinations(possible, size):
+                hits = sum(count for group, count in exact if group.intersection(choice))
+                label = " + ".join(choice)
+                all_rows.append(f'<tr><th scope="row">{label}</th><td>{hits}</td><td>{n-hits}</td></tr>')
+        assert len(all_rows) == 31
+        markup += f"""<details class="unions"><summary>Show all 31 combinations</summary>
+<div class="scroll" role="region" aria-label="All metro line combinations" tabindex="0">
+<table><caption>Distinct room ads reached, out of 56</caption>
+<thead><tr><th scope="col">Filters</th><th scope="col">Reached</th><th scope="col">Missed</th></tr></thead>
+<tbody>{''.join(all_rows)}</tbody></table></div></details>
+<p><a href="milan-metro-overlap.html#compare-lines">Check two lines at a specific rent ceiling →</a></p>"""
     return src, markup
 
 
 def article(note):
     language = note["lang"]
     _, studies, _, methods, data, local, date = WORDS[language]
+    if note.get("kind") == "weighted":
+        local = "计算方法"
     filename = note["slug"] + ".html"
     fields = " · ".join(esc(note[k]) for k in ("place", "topic"))
     src, table = article_table(note)
@@ -236,7 +288,7 @@ def home():
 </figure></section>
 <section id="studies" class="block">
 <h2>Studies by city and campus</h2>
-<p>Each study links to its data table and a local source for checking the next step.</p>
+<p>Each study links to its data table and a reference for further reading. <a href="studies.xml">Subscribe via Atom</a>.</p>
 <ul class="articles">{''.join(studies)}</ul></section>
 <section id="files" class="block"><h2>Download the data</h2>
 <p>Six aggregate tables in UTF-8. <a href="methods.html">Read the methods and limitations</a> before combining rows.</p>
@@ -334,7 +386,33 @@ def explore():
          "Choose a rent ceiling to see how many long-term room, studio and apartment ads meet it across the CatCasa sample.", body)
 
 
+
+def atom_feed():
+    """Emit full canonical URLs and stable IDs for the editorial articles only."""
+    feed_url = BASE + "studies.xml"
+    first_release = "2026-12-17T18:52:41Z"
+    revised = "2026-12-17T19:26:00Z"
+    parts = ['<?xml version="1.0" encoding="utf-8"?>',
+             '<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">',
+             f'<id>{BASE}#studies</id>',
+             '<title>CatCasa Rental Data · Studies</title>',
+             f'<link href="{feed_url}" rel="self" type="application/atom+xml"/>',
+             f'<link href="{BASE}" rel="alternate" type="text/html"/>',
+             '<author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>',
+             f'<updated>{revised}</updated>']
+    for item in reversed(NOTES):
+        stamp = item.get("updated", first_release)
+        url = BASE + item["slug"] + ".html"
+        parts.extend([f'<entry xml:lang="{item["lang"]}">', f'<id>{url}</id>',
+                      f'<title>{esc(item["title"])}</title>',
+                      f'<link rel="alternate" type="text/html" href="{url}"/>',
+                      f'<updated>{stamp}</updated>', f'<published>{stamp}</published>',
+                      f'<summary>{esc(item["intro"] + " " + item["limit"])}</summary>', '</entry>'])
+    parts.append("</feed>")
+    (DOCS / "studies.xml").write_text("\n".join(parts) + "\n", encoding="utf-8")
+
 if __name__ == "__main__":
+    atom_feed()
     home()
     methods()
     explore()
