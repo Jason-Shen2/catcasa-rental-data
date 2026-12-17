@@ -1,6 +1,7 @@
 """Build the static documentation from the checked aggregate tables. Python 3.9+."""
 import json
 import campus_map
+import table_metadata
 from itertools import combinations
 from html import escape as esc
 from pathlib import Path
@@ -323,13 +324,14 @@ def home():
 <p>Each study links to its data table and a reference for further reading. <a href="studies.xml">Subscribe via Atom</a>.</p>
 <ul class="articles">{''.join(studies)}</ul></section>
 <section id="files" class="block"><h2>Download the data</h2>
-<p>Eight aggregate tables in UTF-8. <a href="methods.html">Read the methods and limitations</a> before combining rows.</p>
+<p>{len(FILES)} aggregate tables in UTF-8. <a href="methods.html">Read the methods and limitations</a> before combining rows.</p>
 <dl class="downloads">{files}</dl>
+<p><a href="datapackage.json" download>Field definitions, missing values and SHA-256 hashes (JSON)</a> · <a href="{REPO}/blob/main/CITATION.cff">Citation file</a></p>
 <p>CatCasa published this snapshot from its own rental search catalogue. Listings come from Spacest and XROSS HOUSE. The samples cannot establish citywide prices or current availability.</p>
 <a href="{REPO}/blob/main/verify.py">Verify the tables with Python ↗</a></section>"""
     page("index.html", TITLE, DESC, body, schema={
         "@type": "Dataset", "@id": BASE + "#dataset", "name": TITLE, "creator": ORG,
-        "temporalCoverage": DATE, "measurementTechnique": "Counts of public long-term rental ad IDs, by advertised monthly rent",
+        "temporalCoverage": DATE, "version": "2026.12.17", "measurementTechnique": "Counts of public long-term rental ad IDs, by advertised monthly rent",
         "variableMeasured": ["Monthly asking rent in local currency", "Number of ads", "Number of ads at or below rent ceiling", "Shared listing count"],
         "distribution": [
             {"@type": "DataDownload", "name": v[0], "description": v[1], "encodingFormat": "text/csv",
@@ -509,6 +511,7 @@ def atom_feed():
 
 if __name__ == "__main__":
     atom_feed()
+    table_metadata.publish(DOCS, FILES, BASE, TITLE, DESC)
     home()
     methods()
     explore()

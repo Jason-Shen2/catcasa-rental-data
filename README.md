@@ -42,6 +42,12 @@ Of 78 pairs, 44 pairs of search circles intersected. In 19 of those cases no ad 
 
 The city table covers 870 ads across 36 markets. A range needs at least three ads. Medians and budget counts need five. The overlapping Milan views must never be added to the city totals. Prices in the Tokyo rows are in JPY, all others in EUR. The tables contain no individual listings.
 
+## Data dictionary and citation
+
+[Tabular Data Package](docs/datapackage.json) lists each column, primary key, missing-value marker, row count, byte size and SHA-256 hash. Paths are relative to this file. Use the UTF-8 CSVs and keep empty cells separate from zero counts. The nine tables contain 1,626 **rows**, including many overlapping views of the same sample.
+
+[CITATION.cff](CITATION.cff) provides the dataset title, group author, publication date and version. Cite the area, room type, sample size and monthly ceiling as well as the date when reporting a subset.
+
 ## Reproduce a lookup and check the tables
 
 Run from this directory with Python 3.9 or later. No package installation, credentials or network access are needed.

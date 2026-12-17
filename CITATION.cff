@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+type: dataset
+message: "When citing the tables, include the city or filter, housing type, currency, sample size, rent ceiling if applicable, and the observation date."
+title: "Monthly asking rents in 36 markets and Milan campus and metro searches"
+authors:
+  - name: "CatCasa"
+    website: "https://catcasa.io/"
+version: "2026.12.17"
+date-released: "2026-12-17"
+url: "https://jason-shen2.github.io/catcasa-rental-data/"
+repository: "https://github.com/Jason-Shen2/catcasa-rental-data"
+abstract: >-
+  CatCasa counted 870 long-term rental ad IDs across 36 markets in its public
+  catalogue on 17 December 2026 UTC. Nine aggregate tables cover advertised
+  monthly rents, budget ceilings and overlaps among Milan campus and metro
+  searches. The observations do not measure signed rents or current availability.
+keywords:
+  - "asking rent"
+  - "student housing"
+  - "Milan"
+  - "Tokyo"
+  - "campus"
+  - "public transport"

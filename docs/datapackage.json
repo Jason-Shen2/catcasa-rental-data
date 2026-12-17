@@ -1,0 +1,774 @@
+{
+  "profile": "tabular-data-package",
+  "name": "catcasa-asking-rents-2026-12-17",
+  "title": "Monthly asking rents in 36 markets and Milan campus and metro searches",
+  "homepage": "https://jason-shen2.github.io/catcasa-rental-data/",
+  "description": "CatCasa counted long-term rental ads by city, housing type and monthly budget. Nine CSV files include asking rent ranges, budget counts and overlapping searches in Milan.",
+  "version": "2026.12.17",
+  "contributors": [
+    {
+      "title": "CatCasa",
+      "path": "https://catcasa.io/",
+      "role": "author"
+    }
+  ],
+  "sources": [
+    {
+      "title": "CatCasa public rental catalogue. Spacest and XROSS HOUSE ads, 17 December 2026 UTC.",
+      "path": "https://jason-shen2.github.io/catcasa-rental-data/methods.html"
+    },
+    {
+      "title": "Campus coordinates and derived distances only. © OpenStreetMap contributors, ODbL 1.0.",
+      "path": "https://www.openstreetmap.org/copyright"
+    }
+  ],
+  "resources": [
+    {
+      "profile": "tabular-data-resource",
+      "name": "asking-rents",
+      "title": "Monthly asking rents",
+      "description": "109 rows of price ranges and sample sizes. Medians appear from five ads.",
+      "path": "data/asking-rents.csv",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "bytes": 6920,
+      "hash": "sha256:ea261138652ca3ad34f181325a56a4b074a1172850e740c13b3c048c1d516aba",
+      "rowCount": 109,
+      "schema": {
+        "fields": [
+          {
+            "name": "date_utc",
+            "type": "date",
+            "description": "Day of observation in UTC.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scope",
+            "type": "string",
+            "description": "City, campus or metro view. Only city rows are additive across areas.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "area",
+            "type": "string",
+            "description": "City name or filter label. Campus and metro views apply to Milan.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Housing type as classified in the catalogue. A shared-room differs from a private room.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "currency",
+            "type": "string",
+            "description": "ISO 4217 code for the listed monthly amount.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "ads",
+            "type": "integer",
+            "description": "Number of distinct ad IDs in the complete group before filtering by rent.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "minimum",
+            "type": "number",
+            "description": "Lowest advertised monthly rent in the group, in the row currency.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "median",
+            "type": "number",
+            "description": "Middle asking rent, or mean of the two middle values. Blank for fewer than five ads.",
+            "constraints": {
+              "required": false,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "maximum",
+            "type": "number",
+            "description": "Highest advertised monthly rent in the group, in the row currency.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "provider",
+            "type": "string",
+            "description": "Source catalogue for this sample.",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "primaryKey": [
+          "date_utc",
+          "scope",
+          "area",
+          "unit"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "budget-counts",
+      "title": "Counts at each budget",
+      "description": "769 rows for 83 groups with five or more observations. The ceiling is inclusive.",
+      "path": "data/budget-counts.csv",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "bytes": 37883,
+      "hash": "sha256:6fcb3da56aeedd26d3e135ff71ad6aa9c7f3cc1fda320a513ec5ee7a360700a3",
+      "rowCount": 769,
+      "schema": {
+        "fields": [
+          {
+            "name": "date_utc",
+            "type": "date",
+            "description": "Day of observation in UTC.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "scope",
+            "type": "string",
+            "description": "City, campus or metro view. Only city rows are additive across areas.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "area",
+            "type": "string",
+            "description": "City name or filter label. Campus and metro views apply to Milan.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Housing type as classified in the catalogue. A shared-room differs from a private room.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "currency",
+            "type": "string",
+            "description": "ISO 4217 code for the listed monthly amount.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "monthly_ceiling",
+            "type": "integer",
+            "description": "Inclusive monthly rent ceiling in the row currency.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "at_or_below",
+            "type": "integer",
+            "description": "Distinct IDs at or below this monthly ceiling.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "ads",
+            "type": "integer",
+            "description": "Number of distinct ad IDs in the complete group before filtering by rent.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          }
+        ],
+        "primaryKey": [
+          "date_utc",
+          "scope",
+          "area",
+          "unit",
+          "monthly_ceiling"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "milan-line-pairs",
+      "title": "Two-line searches by budget",
+      "description": "100 combinations of metro pairs and rent ceilings. Includes shared and distinct counts.",
+      "path": "data/milan-line-pairs.csv",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "bytes": 2066,
+      "hash": "sha256:e2af460ad015dc1e9d30bc6f8df2f98c412f44f76fa382092aab81381dca24f2",
+      "rowCount": 100,
+      "schema": {
+        "fields": [
+          {
+            "name": "line_a",
+            "type": "string",
+            "description": "First metro filter in an unordered pair.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "line_b",
+            "type": "string",
+            "description": "Second metro filter in an unordered pair.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "ceiling_eur",
+            "type": "integer",
+            "description": "Inclusive monthly rent limit in EUR.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "hits_a",
+            "type": "integer",
+            "description": "IDs in search A under the stated limit, including IDs shared with B.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "hits_b",
+            "type": "integer",
+            "description": "IDs in search B under the stated limit, including IDs shared with A.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "both",
+            "type": "integer",
+            "description": "IDs returned by both searches at this limit.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "distinct_ids",
+            "type": "integer",
+            "description": "IDs returned by either search. Equals hits_a plus hits_b minus both.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          }
+        ],
+        "primaryKey": [
+          "line_a",
+          "line_b",
+          "ceiling_eur"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "campus-pairs",
+      "title": "Two-campus overlap",
+      "description": "78 full comparisons and 450 budget pairs across 13 campus searches.",
+      "path": "data/campus-pairs.csv",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "bytes": 20027,
+      "hash": "sha256:1a4d13a61e8ba1ebcb8afee418bf5e2b4b7251cacd7f9e6a44d07b81e37d3e02",
+      "rowCount": 528,
+      "schema": {
+        "fields": [
+          {
+            "name": "campus_a",
+            "type": "string",
+            "description": "First campus key in an unordered pair. See data/milan-campus-rooms.geojson.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "campus_b",
+            "type": "string",
+            "description": "Second campus key in an unordered pair. See data/milan-campus-rooms.geojson.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "ceiling_eur",
+            "type": "string",
+            "description": "Inclusive monthly rent limit in EUR. The value all means no upper limit.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "hits_a",
+            "type": "integer",
+            "description": "IDs in search A under the stated limit, including IDs shared with B.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "hits_b",
+            "type": "integer",
+            "description": "IDs in search B under the stated limit, including IDs shared with A.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "both",
+            "type": "integer",
+            "description": "IDs returned by both searches at this limit.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "distinct_ids",
+            "type": "integer",
+            "description": "IDs returned by either search. Equals hits_a plus hits_b minus both.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          }
+        ],
+        "primaryKey": [
+          "campus_a",
+          "campus_b",
+          "ceiling_eur"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "campus-distances",
+      "title": "Do the circles meet?",
+      "description": "78 distances, geographic overlap and shared room ads at two monthly rent limits.",
+      "path": "data/campus-distances.csv",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "bytes": 2965,
+      "hash": "sha256:6e8fd381fc34fd881cbfbf444a23099125d8919f1ce5f64f9a65161a6d99dc76",
+      "rowCount": 78,
+      "schema": {
+        "fields": [
+          {
+            "name": "campus_a",
+            "type": "string",
+            "description": "First campus key in an unordered pair. See data/milan-campus-rooms.geojson.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "campus_b",
+            "type": "string",
+            "description": "Second campus key in an unordered pair. See data/milan-campus-rooms.geojson.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "centre_distance_m",
+            "type": "integer",
+            "description": "Great-circle distance between reference points, rounded to metres.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "circles_meet",
+            "type": "integer",
+            "description": "1 if the unrounded distance is at most 4000 metres, otherwise 0.",
+            "constraints": {
+              "required": true,
+              "minimum": 0,
+              "maximum": 1
+            }
+          },
+          {
+            "name": "shared_ads_all",
+            "type": "integer",
+            "description": "IDs in both campus areas with no rent ceiling.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "shared_ads_650_eur",
+            "type": "integer",
+            "description": "Shared IDs asking at most EUR 650 per month. Blank for insufficient data.",
+            "constraints": {
+              "required": false,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "shared_ads_750_eur",
+            "type": "integer",
+            "description": "Shared IDs asking at most EUR 750 per month. Blank for insufficient data.",
+            "constraints": {
+              "required": false,
+              "minimum": 0
+            }
+          }
+        ],
+        "primaryKey": [
+          "campus_a",
+          "campus_b"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "campus-coverage",
+      "title": "All campuses against the city",
+      "description": "11 comparisons of matches, distinct IDs and room ads outside every campus search.",
+      "path": "data/campus-coverage.csv",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "bytes": 311,
+      "hash": "sha256:e3d0e70700ceff106c4599c39c5310c63201b4bf6eb47567db02dd6197c850d9",
+      "rowCount": 11,
+      "schema": {
+        "fields": [
+          {
+            "name": "ceiling_eur",
+            "type": "string",
+            "description": "Inclusive monthly rent limit in EUR. The value all means no upper limit.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "city_room_ads",
+            "type": "integer",
+            "description": "Distinct Milan room ad IDs under the stated limit.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "filter_hits",
+            "type": "integer",
+            "description": "Appearances across 13 campus filters. An ID may contribute several times.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "in_any",
+            "type": "integer",
+            "description": "Distinct IDs in at least one campus area.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "one_campus",
+            "type": "integer",
+            "description": "IDs inside exactly one area.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "multiple_campuses",
+            "type": "integer",
+            "description": "IDs inside two or more areas, counted once.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "outside_all",
+            "type": "integer",
+            "description": "Milan room IDs at this rent ceiling that fell outside all 13 searches.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          }
+        ],
+        "primaryKey": [
+          "ceiling_eur"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "line-sets",
+      "title": "Exact Milan line sets",
+      "description": "Each room ad contributes to a single set of lines, regardless of its price.",
+      "path": "data/line-sets.csv",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "bytes": 144,
+      "hash": "sha256:a219a032f40ce0e220e53e7aedfc4d7d8be97f4796e341737126a351eb5c50d4",
+      "rowCount": 13,
+      "schema": {
+        "fields": [
+          {
+            "name": "exact_line_set",
+            "type": "string",
+            "description": "Complete set of matching lines for each group of IDs. Plus signs join filters.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "distinct_room_ads",
+            "type": "integer",
+            "description": "Distinct room ad IDs in the row group.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          }
+        ],
+        "primaryKey": [
+          "exact_line_set"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "common-ads",
+      "title": "Milan overlap matrix",
+      "description": "The diagonal is the number of room ads on each line. Other cells show overlaps.",
+      "path": "data/common-ads.csv",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "bytes": 102,
+      "hash": "sha256:364bfe8561eee09a44eeaedf2e6bb7d16bfccbfd89898e6948ea19d9df42d735",
+      "rowCount": 5,
+      "schema": {
+        "fields": [
+          {
+            "name": "line",
+            "type": "string",
+            "description": "Milan metro line filter. The diagonal gives its full count.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "M1",
+            "type": "integer",
+            "description": "Distinct IDs shared between this row and the M1 metro search.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "M2",
+            "type": "integer",
+            "description": "Distinct IDs shared between this row and the M2 metro search.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "M3",
+            "type": "integer",
+            "description": "Distinct IDs shared between this row and the M3 metro search.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "M4",
+            "type": "integer",
+            "description": "Distinct IDs shared between this row and the M4 metro search.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "M5",
+            "type": "integer",
+            "description": "Distinct IDs shared between this row and the M5 metro search.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          }
+        ],
+        "primaryKey": [
+          "line"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "campus-and-line",
+      "title": "Milan campuses and lines",
+      "description": "13 campus filters crossed with five metro filters. Columns can overlap.",
+      "path": "data/campus-and-line.csv",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "bytes": 364,
+      "hash": "sha256:4e08e4f915d66524df6c18aa7178bec2454e53e072c92ed8214bf0d462c2a11f",
+      "rowCount": 13,
+      "schema": {
+        "fields": [
+          {
+            "name": "campus_filter",
+            "type": "string",
+            "description": "Campus identifier for the two-kilometre search.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "distinct_room_ads",
+            "type": "integer",
+            "description": "Distinct room ad IDs in the row group.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "M1",
+            "type": "integer",
+            "description": "Distinct IDs shared between this row and the M1 metro search.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "M2",
+            "type": "integer",
+            "description": "Distinct IDs shared between this row and the M2 metro search.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "M3",
+            "type": "integer",
+            "description": "Distinct IDs shared between this row and the M3 metro search.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "M4",
+            "type": "integer",
+            "description": "Distinct IDs shared between this row and the M4 metro search.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "M5",
+            "type": "integer",
+            "description": "Distinct IDs shared between this row and the M5 metro search.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          }
+        ],
+        "primaryKey": [
+          "campus_filter"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ]
+}
