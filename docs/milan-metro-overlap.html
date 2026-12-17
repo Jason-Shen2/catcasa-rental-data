@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How many room ads does a second metro search add in Milan? · CatCasa Rental Data</title>
+<meta name="description" content="At a €600 rent ceiling, 13 room ads matched Milan’s M1 and 10 matched M5. Seven IDs appeared in both searches. The combined shortlist had 16 distinct IDs, so checking M5 after M1 added three.">
+<link rel="canonical" href="https://jason-shen2.github.io/catcasa-rental-data/milan-metro-overlap.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CatCasa Rental Data">
+<meta property="og:url" content="https://jason-shen2.github.io/catcasa-rental-data/milan-metro-overlap.html">
+<meta property="og:title" content="How many room ads does a second metro search add in Milan?">
+<meta property="og:description" content="At a €600 rent ceiling, 13 room ads matched Milan’s M1 and 10 matched M5. Seven IDs appeared in both searches. The combined shortlist had 16 distinct IDs, so checking M5 after M1 added three.">
+<link rel="stylesheet" href="data.css">
+<script type="application/ld+json">{"@context":"https://schema.org","url":"https://jason-shen2.github.io/catcasa-rental-data/milan-metro-overlap.html","inLanguage":"en","description":"At a €600 rent ceiling, 13 room ads matched Milan’s M1 and 10 matched M5. Seven IDs appeared in both searches. The combined shortlist had 16 distinct IDs, so checking M5 after M1 added three.","publisher":{"@type":"Organization","name":"CatCasa","url":"https://catcasa.io/"},"datePublished":"2026-12-17","@type":"Article","headline":"How many room ads does a second metro search add in Milan?","author":{"@type":"Organization","name":"CatCasa","url":"https://catcasa.io/"},"mainEntityOfPage":"https://jason-shen2.github.io/catcasa-rental-data/milan-metro-overlap.html","isBasedOn":"https://jason-shen2.github.io/catcasa-rental-data/data/milan-line-pairs.csv","citation":"https://www.atm.it/it/AltriServizi/Trasporto/Documents/schema_rete_metro.pdf","articleSection":"Metro lines"}</script>
+</head>
+<body>
+<nav>
+<a href="./" class="brand" lang="en"><svg aria-hidden="true" viewBox="0 0 40 40" fill="none">
+<path d="M4 16 20 4l16 12v19H4z" fill="#005e58"/>
+<path d="M11 28v-6m9 6V14m9 14v-9" stroke="#faf9f4" stroke-width="4"/>
+</svg>CatCasa Rental Data</a>
+<a href="./#studies">Studies</a><a href="explore.html">Explore</a><a href="methods.html">Methods</a><a href="./#files">Data</a>
+</nav>
+<main><article class="reading">
+<header><p class="kicker"><strong>Milan / M1 &amp; M5 · Metro lines</strong><span>CatCasa</span><time datetime="2026-12-17">17 Dec 2026</time></p>
+<h1>How many room ads does a second metro search add in Milan?</h1>
+<p class="lede">At a €600 rent ceiling, 13 room ads matched Milan’s M1 and 10 matched M5. Seven IDs appeared in both searches. The combined shortlist had 16 distinct IDs, so checking M5 after M1 added three.</p></header>
+<figure class="data">
+<div class="scroll" role="region" aria-label="Room ads in two Milan metro filters, by monthly asking rent" tabindex="0">
+<table><caption>Room ads in two Milan metro filters, by monthly asking rent</caption><thead><tr><th scope="col">Ceiling</th><th scope="col">M1</th><th scope="col">M5</th><th scope="col">Both</th><th scope="col">Distinct</th></tr></thead><tbody><tr><th scope="row">€500</th><td>5</td><td>2</td><td>1</td><td>6</td></tr><tr><th scope="row">€550</th><td>7</td><td>4</td><td>2</td><td>9</td></tr><tr><th scope="row">€600</th><td>13</td><td>10</td><td>7</td><td>16</td></tr><tr><th scope="row">€650</th><td>15</td><td>10</td><td>7</td><td>18</td></tr><tr><th scope="row">€700</th><td>23</td><td>15</td><td>11</td><td>27</td></tr><tr><th scope="row">€750</th><td>23</td><td>16</td><td>11</td><td>28</td></tr><tr><th scope="row">€800</th><td>24</td><td>17</td><td>12</td><td>29</td></tr><tr><th scope="row">€900</th><td>26</td><td>17</td><td>12</td><td>31</td></tr></tbody></table>
+</div><figcaption>CatCasa counted long-term room ads supplied by Spacest on 17 December 2026. An ID identifies an advert. Different adverts can cover the same physical room. A nearby station match gives no guarantee about walking time.</figcaption></figure>
+<div class="copy"><h2>The overlap changes with the budget</h2><p>In CatCasa’s complete sample, 12 IDs matched both M1 and M5. Subtracting those 12 from the two filtered lists at €600 would give just 11. That cannot be right. The first list alone already contains 13 ads. Five of the shared ads fall outside the reduced budget.</p><p>Apply the ceiling to each list first, then count the shared IDs that survived. At €650 the calculation is 15 + 10 − 7 = 18. At €700 it is 23 + 15 − 11 = 27. A route that adds three listings at one ceiling can add a different number at another.</p><h2>Which line should a renter try next?</h2><p>At €600 the extra three IDs represent three more adverts to inspect. They could be rooms in homes already on the list, or at stations too far from class. A useful spreadsheet puts the listing ID in the first column and keeps the two possible routes on that same row.</p><p>When an ad matches two lines, compare the walk to each station and the last stretch from the destination stop. An alternative on an evening timetable may be useful even when the second search adds no new homes.</p><h2>A check anyone can repeat</h2><p>In milan-line-pairs.csv, find M1 and M5 and choose a ceiling. Subtract the column “both” from “hits_b” to get the ads added by M5. Reverse the calculation to find the number M1 adds after M5. At €600 that reverse count is six.</p>
+<section class="data" id="compare-lines">
+<h2>Which other line adds the most ads?</h2>
+<p>Choose the first line and a monthly budget. Each row compares one alternative with the first search. The extra IDs can overlap across rows.</p>
+<div class="tools metro" hidden id="line-filters">
+<label>First search<select id="first-line"><option>M1</option><option>M2</option><option>M3</option><option>M4</option><option>M5</option></select></label>
+<label>Monthly ceiling<select id="line-cap"><option value="500">€500</option><option value="550">€550</option><option value="600">€600</option><option value="650" selected>€650</option><option value="675">€675</option><option value="700">€700</option><option value="750">€750</option><option value="800">€800</option><option value="850">€850</option><option value="900">€900</option></select></label>
+</div>
+<p class="line-reading" id="line-info" role="status">M1 has 15 ads at €650 or less. M3 adds 7 more, bringing the pair to 22 distinct IDs.</p>
+<div class="scroll" role="region" aria-label="Milan metro search comparisons" tabindex="0">
+<table id="compare" aria-describedby="line-info">
+<thead><tr><th scope="col">Add</th><th scope="col">Ads</th><th scope="col">Shared</th><th scope="col">Extra</th><th scope="col">Distinct</th></tr></thead>
+<tbody><tr><th scope="row">M2</th><td>2</td><td>1</td><td><strong>1</strong></td><td>16</td></tr><tr><th scope="row">M3</th><td>9</td><td>2</td><td><strong>7</strong></td><td>22</td></tr><tr><th scope="row">M4</th><td>5</td><td>4</td><td><strong>1</strong></td><td>16</td></tr><tr><th scope="row">M5</th><td>10</td><td>7</td><td><strong>3</strong></td><td>18</td></tr></tbody></table></div>
+<script type="application/json" id="line-counts">[["M1","M2",500,5,0,0],["M1","M2",550,7,0,0],["M1","M2",600,13,0,0],["M1","M2",650,15,2,1],["M1","M2",675,17,3,2],["M1","M2",700,23,9,7],["M1","M2",750,23,11,7],["M1","M2",800,24,12,8],["M1","M2",850,25,13,8],["M1","M2",900,26,15,9],["M1","M3",500,5,2,1],["M1","M3",550,7,3,1],["M1","M3",600,13,4,1],["M1","M3",650,15,9,2],["M1","M3",675,17,10,3],["M1","M3",700,23,17,8],["M1","M3",750,23,19,8],["M1","M3",800,24,22,9],["M1","M3",850,25,22,9],["M1","M3",900,26,25,10],["M1","M4",500,5,2,2],["M1","M4",550,7,2,2],["M1","M4",600,13,2,2],["M1","M4",650,15,5,4],["M1","M4",675,17,5,4],["M1","M4",700,23,10,8],["M1","M4",750,23,10,8],["M1","M4",800,24,12,8],["M1","M4",850,25,13,9],["M1","M4",900,26,16,10],["M1","M5",500,5,2,1],["M1","M5",550,7,4,2],["M1","M5",600,13,10,7],["M1","M5",650,15,10,7],["M1","M5",675,17,12,9],["M1","M5",700,23,15,11],["M1","M5",750,23,16,11],["M1","M5",800,24,17,12],["M1","M5",850,25,17,12],["M1","M5",900,26,17,12],["M2","M3",500,0,2,0],["M2","M3",550,0,3,0],["M2","M3",600,0,4,0],["M2","M3",650,2,9,1],["M2","M3",675,3,10,2],["M2","M3",700,9,17,8],["M2","M3",750,11,19,8],["M2","M3",800,12,22,9],["M2","M3",850,13,22,9],["M2","M3",900,15,25,10],["M2","M4",500,0,2,0],["M2","M4",550,0,2,0],["M2","M4",600,0,2,0],["M2","M4",650,2,5,1],["M2","M4",675,3,5,1],["M2","M4",700,9,10,6],["M2","M4",750,11,10,6],["M2","M4",800,12,12,6],["M2","M4",850,13,13,6],["M2","M4",900,15,16,7],["M2","M5",500,0,2,0],["M2","M5",550,0,4,0],["M2","M5",600,0,10,0],["M2","M5",650,2,10,0],["M2","M5",675,3,12,1],["M2","M5",700,9,15,2],["M2","M5",750,11,16,2],["M2","M5",800,12,17,3],["M2","M5",850,13,17,3],["M2","M5",900,15,17,3],["M3","M4",500,2,2,1],["M3","M4",550,3,2,1],["M3","M4",600,4,2,1],["M3","M4",650,9,5,2],["M3","M4",675,10,5,2],["M3","M4",700,17,10,7],["M3","M4",750,19,10,7],["M3","M4",800,22,12,8],["M3","M4",850,22,13,8],["M3","M4",900,25,16,11],["M3","M5",500,2,2,0],["M3","M5",550,3,4,0],["M3","M5",600,4,10,0],["M3","M5",650,9,10,0],["M3","M5",675,10,12,1],["M3","M5",700,17,15,2],["M3","M5",750,19,16,2],["M3","M5",800,22,17,3],["M3","M5",850,22,17,3],["M3","M5",900,25,17,3],["M4","M5",500,2,2,1],["M4","M5",550,2,4,1],["M4","M5",600,2,10,1],["M4","M5",650,5,10,1],["M4","M5",675,5,12,1],["M4","M5",700,10,15,1],["M4","M5",750,10,16,1],["M4","M5",800,12,17,1],["M4","M5",850,13,17,1],["M4","M5",900,16,17,1]]</script>
+<script defer src="compare.js"></script></section>
+<aside class="smallprint">
+<p>Local reference · <a href="https://www.atm.it/it/AltriServizi/Trasporto/Documents/schema_rete_metro.pdf">ATM Milano · metro network map</a></p>
+<p>Data · <a href="data/milan-line-pairs.csv" download>milan-line-pairs.csv</a> · <a href="methods.html">Methods (EN)</a></p>
+<p><a href="./#studies">← Studies</a></p>
+</aside></div></article></main>
+<footer><span>CatCasa · <time datetime="2026-12-17">17 Dec 2026</time></span>
+<a href="./#studies">Studies</a><a href="methods.html">Methods</a><a href="https://github.com/Jason-Shen2/catcasa-rental-data">GitHub ↗</a></footer>
+</body></html>

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monthly asking rents in 36 markets and Milan campus and metro searches · CatCasa Rental Data</title>
+<meta name="description" content="CatCasa counted long-term rental ads by city, housing type and monthly budget. Six CSV files include asking rent ranges, budget counts and overlapping searches in Milan.">
+<link rel="canonical" href="https://jason-shen2.github.io/catcasa-rental-data/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CatCasa Rental Data">
+<meta property="og:url" content="https://jason-shen2.github.io/catcasa-rental-data/">
+<meta property="og:title" content="Monthly asking rents in 36 markets and Milan campus and metro searches">
+<meta property="og:description" content="CatCasa counted long-term rental ads by city, housing type and monthly budget. Six CSV files include asking rent ranges, budget counts and overlapping searches in Milan.">
+<link rel="stylesheet" href="data.css">
+<script type="application/ld+json">{"@context":"https://schema.org","url":"https://jason-shen2.github.io/catcasa-rental-data/","inLanguage":"en","description":"CatCasa counted long-term rental ads by city, housing type and monthly budget. Six CSV files include asking rent ranges, budget counts and overlapping searches in Milan.","publisher":{"@type":"Organization","name":"CatCasa","url":"https://catcasa.io/"},"datePublished":"2026-12-17","@type":"Dataset","@id":"https://jason-shen2.github.io/catcasa-rental-data/#dataset","name":"Monthly asking rents in 36 markets and Milan campus and metro searches","creator":{"@type":"Organization","name":"CatCasa","url":"https://catcasa.io/"},"temporalCoverage":"2026-12-17","measurementTechnique":"Counts of public long-term rental ad IDs, by advertised monthly rent","variableMeasured":["Monthly asking rent in local currency","Number of ads","Number of ads at or below rent ceiling","Shared listing count"],"distribution":[{"@type":"DataDownload","name":"Monthly asking rents","description":"109 rows of price ranges and sample sizes. Medians appear from five ads.","encodingFormat":"text/csv","contentUrl":"https://jason-shen2.github.io/catcasa-rental-data/data/asking-rents.csv"},{"@type":"DataDownload","name":"Counts at each budget","description":"769 rows for 83 groups with five or more observations. The ceiling is inclusive.","encodingFormat":"text/csv","contentUrl":"https://jason-shen2.github.io/catcasa-rental-data/data/budget-counts.csv"},{"@type":"DataDownload","name":"Two-line searches by budget","description":"100 combinations of metro pairs and rent ceilings. Includes shared and distinct counts.","encodingFormat":"text/csv","contentUrl":"https://jason-shen2.github.io/catcasa-rental-data/data/milan-line-pairs.csv"},{"@type":"DataDownload","name":"Exact Milan line sets","description":"Each room ad contributes to a single set of lines, regardless of its price.","encodingFormat":"text/csv","contentUrl":"https://jason-shen2.github.io/catcasa-rental-data/data/line-sets.csv"},{"@type":"DataDownload","name":"Milan overlap matrix","description":"The diagonal is the number of room ads on each line. Other cells show overlaps.","encodingFormat":"text/csv","contentUrl":"https://jason-shen2.github.io/catcasa-rental-data/data/common-ads.csv"},{"@type":"DataDownload","name":"Milan campuses and lines","description":"13 campus filters crossed with five metro filters. Columns can overlap.","encodingFormat":"text/csv","contentUrl":"https://jason-shen2.github.io/catcasa-rental-data/data/campus-and-line.csv"}],"isBasedOn":"https://catcasa.io/cities"}</script>
+</head>
+<body>
+<nav>
+<a href="./" class="brand" lang="en"><svg aria-hidden="true" viewBox="0 0 40 40" fill="none">
+<path d="M4 16 20 4l16 12v19H4z" fill="#005e58"/>
+<path d="M11 28v-6m9 6V14m9 14v-9" stroke="#faf9f4" stroke-width="4"/>
+</svg>CatCasa Rental Data</a>
+<a href="./#studies">Studies</a><a href="explore.html">Explore</a><a href="methods.html">Methods</a><a href="./#files">Data</a>
+</nav>
+<main><section class="feature">
+<div><p class="kicker"><strong>Housing data</strong><time datetime="2026-12-17">17 Dec 2026 · UTC</time></p>
+<h1>How far does a rent budget go?</h1>
+<p class="lede">In Milan, 27 of 56 room ads asked €650 a month or less. In Rome, 16 of 41 did. Explore monthly asking rents from 870 ads in 36 markets in CatCasa’s public catalogue.</p>
+<a class="primary" href="explore.html">Compare budgets <span aria-hidden="true">→</span></a></div>
+<figure class="bars">
+<h2>Rooms at €650 or less per month</h2>
+<p class="sub">Matching ads / room ads in each sample</p>
+<div class="bar"><span>Porto</span><span class="groove" aria-hidden="true"><i style="width:91.67%"></i></span><span>11 / 12</span></div><div class="bar"><span>Lisbon</span><span class="groove" aria-hidden="true"><i style="width:70.00%"></i></span><span>14 / 20</span></div><div class="bar"><span>Padua</span><span class="groove" aria-hidden="true"><i style="width:54.55%"></i></span><span>6 / 11</span></div><div class="bar"><span>Milan</span><span class="groove" aria-hidden="true"><i style="width:48.21%"></i></span><span>27 / 56</span></div><div class="bar"><span>Rome</span><span class="groove" aria-hidden="true"><i style="width:39.02%"></i></span><span>16 / 41</span></div><div class="bar"><span>Florence</span><span class="groove" aria-hidden="true"><i style="width:27.27%"></i></span><span>6 / 22</span></div><div class="bar"><span>Madrid</span><span class="groove" aria-hidden="true"><i style="width:18.18%"></i></span><span>2 / 11</span></div>
+<figcaption>All euro city samples with at least 10 room ads. Bar length shows the share within each sample. These are advertised rents and may exclude bills.</figcaption>
+</figure></section>
+<section id="studies" class="block">
+<h2>Studies by city and campus</h2>
+<p>Each study links to its data table and a local source for checking the next step.</p>
+<ul class="articles"><li lang="es"><a href="madrid-roma.html">
+<small><span>Madrid / Roma</span>Español</small>
+<h3>Madrid y Roma. ¿Cuántas habitaciones quedan al reservar 75 € para gastos?</h3><p>Con un límite de 750 € de alquiler al mes entran 6 de 11 anuncios de habitación en Madrid y 22 de 41 en Roma. Al bajar el tope a 675 €, quedan 2 en Madrid y 16 en Roma.</p></a></li><li lang="it"><a href="polimi-bovisa-leonardo.html">
+<small><span>Milano / Politecnico</span>Italiano</small>
+<h3>Al Politecnico, cosa cambia passando da 650 a 700 € al mese?</h3><p>Entro 650 € rientrano 7 degli 11 annunci di stanza vicino a Bovisa e 2 dei 9 vicino a Leonardo. Con altri 50 € al mese la lista di Leonardo cresce di cinque annunci, quella di Bovisa di due.</p></a></li><li lang="ja"><a href="tokyo-room-budget.html">
+<small><span>東京</span>日本語</small>
+<h3>東京の個室探し、月4万5千円から5万円にすると何件増える？</h3><p>CatCasaの東京の募集データでは、個室73件のうち月4万5千円以内は31件、5万円以内は55件でした。上限を5千円上げると、候補は24件増えます。</p></a></li><li lang="pt"><a href="porto-lisboa.html">
+<small><span>Porto / Lisboa</span>Português</small>
+<h3>Até 600 € por mês, quantos quartos aparecem no Porto e em Lisboa?</h3><p>No levantamento da CatCasa, 11 de 12 anúncios de quarto no Porto e 13 de 20 em Lisboa tinham uma renda anunciada até 600 €. A maior proporção aparece no Porto, mas a lista de Lisboa ainda tem mais dois anúncios dentro desse limite.</p></a></li><li lang="en"><a href="milan-metro-overlap.html">
+<small><span>Milan / M1 &amp; M5</span>English</small>
+<h3>How many room ads does a second metro search add in Milan?</h3><p>At a €600 rent ceiling, 13 room ads matched Milan’s M1 and 10 matched M5. Seven IDs appeared in both searches. The combined shortlist had 16 distinct IDs, so checking M5 after M1 added three.</p></a></li><li lang="de"><a href="berlin-warmmiete.html">
+<small><span>Berlin</span>Deutsch</small>
+<h3>Was findet sich in Berlin bei 1.200 Euro fürs Studio samt Nebenkosten?</h3><p>Von sechs Berliner Studioangeboten im öffentlichen Katalog von CatCasa lagen zwei bei höchstens 1.200 Euro. Wer 100 Euro für zusätzliche Kosten reserviert und deshalb bei 1.100 Euro sucht, findet in derselben Stichprobe nur ein Angebot.</p></a></li><li lang="zh-Hans"><a href="milan-design-rooms.html">
+<small><span>米兰 / 设计与艺术院校</span>中文</small>
+<h3>米兰学设计，单间预算从 800 欧元加到 850 欧元有多大用？</h3><p>按 CatCasa 的挂牌样本，预算增加 50 欧元，NABA 附近多出 1 条单间，IED Sciesa 附近没有增加，马兰欧尼设计学院和威尔第音乐学院附近各多出 1 条。四个搜索区域会重叠，不能把新增数直接相加。</p></a></li><li lang="fr"><a href="paris-petit-echantillon.html">
+<small><span>Paris</span>Français</small>
+<h3>Quatre studios à Paris suffisent-ils pour comparer deux loyers ?</h3><p>Les quatre studios parisiens de l’échantillon CatCasa étaient affichés entre 1 200 et 2 000 € par mois. Avec les deux extrêmes et le nombre d’annonces, impossible de savoir combien de studios coûtaient au plus 1 500 €.</p></a></li><li lang="en"><a href="italy-flatmates.html">
+<small><span>Turin / Bologna / Florence</span>English</small>
+<h3>Can two flatmates rent for €750 each in Turin, Bologna or Florence?</h3><p>Two equal contributions of €750 give a combined rent ceiling of €1,500. CatCasa found 13 of 17 apartment ads at or below that amount in Turin, 14 of 23 in Bologna and 11 of 24 in Florence. The next filter is whether two people can actually use the space.</p></a></li><li lang="zh-Hans"><a href="florence-padua-rome.html">
+<small><span>佛罗伦萨 / 帕多瓦 / 罗马</span>中文</small>
+<h3>每月多出 50 欧元，在佛罗伦萨、帕多瓦和罗马能多看几间房？</h3><p>把单间月租上限从 750 提到 800 欧元，CatCasa 样本里佛罗伦萨多出 7 条挂牌，帕多瓦多出 1 条，罗马多出 12 条。对租五个月的学生来说，这一步意味着最多再留出 250 欧元。</p></a></li><li lang="en"><a href="porto-studio.html">
+<small><span>Porto</span>English</small>
+<h3>When the Porto studio median hides half the shortlist</h3><p>CatCasa’s Porto studio sample has a median asking rent of €910. With a hard €900 ceiling, five of its ten studio ads still qualify. A median above a budget does not rule out the category.</p></a></li><li lang="it"><a href="bocconi-budget.html">
+<small><span>Milano / Bocconi</span>Italiano</small>
+<h3>Una stanza a 750 € vicino alla Bocconi. Cosa significa “vicino”?</h3><p>Nel catalogo pubblico di CatCasa, 43 annunci di stanza su 56 a Milano chiedevano al massimo 750 € al mese. Limitando la ricerca a due chilometri in linea d’aria dal punto di riferimento della Bocconi, rientravano nel budget 4 annunci su 9.</p></a></li></ul></section>
+<section id="files" class="block"><h2>Download the data</h2>
+<p>Six aggregate tables in UTF-8. <a href="methods.html">Read the methods and limitations</a> before combining rows.</p>
+<dl class="downloads"><div><dt><a href="data/asking-rents.csv" download>Monthly asking rents ↓ CSV</a></dt><dd>109 rows of price ranges and sample sizes. Medians appear from five ads.</dd></div><div><dt><a href="data/budget-counts.csv" download>Counts at each budget ↓ CSV</a></dt><dd>769 rows for 83 groups with five or more observations. The ceiling is inclusive.</dd></div><div><dt><a href="data/milan-line-pairs.csv" download>Two-line searches by budget ↓ CSV</a></dt><dd>100 combinations of metro pairs and rent ceilings. Includes shared and distinct counts.</dd></div><div><dt><a href="data/line-sets.csv" download>Exact Milan line sets ↓ CSV</a></dt><dd>Each room ad contributes to a single set of lines, regardless of its price.</dd></div><div><dt><a href="data/common-ads.csv" download>Milan overlap matrix ↓ CSV</a></dt><dd>The diagonal is the number of room ads on each line. Other cells show overlaps.</dd></div><div><dt><a href="data/campus-and-line.csv" download>Milan campuses and lines ↓ CSV</a></dt><dd>13 campus filters crossed with five metro filters. Columns can overlap.</dd></div></dl>
+<p>CatCasa published this snapshot from its own rental search catalogue. Listings come from Spacest and XROSS HOUSE. The samples cannot establish citywide prices or current availability.</p>
+<a href="https://github.com/Jason-Shen2/catcasa-rental-data/blob/main/verify.py">Verify the tables with Python ↗</a></section></main>
+<footer><span>CatCasa · <time datetime="2026-12-17">17 Dec 2026</time></span>
+<a href="./#studies">Studies</a><a href="methods.html">Methods</a><a href="https://github.com/Jason-Shen2/catcasa-rental-data">GitHub ↗</a></footer>
+</body></html>

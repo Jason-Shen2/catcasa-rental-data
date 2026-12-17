@@ -1,0 +1,348 @@
+"""Build the static documentation from the checked aggregate tables. Python 3.9+."""
+import json
+from html import escape as esc
+from pathlib import Path
+from verify import verify, read
+
+ROOT = Path(__file__).resolve().parent
+DOCS = ROOT / "docs"
+BASE = "https://jason-shen2.github.io/catcasa-rental-data/"
+REPO = "https://github.com/Jason-Shen2/catcasa-rental-data"
+ORG = {"@type": "Organization", "name": "CatCasa", "url": "https://catcasa.io/"}
+DATE = "2026-12-17"
+TITLE = "Monthly asking rents in 36 markets and Milan campus and metro searches"
+DESC = ("CatCasa counted long-term rental ads by city, housing type and monthly budget. "
+        "Six CSV files include asking rent ranges, budget counts and overlapping searches in Milan.")
+FILES = {
+    "asking-rents": ("Monthly asking rents", "109 rows of price ranges and sample sizes. Medians appear from five ads."),
+    "budget-counts": ("Counts at each budget", "769 rows for 83 groups with five or more observations. The ceiling is inclusive."),
+    "milan-line-pairs": ("Two-line searches by budget", "100 combinations of metro pairs and rent ceilings. Includes shared and distinct counts."),
+    "line-sets": ("Exact Milan line sets", "Each room ad contributes to a single set of lines, regardless of its price."),
+    "common-ads": ("Milan overlap matrix", "The diagonal is the number of room ads on each line. Other cells show overlaps."),
+    "campus-and-line": ("Milan campuses and lines", "13 campus filters crossed with five metro filters. Columns can overlap."),
+}
+WORDS = {  # language label, navigation, data and source labels, date
+    "en": ["English", "Studies", "Explore", "Methods", "Data", "Local reference", "17 Dec 2026"],
+    "it": ["Italiano", "Ricerche", "Esplora", "Metodo", "Dati", "Riferimento locale", "17 dic 2026"],
+    "pt": ["Português", "Estudos", "Explorar", "Método", "Dados", "Referência local", "17 dez 2026"],
+    "es": ["Español", "Estudios", "Explorar", "Método", "Datos", "Referencia local", "17 dic 2026"],
+    "zh-Hans": ["中文", "研究文章", "查询数据", "统计方法", "数据表", "当地资料", "2026 年 12 月 17 日"],
+    "ja": ["日本語", "調査記事", "データ検索", "集計方法", "データ", "関連資料", "2026年12月17日"],
+    "de": ["Deutsch", "Analysen", "Suche", "Methode", "Daten", "Weitere Hinweise", "17. Dez. 2026"],
+    "fr": ["Français", "Études", "Explorer", "Méthode", "Données", "Source locale", "17 déc. 2026"],
+}
+MARK = """<svg aria-hidden="true" viewBox="0 0 40 40" fill="none">
+<path d="M4 16 20 4l16 12v19H4z" fill="#005e58"/>
+<path d="M11 28v-6m9 6V14m9 14v-9" stroke="#faf9f4" stroke-width="4"/>
+</svg>"""
+PAGES = []
+RENTS, CAPS = verify()
+PAIRS = {(r["line_a"], r["line_b"], int(r["ceiling_eur"])): r for r in read("milan-line-pairs")}
+NOTES = json.loads((ROOT / "notes.json").read_text(encoding="utf-8"))
+
+
+def as_json(value):
+    return json.dumps(value, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+
+
+def page(filename, title, description, body, language="en", schema=None):
+    target = "" if filename == "index.html" else filename
+    url = BASE + target
+    assert url not in PAGES
+    PAGES.append(url)
+    if schema is None:
+        schema = {"@type": "WebPage", "name": title}
+    schema = {"@context": "https://schema.org", "url": url, "inLanguage": language,
+              "description": description, "publisher": ORG, "datePublished": DATE, **schema}
+    _, studies, explore, methods, data, _, date = WORDS[language]
+    def link(path, label):
+        current = ' aria-current="page"' if path == target else ""
+        return f'<a href="{path}"{current}>{label}</a>'
+    og_type = "article" if schema["@type"] == "Article" else "website"
+    content = f"""<!doctype html>
+<html lang="{language}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(title)} · CatCasa Rental Data</title>
+<meta name="description" content="{esc(description)}">
+<link rel="canonical" href="{url}">
+<meta property="og:type" content="{og_type}">
+<meta property="og:site_name" content="CatCasa Rental Data">
+<meta property="og:url" content="{url}">
+<meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(description)}">
+<link rel="stylesheet" href="data.css">
+<script type="application/ld+json">{as_json(schema)}</script>
+</head>
+<body>
+<nav>
+<a href="./" class="brand" lang="en">{MARK}CatCasa Rental Data</a>
+{link("./#studies", studies)}{link("explore.html", explore)}{link("methods.html", methods)}{link("./#files", data)}
+</nav>
+<main>{body}</main>
+<footer><span>CatCasa · <time datetime="{DATE}">{date}</time></span>
+<a href="./#studies">{studies}</a><a href="methods.html">{methods}</a><a href="{REPO}">GitHub ↗</a></footer>
+</body></html>
+"""
+    (DOCS / filename).write_text(content, encoding="utf-8")
+
+
+def money(amount, lang="en", currency="EUR"):
+    if currency == "JPY":
+        return f"{int(amount):,}円" if lang == "ja" else f"¥{int(amount):,}"
+    if lang in ("en", "zh-Hans"):
+        return f"€{int(amount):,}"
+    separator = "." if lang in ("it", "de") else "\u202f"
+    return f"{int(amount):,}".replace(",", separator) + "\u00a0€"
+
+
+def article_table(note):
+    lang = note["lang"]
+    kind = note.get("kind", "ceiling")
+    heads = [note["head"]]
+    rows = []
+    if kind == "pair":
+        a, b = note["groups"]
+        heads.extend([a, b, "Both", "Distinct"])
+        for amount in note["caps"]:
+            r = PAIRS[a, b, amount]
+            rows.append([money(amount)] + [r[k] for k in ("hits_a", "hits_b", "both", "distinct_ids")])
+        src = "milan-line-pairs"
+    else:
+        groups = []
+        for g in note["groups"]:
+            k = g[0], g[1], g[3] if len(g) > 3 else note["unit"]
+            groups.append((k, g[2] if len(g) > 2 else g[1]))
+        if kind == "range":
+            heads += ["Annonces", "Minimum", "Maximum"]
+            for k, name in groups:
+                r = RENTS[k]
+                rows.append([name, r["ads"], money(r["minimum"], lang), money(r["maximum"], lang)])
+            src = "asking-rents"
+        else:
+            src = "budget-counts"
+            heads += [name for k, name in groups]
+            for amount in note["caps"]:
+                row = [money(amount, lang, note.get("currency", "EUR"))]
+                for k, name in groups:
+                    row.append((CAPS[k][amount], int(RENTS[k]["ads"])))
+                rows.append(row)
+    def cell(value):
+        if isinstance(value, tuple):
+            hits, n = value
+            return f'<td class="split">{hits} / {n}<i aria-hidden="true" style="width:{100 * hits / n:.2f}%"></i></td>'
+        return f"<td>{esc(value)}</td>"
+    header = "".join(f'<th scope="col">{esc(h)}</th>' for h in heads)
+    body = "".join(f'<tr><th scope="row">{esc(row[0])}</th>' + "".join(cell(x) for x in row[1:]) + "</tr>" for row in rows)
+    title = esc(note["caption"])
+    markup = f"""<figure class="data">
+<div class="scroll" role="region" aria-label="{title}" tabindex="0">
+<table><caption>{title}</caption><thead><tr>{header}</tr></thead><tbody>{body}</tbody></table>
+</div><figcaption>{esc(note['limit'])}</figcaption></figure>"""
+    return src, markup
+
+
+def article(note):
+    language = note["lang"]
+    _, studies, _, methods, data, local, date = WORDS[language]
+    filename = note["slug"] + ".html"
+    fields = " · ".join(esc(note[k]) for k in ("place", "topic"))
+    src, table = article_table(note)
+    text = []
+    for heading, *paragraphs in note["sections"]:
+        text.append(f"<h2>{esc(heading)}</h2>")
+        text.extend(f"<p>{esc(paragraph)}</p>" for paragraph in paragraphs)
+    source, href = note["source"]
+    body = f"""<article class="reading">
+<header><p class="kicker"><strong>{fields}</strong><span>CatCasa</span><time datetime="{DATE}">{date}</time></p>
+<h1>{esc(note["title"])}</h1>
+<p class="lede">{esc(note["intro"])}</p></header>
+{table}
+<div class="copy">{''.join(text)}
+{line_tool() if note.get("kind") == "pair" else ""}
+<aside class="smallprint">
+<p>{local} · <a href="{esc(href)}">{esc(source)}</a></p>
+<p>{data} · <a href="data/{src}.csv" download>{src}.csv</a> · <a href="methods.html">{methods} (EN)</a></p>
+<p><a href="./#studies">← {studies}</a></p>
+</aside></div></article>"""
+    page(filename, note["title"], note["intro"], body, language, {
+        "@type": "Article", "headline": note["title"], "author": ORG,
+        "mainEntityOfPage": BASE + filename, "isBasedOn": BASE + "data/" + src + ".csv",
+        "citation": href, "articleSection": note["topic"]
+    })
+
+
+def line_tool():
+    lines = sorted({a for a, b, amount in PAIRS} | {b for a, b, amount in PAIRS})
+    amounts = sorted({amount for a, b, amount in PAIRS})
+    records = [[a, b, amount, int(r["hits_a"]), int(r["hits_b"]), int(r["both"])]
+               for (a, b, amount), r in PAIRS.items()]
+    selected = "M1"
+    ceiling = 650
+    choices = "".join(f'<option>{line}</option>' for line in lines)
+    options = "".join(f'<option value="{c}"{" selected" if c == ceiling else ""}>€{c}</option>' for c in amounts)
+    initial = []
+    for a, b, cap, x, y, shared in records:
+        if a == selected and cap == ceiling:
+            initial.append(f'<tr><th scope="row">{b}</th><td>{y}</td><td>{shared}</td>'
+                           f'<td><strong>{y-shared}</strong></td><td>{x+y-shared}</td></tr>')
+    return f"""<section class="data" id="compare-lines">
+<h2>Which other line adds the most ads?</h2>
+<p>Choose the first line and a monthly budget. Each row compares one alternative with the first search. The extra IDs can overlap across rows.</p>
+<div class="tools metro" hidden id="line-filters">
+<label>First search<select id="first-line">{choices}</select></label>
+<label>Monthly ceiling<select id="line-cap">{options}</select></label>
+</div>
+<p class="line-reading" id="line-info" role="status">M1 has 15 ads at €650 or less. M3 adds 7 more, bringing the pair to 22 distinct IDs.</p>
+<div class="scroll" role="region" aria-label="Milan metro search comparisons" tabindex="0">
+<table id="compare" aria-describedby="line-info">
+<thead><tr><th scope="col">Add</th><th scope="col">Ads</th><th scope="col">Shared</th><th scope="col">Extra</th><th scope="col">Distinct</th></tr></thead>
+<tbody>{''.join(initial)}</tbody></table></div>
+<script type="application/json" id="line-counts">{as_json(records)}</script>
+<script defer src="compare.js"></script></section>"""
+
+
+def home():
+    bars = []
+    for key, series in CAPS.items():
+        r = RENTS[key]
+        if r["scope"] == "city" and r["unit"] == "room" and r["currency"] == "EUR" and int(r["ads"]) >= 10:
+            n, hits = int(r["ads"]), series[650]
+            bars.append((hits / n, r["area"], hits, n))
+    chart = "".join(
+        f'<div class="bar"><span>{esc(name)}</span><span class="groove" aria-hidden="true">'
+        f'<i style="width:{100 * share:.2f}%"></i></span><span>{hits} / {n}</span></div>'
+        for share, name, hits, n in sorted(bars, reverse=True)
+    )
+    studies = []
+    for note in NOTES:
+        language = note["lang"]
+        studies.append(f"""<li lang="{language}"><a href="{note['slug']}.html">
+<small><span>{esc(note['place'])}</span>{WORDS[language][0]}</small>
+<h3>{esc(note['title'])}</h3><p>{esc(note['intro'])}</p></a></li>""")
+    files = "".join(f'<div><dt><a href="data/{k}.csv" download>{title} ↓ CSV</a></dt><dd>{desc}</dd></div>'
+                    for k, (title, desc) in FILES.items())
+    body = f"""<section class="feature">
+<div><p class="kicker"><strong>Housing data</strong><time datetime="{DATE}">17 Dec 2026 · UTC</time></p>
+<h1>How far does a rent budget go?</h1>
+<p class="lede">In Milan, 27 of 56 room ads asked €650 a month or less. In Rome, 16 of 41 did. Explore monthly asking rents from 870 ads in 36 markets in CatCasa’s public catalogue.</p>
+<a class="primary" href="explore.html">Compare budgets <span aria-hidden="true">→</span></a></div>
+<figure class="bars">
+<h2>Rooms at €650 or less per month</h2>
+<p class="sub">Matching ads / room ads in each sample</p>
+{chart}
+<figcaption>All euro city samples with at least 10 room ads. Bar length shows the share within each sample. These are advertised rents and may exclude bills.</figcaption>
+</figure></section>
+<section id="studies" class="block">
+<h2>Studies by city and campus</h2>
+<p>Each study links to its data table and a local source for checking the next step.</p>
+<ul class="articles">{''.join(studies)}</ul></section>
+<section id="files" class="block"><h2>Download the data</h2>
+<p>Six aggregate tables in UTF-8. <a href="methods.html">Read the methods and limitations</a> before combining rows.</p>
+<dl class="downloads">{files}</dl>
+<p>CatCasa published this snapshot from its own rental search catalogue. Listings come from Spacest and XROSS HOUSE. The samples cannot establish citywide prices or current availability.</p>
+<a href="{REPO}/blob/main/verify.py">Verify the tables with Python ↗</a></section>"""
+    page("index.html", TITLE, DESC, body, schema={
+        "@type": "Dataset", "@id": BASE + "#dataset", "name": TITLE, "creator": ORG,
+        "temporalCoverage": DATE, "measurementTechnique": "Counts of public long-term rental ad IDs, by advertised monthly rent",
+        "variableMeasured": ["Monthly asking rent in local currency", "Number of ads", "Number of ads at or below rent ceiling", "Shared listing count"],
+        "distribution": [
+            {"@type": "DataDownload", "name": v[0], "description": v[1], "encodingFormat": "text/csv",
+             "contentUrl": BASE + "data/" + k + ".csv"} for k, v in FILES.items()
+        ],
+        "isBasedOn": "https://catcasa.io/cities"
+    })
+
+
+def methods():
+    body = f"""<article class="reading">
+<p class="kicker"><strong>Methods</strong><span>CatCasa</span><time datetime="{DATE}">17 Dec 2026 · UTC</time></p>
+<h1>What counts as a rental ad?</h1>
+<p class="lede">One listing ID counts once in a given search. The same ID can appear in several searches. Two different IDs can describe the same home.</p>
+<div class="copy">
+<h2>Where the numbers come from</h2>
+<p>CatCasa is a rental search platform. It prepared this analysis using the anonymous long-term results of its <a href="https://catcasa.io/cities">public catalogue</a>. Spacest supplied the European listings and XROSS HOUSE supplied the Tokyo listings. These are convenience samples. No city has been weighted to match its housing stock.</p>
+<p>On 17 December 2026 CatCasa read 191 markets page by page, comparing the reported totals with the rows read and checking membership against the public listing sitemap. The set of 2,099 public listing IDs stayed the same at the beginning and end of each collection. This check cannot prove that every listing stayed unchanged between reads.</p>
+<p>The first pass ran from 16:42 to 16:43 UTC. A second check of Milan intersections ran at 17:43–17:44. Budget counts were taken at 18:24–18:25 and Milan pairs at 18:26. The later passes matched the original published group sizes, ranges and medians, and the Milan overlap counts agreed across checks. Differences from other snapshots may reflect coverage or filters.</p>
+<h2>Who enters the sample</h2>
+<p>Each retained ad had a positive monthly price, a city and an explicit accommodation type. Missing currency values defaulted to EUR. Tokyo used JPY. The study excluded demo records, IDs outside the public sitemap, and types outside room, shared-room, studio and apartment. In Tokyo, 984 additional ads lacked a clear type and were excluded.</p>
+<p>At three or four observations the study publishes only a range and count. At five or more it also publishes the median and budget counts. The median is the middle asking price, or the mean of two middle prices when the count is even. An omitted group is below the reporting threshold or has no eligible ads. A blank median is never a zero.</p>
+<p>The 57 city and type groups contain 870 ads across 36 markets. Of those, 35 groups covering 792 ads meet the five-ad threshold. Milan adds 52 overlapping campus and metro views, 48 of which meet that threshold. Never add those views to city totals.</p>
+<h2>Reading the columns</h2>
+<p><code>scope</code> identifies city, campus or metro. <code>area</code> names the filter. <code>unit</code> describes how the provider categorised the accommodation. An apartment price applies to the advertised unit. It provides no bedroom or occupancy guarantee. A shared room involves sharing sleeping space.</p>
+<p><code>ads</code> counts eligible IDs. <code>minimum</code>, <code>median</code> and <code>maximum</code> use the indicated currency per month. The number in <code>at_or_below</code> includes an ad priced exactly at <code>monthly_ceiling</code>. Each budget row reuses the full sample, so never sum rows at different ceilings. Divide by <code>ads</code> for the share.</p>
+<p>Bills, deposit requirements, dates and minimum stays can differ. This study observes asking rents. It cannot estimate signed rents, availability or total monthly costs.</p>
+<h2>Combining searches in Milan</h2>
+<p>A campus filter covers a straight-line radius of two kilometres from one reference point. A line filter follows the platform’s nearby-station search. Both serve as starting points for checking actual trips. Neither measures door-to-door time.</p>
+<p>The five line searches found 109 room matches across 56 distinct listing IDs. In <code>line-sets.csv</code>, each ID belongs to exactly one set. In <code>common-ads.csv</code>, each intersection includes IDs that also matched other lines. In <code>campus-and-line.csv</code>, each line column counts the IDs shared with that campus filter, including small counts for overlap checks.</p>
+<p>For two lines at the same budget, add <code>hits_a</code> and <code>hits_b</code>, then subtract <code>both</code> once. The result is <code>distinct_ids</code>. The extra ads from adding line B are <code>hits_b − both</code>. The overlap changes with the price limit. See the <a href="milan-metro-overlap.html">M1 and M5 example</a>.</p>
+<h2>Verify and cite the release</h2>
+<p>The <a href="{REPO}">project repository</a> contains an offline checker for internal consistency, including exact line sets, the overlap matrix, budget counts, and bounds on campus intersections. It checks the published aggregates. The files contain no individual IDs, addresses or raw listings, so they cannot reproduce historical search results from scratch.</p>
+<p>Earlier notes include the <a href="https://gist.github.com/Jason-Shen2/cf9908034abbd803813e433dec019b11">public city searches</a> and the <a href="https://gist.github.com/Jason-Shen2/e0e6fd77d8a7e7436948458c9ebc89de">Milan intersection check</a>. The <a href="https://docs.google.com/spreadsheets/d/e/2PACX-1vTzDsnSzQclZ1efu97SRE_pbQN3cIhlLNZO074k5tWHthpSHX0cUBGA4R80puGoY5DmdJObNpt8fMmO/pubhtml">read-only tables</a> also show the 109 price groups.</p>
+<p class="smallprint">Suggested citation · CatCasa. <a href="./">{TITLE}</a>. 17 December 2026 UTC. Include the scope, unit type, currency, sample size and any rent ceiling used.</p>
+</div></article>"""
+    page("methods.html", "How CatCasa counts rental ads, budgets and search overlaps",
+         "Definitions, time of collection, sample limits and the arithmetic behind CatCasa’s published rental data.", body)
+
+
+def explore():
+    modes = {
+        "EUR-room": ("Room · EUR", 650),
+        "EUR-studio": ("Studio · EUR", 900),
+        "EUR-apartment": ("Apartment · EUR", 1500),
+        "JPY-room": ("Private room · JPY", 45000),
+        "JPY-shared-room": ("Shared room · JPY", 35000),
+    }
+    views = {"city": "City", "metro": "Milan line", "campus": "Milan campus"}
+    groups = []
+    for k, bracket in CAPS.items():
+        r = RENTS[k]
+        mode = r["currency"] + "-" + r["unit"]
+        assert mode in modes
+        groups.append({"mode": mode, "area": r["area"], "scope": views[r["scope"]], "n": int(r["ads"]), "counts": bracket})
+    groups.sort(key=lambda r: (r["scope"], r["area"]))
+    subset = [r for r in groups if r["mode"] == "EUR-room"]
+    default_rows = []
+    for r in subset:
+        h, n = r["counts"][650], r["n"]
+        default_rows.append(f'<tr><th scope="row">{esc(r["area"])}</th><td>{esc(r["scope"])}</td>'
+                            f'<td>{h}</td><td>{n}</td><td>{100*h/n:.1f}%</td></tr>')
+    choices = "".join(f'<option value="{k}" data-start="{v[1]}">{esc(v[0])}</option>' for k, v in modes.items())
+    body = f"""<section class="board">
+<header class="reading"><p class="kicker"><strong>Budget explorer</strong><span>CatCasa</span>
+<time datetime="{DATE}">17 Dec 2026 · UTC</time></p>
+<h1>Count ads within a monthly budget</h1>
+<p class="lede">Each row shows the ads priced at or below a rent ceiling. Milan’s campus and metro filters overlap. Read each row separately.</p></header>
+<form id="filters" class="tools" hidden>
+<label>Housing and currency<select id="mode">{choices}</select></label>
+<label>Monthly ceiling<select id="ceiling"></select></label>
+<label>City, campus or line<input id="area" type="search" placeholder="e.g. Porto or M5" autocomplete="off"></label>
+<button type="reset">Reset</button></form>
+<noscript><p>Showing the €650 room sample. Other budgets are in the <a href="data/budget-counts.csv">full CSV</a>.</p></noscript>
+<p id="summary" role="status">{len(subset)} groups · Room · EUR · €650 or less</p>
+<div class="scroll" role="region" aria-label="Budget counts by area" tabindex="0">
+<table id="results" aria-describedby="summary"><thead><tr><th scope="col">Area</th><th scope="col">Filter</th>
+<th scope="col">Within budget</th><th scope="col">Sample</th><th scope="col">Share</th></tr></thead>
+<tbody>{''.join(default_rows)}</tbody></table></div>
+<div class="smallprint">
+<p>Only groups with five or more observations qualify. A zero means the sample exists but no ads meet the ceiling. A missing area may have too few ads. Read the <a href="methods.html">sample rules</a> or <a href="data/budget-counts.csv" download>download all 769 budget counts</a>.</p>
+<p>CatCasa’s public catalogue supplied the listed prices. Actual monthly expenses can include extra charges. Filters run locally in your browser.</p></div>
+</section><script id="observations" type="application/json">{as_json(groups)}</script>
+<script defer src="explore.js"></script>"""
+    page("explore.html", "Rental ads within a monthly budget by city and housing type",
+         "Choose a rent ceiling to see how many long-term room, studio and apartment ads meet it across the CatCasa sample.", body)
+
+
+if __name__ == "__main__":
+    home()
+    methods()
+    explore()
+    for item in NOTES:
+        article(item)
+    sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    sitemap.extend(f"<url><loc>{esc(url)}</loc></url>" for url in PAGES)
+    sitemap.append("</urlset>")
+    (DOCS / "sitemap.xml").write_text("\n".join(sitemap) + "\n", encoding="utf-8")
+    (DOCS / ".nojekyll").touch()
+    print(f"Wrote {len(PAGES)} HTML pages and sitemap.xml.")

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How CatCasa counts rental ads, budgets and search overlaps · CatCasa Rental Data</title>
+<meta name="description" content="Definitions, time of collection, sample limits and the arithmetic behind CatCasa’s published rental data.">
+<link rel="canonical" href="https://jason-shen2.github.io/catcasa-rental-data/methods.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CatCasa Rental Data">
+<meta property="og:url" content="https://jason-shen2.github.io/catcasa-rental-data/methods.html">
+<meta property="og:title" content="How CatCasa counts rental ads, budgets and search overlaps">
+<meta property="og:description" content="Definitions, time of collection, sample limits and the arithmetic behind CatCasa’s published rental data.">
+<link rel="stylesheet" href="data.css">
+<script type="application/ld+json">{"@context":"https://schema.org","url":"https://jason-shen2.github.io/catcasa-rental-data/methods.html","inLanguage":"en","description":"Definitions, time of collection, sample limits and the arithmetic behind CatCasa’s published rental data.","publisher":{"@type":"Organization","name":"CatCasa","url":"https://catcasa.io/"},"datePublished":"2026-12-17","@type":"WebPage","name":"How CatCasa counts rental ads, budgets and search overlaps"}</script>
+</head>
+<body>
+<nav>
+<a href="./" class="brand" lang="en"><svg aria-hidden="true" viewBox="0 0 40 40" fill="none">
+<path d="M4 16 20 4l16 12v19H4z" fill="#005e58"/>
+<path d="M11 28v-6m9 6V14m9 14v-9" stroke="#faf9f4" stroke-width="4"/>
+</svg>CatCasa Rental Data</a>
+<a href="./#studies">Studies</a><a href="explore.html">Explore</a><a href="methods.html" aria-current="page">Methods</a><a href="./#files">Data</a>
+</nav>
+<main><article class="reading">
+<p class="kicker"><strong>Methods</strong><span>CatCasa</span><time datetime="2026-12-17">17 Dec 2026 · UTC</time></p>
+<h1>What counts as a rental ad?</h1>
+<p class="lede">One listing ID counts once in a given search. The same ID can appear in several searches. Two different IDs can describe the same home.</p>
+<div class="copy">
+<h2>Where the numbers come from</h2>
+<p>CatCasa is a rental search platform. It prepared this analysis using the anonymous long-term results of its <a href="https://catcasa.io/cities">public catalogue</a>. Spacest supplied the European listings and XROSS HOUSE supplied the Tokyo listings. These are convenience samples. No city has been weighted to match its housing stock.</p>
+<p>On 17 December 2026 CatCasa read 191 markets page by page, comparing the reported totals with the rows read and checking membership against the public listing sitemap. The set of 2,099 public listing IDs stayed the same at the beginning and end of each collection. This check cannot prove that every listing stayed unchanged between reads.</p>
+<p>The first pass ran from 16:42 to 16:43 UTC. A second check of Milan intersections ran at 17:43–17:44. Budget counts were taken at 18:24–18:25 and Milan pairs at 18:26. The later passes matched the original published group sizes, ranges and medians, and the Milan overlap counts agreed across checks. Differences from other snapshots may reflect coverage or filters.</p>
+<h2>Who enters the sample</h2>
+<p>Each retained ad had a positive monthly price, a city and an explicit accommodation type. Missing currency values defaulted to EUR. Tokyo used JPY. The study excluded demo records, IDs outside the public sitemap, and types outside room, shared-room, studio and apartment. In Tokyo, 984 additional ads lacked a clear type and were excluded.</p>
+<p>At three or four observations the study publishes only a range and count. At five or more it also publishes the median and budget counts. The median is the middle asking price, or the mean of two middle prices when the count is even. An omitted group is below the reporting threshold or has no eligible ads. A blank median is never a zero.</p>
+<p>The 57 city and type groups contain 870 ads across 36 markets. Of those, 35 groups covering 792 ads meet the five-ad threshold. Milan adds 52 overlapping campus and metro views, 48 of which meet that threshold. Never add those views to city totals.</p>
+<h2>Reading the columns</h2>
+<p><code>scope</code> identifies city, campus or metro. <code>area</code> names the filter. <code>unit</code> describes how the provider categorised the accommodation. An apartment price applies to the advertised unit. It provides no bedroom or occupancy guarantee. A shared room involves sharing sleeping space.</p>
+<p><code>ads</code> counts eligible IDs. <code>minimum</code>, <code>median</code> and <code>maximum</code> use the indicated currency per month. The number in <code>at_or_below</code> includes an ad priced exactly at <code>monthly_ceiling</code>. Each budget row reuses the full sample, so never sum rows at different ceilings. Divide by <code>ads</code> for the share.</p>
+<p>Bills, deposit requirements, dates and minimum stays can differ. This study observes asking rents. It cannot estimate signed rents, availability or total monthly costs.</p>
+<h2>Combining searches in Milan</h2>
+<p>A campus filter covers a straight-line radius of two kilometres from one reference point. A line filter follows the platform’s nearby-station search. Both serve as starting points for checking actual trips. Neither measures door-to-door time.</p>
+<p>The five line searches found 109 room matches across 56 distinct listing IDs. In <code>line-sets.csv</code>, each ID belongs to exactly one set. In <code>common-ads.csv</code>, each intersection includes IDs that also matched other lines. In <code>campus-and-line.csv</code>, each line column counts the IDs shared with that campus filter, including small counts for overlap checks.</p>
+<p>For two lines at the same budget, add <code>hits_a</code> and <code>hits_b</code>, then subtract <code>both</code> once. The result is <code>distinct_ids</code>. The extra ads from adding line B are <code>hits_b − both</code>. The overlap changes with the price limit. See the <a href="milan-metro-overlap.html">M1 and M5 example</a>.</p>
+<h2>Verify and cite the release</h2>
+<p>The <a href="https://github.com/Jason-Shen2/catcasa-rental-data">project repository</a> contains an offline checker for internal consistency, including exact line sets, the overlap matrix, budget counts, and bounds on campus intersections. It checks the published aggregates. The files contain no individual IDs, addresses or raw listings, so they cannot reproduce historical search results from scratch.</p>
+<p>Earlier notes include the <a href="https://gist.github.com/Jason-Shen2/cf9908034abbd803813e433dec019b11">public city searches</a> and the <a href="https://gist.github.com/Jason-Shen2/e0e6fd77d8a7e7436948458c9ebc89de">Milan intersection check</a>. The <a href="https://docs.google.com/spreadsheets/d/e/2PACX-1vTzDsnSzQclZ1efu97SRE_pbQN3cIhlLNZO074k5tWHthpSHX0cUBGA4R80puGoY5DmdJObNpt8fMmO/pubhtml">read-only tables</a> also show the 109 price groups.</p>
+<p class="smallprint">Suggested citation · CatCasa. <a href="./">Monthly asking rents in 36 markets and Milan campus and metro searches</a>. 17 December 2026 UTC. Include the scope, unit type, currency, sample size and any rent ceiling used.</p>
+</div></article></main>
+<footer><span>CatCasa · <time datetime="2026-12-17">17 Dec 2026</time></span>
+<a href="./#studies">Studies</a><a href="methods.html">Methods</a><a href="https://github.com/Jason-Shen2/catcasa-rental-data">GitHub ↗</a></footer>
+</body></html>

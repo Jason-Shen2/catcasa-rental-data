@@ -1,0 +1,110 @@
+date_utc,scope,area,unit,currency,ads,minimum,median,maximum,provider
+2026-12-17,city,Alghero,apartment,EUR,3,600,,870,Spacest
+2026-12-17,city,Barcelona,apartment,EUR,6,1350,2747.5,3700,Spacest
+2026-12-17,city,Berlin,studio,EUR,6,1000,1270,1872,Spacest
+2026-12-17,city,Berlin,apartment,EUR,10,1390,1725,3745,Spacest
+2026-12-17,city,Bologna,studio,EUR,5,730,920,1400,Spacest
+2026-12-17,city,Bologna,apartment,EUR,23,900,1400,3000,Spacest
+2026-12-17,city,Brescia,room,EUR,3,500,,520,Spacest
+2026-12-17,city,Cartagena,room,EUR,6,380,380,415,Spacest
+2026-12-17,city,Florence,room,EUR,22,500,775,1000,Spacest
+2026-12-17,city,Florence,apartment,EUR,24,1050,1800,6900,Spacest
+2026-12-17,city,Forlì,room,EUR,3,350,,550,Spacest
+2026-12-17,city,Frankfurt am Main,room,EUR,4,595,,895,Spacest
+2026-12-17,city,Frankfurt am Main,studio,EUR,4,1489,,1600,Spacest
+2026-12-17,city,La Massimina-Casal Lumbroso,room,EUR,3,450,,450,Spacest
+2026-12-17,city,Legnano,apartment,EUR,6,750,800,1000,Spacest
+2026-12-17,city,Lisbon,room,EUR,20,450,580,1300,Spacest
+2026-12-17,city,Lisbon,apartment,EUR,28,1100,1800,3500,Spacest
+2026-12-17,city,Lucca,apartment,EUR,4,1300,,2900,Spacest
+2026-12-17,city,Lyon,apartment,EUR,4,1190,,1190,Spacest
+2026-12-17,city,Madrid,room,EUR,11,630,750,1500,Spacest
+2026-12-17,city,Madrid,studio,EUR,3,891,,2050,Spacest
+2026-12-17,city,Madrid,apartment,EUR,7,1200,1600,2500,Spacest
+2026-12-17,city,Milan,room,EUR,56,450,663.5,1100,Spacest
+2026-12-17,city,Milan,studio,EUR,61,600,1100,1750,Spacest
+2026-12-17,city,Milan,apartment,EUR,170,765,1565,6000,Spacest
+2026-12-17,city,Moncalieri,room,EUR,6,550,560,560,Spacest
+2026-12-17,city,Naples,room,EUR,5,450,500,590,Spacest
+2026-12-17,city,Naples,apartment,EUR,8,950,1450,4500,Spacest
+2026-12-17,city,Padua,room,EUR,11,500,650,950,Spacest
+2026-12-17,city,Palermo,studio,EUR,9,345,390,540,Spacest
+2026-12-17,city,Palermo,apartment,EUR,4,750,,1200,Spacest
+2026-12-17,city,Paris,studio,EUR,4,1200,,2000,Spacest
+2026-12-17,city,Paris,apartment,EUR,4,1900,,6200,Spacest
+2026-12-17,city,Pisa,apartment,EUR,3,1200,,1400,Spacest
+2026-12-17,city,Pompei,room,EUR,6,850,1025,1200,Spacest
+2026-12-17,city,Porto,room,EUR,12,400,425,675,Spacest
+2026-12-17,city,Porto,studio,EUR,10,750,910,1800,Spacest
+2026-12-17,city,Porto,apartment,EUR,13,800,1350,2300,Spacest
+2026-12-17,city,Rome,room,EUR,41,380,750,1100,Spacest
+2026-12-17,city,Rome,studio,EUR,8,750,1240,2000,Spacest
+2026-12-17,city,Rome,apartment,EUR,67,800,1900,14000,Spacest
+2026-12-17,city,Rouen,room,EUR,4,400,,480,Spacest
+2026-12-17,city,Santa Marta de Portuzelo,room,EUR,6,750,875,1000,Spacest
+2026-12-17,city,Sesto San Giovanni,apartment,EUR,3,1300,,2000,Spacest
+2026-12-17,city,Siena,room,EUR,4,350,,400,Spacest
+2026-12-17,city,Tokyo,shared-room,JPY,21,24800,34000,48000,XROSS HOUSE
+2026-12-17,city,Tokyo,room,JPY,73,31000,47000,63000,XROSS HOUSE
+2026-12-17,city,Trieste,studio,EUR,3,900,,900,Spacest
+2026-12-17,city,Turin,room,EUR,4,530,,550,Spacest
+2026-12-17,city,Turin,apartment,EUR,17,750,1300,1750,Spacest
+2026-12-17,city,Valencia,room,EUR,8,430,470,660,Spacest
+2026-12-17,city,Valencia,studio,EUR,3,1300,,1400,Spacest
+2026-12-17,city,Valencia,apartment,EUR,4,1500,,2300,Spacest
+2026-12-17,city,Valladolid,room,EUR,4,295,,335,Spacest
+2026-12-17,city,Venice,room,EUR,3,460,,700,Spacest
+2026-12-17,city,Venice,apartment,EUR,5,1350,1500,1850,Spacest
+2026-12-17,city,Verona,apartment,EUR,5,1050,1485,1600,Spacest
+2026-12-17,metro,M1,room,EUR,29,450,650,1100,Spacest
+2026-12-17,metro,M1,studio,EUR,49,600,1070,1650,Spacest
+2026-12-17,metro,M1,apartment,EUR,117,765,1620,6000,Spacest
+2026-12-17,metro,M2,room,EUR,16,650,700,950,Spacest
+2026-12-17,metro,M2,studio,EUR,41,600,1070,1650,Spacest
+2026-12-17,metro,M2,apartment,EUR,115,780,1600,6000,Spacest
+2026-12-17,metro,M3,room,EUR,28,450,690,1100,Spacest
+2026-12-17,metro,M3,studio,EUR,42,720,1150,1750,Spacest
+2026-12-17,metro,M3,apartment,EUR,98,999,1635,6000,Spacest
+2026-12-17,metro,M4,room,EUR,19,450,700,1100,Spacest
+2026-12-17,metro,M4,studio,EUR,30,600,1200,1650,Spacest
+2026-12-17,metro,M4,apartment,EUR,76,900,1775,6000,Spacest
+2026-12-17,metro,M5,room,EUR,17,500,600,800,Spacest
+2026-12-17,metro,M5,studio,EUR,18,720,1070,1750,Spacest
+2026-12-17,metro,M5,apartment,EUR,73,1000,1850,6000,Spacest
+2026-12-17,campus,Milano-Bicocca,room,EUR,4,500,,700,Spacest
+2026-12-17,campus,Milano-Bicocca,apartment,EUR,5,765,1500,2200,Spacest
+2026-12-17,campus,Bocconi,room,EUR,9,700,800,950,Spacest
+2026-12-17,campus,Bocconi,studio,EUR,15,882,1280,1650,Spacest
+2026-12-17,campus,Bocconi,apartment,EUR,26,1100,1775,4212,Spacest
+2026-12-17,campus,Brera - Palazzo,studio,EUR,13,900,1070,1500,Spacest
+2026-12-17,campus,Brera - Palazzo,apartment,EUR,37,1200,2100,6000,Spacest
+2026-12-17,campus,Cattolica - Milan,room,EUR,3,700,,950,Spacest
+2026-12-17,campus,Cattolica - Milan,studio,EUR,18,720,1225,1650,Spacest
+2026-12-17,campus,Cattolica - Milan,apartment,EUR,37,1100,1900,6000,Spacest
+2026-12-17,campus,Civica - Jazz and CEM,room,EUR,6,550,785,900,Spacest
+2026-12-17,campus,Civica - Jazz and CEM,studio,EUR,3,980,,1200,Spacest
+2026-12-17,campus,Civica - Jazz and CEM,apartment,EUR,6,1100,1275,1600,Spacest
+2026-12-17,campus,Civica - Villa Simonetta,room,EUR,5,500,600,750,Spacest
+2026-12-17,campus,Civica - Villa Simonetta,studio,EUR,10,720,1070,1300,Spacest
+2026-12-17,campus,Civica - Villa Simonetta,apartment,EUR,31,1000,1700,4500,Spacest
+2026-12-17,campus,Conservatorio Giuseppe Verdi,room,EUR,6,450,885,1100,Spacest
+2026-12-17,campus,Conservatorio Giuseppe Verdi,studio,EUR,14,980,1300,1650,Spacest
+2026-12-17,campus,Conservatorio Giuseppe Verdi,apartment,EUR,25,1200,2000,6000,Spacest
+2026-12-17,campus,IED - Sciesa,room,EUR,8,450,835,1100,Spacest
+2026-12-17,campus,IED - Sciesa,studio,EUR,16,980,1225,1650,Spacest
+2026-12-17,campus,IED - Sciesa,apartment,EUR,26,1100,1775,6000,Spacest
+2026-12-17,campus,Marangoni - Design,room,EUR,7,450,900,1100,Spacest
+2026-12-17,campus,Marangoni - Design,studio,EUR,16,980,1300,1650,Spacest
+2026-12-17,campus,Marangoni - Design,apartment,EUR,25,1260,2200,6000,Spacest
+2026-12-17,campus,NABA Milan,room,EUR,7,700,850,950,Spacest
+2026-12-17,campus,NABA Milan,studio,EUR,15,600,1250,1650,Spacest
+2026-12-17,campus,NABA Milan,apartment,EUR,27,900,1800,4212,Spacest
+2026-12-17,campus,Polimi - Bovisa,room,EUR,11,500,625,750,Spacest
+2026-12-17,campus,Polimi - Bovisa,studio,EUR,3,720,,1300,Spacest
+2026-12-17,campus,Polimi - Bovisa,apartment,EUR,17,1000,1360,3800,Spacest
+2026-12-17,campus,Polimi - Leonardo,room,EUR,9,650,680,800,Spacest
+2026-12-17,campus,Polimi - Leonardo,studio,EUR,9,800,1150,1530,Spacest
+2026-12-17,campus,Polimi - Leonardo,apartment,EUR,34,1000,1395,3750,Spacest
+2026-12-17,campus,University of Milan - Central,room,EUR,6,450,925,1100,Spacest
+2026-12-17,campus,University of Milan - Central,studio,EUR,14,990,1350,1650,Spacest
+2026-12-17,campus,University of Milan - Central,apartment,EUR,26,1260,1825,6000,Spacest

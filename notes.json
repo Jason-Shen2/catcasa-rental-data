@@ -1,0 +1,609 @@
+[
+  {
+    "slug": "madrid-roma",
+    "lang": "es",
+    "place": "Madrid / Roma",
+    "topic": "Habitaciones",
+    "title": "Madrid y Roma. ¿Cuántas habitaciones quedan al reservar 75 € para gastos?",
+    "intro": "Con un límite de 750 € de alquiler al mes entran 6 de 11 anuncios de habitación en Madrid y 22 de 41 en Roma. Al bajar el tope a 675 €, quedan 2 en Madrid y 16 en Roma.",
+    "unit": "room",
+    "groups": [
+      [
+        "city",
+        "Madrid"
+      ],
+      [
+        "city",
+        "Rome",
+        "Roma"
+      ]
+    ],
+    "caps": [
+      650,
+      675,
+      700,
+      750,
+      800
+    ],
+    "caption": "Anuncios con un alquiler mensual igual o inferior al límite",
+    "head": "Límite",
+    "sections": [
+      [
+        "Dos medianas iguales, dos listas distintas",
+        "CatCasa observó una mediana de 750 € en las dos ciudades. En Madrid ese valor corresponde al sexto anuncio al ordenar los once importes. En Roma corresponde al vigesimoprimero de 41. El dato central coincide, pero una persona que dispone de 675 € para la renta necesita saber cuántas ofertas quedan dentro de ese límite.",
+        "En Madrid, dos de las seis ofertas que entraban con 750 € siguen dentro del presupuesto. En Roma se mantienen dieciséis de veintidós. Las pérdidas son cuatro y seis, respectivamente. En proporción a la lista inicial, el recorte pesa más en la muestra madrileña."
+      ],
+      [
+        "Qué cambia al recibir la factura",
+        "Los 75 € son una reserva hipotética. Para un anuncio de 700 € que incluya todos los suministros, descontar esa reserva otra vez eliminaría una opción válida. Conviene preguntar cuánto se paga por separado, si hay un tope de consumo y cómo se liquida el exceso.",
+        "Si las fechas y la habitación encajan, anota primero el coste fijo mensual. Reparte después los cargos iniciales no recuperables entre los meses de estancia. Mantén aparte el dinero que debes adelantar como depósito."
+      ],
+      [
+        "Una comprobación antes de visitar",
+        "En Madrid, una clase en Somosaguas cambia el recorrido. Comprueba el edificio de destino en las indicaciones de la universidad y vuelve a estimar el gasto en transporte. En Roma, haz la misma prueba con la sede concreta de tu curso."
+      ]
+    ],
+    "source": [
+      "Universidad Complutense de Madrid · Campus de Somosaguas",
+      "https://www.ucm.es/cps/visitanos"
+    ],
+    "limit": "Muestra de anuncios de larga estancia de CatCasa, con datos de Spacest del 17 de diciembre de 2026. Un anuncio puede incluir gastos distintos. El recuento no garantiza disponibilidad ni representa toda la oferta de cada ciudad."
+  },
+  {
+    "slug": "polimi-bovisa-leonardo",
+    "lang": "it",
+    "place": "Milano / Politecnico",
+    "topic": "Stanze",
+    "title": "Al Politecnico, cosa cambia passando da 650 a 700 € al mese?",
+    "intro": "Entro 650 € rientrano 7 degli 11 annunci di stanza vicino a Bovisa e 2 dei 9 vicino a Leonardo. Con altri 50 € al mese la lista di Leonardo cresce di cinque annunci, quella di Bovisa di due.",
+    "unit": "room",
+    "groups": [
+      [
+        "campus",
+        "Polimi - Bovisa",
+        "Bovisa"
+      ],
+      [
+        "campus",
+        "Polimi - Leonardo",
+        "Leonardo"
+      ]
+    ],
+    "caps": [
+      600,
+      650,
+      675,
+      700,
+      750
+    ],
+    "caption": "Stanze entro il limite mensile, per punto di riferimento del campus",
+    "head": "Canone",
+    "sections": [
+      [
+        "Il margine di 50 €",
+        "La differenza tra le mediane è di 55 €. CatCasa ha rilevato 625 € a Bovisa e 680 € a Leonardo. La tabella permette di fare un’altra domanda. Se il limite passa da 650 a 700 €, dove si allunga di più la lista da controllare?",
+        "Nel campione di Leonardo si passa da due a sette annunci. Tre rientrano già a 675 €, quindi quattro si aggiungono negli ultimi 25 €. A Bovisa i sette risultati iniziali restano gli stessi fino a 675 € e diventano nove a 700 €."
+      ],
+      [
+        "La stessa distanza può richiedere due tragitti diversi",
+        "Il filtro di CatCasa prende un punto per campus e considera un raggio di due chilometri in linea d’aria. A Bovisa conviene verificare prima se la lezione si tiene in via Durando o in via La Masa. Alla stazione la scelta dell’uscita e il percorso fino al portone possono incidere sul tempo più del raggio indicato nella ricerca.",
+        "Per Leonardo, prima di fissare due visite consecutive, prova i tragitti fino all’ingresso che userai davvero. Le indicazioni del Politecnico riportano i punti di accesso alle sedi."
+      ],
+      [
+        "Prima di alzare il limite",
+        "Su cinque mensilità, 50 € in più al mese diventano 250 €. Chiedi se riscaldamento e condominio sono compresi e quante mensilità sono obbligatorie. Un annuncio che chiede sei mesi per un corso di cinque cambia il confronto."
+      ]
+    ],
+    "source": [
+      "Politecnico di Milano · Portinerie e accessi",
+      "https://www.polimi.it/campus-e-servizi/spazi-e-aule-studio/spazi/portinerie"
+    ],
+    "limit": "CatCasa ha contato i codici degli annunci Spacest per soggiorni lunghi presenti nel suo catalogo pubblico il 17 dicembre 2026. Le aree possono sovrapporsi. Gli importi richiesti e i tempi di percorrenza vanno verificati sul singolo alloggio."
+  },
+  {
+    "slug": "tokyo-room-budget",
+    "lang": "ja",
+    "place": "東京",
+    "topic": "個室と相部屋",
+    "title": "東京の個室探し、月4万5千円から5万円にすると何件増える？",
+    "intro": "CatCasaの東京の募集データでは、個室73件のうち月4万5千円以内は31件、5万円以内は55件でした。上限を5千円上げると、候補は24件増えます。",
+    "currency": "JPY",
+    "groups": [
+      [
+        "city",
+        "Tokyo",
+        "個室",
+        "room"
+      ],
+      [
+        "city",
+        "Tokyo",
+        "相部屋",
+        "shared-room"
+      ]
+    ],
+    "caps": [
+      35000,
+      40000,
+      45000,
+      50000
+    ],
+    "caption": "募集家賃が上限以下の件数と各タイプの総件数",
+    "head": "月額の上限",
+    "sections": [
+      [
+        "5千円の違いが大きいのはどこか",
+        "個室で月4万円以内に収まるのは17件です。4万5千円までで14件増え、次の5千円でさらに24件増えました。募集家賃の中央値は4万7千円ですが、実際に候補を絞るときには、上限をいくら動かせるかで件数が変わります。",
+        "相部屋は別の区分です。月3万5千円以内は21件中14件、4万円以内は18件でした。寝室を一人で使いたい場合、相部屋の件数を個室の候補に足すことはできません。"
+      ],
+      [
+        "毎月払える金額から逆算する",
+        "毎月の住居費を5万円までとし、共益費などを月5千円と仮定します。募集家賃と別に請求されるなら、家賃の上限は4万5千円です。共益費を含む表示なら、同じ費用を二度差し引かないようにします。",
+        "問い合わせでは「表示されている家賃のほかに毎月必要な費用と、入居時だけ必要な費用をそれぞれ教えてください」と聞くと、比較の基準がそろいます。契約期間と退去時の費用も確認してください。"
+      ],
+      [
+        "物件タイプが不明な募集の扱い",
+        "同じ時点の東京の検索結果には、募集タイプを確認できないものが984件ありました。CatCasaはそれらを個室にも相部屋にも含めていません。この点を無視して件数から東京全体の個室の割合を推定することはできません。"
+      ]
+    ],
+    "source": [
+      "Study in Japan · 住居に関する案内",
+      "https://www.studyinjapan.go.jp/en/life/accomodation/"
+    ],
+    "limit": "2026年12月17日にCatCasaが公開していたXROSS HOUSEの長期募集が対象です。金額は募集家賃で、契約後の総支払額や現在の空室を示すものではありません。"
+  },
+  {
+    "slug": "porto-lisboa",
+    "lang": "pt",
+    "place": "Porto / Lisboa",
+    "topic": "Quartos",
+    "title": "Até 600 € por mês, quantos quartos aparecem no Porto e em Lisboa?",
+    "intro": "No levantamento da CatCasa, 11 de 12 anúncios de quarto no Porto e 13 de 20 em Lisboa tinham uma renda anunciada até 600 €. A maior proporção aparece no Porto, mas a lista de Lisboa ainda tem mais dois anúncios dentro desse limite.",
+    "unit": "room",
+    "groups": [
+      [
+        "city",
+        "Porto"
+      ],
+      [
+        "city",
+        "Lisbon",
+        "Lisboa"
+      ]
+    ],
+    "caps": [
+      500,
+      550,
+      600,
+      650,
+      675
+    ],
+    "caption": "Quartos até ao limite indicado, incluindo o próprio limite",
+    "head": "Renda",
+    "sections": [
+      [
+        "O que muda com mais 100 €",
+        "No Porto, os mesmos 11 anúncios já cabiam num limite de 500 €. Nenhum dos restantes entrou ao passar para 550 ou 600 €. Em Lisboa, só um anúncio cabia nos 500 €. A lista passou para oito aos 550 € e para treze aos 600 €.",
+        "Uma mensalidade de 600 € dava acesso a cerca de 92% da amostra do Porto e a 65% da de Lisboa. Quem precisa de marcar visitas pode preferir a contagem absoluta. Quem quer perceber o efeito de mudar o orçamento pode comparar as proporções."
+      ],
+      [
+        "Como evitar contar duas vezes a mesma despesa",
+        "Imagine que o limite de 600 € inclui a água, a luz e a internet. Se um quarto de 550 € exigir mais 70 € por mês em despesas, a conta sobe para 620 €. Um segundo quarto de 590 € com essas despesas incluídas pode sair mais barato.",
+        "Uma pergunta útil para enviar ao senhorio é «Que despesas estão incluídas na renda e existe algum limite de consumo por pessoa?» Peça também o valor inicial separado da renda mensal."
+      ],
+      [
+        "O destino das aulas",
+        "Quem vai estudar no Porto pode usar a página da faculdade para confirmar a morada de cada aula. Uma mudança de polo pode alterar o tempo de deslocação mesmo dentro da mesma cidade. O quadro compara rendas em toda a cidade."
+      ]
+    ],
+    "source": [
+      "Universidade do Porto · Mobilidade na FEP",
+      "https://www.up.pt/fep/en/internationalisation/mobility/mobility-in/"
+    ],
+    "limit": "A CatCasa contou anúncios da Spacest para arrendamentos de longa duração no seu catálogo público, a 17 de dezembro de 2026. A amostra é pequena e não representa a oferta total das duas cidades."
+  },
+  {
+    "slug": "milan-metro-overlap",
+    "lang": "en",
+    "place": "Milan / M1 & M5",
+    "topic": "Metro lines",
+    "title": "How many room ads does a second metro search add in Milan?",
+    "intro": "At a €600 rent ceiling, 13 room ads matched Milan’s M1 and 10 matched M5. Seven IDs appeared in both searches. The combined shortlist had 16 distinct IDs, so checking M5 after M1 added three.",
+    "kind": "pair",
+    "groups": [
+      "M1",
+      "M5"
+    ],
+    "caps": [
+      500,
+      550,
+      600,
+      650,
+      700,
+      750,
+      800,
+      900
+    ],
+    "head": "Ceiling",
+    "caption": "Room ads in two Milan metro filters, by monthly asking rent",
+    "sections": [
+      [
+        "The overlap changes with the budget",
+        "In CatCasa’s complete sample, 12 IDs matched both M1 and M5. Subtracting those 12 from the two filtered lists at €600 would give just 11. That cannot be right. The first list alone already contains 13 ads. Five of the shared ads fall outside the reduced budget.",
+        "Apply the ceiling to each list first, then count the shared IDs that survived. At €650 the calculation is 15 + 10 − 7 = 18. At €700 it is 23 + 15 − 11 = 27. A route that adds three listings at one ceiling can add a different number at another."
+      ],
+      [
+        "Which line should a renter try next?",
+        "At €600 the extra three IDs represent three more adverts to inspect. They could be rooms in homes already on the list, or at stations too far from class. A useful spreadsheet puts the listing ID in the first column and keeps the two possible routes on that same row.",
+        "When an ad matches two lines, compare the walk to each station and the last stretch from the destination stop. An alternative on an evening timetable may be useful even when the second search adds no new homes."
+      ],
+      [
+        "A check anyone can repeat",
+        "In milan-line-pairs.csv, find M1 and M5 and choose a ceiling. Subtract the column “both” from “hits_b” to get the ads added by M5. Reverse the calculation to find the number M1 adds after M5. At €600 that reverse count is six."
+      ]
+    ],
+    "source": [
+      "ATM Milano · metro network map",
+      "https://www.atm.it/it/AltriServizi/Trasporto/Documents/schema_rete_metro.pdf"
+    ],
+    "limit": "CatCasa counted long-term room ads supplied by Spacest on 17 December 2026. An ID identifies an advert. Different adverts can cover the same physical room. A nearby station match gives no guarantee about walking time."
+  },
+  {
+    "slug": "berlin-warmmiete",
+    "lang": "de",
+    "place": "Berlin",
+    "topic": "Studios",
+    "title": "Was findet sich in Berlin bei 1.200 Euro fürs Studio samt Nebenkosten?",
+    "intro": "Von sechs Berliner Studioangeboten im öffentlichen Katalog von CatCasa lagen zwei bei höchstens 1.200 Euro. Wer 100 Euro für zusätzliche Kosten reserviert und deshalb bei 1.100 Euro sucht, findet in derselben Stichprobe nur ein Angebot.",
+    "unit": "studio",
+    "groups": [
+      [
+        "city",
+        "Berlin"
+      ]
+    ],
+    "caps": [
+      900,
+      1000,
+      1100,
+      1200,
+      1400,
+      1500
+    ],
+    "head": "Preisgrenze",
+    "caption": "Berliner Studios bis zur jeweiligen Monatsmiete",
+    "sections": [
+      [
+        "Warum ein zusätzlicher Treffer viel ausmacht",
+        "Bei sechs Anzeigen verändert schon ein einziges Angebot den Anteil um knapp 17 Prozentpunkte. Mit einer Grenze von 1.400 Euro liegen fünf Anzeigen im Budget. Bei 1.500 Euro bleibt es bei fünf. Die kleine Stichprobe reicht für einen Blick auf konkrete Preisgrenzen, aber nicht für eine Aussage über den Berliner Wohnungsmarkt."
+      ],
+      [
+        "Welche Zahl gehört in den Vergleich?",
+        "Vor der Besichtigung lohnt sich eine Aufstellung der monatlichen Zahlungen. Die Freie Universität Berlin erläutert den Unterschied zwischen Kaltmiete und Warmmiete. Für die eigene Rechnung muss außerdem geklärt sein, welche Beträge für Strom oder Internet noch hinzukommen.",
+        "Beispiel mit frei gewählten Beträgen. Ein Studio kostet 1.080 Euro zuzüglich 140 Euro im Monat. Ein zweites kostet 1.170 Euro mit denselben Leistungen. Das erste überschreitet ein Gesamtbudget von 1.200 Euro um 20 Euro. Das zweite lässt noch 30 Euro übrig."
+      ],
+      [
+        "Was sich vorab schriftlich klären lässt",
+        "Eine kurze Frage an die vermietende Person kann lauten „Welche Kosten sind in der angegebenen Monatsmiete enthalten, welche werden separat abgerechnet und welche Zahlungen sind nur beim Einzug fällig?“ Eine rückzahlbare Kaution gehört zur Liquiditätsplanung für den Einzug."
+      ]
+    ],
+    "source": [
+      "Freie Universität Berlin · Kaltmiete und Warmmiete",
+      "https://www.fu-berlin.de/en/studium/international/degree_seeking/housing/_inhaltselemente/faq_costs/kaltmiete_warmmiete.html"
+    ],
+    "limit": "Stand 17. Dezember 2026. Die Daten stammen aus langfristigen Spacest-Angeboten bei CatCasa. Die Tabelle verwendet die veröffentlichten Preise ohne Anpassung der enthaltenen Leistungen. Die 100 Euro Reserve sind ein Rechenbeispiel."
+  },
+  {
+    "slug": "milan-design-rooms",
+    "lang": "zh-Hans",
+    "place": "米兰 / 设计与艺术院校",
+    "topic": "单间",
+    "title": "米兰学设计，单间预算从 800 欧元加到 850 欧元有多大用？",
+    "intro": "按 CatCasa 的挂牌样本，预算增加 50 欧元，NABA 附近多出 1 条单间，IED Sciesa 附近没有增加，马兰欧尼设计学院和威尔第音乐学院附近各多出 1 条。四个搜索区域会重叠，不能把新增数直接相加。",
+    "unit": "room",
+    "groups": [
+      [
+        "campus",
+        "NABA Milan",
+        "NABA"
+      ],
+      [
+        "campus",
+        "IED - Sciesa",
+        "IED Sciesa"
+      ],
+      [
+        "campus",
+        "Marangoni - Design",
+        "马兰欧尼"
+      ],
+      [
+        "campus",
+        "Conservatorio Giuseppe Verdi",
+        "威尔第"
+      ]
+    ],
+    "caps": [
+      700,
+      750,
+      800,
+      850,
+      900
+    ],
+    "head": "月租上限",
+    "caption": "月租不超过上限的单间挂牌数 / 该区域样本数",
+    "sections": [
+      [
+        "中位数只差 15 欧元，按预算找房会怎样？",
+        "NABA 周边 7 条单间的挂牌月租中位数是 850 欧元，IED Sciesa 的 8 条是 835 欧元。若预算是 800 欧元，NABA 有 3 条、IED 有 4 条。到 850 欧元，两边各有 4 条。只有把上限提到 900 欧元，两边才各有 6 条。",
+        "假设两处都有满足日期要求的合适房间，第二步可以向房东索要卧室净尺寸和桌面进深。画板能否放平、模型能否通过电梯门，往往要靠这两个数字和一次实地看房才能确定。"
+      ],
+      [
+        "先核对课程地址",
+        "IED 的 Via Amatore Sciesa 4 和 Via Pompeo Leoni 3 是两个不同的地点。这里的数字围绕 Sciesa 的定位点统计。如果课表上写的是 Pompeo Leoni，就需要按实际地址重新核对路线。",
+        "四所院校的搜索半径都是直线两公里。骑行、步行和带大件作品出门时的路线可能不同。遇到相同编号的房源，记录一份租金和多条路线即可。"
+      ],
+      [
+        "怎样把预算问清楚",
+        "可以把房东回复的单间月租、另付的水电暖、网费、每月交通费填在同一行。每月多 50 欧元，五个月就多 250 欧元。若低租金的房间还需要额外租储物空间，记得把这笔钱也放进比较。"
+      ]
+    ],
+    "source": [
+      "IED Milano 校区与地址",
+      "https://www.ied.edu/milan"
+    ],
+    "limit": "数据来自 CatCasa 于 2026 年 12 月 17 日公开展示的 Spacest 长租挂牌。每个搜索内按挂牌编号去重。样本较小，具体房间是否可租、费用包含哪些项目，需要逐条确认。"
+  },
+  {
+    "slug": "paris-petit-echantillon",
+    "lang": "fr",
+    "place": "Paris",
+    "topic": "Méthode",
+    "title": "Quatre studios à Paris suffisent-ils pour comparer deux loyers ?",
+    "intro": "Les quatre studios parisiens de l’échantillon CatCasa étaient affichés entre 1 200 et 2 000 € par mois. Avec les deux extrêmes et le nombre d’annonces, impossible de savoir combien de studios coûtaient au plus 1 500 €.",
+    "kind": "range",
+    "groups": [
+      [
+        "city",
+        "Paris",
+        "Studios",
+        "studio"
+      ],
+      [
+        "city",
+        "Paris",
+        "Appartements",
+        "apartment"
+      ]
+    ],
+    "caption": "Montants mensuels affichés dans le catalogue public de CatCasa",
+    "head": "Type",
+    "sections": [
+      [
+        "Deux séries possibles pour la même fourchette",
+        "Prenons quatre valeurs fictives de 1 200, 1 300, 1 400 et 2 000 €. Trois studios entrent dans un budget de 1 500 €. Gardons les mêmes extrêmes et remplaçons les deux valeurs centrales par 1 700 et 1 900 €. Un seul studio passe alors le filtre.",
+        "Ces deux séries sont des exemples pédagogiques. Le fichier public ne contient ni le détail des quatre loyers ni un décompte par seuil pour Paris. Une case vide indique que le groupe est trop petit pour la publication d’une médiane selon la règle retenue par CatCasa."
+      ],
+      [
+        "Comparer deux devis sur cinq mois",
+        "Pour un studio affiché à 1 300 € hors charges, 110 € de frais mensuels supplémentaires portent le budget à 7 050 € sur cinq mois. Un loyer de 1 400 € comprenant les mêmes prestations revient à 7 000 €. Dans cet exemple, les charges changent le résultat de 50 € sur tout le séjour.",
+        "Demandez le détail des charges, la date de remise des clés et le montant à avancer. Consignez le dépôt remboursable sur une ligne distincte pour estimer la trésorerie du premier mois."
+      ],
+      [
+        "Quelle adresse utiliser pour le trajet ?",
+        "Le périmètre couvre Paris. Une comparaison de quartiers exigerait des observations localisées et comparables. Pour deux logements précis, utilisez plutôt les adresses et l’heure de début des cours dans le calculateur d’Île-de-France Mobilités."
+      ]
+    ],
+    "source": [
+      "Île-de-France Mobilités · calcul d’itinéraire",
+      "https://www.iledefrance-mobilites.fr/en"
+    ],
+    "limit": "Relevé du 17 décembre 2026. CatCasa a retenu les annonces Spacest pour des locations de longue durée. Les prix affichés ne suffisent pas à établir un loyer de marché. Les simulations de loyers et de charges sont fictives."
+  },
+  {
+    "slug": "italy-flatmates",
+    "lang": "en",
+    "place": "Turin / Bologna / Florence",
+    "topic": "Whole apartments",
+    "title": "Can two flatmates rent for €750 each in Turin, Bologna or Florence?",
+    "intro": "Two equal contributions of €750 give a combined rent ceiling of €1,500. CatCasa found 13 of 17 apartment ads at or below that amount in Turin, 14 of 23 in Bologna and 11 of 24 in Florence. The next filter is whether two people can actually use the space.",
+    "unit": "apartment",
+    "groups": [
+      [
+        "city",
+        "Turin"
+      ],
+      [
+        "city",
+        "Bologna"
+      ],
+      [
+        "city",
+        "Florence"
+      ]
+    ],
+    "caps": [
+      1000,
+      1200,
+      1400,
+      1500,
+      1600,
+      1800
+    ],
+    "head": "Whole flat",
+    "caption": "Apartment ads at or below each monthly price for the full unit",
+    "sections": [
+      [
+        "How a shared bill changes the shortlist",
+        "Suppose each flatmate needs to keep €50 of the monthly €750 for charges outside the rent. The new rent ceiling becomes €1,400. In Turin the list shrinks from 13 to 10. In Bologna it loses one ad, and in Florence it loses two.",
+        "The same €100 reduction therefore means different amounts of screening work in the three cities. The counts tell a reader how many adverts remain to check. They say nothing about whether the people advertising those flats will take two tenants."
+      ],
+      [
+        "Two residents do not imply two bedrooms",
+        "The apartment label describes the advertised unit. A bedroom count, two usable desks and permission for both occupants require separate confirmation. A sitting room with a sofa bed may look economical to two students until they compare class timetables.",
+        "A useful first message in Italian is «L’appartamento ha due camere separate? Il canone indicato vale per tutto l’alloggio e quali spese si aggiungono per due persone?» Ask the provider to put both permitted occupants and the total price in the written quote."
+      ],
+      [
+        "Compare the two trips separately",
+        "For a pair studying at different addresses, give each person a separate row in the travel calculation. Add the outbound and return times, then multiply by that student’s days on campus each week. A short commute for the person attending twice a week may leave the daily commuter with a much longer journey."
+      ]
+    ],
+    "source": [
+      "ESN Torino · accommodation resources",
+      "https://torino.esn.it/en/accommodation"
+    ],
+    "limit": "The figures describe Spacest apartment ads in CatCasa’s public long-stay catalogue on 17 December 2026. The contributions and bills are examples. The rows contain no information about approval for flatmates or bedroom count."
+  },
+  {
+    "slug": "florence-padua-rome",
+    "lang": "zh-Hans",
+    "place": "佛罗伦萨 / 帕多瓦 / 罗马",
+    "topic": "单间",
+    "title": "每月多出 50 欧元，在佛罗伦萨、帕多瓦和罗马能多看几间房？",
+    "intro": "把单间月租上限从 750 提到 800 欧元，CatCasa 样本里佛罗伦萨多出 7 条挂牌，帕多瓦多出 1 条，罗马多出 12 条。对租五个月的学生来说，这一步意味着最多再留出 250 欧元。",
+    "unit": "room",
+    "groups": [
+      [
+        "city",
+        "Florence",
+        "佛罗伦萨"
+      ],
+      [
+        "city",
+        "Padua",
+        "帕多瓦"
+      ],
+      [
+        "city",
+        "Rome",
+        "罗马"
+      ]
+    ],
+    "caps": [
+      600,
+      650,
+      700,
+      750,
+      800,
+      850
+    ],
+    "head": "月租上限",
+    "caption": "低于或等于月租上限的单间挂牌数 / 该城市单间样本数",
+    "sections": [
+      [
+        "先看增加了多少，再看原来有多少",
+        "罗马从 22 条增至 34 条，样本总数是 41 条。佛罗伦萨从 11 条增至 18 条，样本总数是 22 条。按各自样本的比例计算，罗马增加约 29 个百分点，佛罗伦萨增加约 32 个百分点。哪个城市变化更明显，取决于你想知道的是新增条数，还是预算能覆盖的比例。",
+        "帕多瓦的情况不同。上限从 700 到 750 欧元时，都有 9 条挂牌符合。再提高到 800 欧元也只增加 1 条。如果这 9 条里已经有符合入住日期的房间，可以先问费用明细和通勤。"
+      ],
+      [
+        "把 250 欧元放回学期预算",
+        "假设月租 750 欧元的房间要额外支付 70 欧元水电网费，而 800 欧元的报价已经包含同样的项目。前者五个月要付 4,100 欧元，后者付 4,000 欧元。按挂牌价排序时，更划算的报价可能排在后面。",
+        "比较时可以先看价格，再剔除不接受短学期或实际起租日期不合适的房源。最后按授课地点重新排一次。佛罗伦萨大学有多个上课地点，学校公布的校区和院系地址可以作为路线终点。"
+      ]
+    ],
+    "source": [
+      "佛罗伦萨大学校区与教学地点",
+      "https://www.unifi.it/it/studia-con-noi/vivi-luniversita/campus-e-servizi/campus-e-sedi"
+    ],
+    "limit": "CatCasa 于 2026 年 12 月 17 日统计了平台公开的 Spacest 长租挂牌。每个城市只计算房型标为单间的记录，同一个挂牌编号只计一次。不同编号仍可能对应同一间房。"
+  },
+  {
+    "slug": "porto-studio",
+    "lang": "en",
+    "place": "Porto",
+    "topic": "Studios",
+    "title": "When the Porto studio median hides half the shortlist",
+    "intro": "CatCasa’s Porto studio sample has a median asking rent of €910. With a hard €900 ceiling, five of its ten studio ads still qualify. A median above a budget does not rule out the category.",
+    "unit": "studio",
+    "groups": [
+      [
+        "city",
+        "Porto",
+        "Porto studios"
+      ]
+    ],
+    "caps": [
+      750,
+      800,
+      900,
+      1000,
+      1100,
+      1200
+    ],
+    "head": "Monthly cap",
+    "caption": "Advertised studio rents within the stated ceiling",
+    "sections": [
+      [
+        "A midpoint need not be a price anyone asked",
+        "With ten observations, the median is the average of the fifth and sixth values in ascending order. For example, a fifth value of €900 and a sixth of €920 would produce €910 even if no advert asked exactly that. Those two numbers illustrate the calculation. The budget counts above come from the actual listings.",
+        "In this sample, increasing the cap from €800 to €900 adds three ads. Raising it from €900 to €1,000 adds another two. A student who can spend €900 has five listings to investigate before considering a higher rent."
+      ],
+      [
+        "What does a studio buy?",
+        "The studio label alone leaves several questions open. Is the kitchen inside the unit? Is the entrance shared? Is there a separate electricity meter? A useful first message is «O estúdio tem cozinha e casa de banho de uso exclusivo? A água e a eletricidade estão incluídas?»",
+        "If the answer is a capped allowance, ask how overages are divided and whether the allowance applies to the whole flat. Dividing a household allowance between residents can change a room comparison considerably."
+      ],
+      [
+        "Take dates into account",
+        "For a four-month stay, compare a €900 studio available on arrival with an €850 studio that requires five payments. The first costs €3,600 and the second €4,250 before bills. The extra month outweighs the monthly discount. Confirm the minimum stay before treating a low monthly price as a saving."
+      ]
+    ],
+    "source": [
+      "University of Porto · faculty location and surroundings",
+      "https://www.up.pt/fmup/en/fmup/campus/surrounding-area/"
+    ],
+    "limit": "Long-stay Spacest ads listed in CatCasa’s Porto catalogue on 17 December 2026. The data contain ten studio ads. Lease terms, exclusive use and final charges must be checked separately."
+  },
+  {
+    "slug": "bocconi-budget",
+    "lang": "it",
+    "place": "Milano / Bocconi",
+    "topic": "Campus",
+    "title": "Una stanza a 750 € vicino alla Bocconi. Cosa significa “vicino”?",
+    "intro": "Nel catalogo pubblico di CatCasa, 43 annunci di stanza su 56 a Milano chiedevano al massimo 750 € al mese. Limitando la ricerca a due chilometri in linea d’aria dal punto di riferimento della Bocconi, rientravano nel budget 4 annunci su 9.",
+    "unit": "room",
+    "groups": [
+      [
+        "city",
+        "Milan",
+        "Milano"
+      ],
+      [
+        "campus",
+        "Bocconi",
+        "Area Bocconi"
+      ]
+    ],
+    "caps": [
+      650,
+      700,
+      750,
+      800,
+      850,
+      900
+    ],
+    "head": "Canone",
+    "caption": "Stanze entro il limite, con il totale del rispettivo campione",
+    "sections": [
+      [
+        "Quattro annunci fanno parte dei quarantatré",
+        "La ricerca per ateneo è un sottoinsieme di quella cittadina. Aggiungere i quattro risultati ai quarantatré di Milano li conterebbe due volte. Per chi vuole capire l’effetto del raggio, la sottrazione è più utile. Restano 39 annunci entro il limite, ma fuori dall’area scelta.",
+        "Alzando il limite da 750 a 800 €, i risultati nell’area passano da quattro a cinque. Conviene controllare prima se uno dei quattro consente di entrare alla data desiderata. Anche la distanza tra il portone e l’aula può cambiare la scelta."
+      ],
+      [
+        "Un punto sulla mappa e un ingresso reale",
+        "Per chi arriva con la S9 a Milano Tibaldi, l’ateneo indica l’uscita da via Bazzi e il passaggio verso via Castelbarco. Verifica il tragitto da quell’ingresso fino alla sede della lezione. Per una seconda stanza servita da un’altra fermata, lascia invariati aula e orario di arrivo.",
+        "Se una delle due soluzioni richiede dieci minuti in più per tratta, con dodici giornate in sede sono quattro ore in più al mese. Aggiungi al confronto anche un rientro serale, soprattutto nei giorni di laboratorio."
+      ],
+      [
+        "Una domanda per la visita",
+        "«Da quale portone si entra e quanto si paga al mese, comprese le spese condominiali e le utenze?» Con l’indirizzo esatto e un preventivo completo si può passare dalla ricerca per raggio a un confronto fra due stanze precise."
+      ]
+    ],
+    "source": [
+      "Università Bocconi · Come raggiungere il campus",
+      "https://www.unibocconi.it/en/campus/buildings-and-classrooms/how-reach-bocconi-campus"
+    ],
+    "limit": "Rilevazione CatCasa del 17 dicembre 2026 su annunci Spacest per soggiorni lunghi. Un codice identifica un annuncio. Gli importi sono richiesti dai fornitori e non garantiscono che una stanza sia libera."
+  }
+]

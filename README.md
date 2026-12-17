@@ -1,0 +1,44 @@
+# CatCasa rental data
+
+[Read the studies](https://jason-shen2.github.io/catcasa-rental-data/) · [Explore budget counts](https://jason-shen2.github.io/catcasa-rental-data/explore.html) · [Read the methods](https://jason-shen2.github.io/catcasa-rental-data/methods.html)
+
+CatCasa counted advertised monthly rents in its public long-term rental catalogue on 17 December 2026 UTC. This repository publishes aggregate CSV tables, an offline checker and the source for the project documentation.
+
+## Example questions
+
+- **What changes when a student in Tokyo raises the monthly ceiling from ¥45,000 to ¥50,000?** In the sample of 73 private room ads the count rises from 31 to 55. The [Tokyo study](https://jason-shen2.github.io/catcasa-rental-data/tokyo-room-budget.html) discusses missing room types.
+- **What if the same room appears in two Milan metro searches?** Up to €650 per month, M1 and M5 returned 15 and 10 room ads respectively, with seven shared IDs. That makes 18 distinct ads. [Compare all five lines](https://jason-shen2.github.io/catcasa-rental-data/milan-metro-overlap.html#compare-lines).
+- **Can a student rule out Porto studios at €900?** Five out of ten ads fit, even with a median of €910. [Read the calculation](https://jason-shen2.github.io/catcasa-rental-data/porto-studio.html).
+
+## Data
+
+| File | Unit of observation |
+| --- | --- |
+| [asking-rents.csv](docs/data/asking-rents.csv) | 57 city and type groups, plus 52 overlapping views of Milan |
+| [budget-counts.csv](docs/data/budget-counts.csv) | One group and an inclusive monthly cap, 769 rows |
+| [milan-line-pairs.csv](docs/data/milan-line-pairs.csv) | One pair of line filters at one of ten rent ceilings |
+| [line-sets.csv](docs/data/line-sets.csv) | Exact set of Milan metro lines matched by a room ad |
+| [common-ads.csv](docs/data/common-ads.csv) | Overlap of two lines regardless of price |
+| [campus-and-line.csv](docs/data/campus-and-line.csv) | Room ads per campus and their intersection with each line |
+
+The city table covers 870 ads across 36 markets. A range needs at least three ads. Medians and budget counts need five. The overlapping Milan views must never be added to the city totals. Prices in the Tokyo rows are in JPY, all others in EUR. The tables contain no individual listings.
+
+## Reproduce a lookup and check the tables
+
+Run from this directory with Python 3.9 or later. No package installation, credentials or network access are needed.
+
+```sh
+python3 -B verify.py
+python3 -B verify.py city Milan room
+python3 -B verify.py campus 'Polimi - Bovisa' room
+python3 -B verify.py metro M5 room
+python3 -B render.py
+```
+
+The checker tests sample thresholds, coverage, ranges, median bounds, monotonic budget counts and intersections. It recomputes the unfiltered line matrix from the exact line sets and checks both sides and unions of all 100 budgeted pairs. It only checks bounds on campus intersections. It cannot regenerate a historic listing feed. The renderer uses [notes.json](notes.json) and the CSV files to generate the static documentation in [docs](docs).
+
+## Interpretation
+
+This is a first-party CatCasa study. Spacest supplied the European listings and XROSS HOUSE the Tokyo listings. The sample cannot establish citywide rents, signed prices or current availability. Different IDs can refer to the same home. Bills, deposits, occupancy rules and minimum terms need separate verification.
+
+For citations, credit CatCasa, *Monthly asking rents in 36 markets and Milan campus and metro searches*, 17 December 2026 UTC. State the sample size, city or filter, type, rent ceiling if applicable, and currency. External references are provided for context. Their inclusion implies no endorsement.
