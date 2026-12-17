@@ -14,12 +14,13 @@ ORG = {"@type": "Organization", "name": "CatCasa", "url": "https://catcasa.io/"}
 DATE = "2026-12-17"
 TITLE = "Monthly asking rents in 36 markets and Milan campus and metro searches"
 DESC = ("CatCasa counted long-term rental ads by city, housing type and monthly budget. "
-        "Eight CSV files include asking rent ranges, budget counts and overlapping searches in Milan.")
+        "Nine CSV files include asking rent ranges, budget counts and overlapping searches in Milan.")
 FILES = {
     "asking-rents": ("Monthly asking rents", "109 rows of price ranges and sample sizes. Medians appear from five ads."),
     "budget-counts": ("Counts at each budget", "769 rows for 83 groups with five or more observations. The ceiling is inclusive."),
     "milan-line-pairs": ("Two-line searches by budget", "100 combinations of metro pairs and rent ceilings. Includes shared and distinct counts."),
     "campus-pairs": ("Two-campus overlap", "78 full comparisons and 450 budget pairs across 13 campus searches."),
+    "campus-distances": ("Do the circles meet?", "78 distances, geographic overlap and shared room ads at two monthly rent limits."),
     "campus-coverage": ("All campuses against the city", "11 comparisons of matches, distinct IDs and room ads outside every campus search."),
     "line-sets": ("Exact Milan line sets", "Each room ad contributes to a single set of lines, regardless of its price."),
     "common-ads": ("Milan overlap matrix", "The diagonal is the number of room ads on each line. Other cells show overlaps."),
@@ -373,6 +374,7 @@ def methods():
 <h2 id="campus-pairs">Comparing two campus areas</h2>
 <p>At 20:27–20:28 UTC CatCasa read the 13 campus results again to measure overlap. A second pass at 20:28 counted the contributions of each Milan room ID to every pair. Both methods agreed on all 528 pair rows and 11 city comparisons. The listing ID set, the campus sizes, the campus and line intersections and the 100 line comparisons matched the earlier passes.</p>
 <p>The <a href="data/campus-pairs.csv" download>campus table</a> covers all 78 unordered pairs without a price limit. For the 45 pairs where each full room sample had at least five ads it includes ten rent ceilings. Within a row, <code>both</code> counts the intersection and <code>distinct_ids</code> the union. Subtract <code>both</code> from <code>hits_b</code> to see how many IDs the second search adds. The label <code>all</code> removes the rent cap.</p>
+<p>The <a href="data/campus-distances.csv" download>distance table</a> uses the haversine formula with Earth radius 6,371,000 m. It reports the nearest metre between each pair of campus reference points. The column <code>circles_meet</code> equals 1 when this distance is at most 4,000 m before rounding. Each search radius is 2,000 m. The nearest case to the boundary is more than 19 m away. The two rent columns use inclusive limits. Blank cells indicate a full campus sample below five ads on at least one side. A zero indicates that no shared ad met the price limit. Coordinates and derived distances © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>.</p>
 <p>The <a href="data/campus-coverage.csv" download>city comparison</a> always uses all 13 campuses. <code>filter_hits</code> counts appearances across searches. Each eligible ID contributes once to <code>one_campus</code>, <code>multiple_campuses</code> or <code>outside_all</code>. The first two groups sum to <code>in_any</code>. These counts come from the underlying sets. Adding pairwise overlap counts would count some IDs several times.</p>
 <p>The <a href="milan-campus-map.html">campus diagram</a> locates the search centres and displays the matched counts. Campus coordinates © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>. Metro paths © <a href="https://dati.comune.milano.it/dataset/ds539_atm-percorsi-linee-metropolitane">Comune di Milano / AMAT</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, grouped by line, rounded and cropped. Campus coordinates do not disclose home locations.</p>
 <h2>Verify and cite the release</h2>

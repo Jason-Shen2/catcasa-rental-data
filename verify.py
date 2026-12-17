@@ -70,6 +70,18 @@ def verify_campuses(totals, caps):
             ns = [lookup[a, b, str(n)] for n in sorted(budget)] + [lookup[a, b, "all"]]
             assert sorted(ns) == ns
     assert len(lookup) == 528 and len(all_pairs) == 78
+    distances = read("campus-distances")
+    assert [(row["campus_a"], row["campus_b"]) for row in distances] == all_pairs
+    for row in distances:
+        a, b = row["campus_a"], row["campus_b"]
+        d = metres(a, b)
+        assert round(d) == int(row["centre_distance_m"])
+        assert abs(d - 4000) > 19 and int(row["circles_meet"]) == int(d <= 4000)
+        assert int(row["shared_ads_all"]) == lookup[a, b, "all"]
+        for n in ("650", "750"):
+            assert row["shared_ads_" + n + "_eur"] == str(lookup.get((a, b, n), ""))
+    assert sum(int(r["circles_meet"]) for r in distances) == 44
+    assert sum(int(r["shared_ads_all"]) > 0 for r in distances) == 25
     coverage = read("campus-coverage")
     assert [row["ceiling_eur"] for row in coverage] == ["all"] + [str(n) for n in sorted(budget)]
     for row in coverage:

@@ -134,11 +134,16 @@
 <h2>How to read two searches</h2>
 <p>A student with classes at two sites might start with the <strong>intersection</strong>, the ads returned by both searches. Someone willing to live near either site can use the <strong>union</strong>. Add the two counts and subtract the intersection once. The part exclusive to the second campus is what you gain by adding that search.</p>
 <p>CatCasa counted long-stay Spacest ads with a Milan city match, a public listing ID and an explicit room type on 17 December 2026 UTC. A listing can appear in several circles. These results cannot establish vacancies, signed prices, total expenses or permission to share a room. <a href="methods.html#sample-versions">See the sample rules</a>.</p>
+<h2 id="circles">Can one room be near both campuses?</h2>
+<p>The Bocconi and IED Sciesa reference points are 2,097 metres apart. Their circles overlap. In this sample, however, none of their 17 room ads matched both searches. Compare <a href="milan-campus-map.html#first=bocconi&amp;second=ied-sciesa&amp;cap=all">Bocconi and IED Sciesa</a> with <a href="milan-campus-map.html#first=bocconi&amp;second=naba&amp;cap=all">Bocconi and NABA</a>, which had seven IDs in common.</p>
+<p>Across all 78 pairs, the circles met in 44 cases. Of those, 25 pairs had at least one ad in common, leaving 19 with no shared ad. If the two reference points are more than 4 km apart, the 2 km circles cannot meet even if you remove the price limit.</p>
+<p><a href="https://umap.openstreetmap.fr/it/map/milano-cercare-una-stanza-tra-13-sedi-universitari_1499218">Toggle circles on the Milan street map (Italian)</a> · <a href="https://github.com/Jason-Shen2/catcasa-rental-data/blob/main/milan-campus-overlap.ipynb">Read the calculations in a Python notebook</a></p>
 <h2>Map and data downloads</h2>
 <ul>
 <li><a href="data/milan-campus-rooms.kml" download>Campus points and €750 examples for a map app · KML</a></li>
 <li><a href="data/milan-campus-rooms.geojson" download>Campus reference points and counts · GeoJSON</a></li>
 <li><a href="data/campus-pairs.csv" download>78 campus pairs and 450 budget comparisons · CSV</a></li>
+<li><a href="data/campus-distances.csv" download>Centre distances and geographic overlap · CSV</a></li>
 <li><a href="data/campus-coverage.csv" download>All 13 searches against the city sample · CSV</a></li>
 <li><a href="data/budget-counts.csv" download>Advertised rents at each ceiling · CSV</a></li></ul>
 <p class="minor">Campus points © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>. Metro paths adapted from the <a href="https://gisportal.comune.milano.it/server/rest/services/D_Mobilita/ATM_Metro/MapServer">Comune di Milano / AMAT network</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Paths regrouped by line, rounded and cropped. The diagram is for orientation. Use the <a href="https://www.atm.it/en/">operator</a> for travel information.</p></section>

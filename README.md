@@ -10,6 +10,12 @@ CatCasa counted advertised monthly rents in its public long-term rental catalogu
 
 [Campus marker file](docs/data/milan-campus-rooms.geojson) · [Map app file](docs/data/milan-campus-rooms.kml). Search centres only. Coordinates © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). [Metro lines](docs/data/milan-transit.json) regrouped, rounded and cropped for the map, © [Comune di Milano / AMAT](https://dati.comune.milano.it/dataset/ds539_atm-percorsi-linee-metropolitane), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). These licences apply to the specified geographic data.
 
+## Could a room be close to both campuses?
+
+[Read the notebook](milan-campus-overlap.ipynb) · [Run in Colab](https://colab.research.google.com/github/Jason-Shen2/catcasa-rental-data/blob/main/milan-campus-overlap.ipynb) · [Street map with 13 switchable circles in Italian](https://umap.openstreetmap.fr/it/map/milano-cercare-una-stanza-tra-13-sedi-universitari_1499218)
+
+Of 78 pairs, 44 pairs of search circles intersected. In 19 of those cases no ad in the Milan sample matched both searches. Try the same exercise at €650 or €750. The notebook includes all inputs, the 528 published comparisons and precomputed output. It runs with standard Python and requires no data download. The geographic data and derived distances are under the OpenStreetMap terms above.
+
 ## Student worksheet
 
 [Compare two offers over five months](https://jason-shen2.github.io/catcasa-rental-data/workbook.html) or [download the fillable PDF](https://jason-shen2.github.io/catcasa-rental-data/catcasa-student-rental-workbook.pdf). The six pages include a worked example, a blank worksheet, two data examples and a viewing checklist. The PDF is a separate publication. The renderer builds its web page.
@@ -30,6 +36,7 @@ CatCasa counted advertised monthly rents in its public long-term rental catalogu
 | [line-sets.csv](docs/data/line-sets.csv) | Exact set of Milan metro lines matched by a room ad |
 | [common-ads.csv](docs/data/common-ads.csv) | Overlap of two lines regardless of price |
 | [campus-and-line.csv](docs/data/campus-and-line.csv) | Room ads per campus and their intersection with each line |
+| [campus-distances.csv](docs/data/campus-distances.csv) | Campus pairs, centre distances in metres, whether two 2 km circles meet, and shared ad counts. Blank cells are suppressed for small samples |
 | [campus-pairs.csv](docs/data/campus-pairs.csv) | Each pair of campuses with no limit and eligible pairs at ten budget ceilings |
 | [campus-coverage.csv](docs/data/campus-coverage.csv) | City room count, total matches, unique ads in the campus areas and outside |
 
