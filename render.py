@@ -279,7 +279,8 @@ def home():
 <div><p class="kicker"><strong>Housing data</strong><time datetime="{DATE}">17 Dec 2026 · UTC</time></p>
 <h1>How far does a rent budget go?</h1>
 <p class="lede">In Milan, 27 of 56 room ads asked €650 a month or less. In Rome, 16 of 41 did. Explore monthly asking rents from 870 ads in 36 markets in CatCasa’s public catalogue.</p>
-<a class="primary" href="explore.html">Compare budgets <span aria-hidden="true">→</span></a></div>
+<a class="primary" href="explore.html">Compare budgets <span aria-hidden="true">→</span></a>
+<p class="smallprint"><a href="workbook.html">Compare two offers in the student rental workbook</a>. The free six-page PDF includes a fillable worksheet and viewing checklist.</p></div>
 <figure class="bars">
 <h2>Rooms at €650 or less per month</h2>
 <p class="sub">Matching ads / room ads in each sample</p>
@@ -387,6 +388,53 @@ def explore():
 
 
 
+def workbook():
+    pdf = "catcasa-student-rental-workbook.pdf"
+    title = "How to compare two student rooms for a five-month stay"
+    summary = ("In this example, the €700 room costs €125 less over five months than the €650 room. "
+               "Download a fillable worksheet for rent, bills, transport, deposits and travel time.")
+    inputs = [("Rent per month", "€650", "€700"), ("Bills per month", "€75", "€40"),
+              ("Transport per month", "€30", "€20"), ("One-off fees", "€200", "€50"),
+              ("Refundable deposit", "€1,300", "€700"), ("One-way trip", "35 min", "20 min"),
+              ("Recurring monthly cost", "€755", "€760"), ("Five-month cost", "€3,975", "€3,850"),
+              ("Average per month", "€795", "€770"), ("Cash at entry", "€2,255", "€1,510"),
+              ("Total commute", "93 h 20 min", "53 h 20 min")]
+    table = "".join(f'<tr><th scope="row">{label}</th><td>{a}</td><td>{b}</td></tr>' for label, a, b in inputs)
+    body = f"""<article class="reading">
+<header><p class="kicker"><strong>Student rental workbook</strong><span>CatCasa</span><time datetime="{DATE}">17 Dec 2026</time></p>
+<h1>{title}</h1><p class="lede">{summary}</p>
+<a class="primary" href="{pdf}" download type="application/pdf">Download the six-page PDF <span aria-hidden="true">↓</span></a></header>
+<figure class="data">
+<div class="scroll" role="region" aria-label="Worked room comparison" tabindex="0">
+<table><caption>Example offers for the same dates and 16 campus days per month</caption>
+<thead><tr><th scope="col">Cost or time</th><th scope="col">Room A</th><th scope="col">Room B</th></tr></thead>
+<tbody>{table}</tbody></table></div>
+<figcaption>CatCasa created these examples to illustrate the calculation. Both deposits are assumed to be returned in full and all one-off fees are due at entry.</figcaption></figure>
+<div class="copy">
+<h2>What would change the decision?</h2>
+<p>Room B saves €35 on bills and €10 on transport each month. That covers €45 of its €50 rent premium. The extra €5 per month adds up to €25, while the one-off fees are €150 lower. Over five months, Room B saves €125.</p>
+<p>Before choosing, ask how the bills were estimated. An extra €25 every month for heating in Room B would absorb the entire €125 saving. If the landlord gives a range, run the calculation twice, once at each end. The <a href="https://catcasa.io/guides/rent-comparison?lang=en">CatCasa comparison calculator</a> lets you change the term, expenses and commute.</p>
+<h2>What is due at the start?</h2>
+<p>The example adds the first month of rent, bills and transport to the upfront fees and deposit. That comes to €2,255 for A and €1,510 for B. If two months of rent are due in advance, add another month of rent to the entry budget. Keep the number of months in the full cost unchanged.</p>
+<h2>How much time does a shorter route save?</h2>
+<p>At 16 days on campus for five months, the student makes 80 round trips. A difference of 15 minutes each way saves 2,400 minutes, or 40 hours. If a course meets in different buildings, test the routes separately and use a typical week.</p>
+<h2>Use the worksheet at a viewing</h2>
+<p>Save a copy and open it in a PDF reader that supports forms. Page 3 has 25 fields for two offers. The fields accept typed values and the calculations are manual. Page 6 has five checkboxes and questions about bills in Italian, French, Spanish, Portuguese and German. The PDF has no submit button or scripts.</p>
+<p>Pages 4 and 5 use <a href="explore.html">room counts in seven cities</a> and a <a href="milan-metro-overlap.html">Milan metro example</a>. On 17 December 2026, M1 and M5 together returned 18 distinct room ad IDs at €650 or less, including seven seen in both searches.</p>
+<aside class="smallprint">
+<p>CatCasa published this workbook and its <a href="methods.html">research methods</a>. The examples on pages 1 to 3 are hypothetical. The data on pages 4 and 5 come from Spacest ads in CatCasa’s public catalogue. Those counts cannot establish current vacancies, unique homes or citywide rents.</p>
+<p><a href="{pdf}" type="application/pdf">Open the PDF in a browser</a> · <a href="https://catcasa.io/about?lang=en">About CatCasa</a></p>
+</aside></div></article>"""
+    page("workbook.html", title, summary, body, schema={
+        "@type": "WebPage", "name": title, "mainEntity": {
+            "@type": "DigitalDocument", "name": "The five-month rent check",
+            "headline": title, "inLanguage": "en", "author": ORG, "datePublished": DATE,
+            "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": BASE + pdf},
+            "isBasedOn": [BASE + "explore.html", BASE + "milan-metro-overlap.html"],
+        }
+    })
+
+
 def atom_feed():
     """Emit full canonical URLs and stable IDs for the editorial articles only."""
     feed_url = BASE + "studies.xml"
@@ -416,6 +464,7 @@ if __name__ == "__main__":
     home()
     methods()
     explore()
+    workbook()
     for item in NOTES:
         article(item)
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']

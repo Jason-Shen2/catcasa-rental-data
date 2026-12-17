@@ -4,6 +4,10 @@
 
 CatCasa counted advertised monthly rents in its public long-term rental catalogue on 17 December 2026 UTC. This repository publishes aggregate CSV tables, an offline checker and the source for the project documentation.
 
+## Student worksheet
+
+[Compare two offers over five months](https://jason-shen2.github.io/catcasa-rental-data/workbook.html) or [download the fillable PDF](https://jason-shen2.github.io/catcasa-rental-data/catcasa-student-rental-workbook.pdf). The six pages include a worked example, a blank worksheet, two data examples and a viewing checklist. The PDF is a separate publication. The renderer builds its web page.
+
 ## Example questions
 
 - **What changes when a student in Tokyo raises the monthly ceiling from ¥45,000 to ¥50,000?** In the sample of 73 private room ads the count rises from 31 to 55. The [Tokyo study](https://jason-shen2.github.io/catcasa-rental-data/tokyo-room-budget.html) discusses missing room types.
