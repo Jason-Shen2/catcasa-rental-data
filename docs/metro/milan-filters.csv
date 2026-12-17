@@ -1,0 +1,19 @@
+date_utc,filter,name,term_all,long_eur,long_without_city,long_explicit_milan,rooms_in_filter,rooms_explicit_milan,studios_explicit_milan,apartments_explicit_milan,room_min_eur,room_median_eur,room_max_eur,area_url
+2026-12-17,lines,M1,207,205,10,195,32,29,49,117,450,650,1100,https://catcasa.io/explore?lines=M1&lang=en
+2026-12-17,lines,M2,180,180,8,172,17,16,41,115,650,700,950,https://catcasa.io/explore?lines=M2&lang=en
+2026-12-17,lines,M3,176,176,8,168,33,28,42,98,450,690,1100,https://catcasa.io/explore?lines=M3&lang=en
+2026-12-17,lines,M4,126,126,1,125,19,19,30,76,450,700,1100,https://catcasa.io/explore?lines=M4&lang=en
+2026-12-17,lines,M5,114,113,5,108,18,17,18,73,500,600,800,https://catcasa.io/explore?lines=M5&lang=en
+2026-12-17,location,Bocconi,50,50,0,50,9,9,15,26,700,800,950,https://catcasa.io/explore?location=bocconi&lang=en
+2026-12-17,location,Brera · Palazzo,51,51,0,51,1,1,13,37,,,,https://catcasa.io/explore?location=brera-academy&lang=en
+2026-12-17,location,Cattolica · Milano,59,59,1,58,3,3,18,37,700,,950,https://catcasa.io/explore?location=cattolica&lang=en
+2026-12-17,location,Civica · Jazz e CEM,15,15,0,15,6,6,3,6,550,785,900,https://catcasa.io/explore?location=civica-jazz&lang=en
+2026-12-17,location,Civica · Villa Simonetta,49,49,3,46,6,5,10,31,500,600,750,https://catcasa.io/explore?location=civica-simonetta&lang=en
+2026-12-17,location,Conservatorio G. Verdi,45,45,0,45,6,6,14,25,450,885,1100,https://catcasa.io/explore?location=conservatorio-verdi&lang=en
+2026-12-17,location,IED · Sciesa,50,50,0,50,8,8,16,26,450,835,1100,https://catcasa.io/explore?location=ied-sciesa&lang=en
+2026-12-17,location,Marangoni · Design,48,48,0,48,7,7,16,25,450,900,1100,https://catcasa.io/explore?location=marangoni-design&lang=en
+2026-12-17,location,Milano-Bicocca,15,14,3,11,5,4,2,5,500,,700,https://catcasa.io/explore?location=bicocca&lang=en
+2026-12-17,location,NABA,51,51,2,49,7,7,15,27,700,850,950,https://catcasa.io/explore?location=naba&lang=en
+2026-12-17,location,Polimi · Bovisa,35,35,4,31,13,11,3,17,500,625,750,https://catcasa.io/explore?location=polimi-bovisa&lang=en
+2026-12-17,location,Polimi · Leonardo,55,55,3,52,10,9,9,34,650,680,800,https://catcasa.io/explore?location=polimi-leonardo&lang=en
+2026-12-17,location,Statale · Centrale,46,46,0,46,6,6,14,26,450,925,1100,https://catcasa.io/explore?location=statale&lang=en

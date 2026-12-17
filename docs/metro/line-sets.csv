@@ -1,0 +1,14 @@
+exact_line_set,distinct_room_ads
+M1,5
+M2,5
+M3,11
+M4,2
+M5,5
+M1+M4,2
+M1+M5,8
+M3+M4,3
+M1+M3+M4,3
+M1+M4+M5,1
+M2+M3+M4,1
+M1+M2+M3+M4,7
+M1+M2+M3+M5,3

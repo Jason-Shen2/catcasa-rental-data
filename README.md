@@ -4,6 +4,19 @@
 
 CatCasa counted advertised monthly rents in its public long-term rental catalogue on 17 December 2026 UTC. This repository publishes aggregate CSV tables, an offline checker and the source for the project documentation.
 
+## How many metro searches are enough?
+
+[English](https://jason-shen2.github.io/catcasa-rental-data/metro/) · [Italiano](https://jason-shen2.github.io/catcasa-rental-data/metro/it.html) · [中文](https://jason-shen2.github.io/catcasa-rental-data/metro/zh.html)
+
+At €650 a month or less, M1 and M3 covered 22 of 27 room ad IDs. M5 added three IDs to that pair. At €600 or less, the same three lines covered all 19 qualifying IDs. An ad can match several lines. Being near a line says little about the walk to class or whether a room is still available.
+
+Two supplementary tables extend the dated study. They are separate from the nine tables in the original release.
+
+- [31 combinations at 11 rent settings](docs/metro/line-groups.csv). For each ceiling and group, `city_room_ads` is the Milan room pool, `matches` sums individual line counts and `distinct_ids` counts their union. The remaining columns count repeats beyond the first hit and the city ads outside the group. The ceiling includes equality and `all` removes the limit. The 341 rows overlap.
+- [18 search filters](docs/metro/milan-filters.csv). The counts distinguish the search across all rental terms, long stays in euros, long stays missing an explicit city, and the research sample with Milan in the city field. `rooms_in_filter` includes all qualifying long-stay rooms. `rooms_explicit_milan` is the subset used for room prices. Ranges need three ads, medians five. Blank prices mean small samples.
+
+On 17 December 2026 UTC, CatCasa checked the filter totals in both orders at 22:35–22:36 and the line combinations at 22:53–22:54. Each public catalogue ID set matched the earlier research. To validate the supplementary counts, run `python3 -B verify_metro.py`. The checker reconstructs exact line memberships from group totals, compares intersections with all 100 budget pairs and checks all 18 filters. It uses aggregates only. The four other CSVs in `docs/metro/` are copies of existing source tables so the interactive pages can also be read offline.
+
 ## Milan campus map
 
 [Compare any two campuses](https://jason-shen2.github.io/catcasa-rental-data/milan-campus-map.html). The map uses local SVG and requires no account, trackers, external tiles or API keys. All 13 campus areas together returned 82 matches for 40 distinct ad IDs. Another 16 room ads appeared outside all 13 areas. The tables distinguish hits, ads in either search and ads in both searches.
