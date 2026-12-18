@@ -4,6 +4,19 @@
 
 CatCasa counted advertised monthly rents in its public long-term rental catalogue on 17 December 2026 UTC. This repository publishes aggregate CSV tables, an offline checker and the source for the project documentation.
 
+## How can an assistant search current rentals in Milan or Paris?
+
+The [CatCasa MCP server](mcp/README.md) connects an AI assistant to read-only rental search. Its remote Streamable HTTP address is `https://catcasa.io/api/agent/v1/mcp`. It requires CatCasa OAuth with the `rentals:read` scope. [Official registry entry for io.catcasa/rentals 1.1.0](https://registry.modelcontextprotocol.io/v0.1/servers/io.catcasa%2Frentals/versions/1.1.0) · [Set up CatCasa](https://catcasa.io/ai?lang=en) · [Check the public metadata](mcp/check.py)
+
+| Question | Worked example |
+|---|---|
+| Can a commuter combine a rent limit with travel time? | [A private room near Politecnico di Milano](mcp/README.md) |
+| Quanti annunci rimangono unendo M1 e M5? | [Due budget per una stanza a Milano](mcp/milano.md) |
+| Combien faut-il avancer pour un studio à Paris ? | [Comparer deux devis de cinq mois](mcp/paris.md) |
+| 米兰 NABA 和 IED Sciesa 的单间月租差多少？ | [比较校区搜索范围和每周通勤](mcp/zh.md) |
+
+The CSVs in this project describe historical observations. No sign-in is needed to read or download them.
+
 ## Tre mesi in affitto a Treviso
 
 [Quaderno in italiano](treviso-affitti-2027.ipynb) · [Apri in Colab](https://colab.research.google.com/github/Jason-Shen2/catcasa-rental-data/blob/main/treviso-affitti-2027.ipynb) · [Criteri e fonti](treviso/treviso-criteri.csv) · [Canoni](treviso/treviso-2027-mesi.csv) · [42 subtotali](treviso/treviso-2027-periodi.csv)
