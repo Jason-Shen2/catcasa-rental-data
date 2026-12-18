@@ -16,9 +16,10 @@
     station.replaceChildren(...Object.keys(here.routes).map(id => new Option(data.stations[id],id)))
     select(station,preferred)
   }
+  const clockTime = s => (t.pointTime || '{m} min {s} s').replace('{m}', Math.floor(s/60)).replace('{s}', s%60)
   function setNode(preferred) {
     const choices=data.doors[door.value].routes[station.value]
-    node.replaceChildren(...choices.map((v,i)=>new Option(t.point+' '+(i+1)+' · '+(back?v[3]:v[1])+' m · '+Math.round((back?v[4]:v[2])/60)+' '+t.minutes,v[0])))
+    node.replaceChildren(...choices.map((v,i)=>new Option(t.point+' '+(i+1)+' · '+(back?v[3]:v[1])+' m · '+clockTime(back?v[4]:v[2]),v[0])))
     select(node,preferred)
   }
   function draw() {
@@ -87,7 +88,7 @@
     by('metres').parentNode.style.width=(bar*100/width)+'%'
     by('source').href='https://www.openstreetmap.org/node/'+id
     by('summary').textContent=back?t.back:t.go
-    by('duration').textContent=Math.round((back?inSeconds:outSeconds)/60)+' '+t.minutes
+    by('duration').textContent=clockTime(back?inSeconds:outSeconds)
     by('distance').textContent=(back?inMetres:outMetres)+' m'
     by('forward').setAttribute('aria-pressed',String(!back))
     by('return').setAttribute('aria-pressed',String(back))

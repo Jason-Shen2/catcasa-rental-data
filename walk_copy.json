@@ -61,7 +61,7 @@
     "rangeTitle": "Station to street address",
     "points": "Points",
     "length": "Distance",
-    "time": "Walk",
+    "time": "Walk (min:sec)",
     "model": "How CatCasa counted",
     "method1": "CatCasa, a rental search platform, checked Spacest ads in its public Milan catalogue twice on 17 December 2026 at 23:50 UTC. The two reads agreed on 56 distinct long-term room ad IDs labelled Milan with a positive monthly asking rent in euros. Ads may refer to the same room. Prices may exclude charges and availability can change.",
     "method2": "The standard search uses a straight-line radius of 2 km around a single reference point for Bovisa and another for Leonardo. These filters matched 11 and nine IDs respectively. The walking test instead uses the four municipal street addresses. It evaluates every ad in the city sample against every address in both directions.",
@@ -73,7 +73,8 @@
       "Shared room ads for pairs of addresses",
       "Station walking distances and times",
       "Street numbers and building codes",
-      "Public station routes in both directions"
+      "Public station routes in both directions",
+      "Walking time and radius comparisons"
     ],
     "sources": "Sources and reuse",
     "campusLink": "University entrances and opening hours",
@@ -95,7 +96,19 @@
     "ongoing": "Coloured route line",
     "zone": "Station and campus only",
     "printTitle": "Selected station and rent limits",
-    "plain": "The tables below show all rents and 20 minutes each way. Enable JavaScript to change the selection."
+    "plain": "The tables below show all rents and 20 minutes each way. Enable JavaScript to change the selection.",
+    "pointTime": "{m} min {s} s",
+    "stationCap": "Can you walk from Piola to Polimi in five minutes?",
+    "stationLead": "All four Piola M2 entrance points sit within 400 m of Piazza Leonardo da Vinci 32. The shortest modelled walk is 409 m and takes 5 minutes 13 seconds. At Lambrate M2, all seven points sit within 1,200 m. Only one fits a 15-minute walk in each direction.",
+    "stationLimit": "At 4.8 km/h, five minutes would cover 400 m without stopping. The street network can add distance. Each row compares the radius and the walking model across the same 56 entrance and address pairs. Times use the published seconds in both directions. These counts are separate from the room ads.",
+    "stationTable": "Stations and addresses in the two campus areas",
+    "leg": "Time per leg",
+    "rad": "Radius",
+    "inside": "Inside radius",
+    "ok": "Walk fits both ways",
+    "newMap": "See Piola and Lambrate on uMap (Italian)",
+    "dataLink": "Fields and checks",
+    "secNote": "The seconds show the model’s cutoffs. Allow time for crossings and the walk inside campus."
   },
   {
     "file": "it.html",
@@ -159,7 +172,7 @@
     "rangeTitle": "Dalla stazione al numero civico",
     "points": "Punti",
     "length": "Distanza",
-    "time": "A piedi",
+    "time": "A piedi (min:s)",
     "model": "Il metodo di CatCasa",
     "method1": "CatCasa, piattaforma di ricerca di affitti, ha verificato due volte gli annunci Spacest del suo catalogo pubblico a Milano il 17 dicembre 2026 alle 23:50 UTC. Entrambe le letture hanno restituito 56 codici distinti per stanze in affitto a lungo termine, con Milano nel campo città e un canone mensile positivo in euro. Più codici possono riferirsi alla stessa stanza. Le spese possono essere escluse e la disponibilità può cambiare.",
     "method2": "La ricerca ordinaria usa un raggio di 2 km in linea d’aria da un punto di riferimento per Bovisa e uno per Leonardo. I filtri hanno restituito rispettivamente 11 e 9 codici. Per i percorsi a piedi sono stati usati quattro numeri civici del Comune. Ogni annuncio cittadino è stato confrontato con ogni indirizzo nelle due direzioni.",
@@ -171,7 +184,8 @@
       "Annunci comuni a coppie di indirizzi",
       "Distanze e tempi dalle stazioni",
       "Numeri civici e codici degli edifici",
-      "Percorsi fra stazioni e sedi nei due sensi"
+      "Percorsi fra stazioni e sedi nei due sensi",
+      "Confronto tra tempi a piedi e raggi"
     ],
     "sources": "Fonti e riuso",
     "campusLink": "Portinerie e orari di apertura",
@@ -193,7 +207,19 @@
     "ongoing": "Percorso evidenziato",
     "zone": "Solo accessi e stazioni",
     "printTitle": "Stazione e limiti selezionati",
-    "plain": "Le tabelle mostrano tutti i canoni e 20 minuti per tratta. Attiva JavaScript per modificare la selezione."
+    "plain": "Le tabelle mostrano tutti i canoni e 20 minuti per tratta. Attiva JavaScript per modificare la selezione.",
+    "pointTime": "{m} min {s} s",
+    "stationCap": "Si arriva da Piola al Politecnico in cinque minuti a piedi?",
+    "stationLead": "I quattro accessi della M2 a Piola sono a meno di 400 m da piazza Leonardo da Vinci 32 in linea d’aria. Il percorso a piedi più breve misura 409 m. La stima è di 5 minuti e 13 secondi. A Lambrate tutti e sette gli accessi della M2 sono nel raggio di 1.200 m. Solo uno rientra nei 15 minuti a piedi in entrambi i sensi.",
+    "stationLimit": "A 4,8 km/h si percorrono 400 m in cinque minuti senza soste. Le strade possono allungare il tragitto. Ogni riga confronta il raggio con i tempi stimati per le stesse 56 coppie di accessi e civici, usando i secondi pubblicati in ciascuna direzione. Gli annunci di stanze sono conteggiati a parte.",
+    "stationTable": "Stazioni e civici nelle due zone universitarie",
+    "leg": "Per tratta",
+    "rad": "Raggio",
+    "inside": "Nel raggio",
+    "ok": "Entro il tempo nei due sensi",
+    "newMap": "Vedi Piola e Lambrate su uMap",
+    "dataLink": "Campi e verifiche",
+    "secNote": "I secondi servono a confrontare le soglie del modello. Aggiungi un margine per gli attraversamenti e per il tragitto interno al campus."
   },
   {
     "file": "zh.html",
@@ -257,7 +283,7 @@
     "rangeTitle": "从车站到校区门牌",
     "points": "出入口数",
     "length": "步行距离",
-    "time": "步行用时",
+    "time": "用时（分:秒）",
     "model": "CatCasa 如何计算",
     "method1": "租房搜索平台 CatCasa 于 2026 年 12 月 17 日 23:50 UTC 两次读取米兰公开目录中的 Spacest 挂牌。两次都有 56 个不同的长租单间编号，城市字段为米兰，欧元月租为正数。不同编号可能对应同一住房。要价可能另加杂费，实际可租情况会变化。",
     "method2": "普通搜索使用 Bovisa 和 Leonardo 两个校区参考点周围的直线 2 公里范围，分别筛出 11 和 9 条单间。本次步行比较改用米兰市的 4 个门牌。全城每条单间与每个门牌分别计算去程和回程。",
@@ -269,7 +295,8 @@
       "两个门牌的共同挂牌数",
       "车站步行距离和时间",
       "门牌坐标与楼栋编号",
-      "车站与校区之间的公开往返路线"
+      "车站与校区之间的公开往返路线",
+      "步行用时与直线半径对照"
     ],
     "sources": "来源和使用许可",
     "campusLink": "米兰理工楼栋入口与开放时间",
@@ -291,6 +318,18 @@
     "ongoing": "彩色步行线路",
     "zone": "仅显示校区和车站",
     "printTitle": "车站与筛选条件",
-    "plain": "下表为不限月租、单程 20 分钟的数据。修改选项需启用 JavaScript。"
+    "plain": "下表为不限月租、单程 20 分钟的数据。修改选项需启用 JavaScript。",
+    "pointTime": "{m} 分 {s} 秒",
+    "stationCap": "从 Piola 站步行五分钟能到米兰理工吗？",
+    "stationLead": "Piola 地铁站的 4 个出入口到 Piazza Leonardo da Vinci 32 的直线距离都不到 400 米。沿路最短为 409 米，估算用时 5 分 13 秒。Lambrate 地铁站的 7 个出入口都在 1,200 米半径内，按路网估算，只有 1 个出入口的去程和回程都在 15 分钟以内。",
+    "stationLimit": "按每小时 4.8 公里连续步行，5 分钟能走 400 米，实际道路可能绕行。下表每一行都比较同样的 56 组站口和门牌，按两个方向公开的秒数判断是否符合条件。单间挂牌另行统计。",
+    "stationTable": "两处校区的站口与门牌",
+    "leg": "每程限时",
+    "rad": "直线半径",
+    "inside": "半径内",
+    "ok": "往返均达标",
+    "newMap": "在 uMap 上查看两站步行路线（意大利语）",
+    "dataLink": "字段和复核方法",
+    "secNote": "秒数用于比较模型的时间界限。请给过街和进校后到教室的路程留出时间。"
   }
 ]

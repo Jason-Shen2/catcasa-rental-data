@@ -63,7 +63,7 @@ figcaption{display:flex;flex-wrap:wrap;gap:.65rem 1.2rem;align-items:center;just
 figcaption a{font-size:.9rem}
 .measure{gap:.65rem;line-height:1.25}
 .measure p{font-weight:600;font-size:.89rem;color:var(--quiet)}
-.measure b{font-size:1.58rem;letter-spacing:-.035em}
+.measure b{font-variant-numeric:tabular-nums;white-space:nowrap;font-size:1.58rem;letter-spacing:-.035em}
 .measure span{border-left:1px solid var(--thin);padding-left:.65rem;font-size:1.11rem}
 .housing,.reading,.method{padding:2.4rem 0;margin-top:2.25rem;border-top:1px solid #9eb7ae}
 .row{margin-top:.78rem;flex-wrap:wrap}
@@ -89,7 +89,16 @@ tbody{background:#fff}
 #times .group{padding-block:.65rem;color:#164c42}
 #times tbody th[scope=row]{font-weight:500}
 #times td{padding-block:.8rem}
-.housing .hint{max-width:99ch}
+.housing .hint,.radii .hint{max-width:99ch}
+#thresholds td:last-child{color:var(--teal);font-weight:660}
+.radius-nav{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem 1.5rem;margin:1.3rem 0 .3rem;font-weight:620}
+#thresholds, #times {font-variant-numeric:tabular-nums}
+#thresholds th, #times th{overflow-wrap:anywhere}
+@media(max-width:480px){
+ #times th:first-child{overflow-wrap:anywhere;hyphens:auto}
+ #times td{padding-inline:.22rem}
+ .measure{flex-wrap:wrap}
+}
 .flow,.method{display:grid;grid-template-columns:1.36fr 1fr;gap:4.8%;align-items:start}
 .flow{font-size:1.11rem;line-height:1.65;margin:1.4rem 0 2.6rem}
 .flow p+p,.method p{margin-top:1rem}

@@ -3,6 +3,7 @@ from pathlib import Path
 from html import escape as esc
 import json, math
 from verify_walk import verify,read
+from station_thresholds import build as thresholds, generate as threshold_csv
 project=Path(__file__).resolve().parent
 dist=project/'docs'/'polimi-walk'
 BASE='https://jason-shen2.github.io/catcasa-rental-data/polimi-walk/'
@@ -14,7 +15,7 @@ OSM='https://www.openstreetmap.org/copyright'
 REPO='https://github.com/Jason-Shen2/catcasa-rental-data/'
 DATE='2026-12-18'
 LANGS=json.loads((project/'walk_copy.json').read_text(encoding='utf-8'))
-FILES=['gate-counts.csv','gate-pairs.csv','station-metrics.csv','addresses.csv','station-walks.geojson']
+FILES=['gate-counts.csv','gate-pairs.csv','station-metrics.csv','addresses.csv','station-walks.geojson','station-thresholds.csv']
 SCENES={'bovisa':(9.16458,45.50353,2720,1570),'leonardo':(9.23088,45.48145,1730,1140)}
 STATIONS={'bovisa':'Milano Bovisa Politecnico','villapizzone':'Milano Villapizzone','dergano':'Dergano · M3','piola':'Piola · M2','lambrate':'Lambrate FS · M2'}
 DOORS={a['gate']:a for a in read(dist,'addresses')}
@@ -66,6 +67,9 @@ def pack():
       pairs=group(PAIRS,['within_both','within_either']))
 def options(values,selected):
     return ''.join('<option value="'+str(k)+'"'+(' selected' if k==selected else '')+'>'+esc(str(v))+'</option>' for k,v in values)
+def clock_time(s):
+    return f"{s//60}:{s%60:02d}"
+
 def station_ranges(q,pack):
     out=[]
     for door,g in pack['doors'].items():
@@ -76,8 +80,9 @@ def station_ranges(q,pack):
                 a,b=str(min(ns)),str(max(ns))
                 return a if a==b else a+'–'+b
             m=bounds(1,int)
-            seconds=bounds(2,lambda x:int(x/60+.5))
-            data.append(f'<tr><th scope="row">{STATIONS[code]}</th><td>{len(paths)}</td><td>{m} m</td><td>{seconds} {q["minutes"]}</td></tr>')
+            a,b=min(p[2] for p in paths),max(p[2] for p in paths)
+            seconds=clock_time(a) if a==b else clock_time(a)+'–'+clock_time(b)
+            data.append(f'<tr><th scope="row">{STATIONS[code]}</th><td>{len(paths)}</td><td>{m} m</td><td>{seconds}</td></tr>')
         label=esc(g['label']+' · '+g['id'])
         out.append(f'<tbody><tr><th scope="rowgroup" class="group" colspan="4">{label}</th></tr>'+''.join(data)+'</tbody>')
     return ''.join(out)
@@ -108,7 +113,12 @@ def render(q,pack):
         counts=pack['pairs']['all-20'][sel]
         pairs.append(f'<tr data-pair="{sel}"><th scope="row">{q["pair"+"ABC"[i]]}</th><td>{counts[0]}</td><td>{counts[1]}</td></tr>')
     files=''.join(f'<li><a href="{fn}" download>{esc(title)}<small>{fn.split(".")[-1].upper()} ↓</small></a></li>' for title,fn in zip(q['files'],FILES))
-    words={k:q[k] for k in ['minutes','gate','station','mapAlt','share','copied','go','back','north','point']}
+    threshold_rows=[]
+    metrics=thresholds()
+    for minute in [5,8,10,15,20,25,30]:
+        v=metrics['all','all',minute]
+        threshold_rows.append(f'<tr><th scope="row">{minute} {c("minutes")}</th><td>{v[3]} m</td><td>{v[5]} / {v[4]}</td><td>{v[9]} / {v[4]}</td></tr>')
+    words={k:q[k] for k in ['pointTime','minutes','gate','station','mapAlt','share','copied','go','back','north','point']}
     words['locale']=lang
     xx,yy=first[5]
     tx,ty=pack['doors']['durando']['point']
@@ -120,7 +130,7 @@ def render(q,pack):
 <meta name="description" content="{c('desc')}">
 <link rel="canonical" href="{u}">{alts}<link rel="alternate" hreflang="x-default" href="{BASE}">
 <meta property="og:type" content="article"><meta property="og:site_name" content="CatCasa Rental Data"><meta property="og:title" content="{c('head')}"><meta property="og:description" content="{c('desc')}"><meta property="og:url" content="{u}">
-<link rel="icon" href="../metro/catcasa.png"><link rel="stylesheet" href="walking.css"><script type="application/ld+json">{js(schema)}</script>
+<link rel="icon" href="../metro/catcasa.png"><link rel="stylesheet" href="walking.css?v=2"><script type="application/ld+json">{js(schema)}</script>
 </head>
 <body><header><div class="top frame">
 <a href="../" class="brand"><img src="../metro/catcasa.png" width="36" height="36" alt="">CatCasa <span>{c('nav')}</span></a>
@@ -159,10 +169,10 @@ def render(q,pack):
 <div class="scale"><i></i><span id="metres">200 m</span></div>
 <a class="credit" href="{OSM}">© OpenStreetMap contributors</a>
 </div>
-<figcaption><div class="measure" aria-live="polite"><p id="summary">{c('go')}</p><b id="duration">8 {c('minutes')}</b><span id="distance">601 m</span></div>
+<figcaption><div class="measure" aria-live="polite"><p id="summary">{c('go')}</p><b id="duration">{c('pointTime').format(m=first[2]//60,s=first[2]%60)}</b><span id="distance">{first[1]} m</span></div>
 <a href="https://www.openstreetmap.org/node/{first[0]}" id="source">{c('detail')} ↗</a></figcaption>
 </figure>
-<p class="hint note">{c('move')}</p>
+<p class="hint note">{c('move')} {c('secNote')}</p>
 </section>
 <noscript><p>{c('plain')}</p></noscript>
 <section class="housing" aria-labelledby="rentalTitle">
@@ -187,6 +197,17 @@ def render(q,pack):
 <thead><tr><th scope="col">{c('station')}</th><th scope="col">{c('points')}</th><th scope="col">{c('length')}</th><th scope="col">{c('time')}</th></tr></thead>
 {station_ranges(q,pack)}</table>
 </section>
+<section class="reading radii" id="station-thresholds" aria-labelledby="radius-title">
+<h2 id="radius-title">{c('stationCap')}</h2>
+<p class="opening">{c('stationLead')}</p>
+<table id="thresholds"><caption>{c('stationTable')}</caption>
+<thead><tr><th scope="col">{c('leg')}</th><th scope="col">{c('rad')}</th><th scope="col">{c('inside')}</th><th scope="col">{c('ok')}</th></tr></thead>
+<tbody>{''.join(threshold_rows)}</tbody></table>
+<p class="hint">{c('stationLimit')}</p>
+<div class="radius-nav"><a href="https://umap.openstreetmap.fr/it/map/milano-dalla-m2-a-piedi-al-politecnico-piola-o-lam_1499550" hreflang="it">{c('newMap')} ↗</a>
+<a href="station-thresholds.csv" download>CSV ↓</a>
+<a href="{REPO}blob/main/docs/polimi-walk/README.md" hreflang="en">{c('dataLink')} ↗</a></div>
+</section>
 <section class="method"><div><h2>{c('model')}</h2>
 <p>{c('method1')}</p><p>{c('method2')}</p><p>{c('method3')}</p><p>{c('method4')}</p><p>{c('adExplain')}</p></div>
 <div><h2>{c('download')}</h2><ul class="files">{files}</ul>
@@ -201,12 +222,13 @@ def render(q,pack):
 </article></main>
 <footer><div class="frame"><strong>{c('related')}</strong><a href="../milan-campus-map.html" hreflang="en">{c('linkMap')} ↗</a><a href="../metro/{q['file'] if lang!='en' else ''}">{c('linkMetro')} ↗</a><a href="../workbook.html" hreflang="en">{c('linkPdf')} ↗</a><a href="{REPO}">GitHub ↗</a></div></footer>
 <script id="labels" type="application/json">{js(words)}</script>
-<script id="dataset" type="application/json">{js(pack)}</script><script src="walking.js"></script></body></html>
+<script id="dataset" type="application/json">{js(pack)}</script><script src="walking.js?v=2"></script></body></html>
 """
     (dist/q['file']).write_text(html,encoding='utf-8')
 
 def publish():
     verify(dist)
+    assert (dist/'station-thresholds.csv').read_bytes()==threshold_csv().encode()
     data=pack()
     for q in LANGS:render(q,data)
     return [url(q) for q in LANGS]
