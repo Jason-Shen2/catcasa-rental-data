@@ -122,6 +122,8 @@ Of 78 pairs, 44 pairs of search circles intersected. In 19 of those cases no ad 
 
 ## Student worksheet
 
+Use the [room budget calculator](https://jason-shen2.github.io/catcasa-rental-data/workbook.html#rent-limit) before a viewing. It checks the maximum monthly rent against a budget for the whole stay and the cash available on arrival. The example assumes a fully refundable deposit. Counts use 173 Spacest room ads in seven cities. For a price between published thresholds, the calculator gives bounds and does not assume even spacing. Inputs stay in the browser. [中文](https://jason-shen2.github.io/catcasa-rental-data/workbook.html#rent-limit-zh) · [Italiano](https://jason-shen2.github.io/catcasa-rental-data/workbook.html#rent-limit-it) · [Français](https://jason-shen2.github.io/catcasa-rental-data/workbook.html#rent-limit-fr) · [Português](https://jason-shen2.github.io/catcasa-rental-data/workbook.html#rent-limit-pt) · [Español](https://jason-shen2.github.io/catcasa-rental-data/workbook.html#rent-limit-es)
+
 [Compare two offers over five months](https://jason-shen2.github.io/catcasa-rental-data/workbook.html) or [download the fillable PDF](https://jason-shen2.github.io/catcasa-rental-data/catcasa-student-rental-workbook.pdf). The six pages include a worked example, a blank worksheet, two data examples and a viewing checklist. The PDF is a separate publication. The renderer builds its web page.
 
 ## Example questions
@@ -163,6 +165,8 @@ python3 -B verify.py campus 'Polimi - Bovisa' room
 python3 -B verify.py metro M5 room
 python3 -B render.py
 ```
+
+To check the workbook after rendering, run `node verify_rent_limit.cjs` with Node.js 18 or later. It tests all 70 price observations, each price in cents through the maximum in each city, CSV rows and 50,000 budget examples. The working assumption is a fully refundable deposit with fractional cents rounded up. Whole rental months paid in advance count once in the full cost.
 
 The checker tests sample thresholds, coverage, ranges, median bounds, monotonic budget counts and intersections. It recomputes the unfiltered line matrix from the exact line sets and checks both sides and unions of all 100 budgeted pairs. The checker confirms campus totals, minimum sample sizes, radii, 528 pair and budget rows, 11 city-wide counts and the two map formats. It checks bounds on the intersections. It cannot regenerate a historic listing feed. The renderer uses [notes.json](notes.json) and the CSV files to generate the static documentation in [docs](docs).
 

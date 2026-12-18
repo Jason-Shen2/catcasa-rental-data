@@ -2,6 +2,7 @@
 import json
 import campus_map
 import table_metadata
+import rent_limit
 from itertools import combinations
 from html import escape as esc
 from pathlib import Path
@@ -66,6 +67,8 @@ def page(filename, title, description, body, language="en", schema=None):
         return f'<a href="{path}"{current}>{label}</a>'
     og_type = "article" if schema["@type"] == "Article" else "website"
     atlas_css = '\n<link rel="stylesheet" href="campus.css">' if filename == "milan-campus-map.html" else ""
+    if filename == "workbook.html":
+        atlas_css = '\n<link rel="stylesheet" href="rent-limit.css">'
     content = f"""<!doctype html>
 <html lang="{language}">
 <head>
@@ -326,7 +329,7 @@ def home():
 <p class="smallprint"><a href="metro/">Which lines should you check next?</a> Compare all 31 Milan metro combinations. <a href="metro/it.html" lang="it">Italiano</a> · <a href="metro/zh.html" lang="zh-Hans">中文</a></p>
 <p class="smallprint"><a href="polimi-walk/">Which rooms are within a 20-minute walk of Polimi?</a> Check four campus addresses or plan the walk from five stations. <a href="polimi-walk/it.html" lang="it">Italiano</a> · <a href="polimi-walk/zh.html" lang="zh-Hans">中文</a></p>
 <p class="smallprint"><a href="milan-campus-map.html">Map 13 Milan campuses</a> and check how many room ads appear in two areas.</p>
-<p><a href="workbook.html">Compare two offers in the student rental workbook</a>. The free six-page PDF includes a fillable worksheet and viewing checklist.</p></div>
+<p><a href="workbook.html#rent-limit">Calculate a rent limit before a viewing</a> or <a href="workbook.html">compare two offers in the free student workbook</a>.</p></div>
 <figure class="bars">
 <h2>Rooms at €650 or less per month</h2>
 <p class="sub">Matching ads / room ads in each sample</p>
@@ -435,7 +438,8 @@ def explore():
 <header class="reading"><p class="kicker"><strong>Budget explorer</strong><span>CatCasa</span>
 <time datetime="{DATE}">17 Dec 2026 · UTC</time></p>
 <h1>Count ads within a monthly budget</h1>
-<p class="lede">Each row shows the ads priced at or below a rent ceiling. Milan’s campus and metro filters overlap. Read each row separately.</p></header>
+<p class="lede">Each row shows the ads priced at or below a rent ceiling. Milan’s campus and metro filters overlap. Read each row separately.</p>
+<p><a href="workbook.html#rent-limit">Use your move-in budget to work out a rent ceiling</a>.</p></header>
 <form id="filters" class="tools" hidden>
 <label>Housing and currency<select id="mode">{choices}</select></label>
 <label>Monthly ceiling<select id="ceiling"></select></label>
@@ -461,7 +465,7 @@ def workbook():
     pdf = "catcasa-student-rental-workbook.pdf"
     title = "How to compare two student rooms for a five-month stay"
     summary = ("In this example, the €700 room costs €125 less over five months than the €650 room. "
-               "Download a fillable worksheet for rent, bills, transport, deposits and travel time.")
+               "Calculate a rent limit from your move-in budget or download a fillable worksheet.")
     inputs = [("Rent per month", "€650", "€700"), ("Bills per month", "€75", "€40"),
               ("Transport per month", "€30", "€20"), ("One-off fees", "€200", "€50"),
               ("Refundable deposit", "€1,300", "€700"), ("One-way trip", "35 min", "20 min"),
@@ -472,7 +476,8 @@ def workbook():
     body = f"""<article class="reading">
 <header><p class="kicker"><strong>Student rental workbook</strong><span>CatCasa</span><time datetime="{DATE}">17 Dec 2026</time></p>
 <h1>{title}</h1><p class="lede">{summary}</p>
-<a class="primary" href="{pdf}" download type="application/pdf">Download the six-page PDF <span aria-hidden="true">↓</span></a></header>
+<a class="primary" href="{pdf}" download type="application/pdf">Download the six-page PDF <span aria-hidden="true">↓</span></a>
+<p class="rl-intro"><a href="#rent-limit">Find a rent limit from two budgets</a> · <a href="#rent-limit-zh" lang="zh">中文</a> · <a href="#rent-limit-it" lang="it">Italiano</a> · <a href="#rent-limit-fr" lang="fr">Français</a> · <a href="#rent-limit-pt" lang="pt">Português</a> · <a href="#rent-limit-es" lang="es">Español</a></p></header>
 <figure class="data">
 <div class="scroll" role="region" aria-label="Worked room comparison" tabindex="0">
 <table><caption>Example offers for the same dates and 16 campus days per month</caption>
@@ -494,7 +499,16 @@ def workbook():
 <p>CatCasa published this workbook and its <a href="methods.html">research methods</a>. The examples on pages 1 to 3 are hypothetical. The data on pages 4 and 5 come from Spacest ads in CatCasa’s public catalogue. Those counts cannot establish current vacancies, unique homes or citywide rents.</p>
 <p><a href="{pdf}" type="application/pdf">Open the PDF in a browser</a> · <a href="https://catcasa.io/en/about">About CatCasa</a></p>
 </aside></div></article>"""
+    body += rent_limit.section(RENTS, CAPS, as_json)
     page("workbook.html", title, summary, body, schema={
+        "dateModified": "2026-12-18",
+        "hasPart": {
+            "@type": "WebApplication", "name": "CatCasa room budget calculator",
+            "url": BASE + "workbook.html#rent-limit", "inLanguage": list(rent_limit.COPY),
+            "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web",
+            "isAccessibleForFree": True, "publisher": ORG,
+            "isBasedOn": [BASE + "data/asking-rents.csv", BASE + "data/budget-counts.csv"],
+        },
         "@type": "WebPage", "name": title, "mainEntity": {
             "@type": "DigitalDocument", "name": "The five-month rent check",
             "headline": title, "inLanguage": "en", "author": ORG, "datePublished": DATE,
