@@ -1,0 +1,5 @@
+code,spacest_id,in_catcasa_snapshot,first_date,min_months,max_months,source
+C,133055,yes,2028-05-01,2,18,https://spacest.com/rent-listing/133055
+V,133056,yes,2026-12-24,1,2,https://spacest.com/rent-listing/133056
+A,210388,no,2027-03-04,1,6,https://spacest.com/rent-listing/210388
+B,210389,no,2027-03-15,1,6,https://spacest.com/rent-listing/210389

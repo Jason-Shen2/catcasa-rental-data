@@ -4,6 +4,12 @@
 
 CatCasa counted advertised monthly rents in its public long-term rental catalogue on 17 December 2026 UTC. This repository publishes aggregate CSV tables, an offline checker and the source for the project documentation.
 
+## Tre mesi in affitto a Treviso
+
+[Quaderno in italiano](treviso-affitti-2027.ipynb) · [Apri in Colab](https://colab.research.google.com/github/Jason-Shen2/catcasa-rental-data/blob/main/treviso-affitti-2027.ipynb) · [Criteri e fonti](treviso/treviso-criteri.csv) · [Canoni](treviso/treviso-2027-mesi.csv) · [42 subtotali](treviso/treviso-2027-periodi.csv)
+
+On 18 December 2026, neither of the two results on [CatCasa in Treviso](https://catcasa.io/it/treviso) met a three-month spring 2027 request. CatCasa checked two additional calendars linked by the provider, [A](https://spacest.com/rent-listing/210388) and [B](https://spacest.com/rent-listing/210389). For April through June their rent plus one €150 contract opening charge was €4,150 and €4,750. For July through September the corresponding amounts were €5,755 and €7,586. The calculations cover 21 whole-month intervals per home. Utilities were marked as included. Deposits, booking fees and arrival surcharges are outside these examples. Ask the provider to confirm dates and costs. These are two examples from the provider, separate from the 17 December aggregate sample.
+
 ## How does a seasonal price calendar change a rental budget?
 
 [Italiano](https://jason-shen2.github.io/catcasa-rental-data/gaeta/) · [English](https://jason-shen2.github.io/catcasa-rental-data/gaeta/en.html) · [中文](https://jason-shen2.github.io/catcasa-rental-data/gaeta/zh.html)
