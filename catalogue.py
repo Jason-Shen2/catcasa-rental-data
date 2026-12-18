@@ -13,6 +13,7 @@ PLACES = {
 NAMES = {"en":"English","it":"Italiano","zh":"中文","fr":"Français","es":"Español",
          "pt":"Português","ja":"日本語","de":"Deutsch"}
 CITIES = {
+    "paris-studio-cinq-mois":"paris",
     "madrid-roma":"madrid rome", "polimi-bovisa-leonardo":"milan", "tokyo-room-budget":"tokyo",
     "porto-lisboa":"porto lisbon", "milan-metro-overlap":"milan", "berlin-warmmiete":"berlin",
     "milan-design-rooms":"milan", "paris-petit-echantillon":"paris",
@@ -28,6 +29,7 @@ CITIES = {
     "milan-campus-after-metro":"milan", "ostuni-villanova-autobus-famiglie":"ostuni",
 }
 LOCAL = {
+    "paris-studio-cinq-mois":"paris_budget",
     "paris-petit-echantillon":"paris_access", "ostuni-affitto-annuale":"ostuni",
     "valencia-affitto-maggio":"valencia", "montesilvano-pescara-ultima-v1":"v1",
     "milan-room-comparison-calculator":"cash", "ostuni-appartamenti-famiglie":"family",
@@ -99,6 +101,9 @@ TOPICS = {
         "it": "Milano · Metro e atenei",
         "zh": "米兰 · 地铁与校区"
     },
+    "paris-studio-cinq-mois": {
+        "fr":"Paris · Dépôt et premier loyer", "en":"Paris · Deposit and first rent", "zh":"巴黎 · 押金与首月房租"
+    },
     "paris-petit-echantillon": {
         "fr": "Paris · Jussieu et le métro",
         "en": "Paris · Jussieu and the metro",
@@ -164,7 +169,7 @@ def catalogue(notes):
         raise ValueError("Add the cities for these studies: " + ", ".join(sorted(missing)))
     # Put the most frequently requested calculations within one click of the top.
     priority = ["milan-campus-after-metro", "milan-room-comparison-calculator",
-                "ostuni-villanova-autobus-famiglie","ostuni-appartamenti-famiglie"]
+                "ostuni-villanova-autobus-famiglie","paris-studio-cinq-mois","ostuni-appartamenti-famiglie"]
     index = {v["slug"]: v for v in notes}
     first = [study(index[k]) for k in priority]
     other_notes = [study(n) for n in reversed(notes) if n["slug"] not in priority]

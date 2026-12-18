@@ -4,6 +4,14 @@
 
 CatCasa counted advertised monthly rents in its public long-term rental catalogue on 17 December 2026 UTC. This repository publishes aggregate CSV tables, an offline checker and the source for the project documentation.
 
+## How much cash does a student need at signing in Paris?
+
+In two hypothetical offers for a five-month stay, the standard furnished lease saves €100 after full deposit return. Its first payment to the landlord is €1,120 higher than for the mobility lease. At a €2,000 cash limit the student would be €420 short.
+
+[Français](https://jason-shen2.github.io/catcasa-rental-data/paris-studio-cinq-mois.html#fr) · [English](https://jason-shen2.github.io/catcasa-rental-data/paris-studio-cinq-mois.html#en) · [中文](https://jason-shen2.github.io/catcasa-rental-data/paris-studio-cinq-mois.html#zh) · [1,540 examples](docs/paris-budget/scenarios.csv)
+
+All amounts in this CSV are whole euros. The first ten columns are inputs. The last eleven show the first payments, monthly costs, cash paid before deposit return, five-month net costs, the largest deposit affordable for B within the two-month ceiling and any initial shortfalls. A blank maximum means the rent and charges alone exceed available cash. Verify with `node verify_paris_budget.cjs`. The separate Paris catalogue sample supplies no prices for this exercise.
+
 ## What does a second search add in Milan?
 
 In the 17 December sample, M2 covered 16 room ads and the area around Bocconi had 9. Seven appeared in both searches. Adding Bocconi after M2 therefore found **2 more ads**, for 18 distinct IDs. Campus searches use a 2 km radius. Proximity does not guarantee a short walk.
