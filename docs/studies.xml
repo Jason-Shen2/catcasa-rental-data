@@ -5,7 +5,15 @@
 <link href="https://jason-shen2.github.io/catcasa-rental-data/studies.xml" rel="self" type="application/atom+xml"/>
 <link href="https://jason-shen2.github.io/catcasa-rental-data/" rel="alternate" type="text/html"/>
 <author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
-<updated>2026-12-18T20:51:00Z</updated>
+<updated>2026-12-18T21:01:00Z</updated>
+<entry xml:lang="en">
+<id>https://jason-shen2.github.io/catcasa-rental-data/milan-campus-after-metro.html</id>
+<title>After a Milan metro search, how many room ads does a campus search add?</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/milan-campus-after-metro.html"/>
+<updated>2026-12-18T21:01:00Z</updated>
+<published>2026-12-18T21:01:00Z</published>
+<summary>M2 found 16 room ads. A second search within 2 km of Bocconi found nine, seven of them already on M2. That adds two IDs and brings the combined list to 18. CatCasa compared 13 campuses with five metro lines in a 17 December 2026 snapshot of 56 Milan room ads.</summary>
+</entry>
 <entry xml:lang="it">
 <id>https://jason-shen2.github.io/catcasa-rental-data/ostuni-appartamenti-famiglie.html</id>
 <title>Appartamenti per famiglie a Ostuni. Quanto costa tornare a casa per pranzo?</title>

@@ -1,0 +1,66 @@
+date_utc,campus_filter,campus_name,line,city_room_ads,campus_ads,metro_ads,both,add_campus_after_line,add_line_after_campus,either,neither
+2026-12-17,bicocca,Milano-Bicocca,M1,56,4,29,3,1,26,30,26
+2026-12-17,bicocca,Milano-Bicocca,M2,56,4,16,0,4,16,20,36
+2026-12-17,bicocca,Milano-Bicocca,M3,56,4,28,0,4,28,32,24
+2026-12-17,bicocca,Milano-Bicocca,M4,56,4,19,0,4,19,23,33
+2026-12-17,bicocca,Milano-Bicocca,M5,56,4,17,4,0,13,17,39
+2026-12-17,bocconi,Bocconi,M1,56,9,29,2,7,27,36,20
+2026-12-17,bocconi,Bocconi,M2,56,9,16,7,2,9,18,38
+2026-12-17,bocconi,Bocconi,M3,56,9,28,5,4,23,32,24
+2026-12-17,bocconi,Bocconi,M4,56,9,19,3,6,16,25,31
+2026-12-17,bocconi,Bocconi,M5,56,9,17,0,9,17,26,30
+2026-12-17,brera-academy,Brera · Palazzo,M1,56,1,29,1,0,28,29,27
+2026-12-17,brera-academy,Brera · Palazzo,M2,56,1,16,0,1,16,17,39
+2026-12-17,brera-academy,Brera · Palazzo,M3,56,1,28,1,0,27,28,28
+2026-12-17,brera-academy,Brera · Palazzo,M4,56,1,19,1,0,18,19,37
+2026-12-17,brera-academy,Brera · Palazzo,M5,56,1,17,0,1,17,18,38
+2026-12-17,cattolica,Cattolica · Milano,M1,56,3,29,2,1,27,30,26
+2026-12-17,cattolica,Cattolica · Milano,M2,56,3,16,3,0,13,16,40
+2026-12-17,cattolica,Cattolica · Milano,M3,56,3,28,3,0,25,28,28
+2026-12-17,cattolica,Cattolica · Milano,M4,56,3,19,3,0,16,19,37
+2026-12-17,cattolica,Cattolica · Milano,M5,56,3,17,0,3,17,20,36
+2026-12-17,civica-jazz,Civica · Jazz e CEM,M1,56,6,29,0,6,29,35,21
+2026-12-17,civica-jazz,Civica · Jazz e CEM,M2,56,6,16,0,6,16,22,34
+2026-12-17,civica-jazz,Civica · Jazz e CEM,M3,56,6,28,4,2,24,30,26
+2026-12-17,civica-jazz,Civica · Jazz e CEM,M4,56,6,19,5,1,14,20,36
+2026-12-17,civica-jazz,Civica · Jazz e CEM,M5,56,6,17,0,6,17,23,33
+2026-12-17,civica-simonetta,Civica · Villa Simonetta,M1,56,5,29,0,5,29,34,22
+2026-12-17,civica-simonetta,Civica · Villa Simonetta,M2,56,5,16,0,5,16,21,35
+2026-12-17,civica-simonetta,Civica · Villa Simonetta,M3,56,5,28,1,4,27,32,24
+2026-12-17,civica-simonetta,Civica · Villa Simonetta,M4,56,5,19,0,5,19,24,32
+2026-12-17,civica-simonetta,Civica · Villa Simonetta,M5,56,5,17,4,1,13,18,38
+2026-12-17,conservatorio-verdi,Conservatorio Verdi,M1,56,6,29,3,3,26,32,24
+2026-12-17,conservatorio-verdi,Conservatorio Verdi,M2,56,6,16,0,6,16,22,34
+2026-12-17,conservatorio-verdi,Conservatorio Verdi,M3,56,6,28,6,0,22,28,28
+2026-12-17,conservatorio-verdi,Conservatorio Verdi,M4,56,6,19,6,0,13,19,37
+2026-12-17,conservatorio-verdi,Conservatorio Verdi,M5,56,6,17,0,6,17,23,33
+2026-12-17,ied-sciesa,IED · Sciesa,M1,56,8,29,3,5,26,34,22
+2026-12-17,ied-sciesa,IED · Sciesa,M2,56,8,16,0,8,16,24,32
+2026-12-17,ied-sciesa,IED · Sciesa,M3,56,8,28,6,2,22,30,26
+2026-12-17,ied-sciesa,IED · Sciesa,M4,56,8,19,8,0,11,19,37
+2026-12-17,ied-sciesa,IED · Sciesa,M5,56,8,17,0,8,17,25,31
+2026-12-17,marangoni-design,Marangoni · Design,M1,56,7,29,4,3,25,32,24
+2026-12-17,marangoni-design,Marangoni · Design,M2,56,7,16,1,6,15,22,34
+2026-12-17,marangoni-design,Marangoni · Design,M3,56,7,28,7,0,21,28,28
+2026-12-17,marangoni-design,Marangoni · Design,M4,56,7,19,7,0,12,19,37
+2026-12-17,marangoni-design,Marangoni · Design,M5,56,7,17,0,7,17,24,32
+2026-12-17,naba,NABA,M1,56,7,29,2,5,27,34,22
+2026-12-17,naba,NABA,M2,56,7,16,7,0,9,16,40
+2026-12-17,naba,NABA,M3,56,7,28,3,4,25,32,24
+2026-12-17,naba,NABA,M4,56,7,19,3,4,16,23,33
+2026-12-17,naba,NABA,M5,56,7,17,0,7,17,24,32
+2026-12-17,polimi-bovisa,Polimi · Bovisa,M1,56,11,29,0,11,29,40,16
+2026-12-17,polimi-bovisa,Polimi · Bovisa,M2,56,11,16,0,11,16,27,29
+2026-12-17,polimi-bovisa,Polimi · Bovisa,M3,56,11,28,7,4,21,32,24
+2026-12-17,polimi-bovisa,Polimi · Bovisa,M4,56,11,19,0,11,19,30,26
+2026-12-17,polimi-bovisa,Polimi · Bovisa,M5,56,11,17,4,7,13,24,32
+2026-12-17,polimi-leonardo,Polimi · Leonardo,M1,56,9,29,7,2,22,31,25
+2026-12-17,polimi-leonardo,Polimi · Leonardo,M2,56,9,16,7,2,9,18,38
+2026-12-17,polimi-leonardo,Polimi · Leonardo,M3,56,9,28,7,2,21,30,26
+2026-12-17,polimi-leonardo,Polimi · Leonardo,M4,56,9,19,7,2,12,21,35
+2026-12-17,polimi-leonardo,Polimi · Leonardo,M5,56,9,17,2,7,15,24,32
+2026-12-17,statale,Statale · Centrale,M1,56,6,29,5,1,24,30,26
+2026-12-17,statale,Statale · Centrale,M2,56,6,16,3,3,13,19,37
+2026-12-17,statale,Statale · Centrale,M3,56,6,28,6,0,22,28,28
+2026-12-17,statale,Statale · Centrale,M4,56,6,19,6,0,13,19,37
+2026-12-17,statale,Statale · Centrale,M5,56,6,17,0,6,17,23,33

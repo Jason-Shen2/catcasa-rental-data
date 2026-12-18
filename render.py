@@ -10,6 +10,7 @@ import valencia
 import v1
 import cash
 import family
+import cross
 from itertools import combinations
 from html import escape as esc
 from pathlib import Path
@@ -52,7 +53,7 @@ MARK = """<svg aria-hidden="true" viewBox="0 0 40 40" fill="none">
 PAGES = []
 RENTS, CAPS = verify()
 PAIRS = {(r["line_a"], r["line_b"], int(r["ceiling_eur"])): r for r in read("milan-line-pairs")}
-NOTES = json.loads((ROOT / "notes.json").read_text(encoding="utf-8")) + [ostuni.NOTE] + classrooms.NOTES + [valencia.NOTE, v1.NOTE, cash.NOTE, family.NOTE]
+NOTES = json.loads((ROOT / "notes.json").read_text(encoding="utf-8")) + [ostuni.NOTE] + classrooms.NOTES + [valencia.NOTE, v1.NOTE, cash.NOTE, family.NOTE, cross.NOTE]
 
 
 def as_json(value):
@@ -82,6 +83,9 @@ def page(filename, title, description, body, language="en", schema=None):
     if filename == ostuni.SLUG + ".html":
         atlas_css = '\n<link rel="stylesheet" href="ostuni/annuale.css">'
         footer_day, date = ostuni.DAY, ostuni.IT["date"]
+    if filename == cross.SLUG + ".html":
+        atlas_css = '\n<link rel="stylesheet" href="milan-cross/read.css">'
+        footer_day, date = cross.STAMP, cross.NOTE["date"]
     if filename == family.SLUG + ".html":
         atlas_css = '\n<link rel="stylesheet" href="ostuni-famiglie/famiglia.css">'
         footer_day, date = family.STAMP, family.NOTE["date"]
@@ -252,6 +256,8 @@ def article_table(note):
 
 
 def article(note):
+    if note["slug"] == cross.SLUG:
+        return cross.publish(page, as_json, ORG)
     if note["slug"] == family.SLUG:
         return family.publish(page, as_json, ORG)
     if note["slug"] == cash.SLUG:
@@ -388,6 +394,7 @@ def home():
 <section id="studies" class="block">
 <h2>Studies by city and campus</h2>
 <p>Find a room within walking distance of two buildings in Milan. <a href="bocconi-room-walking-time.html">Sarfatti and Roentgen</a> · <a href="bicocca-stanza-u1-u16.html" lang="it">Bicocca, da U1 a U16</a>.</p>
+<p><a href="milan-campus-after-metro.html">After checking a metro line, how many new ads does a campus add?</a> Read or download all 65 comparisons. <a href="milan-campus-after-metro.html#it" lang="it">Italiano</a> · <a href="milan-campus-after-metro.html#zh" lang="zh-Hans">中文</a></p>
 <p>Which room fits a five-month exchange? <a href="milan-room-comparison-calculator.html">Compare move-in cash, total cost and commute time</a>. <a href="milan-room-comparison-calculator.html#it" lang="it">Italiano</a> · <a href="milan-room-comparison-calculator.html#zh" lang="zh-Hans">中文</a> · <a href="milan-room-comparison-calculator.html#fr" lang="fr">Français</a></p>
 <p>Coming back from Pescara in the evening? Compare <a href="montesilvano-pescara-ultima-v1.html#en">rent savings and the last V1 to Montesilvano</a>. <a href="montesilvano-pescara-ultima-v1.html#it" lang="it">Italiano</a> · <a href="montesilvano-pescara-ultima-v1.html#zh" lang="zh-Hans">中文</a></p>
 <p>Moving to Valencia in May? Compare the rent for <a href="valencia-affitto-maggio.html#en">two arrival dates</a>. <a href="valencia-affitto-maggio.html#it" lang="it">Italiano</a> · <a href="valencia-affitto-maggio.html#es" lang="es">Español</a> · <a href="valencia-affitto-maggio.html#zh" lang="zh-Hans">中文</a></p>
@@ -427,6 +434,7 @@ def methods():
 <p>The 57 city and type groups contain 870 ads across 36 markets. Of those, 35 groups covering 792 ads meet the five-ad threshold. Milan adds 52 overlapping campus and metro views, 48 of which meet that threshold. Never add those views to city totals.</p>
 <h2 id="sample-versions">Why do earlier CatCasa counts differ?</h2>
 <p><strong>Walking to two Milan addresses.</strong> On 18 December 2026, CatCasa compared 56 Spacest room ads in Milan at 37 distinct map points. Try the <a href="bocconi-room-walking-time.html">Bocconi classroom comparison</a> or <a href="bicocca-stanza-u1-u16.html" lang="it">una stanza per U1 e U16 in Bicocca</a>. Both require a walk within the stated limit each way for both addresses. Station travel is a separate calculation. <a href="{classrooms.META}">Seven source tables and documentation</a>.</p>
+<p><strong>Campus and metro searches.</strong> For the <a href="milan-campus-after-metro.html">65 campus and line pairs</a>, subtract the shared count from the second search to find additional IDs. Use the room sample for the 17 December 2026 Milan catalogue. <a href="milan-campus-after-metro.html#rents">Read the 52 sample sizes and asking rents</a> and <a href="milan-campus-after-metro.html#lines">the 110 metro pairs</a> as HTML.</p>
 <p><strong>Ostuni with children.</strong> The <a href="ostuni-appartamenti-famiglie.html#en">family apartment example</a> tests 528 combinations of beach days and afternoon returns under three travel and parking rules. All amounts and times are hypothetical. The <a href="ostuni-famiglie/catcasa-ostuni-famiglie.pdf">fillable Italian worksheet</a> has no submit action.</p>
 <p><strong>Milan exchange budget.</strong> The <a href="milan-room-comparison-calculator.html">room comparison calculator</a> illustrates the effect of paying one to five months in advance. The two offers are fictional. The sum of payments for the full term less the deposit refund equals the stay cost. The download reports euro amounts to two decimal places and commute times in minutes.</p>
 <p><strong>Evenings in Montesilvano.</strong> The <a href="montesilvano-pescara-ultima-v1.html#en">last V1 comparison</a> uses public TUA notices for December 2026 plus two fictional housing offers. The 3,640 scenarios compare time at the terminus with the last planned departure. No observed rent or transfer fare enters the calculation. <a href="montesilvano/dec24-26.csv">Example amounts and margins</a> · <a href="montesilvano/v1.csv">Notices and departure times</a>.</p>

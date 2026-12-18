@@ -1,0 +1,53 @@
+observed_utc,scope,area,listing_type,provider,currency,ads,min_ask,median_ask,max_ask,live_search
+2026-12-17,metro,M1,room,Spacest,EUR,29,450,650,1100,https://catcasa.io/explore?lines=M1&lang=en
+2026-12-17,metro,M1,studio,Spacest,EUR,49,600,1070,1650,https://catcasa.io/explore?lines=M1&lang=en
+2026-12-17,metro,M1,apartment,Spacest,EUR,117,765,1620,6000,https://catcasa.io/explore?lines=M1&lang=en
+2026-12-17,metro,M2,room,Spacest,EUR,16,650,700,950,https://catcasa.io/explore?lines=M2&lang=en
+2026-12-17,metro,M2,studio,Spacest,EUR,41,600,1070,1650,https://catcasa.io/explore?lines=M2&lang=en
+2026-12-17,metro,M2,apartment,Spacest,EUR,115,780,1600,6000,https://catcasa.io/explore?lines=M2&lang=en
+2026-12-17,metro,M3,room,Spacest,EUR,28,450,690,1100,https://catcasa.io/explore?lines=M3&lang=en
+2026-12-17,metro,M3,studio,Spacest,EUR,42,720,1150,1750,https://catcasa.io/explore?lines=M3&lang=en
+2026-12-17,metro,M3,apartment,Spacest,EUR,98,999,1635,6000,https://catcasa.io/explore?lines=M3&lang=en
+2026-12-17,metro,M4,room,Spacest,EUR,19,450,700,1100,https://catcasa.io/explore?lines=M4&lang=en
+2026-12-17,metro,M4,studio,Spacest,EUR,30,600,1200,1650,https://catcasa.io/explore?lines=M4&lang=en
+2026-12-17,metro,M4,apartment,Spacest,EUR,76,900,1775,6000,https://catcasa.io/explore?lines=M4&lang=en
+2026-12-17,metro,M5,room,Spacest,EUR,17,500,600,800,https://catcasa.io/explore?lines=M5&lang=en
+2026-12-17,metro,M5,studio,Spacest,EUR,18,720,1070,1750,https://catcasa.io/explore?lines=M5&lang=en
+2026-12-17,metro,M5,apartment,Spacest,EUR,73,1000,1850,6000,https://catcasa.io/explore?lines=M5&lang=en
+2026-12-17,campus,Milano-Bicocca,room,Spacest,EUR,4,500,,700,https://catcasa.io/explore?location=bicocca&lang=en
+2026-12-17,campus,Milano-Bicocca,apartment,Spacest,EUR,5,765,1500,2200,https://catcasa.io/explore?location=bicocca&lang=en
+2026-12-17,campus,Bocconi,room,Spacest,EUR,9,700,800,950,https://catcasa.io/explore?location=bocconi&lang=en
+2026-12-17,campus,Bocconi,studio,Spacest,EUR,15,882,1280,1650,https://catcasa.io/explore?location=bocconi&lang=en
+2026-12-17,campus,Bocconi,apartment,Spacest,EUR,26,1100,1775,4212,https://catcasa.io/explore?location=bocconi&lang=en
+2026-12-17,campus,Brera - Palazzo,studio,Spacest,EUR,13,900,1070,1500,https://catcasa.io/explore?location=brera-academy&lang=en
+2026-12-17,campus,Brera - Palazzo,apartment,Spacest,EUR,37,1200,2100,6000,https://catcasa.io/explore?location=brera-academy&lang=en
+2026-12-17,campus,Cattolica - Milan,room,Spacest,EUR,3,700,,950,https://catcasa.io/explore?location=cattolica&lang=en
+2026-12-17,campus,Cattolica - Milan,studio,Spacest,EUR,18,720,1225,1650,https://catcasa.io/explore?location=cattolica&lang=en
+2026-12-17,campus,Cattolica - Milan,apartment,Spacest,EUR,37,1100,1900,6000,https://catcasa.io/explore?location=cattolica&lang=en
+2026-12-17,campus,Civica - Jazz and CEM,room,Spacest,EUR,6,550,785,900,https://catcasa.io/explore?location=civica-jazz&lang=en
+2026-12-17,campus,Civica - Jazz and CEM,studio,Spacest,EUR,3,980,,1200,https://catcasa.io/explore?location=civica-jazz&lang=en
+2026-12-17,campus,Civica - Jazz and CEM,apartment,Spacest,EUR,6,1100,1275,1600,https://catcasa.io/explore?location=civica-jazz&lang=en
+2026-12-17,campus,Civica - Villa Simonetta,room,Spacest,EUR,5,500,600,750,https://catcasa.io/explore?location=civica-simonetta&lang=en
+2026-12-17,campus,Civica - Villa Simonetta,studio,Spacest,EUR,10,720,1070,1300,https://catcasa.io/explore?location=civica-simonetta&lang=en
+2026-12-17,campus,Civica - Villa Simonetta,apartment,Spacest,EUR,31,1000,1700,4500,https://catcasa.io/explore?location=civica-simonetta&lang=en
+2026-12-17,campus,Conservatorio Giuseppe Verdi,room,Spacest,EUR,6,450,885,1100,https://catcasa.io/explore?location=conservatorio-verdi&lang=en
+2026-12-17,campus,Conservatorio Giuseppe Verdi,studio,Spacest,EUR,14,980,1300,1650,https://catcasa.io/explore?location=conservatorio-verdi&lang=en
+2026-12-17,campus,Conservatorio Giuseppe Verdi,apartment,Spacest,EUR,25,1200,2000,6000,https://catcasa.io/explore?location=conservatorio-verdi&lang=en
+2026-12-17,campus,IED - Sciesa,room,Spacest,EUR,8,450,835,1100,https://catcasa.io/explore?location=ied-sciesa&lang=en
+2026-12-17,campus,IED - Sciesa,studio,Spacest,EUR,16,980,1225,1650,https://catcasa.io/explore?location=ied-sciesa&lang=en
+2026-12-17,campus,IED - Sciesa,apartment,Spacest,EUR,26,1100,1775,6000,https://catcasa.io/explore?location=ied-sciesa&lang=en
+2026-12-17,campus,Marangoni - Design,room,Spacest,EUR,7,450,900,1100,https://catcasa.io/explore?location=marangoni-design&lang=en
+2026-12-17,campus,Marangoni - Design,studio,Spacest,EUR,16,980,1300,1650,https://catcasa.io/explore?location=marangoni-design&lang=en
+2026-12-17,campus,Marangoni - Design,apartment,Spacest,EUR,25,1260,2200,6000,https://catcasa.io/explore?location=marangoni-design&lang=en
+2026-12-17,campus,NABA Milan,room,Spacest,EUR,7,700,850,950,https://catcasa.io/explore?location=naba&lang=en
+2026-12-17,campus,NABA Milan,studio,Spacest,EUR,15,600,1250,1650,https://catcasa.io/explore?location=naba&lang=en
+2026-12-17,campus,NABA Milan,apartment,Spacest,EUR,27,900,1800,4212,https://catcasa.io/explore?location=naba&lang=en
+2026-12-17,campus,Polimi - Bovisa,room,Spacest,EUR,11,500,625,750,https://catcasa.io/explore?location=polimi-bovisa&lang=en
+2026-12-17,campus,Polimi - Bovisa,studio,Spacest,EUR,3,720,,1300,https://catcasa.io/explore?location=polimi-bovisa&lang=en
+2026-12-17,campus,Polimi - Bovisa,apartment,Spacest,EUR,17,1000,1360,3800,https://catcasa.io/explore?location=polimi-bovisa&lang=en
+2026-12-17,campus,Polimi - Leonardo,room,Spacest,EUR,9,650,680,800,https://catcasa.io/explore?location=polimi-leonardo&lang=en
+2026-12-17,campus,Polimi - Leonardo,studio,Spacest,EUR,9,800,1150,1530,https://catcasa.io/explore?location=polimi-leonardo&lang=en
+2026-12-17,campus,Polimi - Leonardo,apartment,Spacest,EUR,34,1000,1395,3750,https://catcasa.io/explore?location=polimi-leonardo&lang=en
+2026-12-17,campus,University of Milan - Central,room,Spacest,EUR,6,450,925,1100,https://catcasa.io/explore?location=statale&lang=en
+2026-12-17,campus,University of Milan - Central,studio,Spacest,EUR,14,990,1350,1650,https://catcasa.io/explore?location=statale&lang=en
+2026-12-17,campus,University of Milan - Central,apartment,Spacest,EUR,26,1260,1825,6000,https://catcasa.io/explore?location=statale&lang=en
