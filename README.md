@@ -17,6 +17,12 @@ The [CatCasa MCP server](mcp/README.md) connects an AI assistant to read-only re
 
 The CSVs in this project describe historical observations. No sign-in is needed to read or download them.
 
+## Paris · Comment comparer les lignes 7 et 7 bis pour aller à Jussieu ?
+
+[Comparer deux lignes](https://jason-shen2.github.io/catcasa-rental-data/paris-petit-echantillon.html#metro) · [English](https://jason-shen2.github.io/catcasa-rental-data/paris-petit-echantillon.html#metro-en) · [中文](https://jason-shen2.github.io/catcasa-rental-data/paris-petit-echantillon.html#metro-zh) · [Méthode et données](docs/paris/README.md) · [7 560 comparaisons](docs/paris/paris-line-pairs.csv)
+
+Dans huit annonces de longue durée du 18 décembre 2026, deux permettaient de rejoindre la ligne 7 en dix minutes de marche estimée au plus avec un loyer de 2 000 € maximum. Deux répondaient aux mêmes critères sur la 7 bis. Une était commune, soit trois annonces distinctes. La station Jussieu est sur la 7 et la 10. Depuis Danube sur la 7 bis, une possibilité est de changer à Louis Blanc. Le temps de marche s’arrête à la station. Le calcul repose sur les données d’accès de chaque annonce.
+
 ## Tre mesi in affitto a Treviso
 
 [Quaderno in italiano](treviso-affitti-2027.ipynb) · [Apri in Colab](https://colab.research.google.com/github/Jason-Shen2/catcasa-rental-data/blob/main/treviso-affitti-2027.ipynb) · [Criteri e fonti](treviso/treviso-criteri.csv) · [Canoni](treviso/treviso-2027-mesi.csv) · [42 subtotali](treviso/treviso-2027-periodi.csv)

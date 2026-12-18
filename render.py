@@ -3,6 +3,7 @@ import json
 import campus_map
 import table_metadata
 import rent_limit
+import paris_access
 from itertools import combinations
 from html import escape as esc
 from pathlib import Path
@@ -67,6 +68,8 @@ def page(filename, title, description, body, language="en", schema=None):
         return f'<a href="{path}"{current}>{label}</a>'
     og_type = "article" if schema["@type"] == "Article" else "website"
     atlas_css = '\n<link rel="stylesheet" href="campus.css">' if filename == "milan-campus-map.html" else ""
+    if filename == "paris-petit-echantillon.html":
+        atlas_css = '\n<link rel="stylesheet" href="paris/access.css">'
     if filename == "workbook.html":
         atlas_css = '\n<link rel="stylesheet" href="rent-limit.css">'
     content = f"""<!doctype html>
@@ -245,11 +248,14 @@ def article(note):
     if note["slug"] == "tokyo-room-budget":
         text.append('<p><a href="tokyo-stay/ja.html">5か月の予算が40万円なら、月額の上限はいくら？</a> 家具家電付きアパートは通常の初期費用と解約事務手数料を引くと月5万9千円まで。12月18日の集計では983件のうち6件が収まりました。</p>')
         text.append('<p><a href="tokyo/ja.html">共益費とサポート料を含めると、月6万5千円以内の個室は何件？</a> 12月18日の別集計では、相部屋として掲載されていても個室を選べる15件を含め、88件の料金表を比較しました。</p>')
+    transit = note["slug"] == "paris-petit-echantillon"
+    jump = ('<p class="pa-jump"><a href="#metro">Marche et loyer sur 21 lignes à Paris</a> · '
+            '<a href="#metro-en" lang="en">English</a> · <a href="#metro-zh" lang="zh">中文</a></p>') if transit else ""
     source, href = note["source"]
     body = f"""<article class="reading">
 <header><p class="kicker"><strong>{fields}</strong><span>CatCasa</span><time datetime="{DATE}">{date}</time></p>
 <h1>{esc(note["title"])}</h1>
-<p class="lede">{esc(note["intro"])}</p></header>
+<p class="lede">{esc(note["intro"])}</p>{jump}</header>
 {table}
 <div class="copy">{''.join(text)}
 {line_tool() if note.get("kind") == "pair" else ""}
@@ -258,7 +264,10 @@ def article(note):
 <p>{data} · <a href="data/{src}.csv" download>{src}.csv</a> · <a href="methods.html">{methods} (EN)</a></p>
 <p><a href="./#studies">← {studies}</a></p>
 </aside></div></article>"""
+    if transit:
+        body += paris_access.section(as_json, REPO)
     page(filename, note["title"], note["intro"], body, language, {
+        **({"hasPart": paris_access.data_object(BASE, BASE + filename, ORG)} if transit else {}),
         "@type": "Article", "headline": note["title"], "author": ORG,
         "mainEntityOfPage": BASE + filename, "isBasedOn": BASE + "data/" + src + ".csv",
         "citation": href, "articleSection": note["topic"],
@@ -322,6 +331,7 @@ def home():
 <h1>How far does a rent budget go?</h1>
 <p class="lede">In Milan, 27 of 56 room ads asked €650 a month or less. In Rome, 16 of 41 did. Explore monthly asking rents from 870 ads in 36 markets in CatCasa’s public catalogue.</p>
 <a class="primary" href="explore.html">Compare budgets <span aria-hidden="true">→</span></a>
+<p class="smallprint"><a href="paris-petit-echantillon.html#metro-en">Rent in Paris within a ten-minute walk of the metro?</a> Compare two lines. <a href="paris-petit-echantillon.html#metro" lang="fr">Français</a> · <a href="paris-petit-echantillon.html#metro-zh" lang="zh">中文</a></p>
 <p class="smallprint"><a href="gaeta/en.html">What do three summer months in Gaeta cost?</a> Shift the dates or enter your own quote. <a href="gaeta/" lang="it">Italiano</a> · <a href="gaeta/zh.html" lang="zh-Hans">中文</a></p>
 <p class="smallprint"><a href="lisboa/en.html">One room near two places of study in Lisbon?</a> Try ten destinations and four Metro lines. <a href="lisboa/" lang="pt">Português</a> · <a href="lisboa/it.html" lang="it">Italiano</a> · <a href="lisboa/zh.html" lang="zh-Hans">中文</a></p>
 <p class="smallprint"><a href="tokyo-stay/">Renting for five months in Tokyo?</a> See how move-in and move-out charges change a monthly limit. <a href="tokyo-stay/ja.html" lang="ja">日本語</a> · <a href="tokyo-stay/zh.html" lang="zh-Hans">中文</a> · <a href="tokyo-stay/it.html" lang="it">Italiano</a></p>
