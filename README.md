@@ -17,6 +17,12 @@ The [CatCasa MCP server](mcp/README.md) connects an AI assistant to read-only re
 
 The CSVs in this project describe historical observations. No sign-in is needed to read or download them.
 
+## How does the last V1 from Pescara affect the cost of staying in Montesilvano?
+
+[Italiano](https://jason-shen2.github.io/catcasa-rental-data/montesilvano-pescara-ultima-v1.html) · [English](https://jason-shen2.github.io/catcasa-rental-data/montesilvano-pescara-ultima-v1.html#en) · [中文](https://jason-shen2.github.io/catcasa-rental-data/montesilvano-pescara-ultima-v1.html#zh) · [3,640 example calculations](docs/montesilvano/dec24-26.csv) · [Sources and calculation steps](docs/montesilvano/README.md)
+
+CatCasa compared three dates using end-of-service times in TUA's public notices. At 20:50 on 24 and 25 December 2026 the listed last V1 departure from Pescara has passed. On 26 December it is 70 minutes away. If two late returns add €24 each and the accommodation saves €42 over the whole stay, the lower rent costs €6 more overall. The amounts are illustrative. Check the current stop and departure notice for the date of travel.
+
 ## Can one room serve two Milan campus addresses on foot?
 
 [Rooms near Bocconi for €800](https://jason-shen2.github.io/catcasa-rental-data/bocconi-room-walking-time.html) · [Una stanza per U1 e U16 in Bicocca](https://jason-shen2.github.io/catcasa-rental-data/bicocca-stanza-u1-u16.html) · [Seven CSV tables and methods](docs/milan-classrooms/)

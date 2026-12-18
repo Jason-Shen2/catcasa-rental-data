@@ -7,6 +7,7 @@ import paris_access
 import ostuni
 import classrooms
 import valencia
+import v1
 from itertools import combinations
 from html import escape as esc
 from pathlib import Path
@@ -49,7 +50,7 @@ MARK = """<svg aria-hidden="true" viewBox="0 0 40 40" fill="none">
 PAGES = []
 RENTS, CAPS = verify()
 PAIRS = {(r["line_a"], r["line_b"], int(r["ceiling_eur"])): r for r in read("milan-line-pairs")}
-NOTES = json.loads((ROOT / "notes.json").read_text(encoding="utf-8")) + [ostuni.NOTE] + classrooms.NOTES + [valencia.NOTE]
+NOTES = json.loads((ROOT / "notes.json").read_text(encoding="utf-8")) + [ostuni.NOTE] + classrooms.NOTES + [valencia.NOTE, v1.NOTE]
 
 
 def as_json(value):
@@ -79,6 +80,9 @@ def page(filename, title, description, body, language="en", schema=None):
     if filename == ostuni.SLUG + ".html":
         atlas_css = '\n<link rel="stylesheet" href="ostuni/annuale.css">'
         footer_day, date = ostuni.DAY, ostuni.IT["date"]
+    if filename == v1.SLUG + ".html":
+        atlas_css = '\n<link rel="stylesheet" href="montesilvano/compare.css">'
+        footer_day, date = v1.STAMP, v1.NOTE["date"]
     if filename == valencia.SLUG + ".html":
         atlas_css = '\n<link rel="stylesheet" href="valencia-dates/dates.css">'
         footer_day, date = valencia.STAMP, valencia.NOTE["date"]
@@ -240,6 +244,8 @@ def article_table(note):
 
 
 def article(note):
+    if note["slug"] == v1.SLUG:
+        return v1.publish(page, as_json, ORG)
     if note["slug"] == valencia.SLUG:
         return valencia.publish(page, as_json, ORG)
     if note["slug"] + ".html" in classrooms.FILES:
@@ -370,6 +376,7 @@ def home():
 <section id="studies" class="block">
 <h2>Studies by city and campus</h2>
 <p>Find a room within walking distance of two buildings in Milan. <a href="bocconi-room-walking-time.html">Sarfatti and Roentgen</a> · <a href="bicocca-stanza-u1-u16.html" lang="it">Bicocca, da U1 a U16</a>.</p>
+<p>Coming back from Pescara in the evening? Compare <a href="montesilvano-pescara-ultima-v1.html#en">rent savings and the last V1 to Montesilvano</a>. <a href="montesilvano-pescara-ultima-v1.html#it" lang="it">Italiano</a> · <a href="montesilvano-pescara-ultima-v1.html#zh" lang="zh-Hans">中文</a></p>
 <p>Moving to Valencia in May? Compare the rent for <a href="valencia-affitto-maggio.html#en">two arrival dates</a>. <a href="valencia-affitto-maggio.html#it" lang="it">Italiano</a> · <a href="valencia-affitto-maggio.html#es" lang="es">Español</a> · <a href="valencia-affitto-maggio.html#zh" lang="zh-Hans">中文</a></p>
 <p>Each study links to its data table and a reference for further reading. <a href="studies.xml">Subscribe via Atom</a>.</p>
 <ul class="articles">{''.join(studies)}</ul></section>
@@ -407,6 +414,7 @@ def methods():
 <p>The 57 city and type groups contain 870 ads across 36 markets. Of those, 35 groups covering 792 ads meet the five-ad threshold. Milan adds 52 overlapping campus and metro views, 48 of which meet that threshold. Never add those views to city totals.</p>
 <h2 id="sample-versions">Why do earlier CatCasa counts differ?</h2>
 <p><strong>Walking to two Milan addresses.</strong> On 18 December 2026, CatCasa compared 56 Spacest room ads in Milan at 37 distinct map points. Try the <a href="bocconi-room-walking-time.html">Bocconi classroom comparison</a> or <a href="bicocca-stanza-u1-u16.html" lang="it">una stanza per U1 e U16 in Bicocca</a>. Both require a walk within the stated limit each way for both addresses. Station travel is a separate calculation. <a href="{classrooms.META}">Seven source tables and documentation</a>.</p>
+<p><strong>Evenings in Montesilvano.</strong> The <a href="montesilvano-pescara-ultima-v1.html#en">last V1 comparison</a> uses public TUA notices for December 2026 plus two fictional housing offers. The 3,640 scenarios compare time at the terminus with the last planned departure. No observed rent or transfer fare enters the calculation. <a href="montesilvano/dec24-26.csv">Example amounts and margins</a> · <a href="montesilvano/v1.csv">Notices and departure times</a>.</p>
 <p><strong>Arrival dates in Valencia.</strong> In a separate 18 December 2026 check, CatCasa found 4 apartments and 3 studios in the Valencia long-term results. Two allowed a minimum of one month. The <a href="valencia-affitto-maggio.html#en">move-in comparison</a> uses the May and June 2027 rent lines on Spacest. Each of 18 schedules was read twice. The <a href="valencia-dates/moves.csv">56 scenarios</a> compare dates within each listing, without interpolating missing prices.</p>
 <p><strong>One annual quote in Ostuni.</strong> The <a href="ostuni-affitto-annuale.html#en">2027 payment breakdown</a> comes from a separate single-listing check on 18 December 2026. It counts each calendar month once. A deposit of €5,000 is separate from the June rent of €5,000. See the <a href="ostuni/canoni-2027.csv">twelve rent rows</a> and the <a href="{REPO}/tree/main/docs/ostuni">date discrepancy and verification notes</a>.</p>
 <p><strong>Walking distance.</strong> The <a href="polimi-walk/">Polimi walking study</a> checks each of 56 Milan room ads against four street addresses. It applies the time limit to the longer of the two modelled walks between the address and the advertised point. A separate comparison traces 112 directions between public stations and those addresses. No room locations are published. The <a href="polimi-walk/gate-counts.csv" download>room counts</a> use two catalogue checks at 23:50 UTC on 17 December 2026.</p>

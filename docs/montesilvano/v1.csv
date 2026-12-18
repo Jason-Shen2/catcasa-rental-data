@@ -1,0 +1,6 @@
+service,last_departure,next_day,departure_label,primary_notice,additional_notice
+mon_thu,20:45,0,Piazza della Repubblica,https://www.tuabruzzo.it/filovia-la-verde/orari-dal-1-dicembre-2025/126-8.html,https://www.tuabruzzo.it/comunicazioni/bus-urbani-di-pescara-e-pescara-penne-orari-del-24-e-31-dicembre/25-1921.html
+fri,00:30,1,Piazza della Repubblica,https://www.tuabruzzo.it/filovia-la-verde/orari-dal-1-dicembre-2025/126-8.html,
+sat,00:30,1,Piazza della Repubblica,https://www.tuabruzzo.it/filovia-la-verde/orari-dal-1-dicembre-2025/126-8.html,
+hol,22:00,0,Piazza della Repubblica,https://www.tuabruzzo.it/filovia-la-verde/orari-dal-1-dicembre-2025/126-8.html,https://www.tuabruzzo.it/comunicazioni/orari-di-natale-dei-bus-urbani-di-pescara-e-della-linea-pescara-penne/25-1914.html
+dec25,19:30,0,Terminal Bus,https://www.tuabruzzo.it/comunicazioni/orari-di-natale-dei-bus-urbani-di-pescara-e-della-linea-pescara-penne/25-1914.html,
