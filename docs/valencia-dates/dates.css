@@ -1,0 +1,66 @@
+.vd-edition[hidden],.vd-edition [hidden]{display:none!important}
+.vd-languages{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:.15rem clamp(.9rem,2vw,1.55rem);padding-block:.95rem .3rem}
+.vd-languages a{padding-block:.2rem;font-size:.93rem;text-decoration:none}
+.vd-languages a:hover,.vd-languages [aria-current]{box-shadow:inset 0 -2px currentColor}
+.vd-languages [aria-current]{color:var(--ink);font-weight:720}
+.vd-edition{margin:1.7rem auto 2.8rem;scroll-margin-top:6rem}
+.vd-head{max-width:60rem;margin-bottom:2.25rem}
+.vd-head h1{max-width:16.8em;line-height:1.055}
+.vd-head .lede{max-width:45em;font-size:clamp(1.14rem,2.12vw,1.4rem);line-height:1.52;letter-spacing:-.01em;margin-top:1rem}
+.vd-summary,.vd-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(1.2rem,5.4vw,4.2rem)}
+.vd-summary{border-block:2px solid var(--ink);padding-block:1.45rem 1.1rem;margin:1.75rem 0 3.4rem}
+.vd-plot{min-width:0;--bar:var(--deep)}
+.vd-plot:nth-child(2){--bar:#aa4728}
+.vd-plot h2,.vd-card h3{display:flex;flex-wrap:wrap;gap:.2rem 1.2rem;align-items:baseline;justify-content:space-between}
+.vd-plot h2{margin-bottom:1rem;font-size:1.38rem}
+.vd-plot small,.vd-card small{color:var(--bar);font-size:.88rem;font-weight:670;letter-spacing:0}
+.vd-row{display:grid;grid-template-columns:minmax(5.1rem,auto) 1fr 5.25rem;align-items:center;gap:.7rem;margin-block:.62rem}
+.vd-row span:first-child{font-size:.94rem}
+.vd-row b{text-align:right;font-weight:680}
+.vd-track{display:block;background:#dfe7e2;height:1.25rem}
+.vd-track i{display:block;height:100%;background:var(--bar)}
+.vd-plot p{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;border-top:1px solid var(--hair);margin-top:1rem;padding-top:.5rem}
+.vd-plot strong{font-size:1.8rem;line-height:1.15;letter-spacing:-.04em;color:var(--bar)}
+.vd-summary figcaption,.vd-section figcaption{grid-column:1/-1;margin-top:1.2rem;font-weight:460;line-height:1.55}
+.vd-kit>p,.vd-explain p,.vd-section p{max-width:47rem;line-height:1.68}
+.vd-kit h2,.vd-section h2,.vd-explain h2{margin-bottom:.8rem}
+.vd-fields{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:end;gap:1.25rem;margin-block:1.7rem}
+.vd-fields :is(select,input){margin-top:.4rem;min-height:49px;min-width:0;border-radius:.15rem;font-weight:500}
+.vd-fields input[aria-invalid=true]{border-color:#913115;outline-color:#913115}
+.vd-kit .vd-bad{font-weight:640;color:#902b14}
+.vd-nights{background:var(--ink);color:var(--bg);padding:.7rem 1.2rem;text-align:center;font-weight:620;font-size:1.06rem}
+.vd-answer{border-bottom:2px solid var(--ink)}
+.vd-answer .vd-pair{background:var(--pearl);gap:0}
+.vd-card{padding:clamp(1rem,2.9vw,1.65rem);--bar:var(--deep)}
+.vd-card:nth-child(2){border-left:1px solid var(--hair);--bar:var(--accent)}
+.vd-card>p{font-size:.92rem;margin:1.25rem 0 .2rem}
+.vd-verdict{display:block;font-size:clamp(1.65rem,3.3vw,2.25rem);line-height:1.21;letter-spacing:-.042em;color:var(--ink);font-weight:680}
+[data-result=saving] .vd-verdict{color:var(--deep)}
+[data-result=increase] .vd-verdict{color:#913115}
+.vd-card dl{margin-top:1.3rem}
+.vd-card dl>div{display:flex;justify-content:space-between;align-items:baseline;gap:1.3rem;padding-top:.46rem;margin-top:.46rem;border-top:1px solid var(--hair);line-height:1.42}
+.vd-card dt{font-size:.96rem}
+.vd-card dd{text-align:right;font-weight:650;margin:0}
+.vd-card dl>div:last-child{border-color:#839894}
+.vd-card dl>div:last-child dt{font-weight:610;max-width:32ch}
+.vd-fine{font-size:.955rem;color:var(--muted);margin-top:1.1rem}
+.vd-ops{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-top:1.15rem}
+.vd-ops button{background:none;border:1px solid var(--deep);color:var(--deep);border-radius:.16rem;font-weight:600}
+.vd-ops button:hover{background:var(--pearl)}
+.vd-section,.vd-explain{border-top:1px solid var(--hair);padding-top:2.15rem;margin-top:3.05rem}
+.vd-section .vd-pair{row-gap:1.1rem}
+.vd-section table{table-layout:fixed}
+.vd-section caption{font-size:1.13rem;font-weight:710;text-align:left;margin:1.65rem 0 .7rem}
+.vd-section th,.vd-section td{padding:.44rem .5rem}
+.vd-section thead th{white-space:normal;overflow-wrap:anywhere;vertical-align:bottom;line-height:1.3;padding-block:.8rem}
+.vd-section th:first-child{width:24%}
+.vd-chosen>*{background:#d2ebdd}
+.vd-explain{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.85fr);gap:1rem 3rem}
+.vd-explain p+p,.vd-explain h3{margin-top:1.25rem}
+.vd-explain blockquote{border-inline-start:3px solid var(--deep);font:italic 1.3rem/1.48 Georgia,serif;margin:1.35rem 0 0;padding-left:1.25rem}
+.vd-explain ul{padding-inline-start:1.3rem;margin-bottom:0}
+.vd-explain li{margin:.45rem 0}
+@media(max-width:925px){.vd-pair,.vd-summary{column-gap:1.45rem}.vd-row{gap:.5rem;grid-template-columns:5rem 1fr 4.6rem}.vd-explain{grid-template-columns:1fr 2fr;gap:1.6rem}}
+@media(max-width:790px){.vd-summary,.vd-pair,.vd-explain{grid-template-columns:minmax(0,1fr)}.vd-languages{justify-content:flex-start;gap:.2rem 1.1rem}.vd-head h1{line-height:1.1}.vd-summary{margin-bottom:2.4rem}.vd-plot h2{margin-bottom:.7rem}.vd-plot+.vd-plot{border-top:1px solid var(--ink);margin-top:1rem;padding-top:1rem}.vd-plot strong{font-size:1.52rem}.vd-plot p{margin-top:.65rem}.vd-row{margin-block:.38rem}.vd-track{height:1.05rem}.vd-card:nth-child(2){border-left:0;border-top:1px solid #8ca098}.vd-explain{gap:.3rem}.vd-explain,.vd-section{margin-top:2.2rem;padding-top:1.65rem}.vd-section table+table caption{margin-top:.6rem}}
+@media(max-width:580px){.vd-edition{margin-top:1.2rem}.vd-fields{grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem}.vd-fields label:last-child{grid-column:1/-1}.vd-ops{justify-content:flex-start}.vd-section th,.vd-section td{padding:.46rem .29rem;font-size:.88rem}.vd-section thead th{font-size:.8rem}.vd-card dl>div{gap:.75rem}.vd-plot h2,.vd-card h3{font-size:1.18rem;gap:.15rem .65rem}.vd-row{grid-template-columns:4.9rem 1fr 4.26rem;gap:.42rem}.vd-row b{font-size:.94rem}.vd-row span:first-child{font-size:.88rem}.vd-head{margin-bottom:1.5rem}.vd-languages a{font-size:.9rem}}
+@media print{.vd-languages,.vd-ops{display:none}.vd-card,.vd-plot,table{break-inside:avoid}.vd-plot p,.vd-card strong{color:black}.vd-kit .vd-fields{grid-template-columns:repeat(3,1fr)}}

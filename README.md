@@ -35,6 +35,12 @@ In one Spacest listing checked on 18 December 2026, eleven months at €2,070 an
 
 Dans huit annonces de longue durée du 18 décembre 2026, deux permettaient de rejoindre la ligne 7 en dix minutes de marche estimée au plus avec un loyer de 2 000 € maximum. Deux répondaient aux mêmes critères sur la 7 bis. Une était commune, soit trois annonces distinctes. La station Jussieu est sur la 7 et la 10. Depuis Danube sur la 7 bis, une possibilité est de changer à Louis Blanc. Le temps de marche s’arrête à la station. Le calcul repose sur les données d’accès de chaque annonce.
 
+## Valencia · Is it worth moving in one day later?
+
+[Italiano](https://jason-shen2.github.io/catcasa-rental-data/valencia-affitto-maggio.html) · [Español](https://jason-shen2.github.io/catcasa-rental-data/valencia-affitto-maggio.html#es) · [English](https://jason-shen2.github.io/catcasa-rental-data/valencia-affitto-maggio.html#en) · [中文](https://jason-shen2.github.io/catcasa-rental-data/valencia-affitto-maggio.html#zh) · [Tables and checks](docs/valencia-dates/README.md)
+
+In two Valencia listings checked by CatCasa on 18 December 2026, moving the start date from 15 to 16 May 2027 cut the listed rent by €900 for an apartment and €45 for a studio. Both stays used 30 June for departure. The apartment billed from the start of the selected half of May. The studio billed from the selected day. At an illustrative €80 for one night elsewhere, the later move saves €820 for the apartment and costs €35 more for the studio. Deposits and service fees are excluded. Results cover the two listings checked, without a citywide estimate.
+
 ## Affitto mensile a Trieste con ingresso il 1° ottobre 2027
 
 [Quaderno in italiano](trieste-affitto-mensile.ipynb) · [Apri in Colab](https://colab.research.google.com/github/Jason-Shen2/catcasa-rental-data/blob/main/trieste-affitto-mensile.ipynb) · [Selezione](trieste/selezione.csv) · [Preventivi](trieste/preventivi.csv) · [Righe di canone](trieste/canoni.csv) · [162 ipotesi di spesa](trieste/ipotesi.csv)

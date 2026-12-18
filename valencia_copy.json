@@ -1,0 +1,338 @@
+{
+  "it": {
+    "lang": "it",
+    "date": "18 dic 2026",
+    "place": "Valencia / Spagna",
+    "title": "Affitto a Valencia. Entrare il 15 o il 16 maggio?",
+    "intro": "Un giorno di differenza riduce il canone di 900 € in un appartamento e di 45 € in un monolocale. CatCasa ha provato otto date di ingresso a maggio 2027 con la stessa uscita il 30 giugno.",
+    "limit": "Due annunci di Spacest, con calcolo per quindicine o a giorni. Commissioni e deposito esclusi.",
+    "short": "Ingressi a maggio 2027",
+    "language": "Lingua",
+    "apartment": "Appartamento",
+    "studio": "Monolocale",
+    "periods": [
+      "Per quindicine",
+      "A giorni"
+    ],
+    "hero": [
+      "15 maggio",
+      "16 maggio",
+      "Differenza"
+    ],
+    "basis": "Canoni di maggio e giugno. Esempi di due annunci a Valencia, con utenze indicate come incluse.",
+    "compare": "Vale la pena aspettare?",
+    "how": "Scegli due ingressi tra quelli verificati. Se arrivi comunque prima, indica il costo per notte di una sistemazione provvisoria. Gli 80 € iniziali sono un esempio modificabile.",
+    "from": "Primo ingresso",
+    "to": "Ingresso più tardi",
+    "night": "Costo per notte in €",
+    "month": "maggio",
+    "nights": [
+      "notte",
+      "notti"
+    ],
+    "first": "Inizio · {a} maggio",
+    "second": "Inizio · {b} maggio",
+    "extra": "Sistemazione provvisoria",
+    "result": [
+      "Risparmi {v}",
+      "Spendi {v} in più",
+      "Stessa spesa"
+    ],
+    "limitLabel": "Costo massimo per notte per non spendere di più",
+    "tag": "Con l’ingresso più tardi",
+    "empty": "Inserisci un importo da 0 a 9.999,99 € con un massimo di due decimali.",
+    "legend": "Il confronto tiene fissa l’uscita al 30 giugno. La differenza include l’eventuale alloggio provvisorio. Costi di trasloco e commissioni esclusi.",
+    "reset": "Ripristina esempio",
+    "share": "Link a questo confronto",
+    "details": "Da che giorno parte il canone?",
+    "text1": "Il 15 maggio è un sabato. Nel primo annuncio il riepilogo fa partire il canone dal 1° maggio. Selezionando domenica 16, la prima riga parte dal 16. La quota di maggio scende da 1.860 € a 960 €. Il canone di giugno resta 1.860 €.",
+    "text2": "Per il monolocale la prima riga inizia il giorno scelto. Spostare l’ingresso dal 15 al 16 fa passare maggio da 768 € a 723 €. Giugno costa 1.400 € in entrambi i casi. Con una notte da 80 € il cambio di data costa 35 € in più.",
+    "col": [
+      "Ingresso a maggio",
+      "Dal giorno",
+      "Maggio",
+      "Canoni",
+      "Canoni di maggio e giugno in euro. Il giorno di inizio è quello della prima riga di canone."
+    ],
+    "selection": "Quali annunci accettavano un mese?",
+    "why": "CatCasa ha trovato 15 annunci nella ricerca di lunga durata a Valencia, 8 stanze e 7 alloggi interi. Tra i 4 appartamenti e i 3 monolocali, 4 richiedevano almeno tre mesi, 1 almeno due e 2 almeno un mese. La ricerca di breve durata non dava risultati. Chi cerca per pochi giorni deve verificare altre opzioni.",
+    "audit": "Come controllo, dal 1° al 31 maggio i canoni erano 1.860 € e 1.400 €. Nel primo caso CatCasa mostrava 1.850 €, mentre Spacest e il riepilogo di maggio indicavano 1.860 €. Tutti i confronti usano le righe del riepilogo.",
+    "money": "Quanto resta da confermare?",
+    "cash": "Per l’appartamento il riepilogo indicava 1.860 € di anticipo e 700 € di deposito. Per il monolocale, 1.400 € e 900 €. Il calcolo evita di sommare l’anticipo una seconda volta. Verifica come verrà scalato, le regole di rimborso del deposito e il costo della protezione, indicato solo al pagamento.",
+    "ask": "Il riepilogo riporta il 1° luglio come uscita in alto, ma l’ultima riga di canone termina il 30 giugno. Una domanda utile in spagnolo per confermare le date è",
+    "sources": "Fonti e calcoli",
+    "meta": "Rilevazione CatCasa del 18 dicembre 2026 UTC. Gli annunci sono stati controllati due volte. Nessuna richiesta di affitto inviata. Le cifre non descrivono il mercato e non confermano disponibilità future.",
+    "data": "Dati scaricabili",
+    "refs": [
+      "Ricerca a Valencia",
+      "Appartamento su Spacest",
+      "Monolocale su Spacest",
+      "Guida per studenti in scambio della UPV",
+      "Stanze a Valencia e Madrid, in spagnolo"
+    ],
+    "files": [
+      "7 durate minime",
+      "18 riepiloghi",
+      "56 cambi di data"
+    ],
+    "saved": "Le tue ipotesi restano nel browser e nel link che decidi di condividere.",
+    "nav": [
+      "Ricerche",
+      "Esplora",
+      "Metodo",
+      "Dati"
+    ]
+  },
+  "es": {
+    "lang": "es",
+    "date": "18 dic 2026",
+    "place": "Valencia / España",
+    "title": "Alquilar en Valencia. ¿Entrar el 15 o el 16 de mayo?",
+    "intro": "Con un día de diferencia, el alquiler baja 900 € en un piso y 45 € en un estudio. CatCasa probó ocho fechas de entrada en mayo de 2027, todas con salida el 30 de junio.",
+    "limit": "Dos anuncios de Spacest, con cobro por quincenas o por días. Se excluyen la fianza y las comisiones.",
+    "short": "Entradas en mayo de 2027",
+    "language": "Idioma",
+    "apartment": "Piso",
+    "studio": "Estudio",
+    "periods": [
+      "Por quincenas",
+      "Por días"
+    ],
+    "hero": [
+      "15 de mayo",
+      "16 de mayo",
+      "Diferencia"
+    ],
+    "basis": "Alquiler de mayo y junio. Dos anuncios de Valencia con suministros indicados como incluidos.",
+    "compare": "¿Compensa esperar?",
+    "how": "Elige dos fechas de entrada entre las comprobadas. Si llegas antes, indica lo que pagarías por noche por otro alojamiento. Los 80 € iniciales son un ejemplo que puedes cambiar.",
+    "from": "Primera entrada",
+    "to": "Entrada posterior",
+    "night": "Coste por noche en €",
+    "month": "de mayo",
+    "nights": [
+      "noche",
+      "noches"
+    ],
+    "first": "Desde el {a} de mayo",
+    "second": "Desde el {b} de mayo",
+    "extra": "Alojamiento provisional",
+    "result": [
+      "Ahorras {v}",
+      "Gastas {v} más",
+      "Mismo coste"
+    ],
+    "limitLabel": "Máximo por noche para no pagar más",
+    "tag": "Al entrar más tarde",
+    "empty": "Escribe un importe de 0 a 9.999,99 € con dos decimales como máximo.",
+    "legend": "La salida se mantiene el 30 de junio. La diferencia incluye el alojamiento provisional indicado. No se suman mudanzas ni comisiones.",
+    "reset": "Restablecer ejemplo",
+    "share": "Enlace a esta comparación",
+    "details": "¿Cuándo empieza a contar el alquiler?",
+    "text1": "El 15 de mayo es sábado. Para esa entrada, el primer piso muestra el 1 de mayo como inicio del cobro. Al elegir el domingo 16, el cobro arranca el 16. La renta de mayo baja de 1.860 € a 960 €. Junio sigue en 1.860 €.",
+    "text2": "En el estudio se cobra desde el día elegido. Al pasar del 15 al 16, mayo baja de 768 € a 723 €. Junio cuesta 1.400 € en ambos casos. Con una noche de 80 €, el cambio de fecha sale 35 € más caro.",
+    "col": [
+      "Entrada en mayo",
+      "Desde el día",
+      "Mayo",
+      "Alquiler",
+      "Renta de mayo y junio en euros. El día de inicio es el que figura en el primer tramo del desglose."
+    ],
+    "selection": "¿Qué anuncios admitían un solo mes?",
+    "why": "CatCasa encontró 15 anuncios de larga estancia en Valencia, 8 habitaciones y 7 viviendas completas. Entre los 4 pisos y los 3 estudios, 4 exigían al menos tres meses, 1 exigía dos y 2 admitían un mes. La búsqueda de corta estancia no devolvió resultados. Para unos días conviene revisar otras opciones.",
+    "audit": "Como control, del 1 al 31 de mayo las rentas eran 1.860 € y 1.400 €. El primer anuncio figuraba en CatCasa a 1.850 €. Spacest y el desglose de mayo mostraban 1.860 €. La comparación usa las cifras del desglose.",
+    "money": "¿Qué falta por confirmar?",
+    "cash": "El primer piso indicaba un anticipo de 1.860 € y una fianza de 700 €. En el estudio eran 1.400 € y 900 €. El cálculo evita sumar dos veces el anticipo. Confirma cómo se descontará, las condiciones de devolución de la fianza y la tarifa de protección que se calcula en el momento del pago.",
+    "ask": "La cabecera del desglose muestra la salida el 1 de julio, aunque el último tramo de renta termina el 30 de junio. Antes de reservar conviene preguntar",
+    "sources": "Fuentes y cálculos",
+    "meta": "CatCasa consultó los anuncios dos veces el 18 de diciembre de 2026 UTC sin enviar solicitudes de alquiler. Los importes corresponden a estos dos anuncios. No se puede deducir el precio de mercado ni la disponibilidad futura.",
+    "data": "Datos para descargar",
+    "refs": [
+      "Búsqueda en Valencia, en inglés",
+      "Piso en Spacest",
+      "Estudio en Spacest",
+      "Guía de la UPV para estudiantes de intercambio",
+      "Habitaciones en Valencia y Madrid"
+    ],
+    "files": [
+      "7 estancias mínimas",
+      "18 desgloses",
+      "56 cambios de fecha"
+    ],
+    "saved": "Tus valores solo se usan en el navegador y en el enlace que decidas compartir.",
+    "nav": [
+      "Estudios",
+      "Explorar",
+      "Método",
+      "Datos"
+    ]
+  },
+  "en": {
+    "lang": "en",
+    "date": "18 Dec 2026",
+    "place": "Valencia / Spain",
+    "title": "Renting in Valencia. Move in on 15 or 16 May?",
+    "intro": "A one-day shift cut the apartment rent by €900 and the studio rent by €45. CatCasa tried eight start dates in May 2027, all with 30 June selected as the end date.",
+    "limit": "Two Spacest listings with different billing periods. Deposits and service fees excluded.",
+    "short": "Move-in dates in May 2027",
+    "language": "Language",
+    "apartment": "Apartment",
+    "studio": "Studio",
+    "periods": [
+      "Half-month billing",
+      "Daily billing"
+    ],
+    "hero": [
+      "15 May",
+      "16 May",
+      "Difference"
+    ],
+    "basis": "May and June rent. Both listings in Valencia showed utilities as included.",
+    "compare": "Is it worth waiting?",
+    "how": "Choose two of the start dates CatCasa tested. If you still arrive on the earlier date, enter the price of another place to stay per night. The €80 shown is an example you can change.",
+    "from": "Earlier date",
+    "to": "Later date",
+    "night": "Price per night in €",
+    "month": "May",
+    "nights": [
+      "night",
+      "nights"
+    ],
+    "first": "From {a} May",
+    "second": "From {b} May",
+    "extra": "Temporary stay",
+    "result": [
+      "Save {v}",
+      "Pay {v} more",
+      "Same cost"
+    ],
+    "limitLabel": "Highest nightly price that keeps the later move within the first budget",
+    "tag": "Moving in later",
+    "empty": "Enter €0 to €9,999.99 with up to two decimal places.",
+    "legend": "Both options end on 30 June. The difference includes any temporary stay entered above. Moving costs and service fees are separate.",
+    "reset": "Reset example",
+    "share": "Link to this comparison",
+    "details": "Which day does the rent start?",
+    "text1": "For a Saturday 15 May move, the apartment’s first rent line starts on 1 May. Pick Sunday 16 May and that line starts on the 16th. May drops from €1,860 to €960. June stays at €1,860.",
+    "text2": "The studio’s rent starts on the selected day. Moving from the 15th to the 16th cuts May from €768 to €723. June costs €1,400 either way. At €80 for one night elsewhere, waiting costs €35 more.",
+    "col": [
+      "May start",
+      "Billed from",
+      "May",
+      "Rent",
+      "May and June rent in euros. The day in the second column comes from the first rent line."
+    ],
+    "selection": "Which listings allowed just one month?",
+    "why": "CatCasa found 15 long-term listings in Valencia, including 8 rooms and 7 entire homes. Of the 4 apartments and 3 studios, 4 required at least three months, 1 required two and 2 allowed one. The short-stay search returned no matches. A visitor staying a few days would need other options.",
+    "audit": "For a full month from 1 to 31 May, the rent lines showed €1,860 and €1,400. CatCasa displayed €1,850 for the apartment. Both Spacest and the May breakdown showed €1,860. All calculations here use the breakdown.",
+    "money": "What still needs confirming?",
+    "cash": "The apartment showed an advance of €1,860 and a €700 deposit. For the studio these were €1,400 and €900. The calculation counts the rent only once. Check how the advance is credited, when the deposit is refunded and how much the protection fee adds at payment.",
+    "ask": "The payment summary header shows 1 July while the last rent line ends on 30 June. A useful question for the provider in Spanish is",
+    "sources": "Sources and calculations",
+    "meta": "CatCasa checked the listings twice on 18 December 2026 UTC without submitting rental requests. The figures apply to these examples. They cannot establish market prices or future availability.",
+    "data": "Download the data",
+    "refs": [
+      "Search Valencia",
+      "Apartment on Spacest",
+      "Studio on Spacest",
+      "UPV housing guidance for exchange students",
+      "Rooms in Valencia and Madrid, in Spanish"
+    ],
+    "files": [
+      "7 minimum terms",
+      "18 payment schedules",
+      "56 date changes"
+    ],
+    "saved": "Your assumptions stay in the browser and in the link you choose to share.",
+    "nav": [
+      "Studies",
+      "Explore",
+      "Methods",
+      "Data"
+    ]
+  },
+  "zh": {
+    "lang": "zh-Hans",
+    "date": "2026 年 12 月 18 日",
+    "place": "瓦伦西亚 / 西班牙",
+    "title": "瓦伦西亚租房，5 月 15 日还是 16 日入住？",
+    "intro": "晚一天入住，一套公寓的租金少 €900，另一套开间只少 €45。CatCasa 试了 2027 年 5 月的 8 个入住日，均选 6 月 30 日离开。",
+    "limit": "Spacest 两条挂牌分别按半月和按日计租，比较时不含押金与服务费。",
+    "short": "2027 年 5 月入住",
+    "language": "语言",
+    "apartment": "公寓",
+    "studio": "开间",
+    "periods": [
+      "半月起算",
+      "按日计租"
+    ],
+    "hero": [
+      "5 月 15 日",
+      "5 月 16 日",
+      "差额"
+    ],
+    "basis": "比较 5 月和 6 月两笔租金。两条瓦伦西亚挂牌均写明租金包含水电杂费。",
+    "compare": "晚入住几天划算吗？",
+    "how": "从已查过的日期里选两个。如果仍然要提前到达，请填入这几晚另找住处的每晚费用。默认的 €80 是可改的示例。",
+    "from": "较早入住",
+    "to": "较晚入住",
+    "night": "每晚住宿费（欧元）",
+    "month": "5 月",
+    "nights": [
+      "晚",
+      "晚"
+    ],
+    "first": "5 月 {a} 日起租",
+    "second": "5 月 {b} 日起租",
+    "extra": "临时住宿费",
+    "result": [
+      "省 {v}",
+      "多花 {v}",
+      "花费相同"
+    ],
+    "limitLabel": "要控制在原预算内，每晚最多花",
+    "tag": "选择较晚入住",
+    "empty": "请输入 0 至 9,999.99 欧元的金额，最多两位小数。",
+    "legend": "两次均选择 6 月 30 日离开。差额计入了填写的临时住宿费，搬家费和平台服务费另计。",
+    "reset": "恢复示例",
+    "share": "本次比较的链接",
+    "details": "租金从哪一天开始算？",
+    "text1": "选 5 月 15 日星期六入住，公寓的第一笔租金从 5 月 1 日算起。换到星期日 16 日，租金从 16 日算起。5 月的租金从 €1,860 降到 €960。6 月都是 €1,860。",
+    "text2": "开间从选定的入住日当天计租。入住从 15 日推到 16 日，5 月租金从 €768 降到 €723。6 月都是 €1,400。若另外住一晚花 €80，晚一天入住会多花 €35。",
+    "col": [
+      "5 月入住日",
+      "起算日",
+      "5 月租金",
+      "两月租金",
+      "5 月和 6 月的租金，单位为欧元。第二列是第一笔租金的起算日。"
+    ],
+    "selection": "哪些房源接受只租一个月？",
+    "why": "CatCasa 瓦伦西亚长租搜索有 15 条挂牌，包括 8 个房间和 7 套整租。4 套公寓和 3 套开间里，4 条至少租三个月，1 条至少两个月，2 条可租一个月。短租搜索当时没有结果。只住几天的访客还需要找其他选择。",
+    "audit": "另选 5 月 1 日至 31 日，整月租金分别为 €1,860 和 €1,400。公寓在 CatCasa 上标为 €1,850，Spacest 广告和 5 月明细都写 €1,860。本页按明细计算。",
+    "money": "还要向房源方确认什么？",
+    "cash": "公寓列出 €1,860 预付和 €700 押金，开间分别是 €1,400 和 €900。同一笔租金在计算中只计一次。请确认预付款如何抵扣、押金退还条件和支付时才计算的保障服务费。",
+    "ask": "明细顶部的离开日是 7 月 1 日，最后一笔租金算到 6 月 30 日。可用这句西班牙语询问起租日和最后计费日。",
+    "sources": "来源和计算方法",
+    "meta": "CatCasa 于 2026 年 12 月 18 日 UTC 核对两轮，未提交租赁申请。金额只适用于这两个例子，无法推断全市行情或未来可订状态。",
+    "data": "下载数据",
+    "refs": [
+      "瓦伦西亚房源搜索",
+      "Spacest 公寓",
+      "Spacest 开间",
+      "瓦伦西亚理工大学交换生住宿指引",
+      "瓦伦西亚与马德里的房间租金对比，西班牙语"
+    ],
+    "files": [
+      "7 条最低租期",
+      "18 份租金明细",
+      "56 组日期变化"
+    ],
+    "saved": "这些假设值只保存在浏览器和你主动分享的链接中。",
+    "nav": [
+      "研究文章",
+      "查询数据",
+      "统计方法",
+      "数据表"
+    ]
+  }
+}
