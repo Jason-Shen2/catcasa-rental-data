@@ -4,6 +4,21 @@
 
 CatCasa counted advertised monthly rents in its public long-term rental catalogue on 17 December 2026 UTC. This repository publishes aggregate CSV tables, an offline checker and the source for the project documentation.
 
+## Renting for a term in Tokyo
+
+[English](https://jason-shen2.github.io/catcasa-rental-data/tokyo-stay/) · [日本語](https://jason-shen2.github.io/catcasa-rental-data/tokyo-stay/ja.html) · [中文](https://jason-shen2.github.io/catcasa-rental-data/tokyo-stay/zh.html) · [Italiano](https://jason-shen2.github.io/catcasa-rental-data/tokyo-stay/it.html)
+
+CatCasa repeated its public Tokyo catalogue and long-term search checks in opposite orders between 12:37:31 and 12:38:27 UTC on 18 December 2026. The 1,078 XROSS HOUSE ads had 1,094 quoted options in Japanese, English and Chinese. One apartment had conflicting initial-fee information and was excluded. The remaining 1,077 ads offer 983 furnished apartments, 88 private rooms, 15 dorm options and seven semi-private options. Sixteen ads quote two room types. Two apartments list no station walk. Station descriptions changed between this and the earlier 00:32 UTC check.
+
+The model uses one [standard entry charge](https://x-house.co.jp/flow/) and one [tax-inclusive exit charge](https://x-house.co.jp/faq/cansellation/70/) for an ordinary stay. They total ¥105,000 for an apartment and ¥46,500 for a share house option. Take the monthly amount left after any reserve, multiply by the number of full months and subtract both charges. Divide by the months and round down to whole yen. For five months at ¥80,000 without a reserve this gives ¥59,000 or ¥70,700. Only six furnished apartments and 66 private rooms start within these limits. Six apartments and 61 private rooms fit at the upper end too.
+
+- [Grouped prices](docs/tokyo-stay/price-groups.csv) has 238 rows. The weight `quotes` counts options with the same type, shortest stated walk band, monthly endpoints and fee schedule. Monthly endpoints include quoted common and support charges. Only the inclusive exit amount enters the calculation.
+- [Budget tests](docs/tokyo-stay/term-budgets.csv) has 4,608 rows for four types, four walk limits, twelve durations and 24 monthly limits. `any` removes that filter. Each pair of counts tests the low and high endpoints separately at three stages, from recurring charges alone through both fees.
+- [Stay medians](docs/tokyo-stay/term-medians.csv) has 192 rows. Each median is over all applicable options before applying a budget limit. The first two medians are monthly and the last two include both one-off charges.
+- Run `python3 -B verify_stay.py` to reconstruct the tables from the grouped data offline. The local calculator also accepts a reserve for costs outside the quoted amounts. Its share link keeps the settings in a URL fragment.
+
+The study excludes promotions, partial months, renewals, transfers, individually priced services, guarantor costs, transport and separately charged utilities or internet. Confirm the dates, payment schedule, notice, conditions, availability and exact fees with the operator. These are asking prices from a single provider.
+
 ## Which Lisbon room ads work for two study locations?
 
 [Português](https://jason-shen2.github.io/catcasa-rental-data/lisboa/) · [English](https://jason-shen2.github.io/catcasa-rental-data/lisboa/en.html) · [Italiano](https://jason-shen2.github.io/catcasa-rental-data/lisboa/it.html) · [中文](https://jason-shen2.github.io/catcasa-rental-data/lisboa/zh.html) · [Interactive map](https://umap.openstreetmap.fr/pt/map/lisboa-de-metro-10-locais-de-estudo-e-50-estacoes-_1499248)

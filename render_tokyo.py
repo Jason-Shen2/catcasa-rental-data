@@ -75,6 +75,10 @@ def place_name(q, values):
 def render(q, data):
     lang = q["lang"]
     base = url(q)
+    stay_label = {"ja": "初期費用と解約事務手数料を含めて、1〜12か月の予算を計算する",
+                  "zh-Hans": "把入住费和退租手续费算进去，比较一到十二个月的总预算",
+                  "en": "Include standard move-in and move-out fees for a stay of 1–12 months"}[lang]
+    stay_file = "" if lang == "en" else q["file"]
     t = lambda k: h(q[k])
     edition = {"ja": "ja/", "en": "en/", "zh-Hans": ""}[lang]
     alternate = "".join(f'<link rel="alternate" hreflang="{p["lang"]}" href="{url(p)}">' for p in PAGES)
@@ -168,7 +172,7 @@ def render(q, data):
 <div><h2>{t('mid')}</h2><p>{t('midIntro')}</p><p>{t('small')}</p></div>
 <div class="sheet" tabindex="0" role="region" aria-label="{t('midCaption')}">
 <table id="medians"><caption>{t('midCaption')}</caption>{headers(q,['column','colN','rents','monthly','spans'])}<tbody>{summary_rows}</tbody></table></div></section>
-<section><div class="read"><h2>{t('dual')}</h2><p>{t('dualText')}</p><p>{t('dualMore')}</p><p><a href="../tokyo-room-budget.html" hreflang="ja">{t('old')} ↗</a></p></div></section>
+<section><div class="read"><h2>{t('dual')}</h2><p>{t('dualText')}</p><p>{t('dualMore')}</p><p><a href="../tokyo-stay/{stay_file}">{h(stay_label)} ↗</a></p><p><a href="../tokyo-room-budget.html" hreflang="ja">{t('old')} ↗</a></p></div></section>
 <section id="places">
 <h2>{t('places')}</h2>
 <p class="areaIntro">{t('areaIntro')}</p>
