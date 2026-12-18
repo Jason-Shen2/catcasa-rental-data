@@ -4,6 +4,14 @@
 
 CatCasa counted advertised monthly rents in its public long-term rental catalogue on 17 December 2026 UTC. This repository publishes aggregate CSV tables, an offline checker and the source for the project documentation.
 
+## Can a cheaper room in Vimodrone cost more with an M2 pass?
+
+A 26-year-old student buying new passes spends €842 a month for a hypothetical €820 Milan room and the €22 city pass. An €800 room in Vimodrone plus the €50 Mi1–Mi3 pass adds up to €850. That is €40 more over five months. Other concessions, annual passes and existing valid passes can change the result.
+
+[Italiano](https://jason-shen2.github.io/catcasa-rental-data/vimodrone-milano-m2.html#it) · [English](https://jason-shen2.github.io/catcasa-rental-data/vimodrone-milano-m2.html#en) · [中文](https://jason-shen2.github.io/catcasa-rental-data/vimodrone-milano-m2.html#zh) · [454 allocations of calendar months](docs/vimodrone/monthly-passes.csv)
+
+The CSV states costs in euro cents. It uses three pairs of fares and covers one to twelve complete calendar months. A positive `vimodrone_minus_milan_cents` means Milan costs less. The maximum monthly housing cost in Vimodrone rounds down to cents. The example rents are hypothetical. ATM fares were checked on 18 December 2026. Run `node verify_vimodrone.cjs` after building to check the calculations.
+
 ## Where would an extra €50 bring more room ads in Milan?
 
 With a monthly limit of €800 near both NABA and IED Sciesa, the 17 December snapshot has seven distinct room ads. Raising the limit to €850 only at NABA adds one. Raising it only at Sciesa adds none. This compares two areas where one person could live. A student who needs to attend both still needs to check each journey.

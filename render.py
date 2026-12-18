@@ -14,6 +14,7 @@ import family
 import bus
 import paris_budget
 import milan_limits
+import vimodrone
 import cross
 from itertools import combinations
 from html import escape as esc
@@ -57,7 +58,7 @@ MARK = """<svg aria-hidden="true" viewBox="0 0 40 40" fill="none">
 PAGES = []
 RENTS, CAPS = verify()
 PAIRS = {(r["line_a"], r["line_b"], int(r["ceiling_eur"])): r for r in read("milan-line-pairs")}
-NOTES = json.loads((ROOT / "notes.json").read_text(encoding="utf-8")) + [ostuni.NOTE] + classrooms.NOTES + [valencia.NOTE, v1.NOTE, cash.NOTE, family.NOTE, cross.NOTE, bus.NOTE, paris_budget.NOTE, milan_limits.NOTE]
+NOTES = json.loads((ROOT / "notes.json").read_text(encoding="utf-8")) + [ostuni.NOTE] + classrooms.NOTES + [valencia.NOTE, v1.NOTE, cash.NOTE, family.NOTE, cross.NOTE, bus.NOTE, paris_budget.NOTE, milan_limits.NOTE, vimodrone.NOTE]
 
 
 def as_json(value):
@@ -92,6 +93,9 @@ def page(filename, title, description, body, language="en", schema=None):
     if filename == cross.SLUG + ".html":
         atlas_css = '\n<link rel="stylesheet" href="milan-cross/read.css">'
         footer_day, date = cross.STAMP, cross.NOTE["date"]
+    if filename == vimodrone.SLUG + ".html":
+        atlas_css = '\n<link rel="stylesheet" href="vimodrone/layout.css">'
+        footer_day, date = vimodrone.STAMP, vimodrone.NOTE["date"]
     if filename == milan_limits.SLUG + ".html":
         atlas_css = '\n<link rel="stylesheet" href="milan-limits/layout.css">'
         footer_day, date = milan_limits.STAMP, milan_limits.NOTE["date"]
@@ -273,6 +277,8 @@ def article_table(note):
 def article(note):
     if note["slug"] == cross.SLUG:
         return cross.publish(page, as_json, ORG)
+    if note["slug"] == vimodrone.SLUG:
+        return vimodrone.publish(page, as_json, ORG)
     if note["slug"] == milan_limits.SLUG:
         return milan_limits.publish(page, as_json, ORG)
     if note["slug"] == paris_budget.SLUG:
@@ -434,6 +440,7 @@ def methods():
 <p>The 57 city and type groups contain 870 ads across 36 markets. Of those, 35 groups covering 792 ads meet the five-ad threshold. Milan adds 52 overlapping campus and metro views, 48 of which meet that threshold. Never add those views to city totals.</p>
 <h2 id="sample-versions">Why do earlier CatCasa counts differ?</h2>
 <p><strong>Walking to two Milan addresses.</strong> On 18 December 2026, CatCasa compared 56 Spacest room ads in Milan at 37 distinct map points. Try the <a href="bocconi-room-walking-time.html">Bocconi classroom comparison</a> or <a href="bicocca-stanza-u1-u16.html" lang="it">una stanza per U1 e U16 in Bicocca</a>. Both require a walk within the stated limit each way for both addresses. Station travel is a separate calculation. <a href="{classrooms.META}">Seven source tables and documentation</a>.</p>
+<p><strong>Housing and the M2 fare boundary.</strong> The <a href="vimodrone-milano-m2.html#en">Milan and Vimodrone comparison</a> uses two hypothetical monthly housing costs and three pairs of ATM pass prices checked on 18 December 2026. The <a href="vimodrone/monthly-passes.csv" download>454 rows</a> cover all ways to allocate one to twelve calendar months among those pairs. For any one traveller, use only combinations for which they qualify. Prices are in euro cents. The housing limit for Vimodrone rounds down so the combined cost stays within the Milan total.</p>
 <p><strong>Different limits at two campuses.</strong> Each room ID had one asking rent across campus searches. When the two limits differ, an ID must meet the lower limit to appear in both results. The <a href="milan-campus-budgets.html#en">two rent limits calculator</a> uses 45 pairs of campus areas with at least five room ads on each side before filtering. The <a href="milan-limits/milan-room-limits.csv" download>4,500 combinations</a> include 450 checks where the limits are equal. All 450 reproduce the original counts.</p>
 <p><strong>Campus and metro searches.</strong> For the <a href="milan-campus-after-metro.html">65 campus and line pairs</a>, subtract the shared count from the second search to find additional IDs. Use the room sample for the 17 December 2026 Milan catalogue. <a href="milan-campus-after-metro.html#rents">Read the 52 sample sizes and asking rents</a> and <a href="milan-campus-after-metro.html#lines">the 110 metro pairs</a> as HTML.</p>
 <p><strong>Five months in Paris.</strong> The <a href="paris-studio-cinq-mois.html#en">deposit comparison</a> assumes two hypothetical furnished studios with monthly advance payments, a fixed charge for each lease and full return of the deposit. The <a href="paris-budget/scenarios.csv">1,540 scenarios</a> vary separate bills, the deposit, one-off expenses and available cash. These examples are independent of the four Paris studio ads in the December sample.</p>

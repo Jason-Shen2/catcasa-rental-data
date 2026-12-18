@@ -8,11 +8,12 @@ PLACES = {
     "berlin":"Berlin", "bologna":"Bologna", "florence":"Florence", "gaeta":"Gaeta",
     "lisbon":"Lisbon", "madrid":"Madrid", "milan":"Milan", "montesilvano":"Montesilvano",
     "ostuni":"Ostuni", "padua":"Padua", "paris":"Paris", "pescara":"Pescara", "porto":"Porto",
-    "rome":"Rome", "tokyo":"Tokyo", "turin":"Turin", "valencia":"Valencia",
+    "rome":"Rome", "tokyo":"Tokyo", "turin":"Turin", "valencia":"Valencia", "vimodrone":"Vimodrone",
 }
 NAMES = {"en":"English","it":"Italiano","zh":"中文","fr":"Français","es":"Español",
          "pt":"Português","ja":"日本語","de":"Deutsch"}
 CITIES = {
+    "vimodrone-milano-m2":"milan vimodrone",
     "milan-campus-budgets":"milan",
     "paris-studio-cinq-mois":"paris",
     "madrid-roma":"madrid rome", "polimi-bovisa-leonardo":"milan", "tokyo-room-budget":"tokyo",
@@ -30,6 +31,7 @@ CITIES = {
     "milan-campus-after-metro":"milan", "ostuni-villanova-autobus-famiglie":"ostuni",
 }
 LOCAL = {
+    "vimodrone-milano-m2":"vimodrone",
     "milan-campus-budgets":"milan_limits",
     "paris-studio-cinq-mois":"paris_budget",
     "paris-petit-echantillon":"paris_access", "ostuni-affitto-annuale":"ostuni",
@@ -92,6 +94,9 @@ def lang(k):
 
 
 TOPICS = {
+    "vimodrone-milano-m2": {
+        "it":"Vimodrone · Milano e la M2", "en":"Vimodrone · Milan and the M2", "zh":"Vimodrone · 米兰 M2 沿线"
+    },
     "milan-room-comparison-calculator": {
         "en": "Milan · Deposit and commute",
         "it": "Milano · Deposito e tragitto",

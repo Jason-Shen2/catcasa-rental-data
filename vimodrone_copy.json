@@ -1,0 +1,305 @@
+{
+  "it": {
+    "lang": "it",
+    "name": "Italiano",
+    "date": "18 dicembre 2026",
+    "place": "Vimodrone · Milano e la M2",
+    "title": "Affitto a Vimodrone, bastano 20 € in meno al mese per risparmiare?",
+    "intro": "A 26 anni, una stanza da 800 € a Vimodrone può costare 8 € al mese in più di una da 820 € a Milano. Cambia il prezzo dell’abbonamento per andare a lezione. In cinque mesi la differenza arriva a 40 €.",
+    "limit": "Esempio di CatCasa con canoni ipotetici e abbonamenti mensili ATM, tariffe verificate il 18 dicembre 2026.",
+    "kicker": "Milano e hinterland",
+    "by": "CatCasa · Affitti e trasporti",
+    "guide": "Scegli un esempio",
+    "presets": [
+      "Tariffe ordinarie",
+      "A 24 anni",
+      "A 26 anni",
+      "Cambio di fascia"
+    ],
+    "reset": "Ripristina i valori",
+    "fields": "Due offerte per una stanza",
+    "fieldNote": "Inserisci la spesa mensile per una persona in euro, comprese le spese ricorrenti. Lascia fuori abbonamenti, depositi e costi una tantum.",
+    "labels": [
+      "Milano",
+      "Vimodrone"
+    ],
+    "calendar": "Quanti mesi per tariffa?",
+    "calendarNote": "Indica i mesi interi in cui useresti ciascuna coppia di abbonamenti. Somma da 1 a 12 mesi. I prezzi sono in euro al mese.",
+    "mm": "Mesi",
+    "type": "Tariffe",
+    "city": "Urbano",
+    "zone": "Mi1–Mi3",
+    "tiers": [
+      "Ordinaria",
+      "Entrambi ridotti",
+      "Solo urbano ridotto"
+    ],
+    "examples": [
+      "Si pagano entrambi gli abbonamenti a tariffa piena.",
+      "A 24 anni uno studente con diritto a entrambe le riduzioni paga 22 € o 37,50 € al mese.",
+      "A 26 anni uno studente che compra nuovi abbonamenti può ancora usare la tariffa urbana under 27. Per Mi1–Mi3 si applicano qui i 50 € ordinari.",
+      "Due mesi con entrambe le riduzioni, poi tre mesi con la sola riduzione urbana. Si assume che i titoli precedenti siano già scaduti."
+    ],
+    "outcome": "Confronto su {n} mesi",
+    "outcomeOne": "Confronto su un mese",
+    "best": "{place} costa meno",
+    "tie": "Stesso costo totale",
+    "bill": "Alloggio più abbonamenti",
+    "places": [
+      "Milano",
+      "Vimodrone"
+    ],
+    "costs": [
+      "Alloggio",
+      "Abbonamenti",
+      "Totale"
+    ],
+    "threshold": "Canone massimo a Vimodrone per non spendere di più",
+    "monthly": "al mese",
+    "premium": "L’abbonamento per Vimodrone costa {p} in più nel periodo scelto. L’alloggio deve costare almeno {t} in meno ogni mese.",
+    "high": "La differenza tra gli abbonamenti supera il costo dell’alloggio a Milano. Con questi dati non c’è un prezzo pari o superiore a zero che permetta il pareggio.",
+    "round": "La soglia è arrotondata per difetto al centesimo. Il risparmio richiesto è arrotondato per eccesso.",
+    "badRent": "Inserisci entrambi gli importi da 0 a 99.999,99 €. Usa al massimo due decimali, senza separatore delle migliaia.",
+    "badMonths": "Usa mesi interi da 0 a 12 per riga. Il totale deve essere compreso tra 1 e 12.",
+    "private": "I valori restano nella pagina e non entrano nell’indirizzo condiviso.",
+    "nojs": "La pagina mostra l’esempio dei 26 anni. Attiva JavaScript per modificare i dati oppure consulta la tabella in fondo.",
+    "why": "Cascina Gobba e Cascina Burrona sono due confini diversi",
+    "why1": "Sulla M2 verso Gessate, l’abbonamento urbano per Milano arriva a Cascina Gobba compresa. Vimodrone è nella zona Mi3. Il biglietto ordinario Mi1–Mi3 da 2,20 € arriva fino a Cascina Burrona. Per valutare una stanza conta il limite del titolo che usi ogni giorno.",
+    "why2": "Il confronto presuppone viaggi regolari tra Vimodrone e Milano oppure solo entro il Comune di Milano. Per pochi giorni di presenza conviene contare le singole corse. Qui si escludono abbonamenti annuali, agevolazioni ISEE, altri sconti, costo della tessera e tempo di viaggio.",
+    "age": "A 26 anni cambia il conto",
+    "age1": "Per un nuovo mensile, lo sconto giovani urbano riguarda chi non ha ancora compiuto 27 anni. La riduzione del 25% sul mensile Mi1–Mi3 riguarda chi ha meno di 26 anni. Se possiedi già un titolo agevolato, controlla la scadenza prima di cambiare fascia. I titoli validi acquistati con il requisito anagrafico possono durare fino alla scadenza naturale.",
+    "age2": "Nell’esempio con il solo urbano ridotto, a Milano si spendono 820 + 22 = 842 € al mese. A Vimodrone si spendono 800 + 50 = 850 €. A parità di spese, per pareggiare il costo di Milano servirebbe un alloggio da 792 € a Vimodrone.",
+    "table": "Cinque mesi con gli stessi due canoni",
+    "tableNote": "Milano 820 € e Vimodrone 800 € al mese. Esempi ipotetici.",
+    "headers": [
+      "Caso",
+      "Extra trasporti al mese",
+      "Scelta meno cara in 5 mesi"
+    ],
+    "caseNames": [
+      "Tariffa ordinaria",
+      "24 anni",
+      "26 anni"
+    ],
+    "check": "Se l’annuncio indica «da privato» e «libero subito»",
+    "prompt": "«Il canone comprende le spese condominiali? Quali utenze restano a mio carico? Chi firma il contratto, da quando posso entrare e a quanto ammontano deposito ed eventuale commissione? A quale ingresso della M2 si arriva a piedi?»",
+    "check2": "Chiedi una risposta scritta per entrambe le offerte. Verifica se l’inserzionista è il proprietario, un intermediario o un partner e controlla la data di consegna delle chiavi. La presenza di un annuncio nella ricerca non conferma questi dettagli.",
+    "math": "Fonti e calcolo",
+    "method": "CatCasa ha confrontato due preventivi inventati. Per ogni città il totale è il costo mensile dell’alloggio moltiplicato per i mesi, più la somma degli abbonamenti. Per il pareggio, dividi il maggior costo dei trasporti per il numero di mesi. Le mensilità sono mesi di calendario completi.",
+    "refs": [
+      "ATM · Abbonamenti urbani",
+      "ATM · Seleziona Mi1–Mi3",
+      "Agenzia TPL · Sconti STIBM",
+      "ATM per i giovani · pp. 4 e 6",
+      "ATM · Biglietti ed estensione della M2",
+      "ATM · Vimodrone in Mi3, p. 7"
+    ],
+    "data": "Scarica 454 combinazioni di mesi",
+    "code": "Verifica i calcoli",
+    "browse": "Consulta gli annunci su CatCasa",
+    "compare": "Aggiungi deposito e spese iniziali",
+    "more": "Il confronto tra due sedi universitarie"
+  },
+  "en": {
+    "lang": "en",
+    "name": "English",
+    "date": "18 December 2026",
+    "place": "Vimodrone · Milan and the M2",
+    "title": "Does €20 less rent in Vimodrone make it cheaper than Milan?",
+    "intro": "For a 26-year-old commuter, an €800 room in Vimodrone can cost €8 more a month than an €820 room in Milan. The difference comes from the transport passes. Over five months it adds up to €40.",
+    "limit": "CatCasa used hypothetical rents and monthly ATM pass prices checked on 18 December 2026.",
+    "kicker": "Milan and its suburbs",
+    "by": "CatCasa · Rent and transport",
+    "guide": "Try an example",
+    "presets": [
+      "Standard fares",
+      "Age 24",
+      "Age 26",
+      "Changing fares"
+    ],
+    "reset": "Reset example",
+    "fields": "Two monthly room quotes",
+    "fieldNote": "Enter one person’s monthly housing cost in euros, including recurring bills. Leave out travel passes, deposits and one-off expenses.",
+    "labels": [
+      "Milan",
+      "Vimodrone"
+    ],
+    "calendar": "Months at each fare",
+    "calendarNote": "Enter the number of full calendar months you would use each pair of passes. Choose 1 to 12 months in total. Prices are in euros per month.",
+    "mm": "Months",
+    "type": "Fares",
+    "city": "City",
+    "zone": "Mi1–Mi3",
+    "tiers": [
+      "Standard",
+      "Both reduced",
+      "City only reduced"
+    ],
+    "examples": [
+      "Both passes are at their full prices.",
+      "A 24-year-old student eligible for both discounts would pay €22 or €37.50 a month.",
+      "A 26-year-old buying new passes still qualifies for the under-27 city rate. The example uses the standard €50 for Mi1–Mi3.",
+      "Two months with both discounts, then three months with only the city discount. This assumes any previous passes have expired."
+    ],
+    "outcome": "Over {n} months",
+    "outcomeOne": "Over one month",
+    "best": "{place} costs less",
+    "tie": "Equal totals",
+    "bill": "Housing and travel passes",
+    "places": [
+      "Milan",
+      "Vimodrone"
+    ],
+    "costs": [
+      "Housing",
+      "Passes",
+      "Total"
+    ],
+    "threshold": "Highest monthly housing cost in Vimodrone to stay within the Milan total",
+    "monthly": "per month",
+    "premium": "The Vimodrone passes cost {p} more in total. Housing must save at least {t} each month.",
+    "high": "The extra cost of the passes exceeds the price of housing in Milan. Even free housing in Vimodrone would cost more once travel is included.",
+    "round": "The housing limit rounds down to the nearest cent. Required savings round up.",
+    "badRent": "Enter both amounts between €0 and €99,999.99. Use up to two decimals and no thousands separator.",
+    "badMonths": "Enter whole numbers from 0 to 12 on each line. The total must be 1 to 12 months.",
+    "private": "Your inputs stay on the page and are excluded from shared links.",
+    "nojs": "The page shows the age 26 example. Enable JavaScript to edit or use the table below.",
+    "why": "Why Cascina Gobba and Cascina Burrona both matter",
+    "why1": "On the M2 towards Gessate, a Milan city pass covers the trip as far as Cascina Gobba. Vimodrone is in zone Mi3. A €2.20 Mi1–Mi3 single ticket covers the ride as far as Cascina Burrona. That wider boundary applies to the ticket, so check the monthly pass separately.",
+    "why2": "The comparison assumes regular travel between Vimodrone and Milan, or entirely within Milan. Occasional commuters should also price individual trips. The calculation excludes annual passes, income-based concessions, other discounts, the cost of the travel card and the time spent commuting.",
+    "age": "What changes at age 26?",
+    "age1": "The city youth pass is for people under 27. The 25% discount on the Mi1–Mi3 monthly pass is for people under 26. If you hold a discounted pass bought while eligible, it can stay valid through its expiry. Check the dates before changing fare bands.",
+    "age2": "With only the city discount, the Milan room plus the pass costs €820 + €22 = €842 a month. The Vimodrone total is €800 + €50 = €850. For the two totals to match, the Vimodrone room including recurring bills would need to cost €792.",
+    "table": "Five months with the same two rents",
+    "tableNote": "Hypothetical housing costs of €820 a month in Milan and €800 in Vimodrone.",
+    "headers": [
+      "Scenario",
+      "Extra travel per month",
+      "Lower five-month cost"
+    ],
+    "caseNames": [
+      "Standard",
+      "Age 24",
+      "Age 26"
+    ],
+    "check": "When a listing says “da privato” and “libero subito”",
+    "prompt": "“Does the rent cover building charges? Which bills would I pay separately? Who signs the contract, when could I move in, and how much are the deposit and any commission? Which M2 entrance can I walk to?”",
+    "check2": "Get written answers for both quotes. Confirm whether you are dealing with the owner, an agent or a partner, and when you would get the keys. A search result alone cannot establish those details.",
+    "math": "Sources and arithmetic",
+    "method": "CatCasa used two hypothetical room offers. Multiply each monthly housing amount by the number of months, then add that location’s pass costs. For the break-even discount, divide the extra travel cost by the number of months. The calculation uses full calendar months.",
+    "refs": [
+      "ATM · Milan city passes",
+      "ATM · Select Mi1–Mi3",
+      "Agenzia TPL · STIBM discounts",
+      "ATM youth guide · pp. 4 and 6",
+      "ATM · Single tickets on the M2",
+      "ATM · Vimodrone in Mi3, p. 7"
+    ],
+    "data": "Download 454 combinations of months",
+    "code": "Verify the arithmetic",
+    "browse": "Browse on CatCasa",
+    "compare": "Add deposits and move-in costs",
+    "more": "Compare two campus areas"
+  },
+  "zh": {
+    "lang": "zh-Hans",
+    "name": "中文",
+    "date": "2026 年 12 月 18 日",
+    "place": "Vimodrone · 米兰 M2 沿线",
+    "title": "住在 Vimodrone 每月少付 20 欧元房租，真的能省钱吗？",
+    "intro": "一名 26 岁的学生住在 Vimodrone，每月住房费 800 欧元。加上去米兰上课的月票，可能比在米兰市内住 820 欧元的单间每月贵 8 欧元。五个月相差 40 欧元。",
+    "limit": "CatCasa 采用假设房租。交通月票按 2026 年 12 月 18 日核对的 ATM 票价计算。",
+    "kicker": "米兰市区和周边",
+    "by": "CatCasa · 房租与交通",
+    "guide": "选择一个算例",
+    "presets": [
+      "普通票",
+      "24 岁",
+      "26 岁",
+      "中途换档"
+    ],
+    "reset": "还原示例",
+    "fields": "比较两间房的月支出",
+    "fieldNote": "请填每人每月的住房费，单位为欧元，包含每月固定杂费。月票、押金和一次性费用另算。",
+    "labels": [
+      "米兰市内",
+      "Vimodrone"
+    ],
+    "calendar": "每种票价适用几个月？",
+    "calendarNote": "按实际可用的月票填整月数，合计 1 至 12 个月。表内金额单位为欧元。",
+    "mm": "月数",
+    "type": "月票档位",
+    "city": "市内",
+    "zone": "Mi1–Mi3",
+    "tiers": [
+      "两地普通票",
+      "两地青年票",
+      "仅市内青年票"
+    ],
+    "examples": [
+      "两边都用普通月票。",
+      "24 岁的学生若符合两种青年票的条件，市内月票 22 欧元，跨区月票 37.50 欧元。",
+      "26 岁的学生新买月票，仍符合市内未满 27 岁的青年票条件。假设无其他优惠，跨区月票按 50 欧元算。",
+      "前两个月两边都有青年优惠，后三个月只享受市内青年优惠。假设之前买的优惠票已经到期。"
+    ],
+    "outcome": "合计 {n} 个月",
+    "outcomeOne": "合计 1 个月",
+    "best": "住在{place}更省",
+    "tie": "两地总支出一样",
+    "bill": "住房费与月票合计",
+    "places": [
+      "米兰市内",
+      "Vimodrone"
+    ],
+    "costs": [
+      "住房费",
+      "月票",
+      "总支出"
+    ],
+    "threshold": "想把总支出控制在米兰方案以内，Vimodrone 每月住房费最多为",
+    "monthly": "每月",
+    "premium": "这段时间跨区月票合计多花 {p}，每月住房费至少要省 {t} 才能抵消。",
+    "high": "跨区月票多出的费用超过了米兰市内的住房费。即使住在 Vimodrone 不付房租，连同交通费计算仍然更贵。",
+    "round": "每月住房上限向下取整到分，需要省下的金额向上取整到分。",
+    "badRent": "两项金额都应在 0 至 99,999.99 欧元之间，最多两位小数，不加千位分隔符。",
+    "badMonths": "每行填 0 至 12 的整数，合计应在 1 至 12 个月之间。",
+    "private": "输入内容只保留在当前页面，不会写入分享网址。",
+    "nojs": "下方展示 26 岁的例子。可启用 JavaScript 修改数值，或直接查文末的表格。",
+    "why": "Cascina Gobba 和 Cascina Burrona 有什么区别？",
+    "why1": "沿 M2 往 Gessate 方向，米兰市内月票有效至 Cascina Gobba 站。Vimodrone 属于 Mi3 票区。2.20 欧元的 Mi1–Mi3 单程票能坐到 Cascina Burrona 站。看房时要另查月票边界，以免低估每天的通勤支出。",
+    "why2": "这里假设经常从 Vimodrone 进米兰，或只在米兰市内出行。偶尔上课可以再算按次买票的费用。未计年票、收入相关优惠、其他折扣、办卡费和通勤时间。",
+    "age": "为什么满 26 岁后会变？",
+    "age1": "米兰市内青年月票面向未满 27 岁的人。Mi1–Mi3 青年月票的七五折优惠要求未满 26 岁。若之前在符合条件时已买优惠票，有效期可能延续到票面到期日，换档前先核对日期。",
+    "age2": "按仅市内享受青年优惠的例子，米兰市内每月是 820 + 22 = 842 欧元，Vimodrone 是 800 + 50 = 850 欧元。其他条件相同，Vimodrone 每月含杂费的住房费降到 792 欧元，两边才打平。",
+    "table": "同样两间房，住五个月",
+    "tableNote": "假设每月住房费在米兰为 820 欧元，在 Vimodrone 为 800 欧元。",
+    "headers": [
+      "情况",
+      "每月交通差价",
+      "五个月哪边省钱"
+    ],
+    "caseNames": [
+      "普通票",
+      "24 岁",
+      "26 岁"
+    ],
+    "check": "写着个人直租和立即入住，还要问什么？",
+    "prompt": "“房租包含物业费吗？哪些账单要另交？合同由谁签，什么时候能入住，押金和可能的佣金各是多少？从住处步行能到 M2 的哪个出入口？”",
+    "check2": "意大利语广告中的 da privato 常指个人发布，libero subito 表示声称可以立即入住。请对两份报价都拿到书面回复，核实对方是房东、中介还是合作方，问清什么时候能拿到钥匙。页面能搜到的房源仍需确认。",
+    "math": "来源与算法",
+    "method": "CatCasa 用两份假设报价演算。每月住房费乘以居住月数，再加上各段月票费用，就是总支出。把交通费差额除以月数，可得住房费每月至少要省多少。按完整自然月计算。",
+    "refs": [
+      "ATM 市内月票",
+      "ATM 选择 Mi1–Mi3 票区",
+      "交通管理局 STIBM 优惠",
+      "ATM 青年票手册第 4、6 页",
+      "ATM 单程票与 M2 边界",
+      "ATM 票区表第 7 页"
+    ],
+    "data": "下载 454 组月数搭配",
+    "code": "核对计算方法",
+    "browse": "在 CatCasa 查看挂牌",
+    "compare": "另算押金与入住费用",
+    "more": "对比米兰两个校区"
+  }
+}
