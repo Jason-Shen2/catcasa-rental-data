@@ -237,6 +237,8 @@ def article(note):
         text.append(f'<p><a href="{link}" hreflang="en">{esc(label)}</a></p>')
     if note["slug"] in ("polimi-bovisa-leonardo", "bovisa-villa-simonetta"):
         text.append('<p><a href="polimi-walk/it.html">Quante stanze distano al massimo 20 minuti a piedi da via Durando 10 o da via La Masa 34?</a> Il confronto include anche via Lambruschini 4 e piazza Leonardo da Vinci 32.</p>')
+    if note["slug"] == "porto-lisboa":
+        text.append('<p><a href="lisboa/" hreflang="pt">Que quartos permitem chegar à NOVA e à Católica sem mudar de linha?</a> Em 18 de dezembro, cinco anúncios de até 650 € passavam nos dois testes. Ocupavam apenas dois pontos no mapa. Compare os dez locais de estudo e veja como a estação de saída altera os resultados.</p>')
     if note["slug"] == "tokyo-room-budget":
         text.append('<p><a href="tokyo/ja.html">共益費とサポート料を含めると、月6万5千円以内の個室は何件？</a> 12月18日の別集計では、相部屋として掲載されていても個室を選べる15件を含め、88件の料金表を比較しました。</p>')
     source, href = note["source"]
@@ -316,6 +318,7 @@ def home():
 <h1>How far does a rent budget go?</h1>
 <p class="lede">In Milan, 27 of 56 room ads asked €650 a month or less. In Rome, 16 of 41 did. Explore monthly asking rents from 870 ads in 36 markets in CatCasa’s public catalogue.</p>
 <a class="primary" href="explore.html">Compare budgets <span aria-hidden="true">→</span></a>
+<p class="smallprint"><a href="lisboa/en.html">One room near two places of study in Lisbon?</a> Try ten destinations and four Metro lines. <a href="lisboa/" lang="pt">Português</a> · <a href="lisboa/it.html" lang="it">Italiano</a> · <a href="lisboa/zh.html" lang="zh-Hans">中文</a></p>
 <p class="smallprint"><a href="tokyo/">Which Tokyo rooms fit ¥65,000 after listed fees?</a> Check station walks and compare apartment costs across 21 wards and cities. <a href="tokyo/ja.html" lang="ja">日本語</a> · <a href="tokyo/zh.html" lang="zh-Hans">中文</a></p>
 <p class="smallprint"><a href="metro/">Which lines should you check next?</a> Compare all 31 Milan metro combinations. <a href="metro/it.html" lang="it">Italiano</a> · <a href="metro/zh.html" lang="zh-Hans">中文</a></p>
 <p class="smallprint"><a href="polimi-walk/">Which rooms are within a 20-minute walk of Polimi?</a> Check four campus addresses or plan the walk from five stations. <a href="polimi-walk/it.html" lang="it">Italiano</a> · <a href="polimi-walk/zh.html" lang="zh-Hans">中文</a></p>
@@ -367,6 +370,7 @@ def methods():
 <p><strong>Walking distance.</strong> The <a href="polimi-walk/">Polimi walking study</a> checks each of 56 Milan room ads against four street addresses. It applies the time limit to the longer of the two modelled walks between the address and the advertised point. A separate comparison traces 112 directions between public stations and those addresses. No room locations are published. The <a href="polimi-walk/gate-counts.csv" download>room counts</a> use two catalogue checks at 23:50 UTC on 17 December 2026.</p>
 <p><strong>Reading a search page.</strong> The <a href="metro/#groups">Milan filter comparison</a> shows the progression from 207 M1 results to 205 positive long-term euro rents. Of those, 195 stated Milan as their city and 29 were room ads with Milan explicitly recorded. See the <a href="metro/milan-filters.csv" download>18 filters</a> or the <a href="metro/line-groups.csv" download>341 group counts</a>. CatCasa repeated the filters at 22:35–22:36 UTC and the group counts at 22:53–22:54 UTC. These two supplementary files accompany the three-language comparison and sit outside the original nine-table release.</p>
 <p><strong>Tokyo.</strong> A <a href="https://gist.github.com/Jason-Shen2/bcf3ff8fed3c97babac916c6152ecd5b">table published at 16:09 UTC</a> reported 34 XROSS HOUSE ads, including seven private rooms with a median asking rent of ¥48,000. At 16:42–16:43 UTC the public results covered a different pool. Of 1,078 eligible XROSS HOUSE IDs before checking the type, 73 explicitly described a private room and 21 a shared bedroom. The private-room median in this second sample was ¥47,000. The results omitted the type field for the remaining 984. A missing studio row in the later table cannot establish that no studios were offered.</p>
+<p><strong>Lisbon Metro and study locations.</strong> A <a href="lisboa/en.html">separate check on 18 December at 02:39 UTC</a> counted 20 room ads among 49 long-term Spacest ads. The test uses a straight-line radius around a study location or a ride between two distinct stations on one line, with the same radius at each end. Each ad counts once per destination. Five ads met both the NOVA Campolide and Católica Palma de Cima tests at €650, 650 metres and eight stops. They shared just two published map points. Neither a point nor a price establishes that a room is vacant. <a href="lisboa/station-choices.csv">Exit station counts</a> hold the two radii separate to show which end changes the result.</p>
 <p><strong>Tokyo monthly charges.</strong> A <a href="tokyo/">separate check on 18 December at 00:32 UTC</a> matched the price lines in Japanese, English and Chinese for 1,078 XROSS HOUSE ads. The 984 listings without a search type quoted furnished apartments. Fifteen ads filed under shared accommodation also offered a private room. The <a download href="tokyo/monthly-medians.csv">new medians</a> include 88 private room options. The median starting rent was ¥48,000 and the median starting subtotal including listed common and support charges was ¥64,500. Utility and guarantee costs can fall outside the subtotal. The original data package is unchanged.</p>
 <p><strong>Milan.</strong> An <a href="https://gist.github.com/Jason-Shen2/02749d37334d9b6a8644934f914f170c">earlier table</a> counted all the room ads that matched each geographic filter. The study here also requires the city field to match Milan and the ID to appear in the listing sitemap. A check at 20:06 UTC on 17 December 2026 reproduced both sets of counts by applying these filters to the same results. Some rows in each geographic search did not have a matching city field.</p>
 <div class="scroll" role="region" aria-label="Comparison of Milan sample rules" tabindex="0"><table>
@@ -473,7 +477,7 @@ def workbook():
 <div class="copy">
 <h2>What would change the decision?</h2>
 <p>Room B saves €35 on bills and €10 on transport each month. That covers €45 of its €50 rent premium. The extra €5 per month adds up to €25, while the one-off fees are €150 lower. Over five months, Room B saves €125.</p>
-<p>Before choosing, ask how the bills were estimated. An extra €25 every month for heating in Room B would absorb the entire €125 saving. If the landlord gives a range, run the calculation twice, once at each end. The <a href="https://catcasa.io/guides/rent-comparison?lang=en">CatCasa comparison calculator</a> lets you change the term, expenses and commute.</p>
+<p>Before choosing, ask how the bills were estimated. An extra €25 every month for heating in Room B would absorb the entire €125 saving. If the landlord gives a range, run the calculation twice, once at each end. The <a href="https://catcasa.io/en/guides/rent-comparison">CatCasa comparison calculator</a> lets you change the term, expenses and commute.</p>
 <h2>What is due at the start?</h2>
 <p>The example adds the first month of rent, bills and transport to the upfront fees and deposit. That comes to €2,255 for A and €1,510 for B. If two months of rent are due in advance, add another month of rent to the entry budget. Keep the number of months in the full cost unchanged.</p>
 <h2>How much time does a shorter route save?</h2>
@@ -483,7 +487,7 @@ def workbook():
 <p>Pages 4 and 5 use <a href="explore.html">room counts in seven cities</a> and a <a href="milan-metro-overlap.html">Milan metro example</a>. On 17 December 2026, M1 and M5 together returned 18 distinct room ad IDs at €650 or less, including seven seen in both searches.</p>
 <aside class="smallprint">
 <p>CatCasa published this workbook and its <a href="methods.html">research methods</a>. The examples on pages 1 to 3 are hypothetical. The data on pages 4 and 5 come from Spacest ads in CatCasa’s public catalogue. Those counts cannot establish current vacancies, unique homes or citywide rents.</p>
-<p><a href="{pdf}" type="application/pdf">Open the PDF in a browser</a> · <a href="https://catcasa.io/about?lang=en">About CatCasa</a></p>
+<p><a href="{pdf}" type="application/pdf">Open the PDF in a browser</a> · <a href="https://catcasa.io/en/about">About CatCasa</a></p>
 </aside></div></article>"""
     page("workbook.html", title, summary, body, schema={
         "@type": "WebPage", "name": title, "mainEntity": {
@@ -538,6 +542,8 @@ if __name__ == "__main__":
     PAGES.extend(render_walk.publish())
     import render_tokyo
     PAGES.extend(render_tokyo.publish())
+    import render_lisboa
+    PAGES.extend(render_lisboa.publish())
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sitemap.extend(f"<url><loc>{esc(url)}</loc></url>" for url in PAGES)
     sitemap.append("</urlset>")

@@ -1,0 +1,2748 @@
+{
+ "type": "umap",
+ "properties": {
+  "name": "Lisboa de metro · 10 locais de estudo e 50 estações para comparar quartos",
+  "description": "**Em que estação sair para chegar às aulas?** Abra um dos dez marcadores escuros. Cada ficha compara estações e mostra quantos anúncios de quartos passaram uma primeira triagem. As linhas retas ligam estações pela ordem de serviço.\n\nNa Reitoria da NOVA em Campolide, experimente as duas circunferências. Praça de Espanha está a cerca de 468 m em linha reta e São Sebastião a 548 m. O percurso real até à porta pode ser mais longo.\n\n**Filtro para comparar locais** · 18 de dezembro de 2026. Dos 20 anúncios de quartos de longa duração da Spacest observados pela CatCasa, 14 pediam até 650 € por mês. Entram os anúncios até 650 m do ponto universitário ou com acesso a uma ligação de metro sem transbordo. A ligação usa até oito intervalos entre estações, com um limite de 650 m em linha reta em cada ponta. Cada anúncio conta uma vez em cada ficha.\n\nOs pontos do mapa podem ser aproximados. Dois anúncios abaixo do limite de preço ainda referiam 2025. Antes da visita, confirme o edifício das aulas, as datas e as despesas. Não são publicadas localizações de habitações.\n\n[[https://gist.github.com/Jason-Shen2/1d7a7ee2fa2adfc84d47d945f10ae20b|Tabela de rendas e despesas em 24 orçamentos]] · [[https://www.metrolisboa.pt/viajar/mapas-e-diagramas/|Diagrama oficial do Metro]]",
+  "zoom": 13,
+  "color": "#143b46",
+  "scrollWheelZoom": true,
+  "datalayersControl": true,
+  "captionBar": true,
+  "shortCredit": "CatCasa · Lisboa Aberta · Metro CC BY 4.0",
+  "longCredit": "Estações e ordem das paragens de [[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]], [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]. A CatCasa agrupou plataformas e desenhou segmentos retos entre estações. Referências universitárias de [[https://dados.cm-lisboa.pt/dataset/ensino-superior|Município de Lisboa, Ensino Superior]], CC0, com nomes e moradas revistos. Base cartográfica © [[https://www.openstreetmap.org/copyright|contribuidores do OpenStreetMap]].",
+  "moreControl": true,
+  "onLoadPanel": "none"
+ },
+ "geometry": {
+  "type": "Point",
+  "coordinates": [
+   -9.151,
+   38.744
+  ]
+ },
+ "layers": [
+  {
+   "type": "FeatureCollection",
+   "_umap_options": {
+    "name": "Campolide · 650 m",
+    "displayOnLoad": false,
+    "browsable": true,
+    "color": "#ad471c"
+   },
+   "features": [
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Campolide · 650 m",
+      "description": "Estações neste raio em linha reta desde a Reitoria da NOVA\nPraça de Espanha e São Sebastião.\n\nO percurso a pé depende das entradas e das passagens disponíveis.",
+      "_umap_options": {
+       "color": "#ad471c",
+       "weight": 3,
+       "fillColor": "#ad471c",
+       "fillOpacity": 0.07,
+       "opacity": 0.9
+      }
+     },
+     "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+       [
+        [
+         -9.1603782,
+         38.7395833
+        ],
+        [
+         -9.1607051,
+         38.7395777
+        ],
+        [
+         -9.1610314,
+         38.739561
+        ],
+        [
+         -9.1613564,
+         38.7395333
+        ],
+        [
+         -9.1616796,
+         38.7394945
+        ],
+        [
+         -9.1620003,
+         38.7394447
+        ],
+        [
+         -9.1623179,
+         38.7393841
+        ],
+        [
+         -9.1626318,
+         38.7393127
+        ],
+        [
+         -9.1629414,
+         38.7392307
+        ],
+        [
+         -9.1632462,
+         38.7391383
+        ],
+        [
+         -9.1635454,
+         38.7390356
+        ],
+        [
+         -9.1638387,
+         38.7389228
+        ],
+        [
+         -9.1641253,
+         38.7388001
+        ],
+        [
+         -9.1644049,
+         38.7386678
+        ],
+        [
+         -9.1646767,
+         38.738526
+        ],
+        [
+         -9.1649404,
+         38.7383752
+        ],
+        [
+         -9.1651954,
+         38.7382156
+        ],
+        [
+         -9.1654412,
+         38.7380474
+        ],
+        [
+         -9.1656774,
+         38.737871
+        ],
+        [
+         -9.1659035,
+         38.7376868
+        ],
+        [
+         -9.166119,
+         38.737495
+        ],
+        [
+         -9.1663237,
+         38.7372961
+        ],
+        [
+         -9.166517,
+         38.7370904
+        ],
+        [
+         -9.1666986,
+         38.7368784
+        ],
+        [
+         -9.1668682,
+         38.7366603
+        ],
+        [
+         -9.1670255,
+         38.7364367
+        ],
+        [
+         -9.1671701,
+         38.736208
+        ],
+        [
+         -9.1673017,
+         38.7359745
+        ],
+        [
+         -9.1674202,
+         38.7357368
+        ],
+        [
+         -9.1675253,
+         38.7354953
+        ],
+        [
+         -9.1676168,
+         38.7352504
+        ],
+        [
+         -9.1676944,
+         38.7350027
+        ],
+        [
+         -9.1677582,
+         38.7347525
+        ],
+        [
+         -9.1678079,
+         38.7345005
+        ],
+        [
+         -9.1678435,
+         38.7342469
+        ],
+        [
+         -9.1678648,
+         38.7339924
+        ],
+        [
+         -9.167872,
+         38.7337375
+        ],
+        [
+         -9.1678648,
+         38.7334825
+        ],
+        [
+         -9.1678434,
+         38.733228
+        ],
+        [
+         -9.1678078,
+         38.7329745
+        ],
+        [
+         -9.167758,
+         38.7327224
+        ],
+        [
+         -9.1676942,
+         38.7324723
+        ],
+        [
+         -9.1676165,
+         38.7322245
+        ],
+        [
+         -9.1675249,
+         38.7319797
+        ],
+        [
+         -9.1674198,
+         38.7317382
+        ],
+        [
+         -9.1673013,
+         38.7315005
+        ],
+        [
+         -9.1671696,
+         38.7312671
+        ],
+        [
+         -9.167025,
+         38.7310383
+        ],
+        [
+         -9.1668677,
+         38.7308147
+        ],
+        [
+         -9.1666981,
+         38.7305967
+        ],
+        [
+         -9.1665164,
+         38.7303846
+        ],
+        [
+         -9.1663231,
+         38.730179
+        ],
+        [
+         -9.1661184,
+         38.7299801
+        ],
+        [
+         -9.1659029,
+         38.7297883
+        ],
+        [
+         -9.1656768,
+         38.7296041
+        ],
+        [
+         -9.1654406,
+         38.7294278
+        ],
+        [
+         -9.1651948,
+         38.7292596
+        ],
+        [
+         -9.1649398,
+         38.7291
+        ],
+        [
+         -9.1646762,
+         38.7289492
+        ],
+        [
+         -9.1644043,
+         38.7288075
+        ],
+        [
+         -9.1641248,
+         38.7286752
+        ],
+        [
+         -9.1638382,
+         38.7285525
+        ],
+        [
+         -9.163545,
+         38.7284398
+        ],
+        [
+         -9.1632457,
+         38.728337
+        ],
+        [
+         -9.162941,
+         38.7282446
+        ],
+        [
+         -9.1626314,
+         38.7281626
+        ],
+        [
+         -9.1623176,
+         38.7280913
+        ],
+        [
+         -9.162,
+         38.7280307
+        ],
+        [
+         -9.1616794,
+         38.7279809
+        ],
+        [
+         -9.1613563,
+         38.7279421
+        ],
+        [
+         -9.1610313,
+         38.7279144
+        ],
+        [
+         -9.160705,
+         38.7278977
+        ],
+        [
+         -9.1603782,
+         38.7278921
+        ],
+        [
+         -9.1600514,
+         38.7278977
+        ],
+        [
+         -9.1597251,
+         38.7279144
+        ],
+        [
+         -9.1594001,
+         38.7279421
+        ],
+        [
+         -9.159077,
+         38.7279809
+        ],
+        [
+         -9.1587564,
+         38.7280307
+        ],
+        [
+         -9.1584388,
+         38.7280913
+        ],
+        [
+         -9.158125,
+         38.7281626
+        ],
+        [
+         -9.1578154,
+         38.7282446
+        ],
+        [
+         -9.1575107,
+         38.728337
+        ],
+        [
+         -9.1572114,
+         38.7284398
+        ],
+        [
+         -9.1569182,
+         38.7285525
+        ],
+        [
+         -9.1566316,
+         38.7286752
+        ],
+        [
+         -9.1563521,
+         38.7288075
+        ],
+        [
+         -9.1560802,
+         38.7289492
+        ],
+        [
+         -9.1558166,
+         38.7291
+        ],
+        [
+         -9.1555616,
+         38.7292596
+        ],
+        [
+         -9.1553158,
+         38.7294278
+        ],
+        [
+         -9.1550796,
+         38.7296041
+        ],
+        [
+         -9.1548535,
+         38.7297883
+        ],
+        [
+         -9.154638,
+         38.7299801
+        ],
+        [
+         -9.1544333,
+         38.730179
+        ],
+        [
+         -9.15424,
+         38.7303846
+        ],
+        [
+         -9.1540583,
+         38.7305967
+        ],
+        [
+         -9.1538887,
+         38.7308147
+        ],
+        [
+         -9.1537314,
+         38.7310383
+        ],
+        [
+         -9.1535868,
+         38.7312671
+        ],
+        [
+         -9.1534551,
+         38.7315005
+        ],
+        [
+         -9.1533366,
+         38.7317382
+        ],
+        [
+         -9.1532315,
+         38.7319797
+        ],
+        [
+         -9.1531399,
+         38.7322245
+        ],
+        [
+         -9.1530622,
+         38.7324723
+        ],
+        [
+         -9.1529984,
+         38.7327224
+        ],
+        [
+         -9.1529486,
+         38.7329745
+        ],
+        [
+         -9.152913,
+         38.733228
+        ],
+        [
+         -9.1528916,
+         38.7334825
+        ],
+        [
+         -9.1528844,
+         38.7337375
+        ],
+        [
+         -9.1528916,
+         38.7339924
+        ],
+        [
+         -9.1529129,
+         38.7342469
+        ],
+        [
+         -9.1529485,
+         38.7345005
+        ],
+        [
+         -9.1529982,
+         38.7347525
+        ],
+        [
+         -9.153062,
+         38.7350027
+        ],
+        [
+         -9.1531396,
+         38.7352504
+        ],
+        [
+         -9.1532311,
+         38.7354953
+        ],
+        [
+         -9.1533362,
+         38.7357368
+        ],
+        [
+         -9.1534547,
+         38.7359745
+        ],
+        [
+         -9.1535863,
+         38.736208
+        ],
+        [
+         -9.1537309,
+         38.7364367
+        ],
+        [
+         -9.1538882,
+         38.7366603
+        ],
+        [
+         -9.1540578,
+         38.7368784
+        ],
+        [
+         -9.1542394,
+         38.7370904
+        ],
+        [
+         -9.1544327,
+         38.7372961
+        ],
+        [
+         -9.1546374,
+         38.737495
+        ],
+        [
+         -9.1548529,
+         38.7376868
+        ],
+        [
+         -9.155079,
+         38.737871
+        ],
+        [
+         -9.1553152,
+         38.7380474
+        ],
+        [
+         -9.155561,
+         38.7382156
+        ],
+        [
+         -9.155816,
+         38.7383752
+        ],
+        [
+         -9.1560797,
+         38.738526
+        ],
+        [
+         -9.1563515,
+         38.7386678
+        ],
+        [
+         -9.1566311,
+         38.7388001
+        ],
+        [
+         -9.1569177,
+         38.7389228
+        ],
+        [
+         -9.157211,
+         38.7390356
+        ],
+        [
+         -9.1575102,
+         38.7391383
+        ],
+        [
+         -9.157815,
+         38.7392307
+        ],
+        [
+         -9.1581246,
+         38.7393127
+        ],
+        [
+         -9.1584385,
+         38.7393841
+        ],
+        [
+         -9.1587561,
+         38.7394447
+        ],
+        [
+         -9.1590768,
+         38.7394945
+        ],
+        [
+         -9.1594,
+         38.7395333
+        ],
+        [
+         -9.159725,
+         38.739561
+        ],
+        [
+         -9.1600513,
+         38.7395777
+        ],
+        [
+         -9.1603782,
+         38.7395833
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "FeatureCollection",
+   "_umap_options": {
+    "name": "Campolide · 500 m",
+    "displayOnLoad": false,
+    "browsable": true,
+    "color": "#155989"
+   },
+   "features": [
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Campolide · 500 m",
+      "description": "Estações neste raio em linha reta desde a Reitoria da NOVA\nPraça de Espanha.\n\nO percurso a pé depende das entradas e das passagens disponíveis.",
+      "_umap_options": {
+       "color": "#155989",
+       "weight": 3,
+       "fillColor": "#155989",
+       "fillOpacity": 0.07,
+       "opacity": 0.9
+      }
+     },
+     "geometry": {
+      "type": "Polygon",
+      "coordinates": [
+       [
+        [
+         -9.1603782,
+         38.7382343
+        ],
+        [
+         -9.1606297,
+         38.73823
+        ],
+        [
+         -9.1608806,
+         38.7382172
+        ],
+        [
+         -9.1611307,
+         38.7381958
+        ],
+        [
+         -9.1613792,
+         38.738166
+        ],
+        [
+         -9.1616259,
+         38.7381277
+        ],
+        [
+         -9.1618702,
+         38.7380811
+        ],
+        [
+         -9.1621117,
+         38.7380262
+        ],
+        [
+         -9.1623499,
+         38.7379631
+        ],
+        [
+         -9.1625843,
+         38.737892
+        ],
+        [
+         -9.1628145,
+         38.737813
+        ],
+        [
+         -9.1630401,
+         38.7377262
+        ],
+        [
+         -9.1632606,
+         38.7376318
+        ],
+        [
+         -9.1634756,
+         38.7375301
+        ],
+        [
+         -9.1636847,
+         38.7374211
+        ],
+        [
+         -9.1638875,
+         38.737305
+        ],
+        [
+         -9.1640837,
+         38.7371822
+        ],
+        [
+         -9.1642728,
+         38.7370529
+        ],
+        [
+         -9.1644544,
+         38.7369172
+        ],
+        [
+         -9.1646284,
+         38.7367755
+        ],
+        [
+         -9.1647942,
+         38.736628
+        ],
+        [
+         -9.1649516,
+         38.736475
+        ],
+        [
+         -9.1651003,
+         38.7363168
+        ],
+        [
+         -9.16524,
+         38.7361536
+        ],
+        [
+         -9.1653705,
+         38.7359859
+        ],
+        [
+         -9.1654915,
+         38.7358139
+        ],
+        [
+         -9.1656027,
+         38.7356379
+        ],
+        [
+         -9.165704,
+         38.7354584
+        ],
+        [
+         -9.1657951,
+         38.7352755
+        ],
+        [
+         -9.1658759,
+         38.7350897
+        ],
+        [
+         -9.1659463,
+         38.7349014
+        ],
+        [
+         -9.1660061,
+         38.7347108
+        ],
+        [
+         -9.1660551,
+         38.7345184
+        ],
+        [
+         -9.1660934,
+         38.7343245
+        ],
+        [
+         -9.1661207,
+         38.7341295
+        ],
+        [
+         -9.1661372,
+         38.7339337
+        ],
+        [
+         -9.1661426,
+         38.7337376
+        ],
+        [
+         -9.1661371,
+         38.7335414
+        ],
+        [
+         -9.1661207,
+         38.7333457
+        ],
+        [
+         -9.1660933,
+         38.7331506
+        ],
+        [
+         -9.166055,
+         38.7329567
+        ],
+        [
+         -9.1660059,
+         38.7327643
+        ],
+        [
+         -9.1659461,
+         38.7325738
+        ],
+        [
+         -9.1658757,
+         38.7323854
+        ],
+        [
+         -9.1657949,
+         38.7321996
+        ],
+        [
+         -9.1657037,
+         38.7320168
+        ],
+        [
+         -9.1656024,
+         38.7318372
+        ],
+        [
+         -9.1654912,
+         38.7316613
+        ],
+        [
+         -9.1653702,
+         38.7314893
+        ],
+        [
+         -9.1652397,
+         38.7313216
+        ],
+        [
+         -9.1651,
+         38.7311585
+        ],
+        [
+         -9.1649512,
+         38.7310002
+        ],
+        [
+         -9.1647938,
+         38.7308473
+        ],
+        [
+         -9.164628,
+         38.7306998
+        ],
+        [
+         -9.1644541,
+         38.730558
+        ],
+        [
+         -9.1642724,
+         38.7304224
+        ],
+        [
+         -9.1640833,
+         38.730293
+        ],
+        [
+         -9.1638872,
+         38.7301702
+        ],
+        [
+         -9.1636844,
+         38.7300542
+        ],
+        [
+         -9.1634753,
+         38.7299453
+        ],
+        [
+         -9.1632603,
+         38.7298435
+        ],
+        [
+         -9.1630398,
+         38.7297491
+        ],
+        [
+         -9.1628142,
+         38.7296624
+        ],
+        [
+         -9.162584,
+         38.7295834
+        ],
+        [
+         -9.1623496,
+         38.7295123
+        ],
+        [
+         -9.1621115,
+         38.7294492
+        ],
+        [
+         -9.1618701,
+         38.7293943
+        ],
+        [
+         -9.1616258,
+         38.7293477
+        ],
+        [
+         -9.1613791,
+         38.7293094
+        ],
+        [
+         -9.1611306,
+         38.7292796
+        ],
+        [
+         -9.1608806,
+         38.7292582
+        ],
+        [
+         -9.1606296,
+         38.7292454
+        ],
+        [
+         -9.1603782,
+         38.7292411
+        ],
+        [
+         -9.1601268,
+         38.7292454
+        ],
+        [
+         -9.1598758,
+         38.7292582
+        ],
+        [
+         -9.1596258,
+         38.7292796
+        ],
+        [
+         -9.1593773,
+         38.7293094
+        ],
+        [
+         -9.1591306,
+         38.7293477
+        ],
+        [
+         -9.1588863,
+         38.7293943
+        ],
+        [
+         -9.1586449,
+         38.7294492
+        ],
+        [
+         -9.1584068,
+         38.7295123
+        ],
+        [
+         -9.1581724,
+         38.7295834
+        ],
+        [
+         -9.1579422,
+         38.7296624
+        ],
+        [
+         -9.1577166,
+         38.7297491
+        ],
+        [
+         -9.1574961,
+         38.7298435
+        ],
+        [
+         -9.1572811,
+         38.7299453
+        ],
+        [
+         -9.157072,
+         38.7300542
+        ],
+        [
+         -9.1568692,
+         38.7301702
+        ],
+        [
+         -9.1566731,
+         38.730293
+        ],
+        [
+         -9.156484,
+         38.7304224
+        ],
+        [
+         -9.1563023,
+         38.730558
+        ],
+        [
+         -9.1561284,
+         38.7306998
+        ],
+        [
+         -9.1559626,
+         38.7308473
+        ],
+        [
+         -9.1558052,
+         38.7310002
+        ],
+        [
+         -9.1556564,
+         38.7311585
+        ],
+        [
+         -9.1555167,
+         38.7313216
+        ],
+        [
+         -9.1553862,
+         38.7314893
+        ],
+        [
+         -9.1552652,
+         38.7316613
+        ],
+        [
+         -9.155154,
+         38.7318372
+        ],
+        [
+         -9.1550527,
+         38.7320168
+        ],
+        [
+         -9.1549615,
+         38.7321996
+        ],
+        [
+         -9.1548807,
+         38.7323854
+        ],
+        [
+         -9.1548103,
+         38.7325738
+        ],
+        [
+         -9.1547505,
+         38.7327643
+        ],
+        [
+         -9.1547014,
+         38.7329567
+        ],
+        [
+         -9.1546631,
+         38.7331506
+        ],
+        [
+         -9.1546357,
+         38.7333457
+        ],
+        [
+         -9.1546193,
+         38.7335414
+        ],
+        [
+         -9.1546138,
+         38.7337376
+        ],
+        [
+         -9.1546192,
+         38.7339337
+        ],
+        [
+         -9.1546357,
+         38.7341295
+        ],
+        [
+         -9.154663,
+         38.7343245
+        ],
+        [
+         -9.1547013,
+         38.7345184
+        ],
+        [
+         -9.1547503,
+         38.7347108
+        ],
+        [
+         -9.1548101,
+         38.7349014
+        ],
+        [
+         -9.1548805,
+         38.7350897
+        ],
+        [
+         -9.1549613,
+         38.7352755
+        ],
+        [
+         -9.1550524,
+         38.7354584
+        ],
+        [
+         -9.1551537,
+         38.7356379
+        ],
+        [
+         -9.1552649,
+         38.7358139
+        ],
+        [
+         -9.1553859,
+         38.7359859
+        ],
+        [
+         -9.1555164,
+         38.7361536
+        ],
+        [
+         -9.1556561,
+         38.7363168
+        ],
+        [
+         -9.1558048,
+         38.736475
+        ],
+        [
+         -9.1559622,
+         38.736628
+        ],
+        [
+         -9.156128,
+         38.7367755
+        ],
+        [
+         -9.156302,
+         38.7369172
+        ],
+        [
+         -9.1564836,
+         38.7370529
+        ],
+        [
+         -9.1566727,
+         38.7371822
+        ],
+        [
+         -9.1568689,
+         38.737305
+        ],
+        [
+         -9.1570717,
+         38.7374211
+        ],
+        [
+         -9.1572808,
+         38.7375301
+        ],
+        [
+         -9.1574958,
+         38.7376318
+        ],
+        [
+         -9.1577163,
+         38.7377262
+        ],
+        [
+         -9.1579419,
+         38.737813
+        ],
+        [
+         -9.1581721,
+         38.737892
+        ],
+        [
+         -9.1584065,
+         38.7379631
+        ],
+        [
+         -9.1586447,
+         38.7380262
+        ],
+        [
+         -9.1588862,
+         38.7380811
+        ],
+        [
+         -9.1591305,
+         38.7381277
+        ],
+        [
+         -9.1593772,
+         38.738166
+        ],
+        [
+         -9.1596257,
+         38.7381958
+        ],
+        [
+         -9.1598758,
+         38.7382172
+        ],
+        [
+         -9.1601267,
+         38.73823
+        ],
+        [
+         -9.1603782,
+         38.7382343
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "FeatureCollection",
+   "_umap_options": {
+    "name": "Linha Azul",
+    "displayOnLoad": true,
+    "browsable": true,
+    "color": "#1266a4"
+   },
+   "features": [
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Linha Azul",
+      "description": "18 estações entre Santa Apolónia e Reboleira.\n\nOs segmentos retos indicam apenas a ordem das paragens no horário de 18 de dezembro de 2026. Confirme o destino do comboio.\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#1266a4",
+       "weight": 4,
+       "opacity": 0.85
+      }
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -9.122563,
+        38.713783
+       ],
+       [
+        -9.133351,
+        38.707207
+       ],
+       [
+        -9.139091,
+        38.71067
+       ],
+       [
+        -9.141623,
+        38.715084
+       ],
+       [
+        -9.145823,
+        38.720116
+       ],
+       [
+        -9.150807,
+        38.72488
+       ],
+       [
+        -9.150276,
+        38.729725
+       ],
+       [
+        -9.154225,
+        38.73484
+       ],
+       [
+        -9.158451,
+        38.73767
+       ],
+       [
+        -9.168724,
+        38.742176
+       ],
+       [
+        -9.172431,
+        38.748528
+       ],
+       [
+        -9.179946,
+        38.74958
+       ],
+       [
+        -9.188663,
+        38.753323
+       ],
+       [
+        -9.192812,
+        38.759308
+       ],
+       [
+        -9.196931,
+        38.762398
+       ],
+       [
+        -9.204708,
+        38.760616
+       ],
+       [
+        -9.219171,
+        38.758373
+       ],
+       [
+        -9.22414,
+        38.75221
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "FeatureCollection",
+   "_umap_options": {
+    "name": "Linha Amarela",
+    "displayOnLoad": true,
+    "browsable": true,
+    "color": "#c68b04"
+   },
+   "features": [
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Linha Amarela",
+      "description": "13 estações entre Rato e Odivelas.\n\nOs segmentos retos indicam apenas a ordem das paragens no horário de 18 de dezembro de 2026. Confirme o destino do comboio.\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#c68b04",
+       "weight": 4,
+       "opacity": 0.85
+      }
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -9.154111,
+        38.720078
+       ],
+       [
+        -9.150807,
+        38.72488
+       ],
+       [
+        -9.146503,
+        38.730644
+       ],
+       [
+        -9.145576,
+        38.735275
+       ],
+       [
+        -9.147035,
+        38.74142
+       ],
+       [
+        -9.148564,
+        38.74791
+       ],
+       [
+        -9.158633,
+        38.751945
+       ],
+       [
+        -9.157941,
+        38.75988
+       ],
+       [
+        -9.155458,
+        38.767094
+       ],
+       [
+        -9.159701,
+        38.772823
+       ],
+       [
+        -9.159986,
+        38.779903
+       ],
+       [
+        -9.172146,
+        38.78575
+       ],
+       [
+        -9.173219,
+        38.79323
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "FeatureCollection",
+   "_umap_options": {
+    "name": "Linha Verde",
+    "displayOnLoad": true,
+    "browsable": true,
+    "color": "#028467"
+   },
+   "features": [
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Linha Verde",
+      "description": "13 estações entre Telheiras e Cais do Sodré.\n\nOs segmentos retos indicam apenas a ordem das paragens no horário de 18 de dezembro de 2026. Confirme o destino do comboio.\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#028467",
+       "weight": 4,
+       "opacity": 0.85
+      }
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -9.166056,
+        38.760365
+       ],
+       [
+        -9.157941,
+        38.75988
+       ],
+       [
+        -9.143883,
+        38.753456
+       ],
+       [
+        -9.141349,
+        38.74845
+       ],
+       [
+        -9.133807,
+        38.7426
+       ],
+       [
+        -9.134086,
+        38.737255
+       ],
+       [
+        -9.134451,
+        38.733475
+       ],
+       [
+        -9.135025,
+        38.726616
+       ],
+       [
+        -9.135309,
+        38.722248
+       ],
+       [
+        -9.135749,
+        38.716812
+       ],
+       [
+        -9.138957,
+        38.71384
+       ],
+       [
+        -9.139091,
+        38.71067
+       ],
+       [
+        -9.145029,
+        38.706154
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "FeatureCollection",
+   "_umap_options": {
+    "name": "Linha Vermelha",
+    "displayOnLoad": true,
+    "browsable": true,
+    "color": "#cd3043"
+   },
+   "features": [
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Linha Vermelha",
+      "description": "12 estações entre São Sebastião e Aeroporto.\n\nOs segmentos retos indicam apenas a ordem das paragens no horário de 18 de dezembro de 2026. Confirme o destino do comboio.\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#cd3043",
+       "weight": 4,
+       "opacity": 0.85
+      }
+     },
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        -9.154225,
+        38.73484
+       ],
+       [
+        -9.145576,
+        38.735275
+       ],
+       [
+        -9.134086,
+        38.737255
+       ],
+       [
+        -9.123664,
+        38.73919
+       ],
+       [
+        -9.118547,
+        38.747738
+       ],
+       [
+        -9.114136,
+        38.755283
+       ],
+       [
+        -9.112038,
+        38.761276
+       ],
+       [
+        -9.104093,
+        38.763195
+       ],
+       [
+        -9.099771,
+        38.767838
+       ],
+       [
+        -9.102664,
+        38.774776
+       ],
+       [
+        -9.114978,
+        38.77501
+       ],
+       [
+        -9.128328,
+        38.76859
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "FeatureCollection",
+   "_umap_options": {
+    "name": "50 estações · interfaces a roxo",
+    "displayOnLoad": true,
+    "browsable": true,
+    "color": "#46356a",
+    "iconClass": "Circle"
+   },
+   "features": [
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Areeiro",
+      "description": "Estações vizinhas\nLinha Verde · Roma / Alameda\n\nNenhum dos dez locais assinalados está a menos de 1 km em linha reta deste ponto.\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#028467",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.133807,
+       38.7426
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Alfornelos",
+      "description": "Estações vizinhas\nLinha Azul · Pontinha / Amadora Este\n\nAté 1 km em linha reta entre pontos de referência\n• Universidade Europeia · 979 m\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#1266a4",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.204708,
+       38.760616
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Alto dos Moinhos",
+      "description": "Estações vizinhas\nLinha Azul · Laranjeiras / Colégio Militar/Luz\n\nNenhum dos dez locais assinalados está a menos de 1 km em linha reta deste ponto.\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#1266a4",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.179946,
+       38.74958
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Alvalade",
+      "description": "Estações vizinhas\nLinha Verde · Campo Grande / Roma\n\nAté 1 km em linha reta entre pontos de referência\n• Lusófona · 941 m\n• Iscte · 966 m\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#028467",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.143883,
+       38.753456
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Alameda",
+      "description": "Estações vizinhas\nLinha Verde · Areeiro / Arroios\nLinha Vermelha · Saldanha / Olaias\n\nNenhum dos dez locais assinalados está a menos de 1 km em linha reta deste ponto.\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#46356a",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.134086,
+       38.737255
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Anjos",
+      "description": "Estações vizinhas\nLinha Verde · Arroios / Intendente\n\nAté 1 km em linha reta entre pontos de referência\n• Universidade Autónoma · 958 m\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#028467",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.135025,
+       38.726616
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Aeroporto",
+      "description": "Estações vizinhas\nLinha Vermelha · Encarnação\n\nNenhum dos dez locais assinalados está a menos de 1 km em linha reta deste ponto.\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#cd3043",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.128328,
+       38.76859
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Arroios",
+      "description": "Estações vizinhas\nLinha Verde · Alameda / Anjos\n\nNenhum dos dez locais assinalados está a menos de 1 km em linha reta deste ponto.\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#028467",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.134451,
+       38.733475
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Amadora Este",
+      "description": "Estações vizinhas\nLinha Azul · Alfornelos / Reboleira\n\nNenhum dos dez locais assinalados está a menos de 1 km em linha reta deste ponto.\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#1266a4",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.219171,
+       38.758373
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Avenida",
+      "description": "Estações vizinhas\nLinha Azul · Restauradores / Marquês de Pombal\n\nAté 1 km em linha reta entre pontos de referência\n• Universidade Autónoma · 467 m\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#1266a4",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.145823,
+       38.720116
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Ameixoeira",
+      "description": "Estações vizinhas\nLinha Amarela · Lumiar / Senhor Roubado\n\nNenhum dos dez locais assinalados está a menos de 1 km em linha reta deste ponto.\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#c68b04",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.159986,
+       38.779903
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Baixa / Chiado",
+      "description": "Estações vizinhas\nLinha Azul · Terreiro do Paço / Restauradores\nLinha Verde · Rossio / Cais do Sodré\n\nNenhum dos dez locais assinalados está a menos de 1 km em linha reta deste ponto.\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#46356a",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.139091,
+       38.71067
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Bela Vista",
+      "description": "Estações vizinhas\nLinha Vermelha · Olaias / Chelas\n\nNenhum dos dez locais assinalados está a menos de 1 km em linha reta deste ponto.\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#cd3043",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.118547,
+       38.747738
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Carnide",
+      "description": "Estações vizinhas\nLinha Azul · Colégio Militar/Luz / Pontinha\n\nAté 1 km em linha reta entre pontos de referência\n• Universidade Europeia · 99 m\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#1266a4",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.192812,
+       38.759308
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Campo Grande",
+      "description": "Estações vizinhas\nLinha Amarela · Cidade Universitária / Quinta das Conchas\nLinha Verde · Telheiras / Alvalade\n\nAté 1 km em linha reta entre pontos de referência\n• Lusófona · 473 m\n• ULisboa · 797 m\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#46356a",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.157941,
+       38.75988
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Chelas",
+      "description": "Estações vizinhas\nLinha Vermelha · Bela Vista / Olivais\n\nNenhum dos dez locais assinalados está a menos de 1 km em linha reta deste ponto.\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#cd3043",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.114136,
+       38.755283
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Colégio Militar/Luz",
+      "description": "Estações vizinhas\nLinha Azul · Alto dos Moinhos / Carnide\n\nAté 1 km em linha reta entre pontos de referência\n• Universidade Politécnica de Lisboa · 613 m\n• Universidade Europeia · 855 m\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#1266a4",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.188663,
+       38.753323
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Campo Pequeno",
+      "description": "Estações vizinhas\nLinha Amarela · Saldanha / Entre Campos\n\nAté 1 km em linha reta entre pontos de referência\n• Iscte · 963 m\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#c68b04",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.147035,
+       38.74142
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Cabo Ruivo",
+      "description": "Estações vizinhas\nLinha Vermelha · Olivais / Oriente\n\nNenhum dos dez locais assinalados está a menos de 1 km em linha reta deste ponto.\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#cd3043",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.104093,
+       38.763195
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Cais do Sodré",
+      "description": "Estações vizinhas\nLinha Verde · Baixa / Chiado\n\nNenhum dos dez locais assinalados está a menos de 1 km em linha reta deste ponto.\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#028467",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.145029,
+       38.706154
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Cidade Universitária",
+      "description": "Estações vizinhas\nLinha Amarela · Entre Campos / Campo Grande\n\nAté 1 km em linha reta entre pontos de referência\n• ULisboa · 94 m\n• Iscte · 600 m\n• Católica · 753 m\n• Lusófona · 828 m\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#c68b04",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.158633,
+       38.751945
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Entre Campos",
+      "description": "Estações vizinhas\nLinha Amarela · Campo Pequeno / Cidade Universitária\n\nAté 1 km em linha reta entre pontos de referência\n• Iscte · 406 m\n• ULisboa · 992 m\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#c68b04",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.148564,
+       38.74791
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Encarnação",
+      "description": "Estações vizinhas\nLinha Vermelha · Moscavide / Aeroporto\n\nNenhum dos dez locais assinalados está a menos de 1 km em linha reta deste ponto.\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#cd3043",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.114978,
+       38.77501
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Intendente",
+      "description": "Estações vizinhas\nLinha Verde · Anjos / Martim Moniz\n\nAté 1 km em linha reta entre pontos de referência\n• Universidade Autónoma · 927 m\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#028467",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.135309,
+       38.722248
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Jardim Zoológico",
+      "description": "Estações vizinhas\nLinha Azul · Praça de Espanha / Laranjeiras\n\nAté 1 km em linha reta entre pontos de referência\n• Católica · 766 m\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#1266a4",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.168724,
+       38.742176
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Laranjeiras",
+      "description": "Estações vizinhas\nLinha Azul · Jardim Zoológico / Alto dos Moinhos\n\nAté 1 km em linha reta entre pontos de referência\n• Católica · 531 m\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#1266a4",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.172431,
+       38.748528
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Lumiar",
+      "description": "Estações vizinhas\nLinha Amarela · Quinta das Conchas / Ameixoeira\n\nAté 1 km em linha reta entre pontos de referência\n• ISEC Lisboa · 450 m\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#c68b04",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.159701,
+       38.772823
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Martim Moniz",
+      "description": "Estações vizinhas\nLinha Verde · Intendente / Rossio\n\nAté 1 km em linha reta entre pontos de referência\n• Ispa · 979 m\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#028467",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.135749,
+       38.716812
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Moscavide",
+      "description": "Estações vizinhas\nLinha Vermelha · Oriente / Encarnação\n\nNenhum dos dez locais assinalados está a menos de 1 km em linha reta deste ponto.\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#cd3043",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.102664,
+       38.774776
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Marquês de Pombal",
+      "description": "Estações vizinhas\nLinha Azul · Avenida / Parque\nLinha Amarela · Rato / Picoas\n\nAté 1 km em linha reta entre pontos de referência\n• Universidade Autónoma · 451 m\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#46356a",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.150807,
+       38.72488
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Odivelas",
+      "description": "Estações vizinhas\nLinha Amarela · Senhor Roubado\n\nNenhum dos dez locais assinalados está a menos de 1 km em linha reta deste ponto.\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#c68b04",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.173219,
+       38.79323
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Olaias",
+      "description": "Estações vizinhas\nLinha Vermelha · Alameda / Bela Vista\n\nNenhum dos dez locais assinalados está a menos de 1 km em linha reta deste ponto.\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#cd3043",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.123664,
+       38.73919
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Oriente",
+      "description": "Estações vizinhas\nLinha Vermelha · Cabo Ruivo / Moscavide\n\nNenhum dos dez locais assinalados está a menos de 1 km em linha reta deste ponto.\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#cd3043",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.099771,
+       38.767838
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Olivais",
+      "description": "Estações vizinhas\nLinha Vermelha · Chelas / Cabo Ruivo\n\nNenhum dos dez locais assinalados está a menos de 1 km em linha reta deste ponto.\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#cd3043",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.112038,
+       38.761276
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Parque",
+      "description": "Estações vizinhas\nLinha Azul · Marquês de Pombal / São Sebastião\n\nAté 1 km em linha reta entre pontos de referência\n• Universidade Autónoma · 722 m\n• NOVA · 983 m\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#1266a4",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.150276,
+       38.729725
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Praça de Espanha",
+      "description": "Estações vizinhas\nLinha Azul · São Sebastião / Jardim Zoológico\n\nAté 1 km em linha reta entre pontos de referência\n• NOVA · 468 m\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#1266a4",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.158451,
+       38.73767
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Picoas",
+      "description": "Estações vizinhas\nLinha Amarela · Marquês de Pombal / Saldanha\n\nAté 1 km em linha reta entre pontos de referência\n• Universidade Autónoma · 707 m\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#c68b04",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.146503,
+       38.730644
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Pontinha",
+      "description": "Estações vizinhas\nLinha Azul · Carnide / Alfornelos\n\nAté 1 km em linha reta entre pontos de referência\n• Universidade Europeia · 399 m\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#1266a4",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.196931,
+       38.762398
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Quinta das Conchas",
+      "description": "Estações vizinhas\nLinha Amarela · Campo Grande / Lumiar\n\nAté 1 km em linha reta entre pontos de referência\n• ISEC Lisboa · 472 m\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#c68b04",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.155458,
+       38.767094
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Rato",
+      "description": "Estações vizinhas\nLinha Amarela · Marquês de Pombal\n\nAté 1 km em linha reta entre pontos de referência\n• Universidade Autónoma · 871 m\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#c68b04",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.154111,
+       38.720078
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Reboleira",
+      "description": "Estações vizinhas\nLinha Azul · Amadora Este\n\nNenhum dos dez locais assinalados está a menos de 1 km em linha reta deste ponto.\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#1266a4",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.22414,
+       38.75221
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Restauradores",
+      "description": "Estações vizinhas\nLinha Azul · Baixa / Chiado / Avenida\n\nNenhum dos dez locais assinalados está a menos de 1 km em linha reta deste ponto.\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#1266a4",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.141623,
+       38.715084
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Roma",
+      "description": "Estações vizinhas\nLinha Verde · Alvalade / Areeiro\n\nNenhum dos dez locais assinalados está a menos de 1 km em linha reta deste ponto.\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#028467",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.141349,
+       38.74845
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Rossio",
+      "description": "Estações vizinhas\nLinha Verde · Martim Moniz / Baixa / Chiado\n\nNenhum dos dez locais assinalados está a menos de 1 km em linha reta deste ponto.\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#028467",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.138957,
+       38.71384
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Saldanha",
+      "description": "Estações vizinhas\nLinha Amarela · Picoas / Campo Pequeno\nLinha Vermelha · São Sebastião / Alameda\n\nNenhum dos dez locais assinalados está a menos de 1 km em linha reta deste ponto.\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#46356a",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.145576,
+       38.735275
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Santa Apolónia",
+      "description": "Estações vizinhas\nLinha Azul · Terreiro do Paço\n\nAté 1 km em linha reta entre pontos de referência\n• Ispa · 362 m\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#1266a4",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.122563,
+       38.713783
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Senhor Roubado",
+      "description": "Estações vizinhas\nLinha Amarela · Ameixoeira / Odivelas\n\nNenhum dos dez locais assinalados está a menos de 1 km em linha reta deste ponto.\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#c68b04",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.172146,
+       38.78575
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "São Sebastião",
+      "description": "Estações vizinhas\nLinha Azul · Parque / Praça de Espanha\nLinha Vermelha · Saldanha\n\nAté 1 km em linha reta entre pontos de referência\n• NOVA · 548 m\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#46356a",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.154225,
+       38.73484
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Telheiras",
+      "description": "Estações vizinhas\nLinha Verde · Campo Grande\n\nNenhum dos dez locais assinalados está a menos de 1 km em linha reta deste ponto.\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#028467",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.166056,
+       38.760365
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Terreiro do Paço",
+      "description": "Estações vizinhas\nLinha Azul · Santa Apolónia / Baixa / Chiado\n\nAté 1 km em linha reta entre pontos de referência\n• Ispa · 831 m\n\n[[https://dados.gov.pt/pt/datasets/gtfs-do-metropolitano-de-lisboa/|Metropolitano de Lisboa, E.P.E.]] · [[https://creativecommons.org/licenses/by/4.0/|CC BY 4.0]]",
+      "_umap_options": {
+       "color": "#1266a4",
+       "iconClass": "Circle",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.133351,
+       38.707207
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "FeatureCollection",
+   "_umap_options": {
+    "name": "10 locais de estudo · comparar quartos",
+    "displayOnLoad": true,
+    "browsable": true,
+    "color": "#172d39"
+   },
+   "features": [
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "ULisboa",
+      "description": "Reitoria · Alameda da Universidade\n\n**Estações até 1 km em linha reta**\n• Cidade Universitária · 94 m · Amarela\n• Campo Grande · 797 m · Amarela + Verde\n• Entre Campos · 992 m · Amarela\n\n**Quartos até 650 € por mês**\n• Anúncios que passam o filtro · 1 de 14\n• Pontos distintos · 1\n• Até 650 m do local · 0\n• Com ligação de metro · 1\n• Excluindo datas antigas · 1\n\nAté oito intervalos de metro sem mudança de linha e até 650 m em linha reta em cada ponta. Outra opção é o quarto ficar no raio de 650 m do local. Cada anúncio conta uma vez no total. Os tempos a pé, as vagas e os gastos requerem confirmação.\n\n[[https://www.ulisboa.pt/info/contactos-gerais-da-universidade-de-lisboa|Consultar a instituição]] · CatCasa / Spacest · 18 dez 2026",
+      "_umap_options": {
+       "color": "#172d39",
+       "iconClass": "Default",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.1582041,
+       38.7527165
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "NOVA",
+      "description": "Reitoria · Campus de Campolide\n\n**Estações até 1 km em linha reta**\n• Praça de Espanha · 468 m · Azul\n• São Sebastião · 548 m · Azul + Vermelha\n• Parque · 983 m · Azul\n\n**Quartos até 650 € por mês**\n• Anúncios que passam o filtro · 10 de 14\n• Pontos distintos · 3\n• Até 650 m do local · 0\n• Com ligação de metro · 10\n• Excluindo datas antigas · 8\n\nAté oito intervalos de metro sem mudança de linha e até 650 m em linha reta em cada ponta. Outra opção é o quarto ficar no raio de 650 m do local. Cada anúncio conta uma vez no total. Os tempos a pé, as vagas e os gastos requerem confirmação.\n\nAtive os dois círculos de Campolide para ver como uma segunda estação entra na pesquisa.\n\n[[https://www.unl.pt/sobre/reitoria/|Consultar a instituição]] · CatCasa / Spacest · 18 dez 2026",
+      "_umap_options": {
+       "color": "#172d39",
+       "iconClass": "Default",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.1603782,
+       38.7337377
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Iscte",
+      "description": "Av. das Forças Armadas · INDEG\n\n**Estações até 1 km em linha reta**\n• Entre Campos · 406 m · Amarela\n• Cidade Universitária · 600 m · Amarela\n• Campo Pequeno · 963 m · Amarela\n• Alvalade · 966 m · Verde\n\n**Quartos até 650 € por mês**\n• Anúncios que passam o filtro · 1 de 14\n• Pontos distintos · 1\n• Até 650 m do local · 0\n• Com ligação de metro · 1\n• Excluindo datas antigas · 1\n\nAté oito intervalos de metro sem mudança de linha e até 650 m em linha reta em cada ponta. Outra opção é o quarto ficar no raio de 650 m do local. Cada anúncio conta uma vez no total. Os tempos a pé, as vagas e os gastos requerem confirmação.\n\n[[https://ibs.iscte-iul.pt/campus|Consultar a instituição]] · CatCasa / Spacest · 18 dez 2026",
+      "_umap_options": {
+       "color": "#172d39",
+       "iconClass": "Default",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.1531553,
+       38.7486481
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Católica",
+      "description": "Palma de Cima · Bloco 4\n\n**Estações até 1 km em linha reta**\n• Laranjeiras · 531 m · Azul\n• Cidade Universitária · 753 m · Amarela\n• Jardim Zoológico · 766 m · Azul\n\n**Quartos até 650 € por mês**\n• Anúncios que passam o filtro · 5 de 14\n• Pontos distintos · 2\n• Até 650 m do local · 0\n• Com ligação de metro · 5\n• Excluindo datas antigas · 5\n\nAté oito intervalos de metro sem mudança de linha e até 650 m em linha reta em cada ponta. Outra opção é o quarto ficar no raio de 650 m do local. Cada anúncio conta uma vez no total. Os tempos a pé, as vagas e os gastos requerem confirmação.\n\n[[https://www.ucp.pt/pt-pt/catolicaos-campi-da-catolica/campus-de-lisboa|Consultar a instituição]] · CatCasa / Spacest · 18 dez 2026",
+      "_umap_options": {
+       "color": "#172d39",
+       "iconClass": "Default",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.1663222,
+       38.7488058
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Universidade Autónoma",
+      "description": "Rua de Santa Marta 56\n\n**Estações até 1 km em linha reta**\n• Marquês de Pombal · 451 m · Azul + Amarela\n• Avenida · 467 m · Azul\n• Picoas · 707 m · Amarela\n• Parque · 722 m · Azul\n• Rato · 871 m · Amarela\n• Intendente · 927 m · Verde\n• Anjos · 958 m · Verde\n\n**Quartos até 650 € por mês**\n• Anúncios que passam o filtro · 5 de 14\n• Pontos distintos · 2\n• Até 650 m do local · 0\n• Com ligação de metro · 5\n• Excluindo datas antigas · 5\n\nAté oito intervalos de metro sem mudança de linha e até 650 m em linha reta em cada ponta. Outra opção é o quarto ficar no raio de 650 m do local. Cada anúncio conta uma vez no total. Os tempos a pé, as vagas e os gastos requerem confirmação.\n\n[[https://autonoma.pt/a_autonoma/a_autonoma/|Consultar a instituição]] · CatCasa / Spacest · 18 dez 2026",
+      "_umap_options": {
+       "color": "#172d39",
+       "iconClass": "Default",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.1456635,
+       38.7243179
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Lusófona",
+      "description": "Campo Grande 376 · Edifício A\n\n**Estações até 1 km em linha reta**\n• Campo Grande · 473 m · Amarela + Verde\n• Cidade Universitária · 828 m · Amarela\n• Alvalade · 941 m · Verde\n\n**Quartos até 650 € por mês**\n• Anúncios que passam o filtro · 1 de 14\n• Pontos distintos · 1\n• Até 650 m do local · 0\n• Com ligação de metro · 1\n• Excluindo datas antigas · 1\n\nAté oito intervalos de metro sem mudança de linha e até 650 m em linha reta em cada ponta. Outra opção é o quarto ficar no raio de 650 m do local. Cada anúncio conta uma vez no total. Os tempos a pé, as vagas e os gastos requerem confirmação.\n\n[[https://www.ulusofona.pt/pt/localizacao|Consultar a instituição]] · CatCasa / Spacest · 18 dez 2026",
+      "_umap_options": {
+       "color": "#172d39",
+       "iconClass": "Default",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.1530546,
+       38.7579845
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Universidade Politécnica de Lisboa",
+      "description": "Reitoria · Estrada de Benfica 529\n\n**Estações até 1 km em linha reta**\n• Colégio Militar/Luz · 613 m · Azul\n\n**Quartos até 650 € por mês**\n• Anúncios que passam o filtro · 5 de 14\n• Pontos distintos · 2\n• Até 650 m do local · 4\n• Com ligação de metro · 1\n• Excluindo datas antigas · 5\n\nAté oito intervalos de metro sem mudança de linha e até 650 m em linha reta em cada ponta. Outra opção é o quarto ficar no raio de 650 m do local. Cada anúncio conta uma vez no total. Os tempos a pé, as vagas e os gastos requerem confirmação.\n\n[[https://www.upl.pt/politecnico/orgaos-de-governo/presidencia|Consultar a instituição]] · CatCasa / Spacest · 18 dez 2026",
+      "_umap_options": {
+       "color": "#172d39",
+       "iconClass": "Default",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.193569,
+       38.7493594
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "ISEC Lisboa",
+      "description": "Alameda das Linhas de Torres 179\n\n**Estações até 1 km em linha reta**\n• Lumiar · 450 m · Amarela\n• Quinta das Conchas · 472 m · Amarela\n\n**Quartos até 650 € por mês**\n• Anúncios que passam o filtro · 1 de 14\n• Pontos distintos · 1\n• Até 650 m do local · 0\n• Com ligação de metro · 1\n• Excluindo datas antigas · 1\n\nAté oito intervalos de metro sem mudança de linha e até 650 m em linha reta em cada ponta. Outra opção é o quarto ficar no raio de 650 m do local. Cada anúncio conta uma vez no total. Os tempos a pé, as vagas e os gastos requerem confirmação.\n\n[[https://rede.iseclisboa.pt/index.php/contactos|Consultar a instituição]] · CatCasa / Spacest · 18 dez 2026",
+      "_umap_options": {
+       "color": "#172d39",
+       "iconClass": "Default",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.1604401,
+       38.7688154
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Ispa",
+      "description": "Rua Jardim do Tabaco 34\n\n**Estações até 1 km em linha reta**\n• Santa Apolónia · 362 m · Azul\n• Terreiro do Paço · 831 m · Azul\n• Martim Moniz · 979 m · Verde\n\n**Quartos até 650 € por mês**\n• Anúncios que passam o filtro · 1 de 14\n• Pontos distintos · 1\n• Até 650 m do local · 0\n• Com ligação de metro · 1\n• Excluindo datas antigas · 1\n\nAté oito intervalos de metro sem mudança de linha e até 650 m em linha reta em cada ponta. Outra opção é o quarto ficar no raio de 650 m do local. Cada anúncio conta uma vez no total. Os tempos a pé, as vagas e os gastos requerem confirmação.\n\n[[https://www.ispa.pt/contactos/|Consultar a instituição]] · CatCasa / Spacest · 18 dez 2026",
+      "_umap_options": {
+       "color": "#172d39",
+       "iconClass": "Default",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.1261739,
+       38.7121512
+      ]
+     }
+    },
+    {
+     "type": "Feature",
+     "properties": {
+      "name": "Universidade Europeia",
+      "description": "Quinta do Bom Nome · Estrada da Correia 53\n\n**Estações até 1 km em linha reta**\n• Carnide · 99 m · Azul\n• Pontinha · 399 m · Azul\n• Colégio Militar/Luz · 855 m · Azul\n• Alfornelos · 979 m · Azul\n\n**Quartos até 650 € por mês**\n• Anúncios que passam o filtro · 5 de 14\n• Pontos distintos · 2\n• Até 650 m do local · 0\n• Com ligação de metro · 5\n• Excluindo datas antigas · 5\n\nAté oito intervalos de metro sem mudança de linha e até 650 m em linha reta em cada ponta. Outra opção é o quarto ficar no raio de 650 m do local. Cada anúncio conta uma vez no total. Os tempos a pé, as vagas e os gastos requerem confirmação.\n\n[[https://www.europeia.pt/contactos/|Consultar a instituição]] · CatCasa / Spacest · 18 dez 2026",
+      "_umap_options": {
+       "color": "#172d39",
+       "iconClass": "Default",
+       "showLabel": null
+      }
+     },
+     "geometry": {
+      "type": "Point",
+      "coordinates": [
+       -9.193445,
+       38.7600512
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

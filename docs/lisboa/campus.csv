@@ -1,0 +1,11 @@
+site,name,reference,latitude,longitude,actor_id,source
+ulisboa,ULisboa,Reitoria · Alameda da Universidade,38.7527165,-9.1582041,1,https://www.ulisboa.pt/info/contactos-gerais-da-universidade-de-lisboa
+nova,NOVA,Reitoria · Campus de Campolide,38.7337377,-9.1603782,13,https://www.unl.pt/sobre/reitoria/
+iscte,Iscte,Av. das Forças Armadas · INDEG,38.7486481,-9.1531553,31,https://ibs.iscte-iul.pt/campus
+ucp,Católica,Palma de Cima · Bloco 4,38.7488058,-9.1663222,36,https://www.ucp.pt/pt-pt/catolicaos-campi-da-catolica/campus-de-lisboa
+ual,Universidade Autónoma,Rua de Santa Marta 56,38.7243179,-9.1456635,46,https://autonoma.pt/a_autonoma/a_autonoma/
+lusofona,Lusófona,Campo Grande 376 · Edifício A,38.7579845,-9.1530546,53,https://www.ulusofona.pt/pt/localizacao
+upl,Universidade Politécnica de Lisboa,Reitoria · Estrada de Benfica 529,38.7493594,-9.193569,62,https://www.upl.pt/politecnico/orgaos-de-governo/presidencia
+isec,ISEC Lisboa,Alameda das Linhas de Torres 179,38.7688154,-9.1604401,90,https://rede.iseclisboa.pt/index.php/contactos
+ispa,Ispa,Rua Jardim do Tabaco 34,38.7121512,-9.1261739,99,https://www.ispa.pt/contactos/
+europeia,Universidade Europeia,Quinta do Bom Nome · Estrada da Correia 53,38.7600512,-9.193445,361,https://www.europeia.pt/contactos/

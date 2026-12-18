@@ -76,7 +76,7 @@ def render(q, data):
     lang = q["lang"]
     base = url(q)
     t = lambda k: h(q[k])
-    edition = {"ja": "?lang=ja", "en": "?lang=en", "zh-Hans": ""}[lang]
+    edition = {"ja": "ja/", "en": "en/", "zh-Hans": ""}[lang]
     alternate = "".join(f'<link rel="alternate" hreflang="{p["lang"]}" href="{url(p)}">' for p in PAGES)
     nav = ""
     for p in PAGES:
@@ -185,7 +185,7 @@ def render(q, data):
 <div><h2>{t('method')}</h2><p>{t('method1')}</p><p>{t('method2')}</p><p>{t('method3')}</p></div>
 <div><h2>{t('files')}</h2><ul>{downloads}</ul><h3>{t('references')}</h3><ul>{refs}</ul></div>
 </section><p class="last">{t('address')}</p></article></main>
-<footer><div class="frame"><a href="https://catcasa.io/guides/tokyo-rental-budget{edition}">{t('guide')} ↗</a><a href="{GITHUB}">{t('source')} ↗</a><a href="https://catcasa.io/">CatCasa ↗</a></div></footer>
+<footer><div class="frame"><a href="https://catcasa.io/{edition}guides/tokyo-rental-budget">{t('guide')} ↗</a><a href="{GITHUB}">{t('source')} ↗</a><a href="https://catcasa.io/">CatCasa ↗</a></div></footer>
 <script id="labels" type="application/json">{js(texts)}</script><script id="data" type="application/json">{js(payload)}</script>
 <script src="tokyo.js"></script></body></html>
 """

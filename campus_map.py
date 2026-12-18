@@ -81,7 +81,7 @@ def publish(page, read, caps, as_json, base, org):
         limits = caps.get(("campus", p["area"], "room"), {})
         row = {"id": k, "name": name, "position": f["geometry"]["coordinates"], "size": n, "caps": limits,
                "median": eur(p["median_eur"]), "range": " to ".join(eur(p[c]) for c in ("minimum_eur", "maximum_eur")) if n >= 3 else "—",
-               "url": p["catalogue"], "lines": [p[line+"_shared_ads"] for line in COLOURS]}
+               "url": "https://catcasa.io/en/milan/near-" + k, "lines": [p[line+"_shared_ads"] for line in COLOURS]}
         rows.append(row)
         options.append(f'<option value="{k}">{esc(name)}</option>')
         cells.append(f"""<tr id="campus-{k}" data-place="{k}">

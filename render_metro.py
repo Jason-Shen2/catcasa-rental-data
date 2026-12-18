@@ -96,8 +96,10 @@ def table(q):
         rows=[]
         for r in scopes:
             if r['filter']!=kind:continue
-            suffix={'zh-Hans':'','en':'&lang=en','it':'&lang=it'}[q['lang']]
-            href=e(r['area_url'].split('&lang=')[0]+suffix)
+            lang = q['lang'].split('-')[0]
+            identifier = r['area_url'].split('=', 1)[1].split('&')[0].lower()
+            part = 'metro-' if kind == 'lines' else 'near-'
+            href = e(f'https://catcasa.io/{lang}/milan/{part}{identifier}')
             name=e(r['name'])
             cells=''.join(f'<td>{r[k]}</td>' for k in ['term_all','long_eur','long_explicit_milan','rooms_explicit_milan'])
             med='€'+r['room_median_eur'] if r['room_median_eur'] else '—'
@@ -117,7 +119,7 @@ def render(q):
     lang=q['lang']
     u=url(q)
     title,maths,result,lead=chart(q)
-    site={'zh-Hans':'https://catcasa.io/explore','en':'https://catcasa.io/explore?lang=en','it':'https://catcasa.io/explore?lang=it'}[lang]
+    site = 'https://catcasa.io/' + lang.split('-')[0] + '/milan'
     more=[repo+'methods.html',repo+'milan-campus-map.html','https://sites.google.com/view/catcasa-rental-phrasebook/italiano',site]
     seo=''.join(f'<link rel="alternate" hreflang="{p["lang"]}" href="{url(p)}">' for p in pages)
     loc=''.join(f'<a data-locale="{link(p)}" lang="{p["lang"]}" href="{link(p)}"'+(' aria-current="page"' if p['lang']==lang else '')+f'>{p["label"]}</a>' for p in pages)
