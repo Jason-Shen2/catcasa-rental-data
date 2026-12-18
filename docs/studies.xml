@@ -5,7 +5,15 @@
 <link href="https://jason-shen2.github.io/catcasa-rental-data/studies.xml" rel="self" type="application/atom+xml"/>
 <link href="https://jason-shen2.github.io/catcasa-rental-data/" rel="alternate" type="text/html"/>
 <author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
-<updated>2026-12-18T22:19:00Z</updated>
+<updated>2026-12-18T22:48:00Z</updated>
+<entry xml:lang="zh-Hans">
+<id>https://jason-shen2.github.io/catcasa-rental-data/milan-campus-budgets.html</id>
+<title>米兰找单间，NABA 和 IED 哪边值得多留 50 欧元？</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/milan-campus-budgets.html"/>
+<updated>2026-12-18T22:48:00Z</updated>
+<published>2026-12-18T22:48:00Z</published>
+<summary>两个校区都限每月 800 欧元，合并后有 7 条不同的单间挂牌。只把 NABA 的上限提到 850 欧元，结果增至 8 条。只放宽 IED Sciesa，仍是 7 条。 CatCasa 统计了 2026 年 12 月 17 日各校区直线两公里内的历史挂牌，无法据此判断今天的空房。</summary>
+</entry>
 <entry xml:lang="fr">
 <id>https://jason-shen2.github.io/catcasa-rental-data/paris-studio-cinq-mois.html</id>
 <title>Cinq mois à Paris, faut‑il avancer un dépôt de garantie ?</title>

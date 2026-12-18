@@ -4,6 +4,14 @@
 
 CatCasa counted advertised monthly rents in its public long-term rental catalogue on 17 December 2026 UTC. This repository publishes aggregate CSV tables, an offline checker and the source for the project documentation.
 
+## Where would an extra €50 bring more room ads in Milan?
+
+With a monthly limit of €800 near both NABA and IED Sciesa, the 17 December snapshot has seven distinct room ads. Raising the limit to €850 only at NABA adds one. Raising it only at Sciesa adds none. This compares two areas where one person could live. A student who needs to attend both still needs to check each journey.
+
+[中文](https://jason-shen2.github.io/catcasa-rental-data/milan-campus-budgets.html#zh) · [Italiano](https://jason-shen2.github.io/catcasa-rental-data/milan-campus-budgets.html#it) · [English](https://jason-shen2.github.io/catcasa-rental-data/milan-campus-budgets.html#en) · [4,500 combinations in CSV](docs/milan-limits/milan-room-limits.csv)
+
+Run `python3 milan_limits.py` to regenerate the table from the aggregate counts. The two campuses are in alphabetical ID order. Each side has its own inclusive rent limit in euros per month. The overlap uses the lower of the two limits because the same room ad had the same price across the searches. Subtract the overlap once to get the number of distinct IDs. Run `node verify_milan_limits.cjs` for an independent check.
+
 ## How much cash does a student need at signing in Paris?
 
 In two hypothetical offers for a five-month stay, the standard furnished lease saves €100 after full deposit return. Its first payment to the landlord is €1,120 higher than for the mobility lease. At a €2,000 cash limit the student would be €420 short.

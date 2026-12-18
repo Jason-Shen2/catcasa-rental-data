@@ -13,6 +13,7 @@ PLACES = {
 NAMES = {"en":"English","it":"Italiano","zh":"中文","fr":"Français","es":"Español",
          "pt":"Português","ja":"日本語","de":"Deutsch"}
 CITIES = {
+    "milan-campus-budgets":"milan",
     "paris-studio-cinq-mois":"paris",
     "madrid-roma":"madrid rome", "polimi-bovisa-leonardo":"milan", "tokyo-room-budget":"tokyo",
     "porto-lisboa":"porto lisbon", "milan-metro-overlap":"milan", "berlin-warmmiete":"berlin",
@@ -29,6 +30,7 @@ CITIES = {
     "milan-campus-after-metro":"milan", "ostuni-villanova-autobus-famiglie":"ostuni",
 }
 LOCAL = {
+    "milan-campus-budgets":"milan_limits",
     "paris-studio-cinq-mois":"paris_budget",
     "paris-petit-echantillon":"paris_access", "ostuni-affitto-annuale":"ostuni",
     "valencia-affitto-maggio":"valencia", "montesilvano-pescara-ultima-v1":"v1",
@@ -101,6 +103,9 @@ TOPICS = {
         "it": "Milano · Metro e atenei",
         "zh": "米兰 · 地铁与校区"
     },
+    "milan-campus-budgets": {
+        "zh":"米兰 · 两个校区的房租预算", "it":"Milano · Affitto vicino a due sedi", "en":"Milan · Two campus budgets"
+    },
     "paris-studio-cinq-mois": {
         "fr":"Paris · Dépôt et premier loyer", "en":"Paris · Deposit and first rent", "zh":"巴黎 · 押金与首月房租"
     },
@@ -168,7 +173,7 @@ def catalogue(notes):
     if missing:
         raise ValueError("Add the cities for these studies: " + ", ".join(sorted(missing)))
     # Put the most frequently requested calculations within one click of the top.
-    priority = ["milan-campus-after-metro", "milan-room-comparison-calculator",
+    priority = ["milan-campus-budgets", "milan-campus-after-metro", "milan-room-comparison-calculator",
                 "ostuni-villanova-autobus-famiglie","paris-studio-cinq-mois","ostuni-appartamenti-famiglie"]
     index = {v["slug"]: v for v in notes}
     first = [study(index[k]) for k in priority]
