@@ -17,6 +17,12 @@ The [CatCasa MCP server](mcp/README.md) connects an AI assistant to read-only re
 
 The CSVs in this project describe historical observations. No sign-in is needed to read or download them.
 
+## Can one room serve two Milan campus addresses on foot?
+
+[Rooms near Bocconi for €800](https://jason-shen2.github.io/catcasa-rental-data/bocconi-room-walking-time.html) · [Una stanza per U1 e U16 in Bicocca](https://jason-shen2.github.io/catcasa-rental-data/bicocca-stanza-u1-u16.html) · [Seven CSV tables and methods](docs/milan-classrooms/)
+
+On 18 December 2026, CatCasa compared 56 long-term room ads in Milan across 37 distinct map points. At €800 and 25 minutes each way, five ads met the Sarfatti 25 limit and three of those also worked for Roentgen 1. At €700 and 15 minutes each way, none served both U1 and U16 in Via Giolli 5. Allowing two extra minutes changed the joint count to four. Use `python3 -B verify_classrooms.py` to check the published counts and distances.
+
 ## How can the monthly price for one home in Ostuni change over a year?
 
 [Italiano](https://jason-shen2.github.io/catcasa-rental-data/ostuni-affitto-annuale.html) · [English](https://jason-shen2.github.io/catcasa-rental-data/ostuni-affitto-annuale.html#en) · [中文](https://jason-shen2.github.io/catcasa-rental-data/ostuni-affitto-annuale.html#zh) · [Twelve rent rows](docs/ostuni/canoni-2027.csv) · [Sources and checks](docs/ostuni/README.md)

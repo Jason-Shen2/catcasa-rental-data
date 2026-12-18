@@ -1,0 +1,8 @@
+campus,address_key,label,address,idmaster,lat,lon
+bocconi,roentgen,Roentgen 1,Via Guglielmo Corrado Roentgen 1,164352,45.450612,9.187429
+bocconi,sarfatti,Sarfatti 25,Via Roberto Sarfatti 25,28157,45.448494,9.190011
+bocconi,sraffa,B in Touch,Piazza Angelo Sraffa 13,26023,45.44951,9.188741
+bicocca,u1,U1 Atlas,Piazza della Scienza 3,11037,45.513719,9.210574
+bicocca,u16a,U16 Maieutica · 5,Via Raffaello Giolli 5,272960,45.523994,9.209427
+bicocca,u16b,U16 Maieutica · 7,Via Raffaello Giolli 7,272961,45.524636,9.209753
+bicocca,u7,U7 Civitas,Via Bicocca degli Arcimboldi 8,10998,45.517283,9.213399

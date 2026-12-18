@@ -1,0 +1,37 @@
+campus,station,name,mode,osm_node,elevator,lat,lon
+bocconi,tibaldi,Milano Tibaldi,S9,10247420936,1,45.4438305,9.1848255
+bocconi,tibaldi,Milano Tibaldi,S9,10249440994,1,45.4445837,9.1873196
+bocconi,tibaldi,Milano Tibaldi,S9,10249440997,0,45.4445604,9.1873024
+bocconi,tibaldi,Milano Tibaldi,S9,10249440998,1,45.4447011,9.1872627
+bocconi,tibaldi,Milano Tibaldi,S9,10249441008,1,45.444094,9.1849234
+bocconi,tibaldi,Milano Tibaldi,S9,10540712274,0,45.4447565,9.1874317
+bocconi,tibaldi,Milano Tibaldi,S9,10540712275,0,45.4447755,9.187424
+bocconi,tibaldi,Milano Tibaldi,S9,10544211687,0,45.4439333,9.185286
+bocconi,tibaldi,Milano Tibaldi,S9,10544211691,0,45.4439417,9.1852825
+bicocca,ponale,Ponale,M5,10807022913,0,45.5220394,9.2090646
+bicocca,ponale,Ponale,M5,10846681108,1,45.5217152,9.2097482
+bocconi,crocetta,Crocetta,M3,10853039806,1,45.456009,9.195678
+bocconi,tibaldi,Milano Tibaldi,S9,10887148008,0,45.4441445,9.1851419
+bocconi,porta-romana,Porta Romana,M3,1505101608,0,45.4517671,9.2031152
+bocconi,porta-romana,Porta Romana,M3,1505101610,0,45.451923,9.2028672
+bocconi,porta-romana,Porta Romana,M3,1505101612,0,45.4515243,9.2028785
+bicocca,ponale,Ponale,M5,1890381466,0,45.5215076,9.2096521
+bicocca,ponale,Ponale,M5,1890381468,0,45.5220512,9.2090393
+bicocca,ponale,Ponale,M5,1890381475,0,45.5218614,9.2097035
+bicocca,ponale,Ponale,M5,1890381484,0,45.5219755,9.209166
+bicocca,bicocca,Bicocca,M5,1890385232,0,45.5146428,9.2048765
+bicocca,bicocca,Bicocca,M5,1890385236,0,45.5145906,9.2055874
+bicocca,bicocca,Bicocca,M5,1890385237,0,45.5142879,9.2046669
+bicocca,bicocca,Bicocca,M5,1890385241,0,45.5146108,9.204991
+bicocca,bicocca,Bicocca,M5,1890385243,1,45.5142552,9.2056077
+bocconi,crocetta,Crocetta,M3,2011041270,0,45.4562584,9.1951966
+bicocca,greco,Milano Greco Pirelli,rail,2829056046,0,45.5130568,9.2142437
+bicocca,greco,Milano Greco Pirelli,rail,2829059070,0,45.5128947,9.2141271
+bocconi,crocetta,Crocetta,M3,3011321936,0,45.4564715,9.1949287
+bicocca,greco,Milano Greco Pirelli,rail,306674348,0,45.5118788,9.2146568
+bocconi,crocetta,Crocetta,M3,3111601120,0,45.4559386,9.1956538
+bocconi,porta-romana,Porta Romana,M3,3865127665,0,45.4515596,9.2024441
+bocconi,porta-romana,Porta Romana,M3,3865127668,0,45.451728,9.2024806
+bicocca,bicocca,Bicocca,M5,8348867281,0,45.5142743,9.2055333
+bocconi,porta-romana,Porta Romana,M3,9901437767,1,45.4515437,9.2030098
+bicocca,greco,Milano Greco Pirelli,rail,9957887793,0,45.5125238,9.2138258
