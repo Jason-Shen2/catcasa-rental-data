@@ -1,0 +1,10 @@
+caso,prova,ingresso,uscita_scelta,uscita_intestazione,righe_canone,canoni_eur,pulizia_eur,canoni_pulizia_eur,utenze,utenze_extra_ipotesi_eur,subtotale_ipotesi_eur,anticipo_nei_canoni_eur,deposito_separato_eur,anticipo_e_deposito_eur,protezione
+A,ottobre,2027-10-01,2027-10-31,2027-11-01,1,900,75,975,a_consumo,,,900,900,1800,da_calcolare
+A,trimestre,2027-10-01,2027-12-31,2028-01-01,3,2700,75,2775,a_consumo,,,900,900,1800,da_calcolare
+A,variante,2027-10-01,2028-01-01,2028-01-02,4,2730,75,2805,a_consumo,,,900,900,1800,da_calcolare
+B,ottobre,2027-10-01,2027-10-31,2027-11-01,1,900,100,1000,media_indicata,200,1200,900,1000,1900,da_calcolare
+B,trimestre,2027-10-01,2027-12-31,2028-01-01,3,2700,100,2800,media_indicata,600,3400,900,1000,1900,da_calcolare
+B,variante,2027-10-01,2028-01-01,2028-01-02,4,2730,100,2830,media_indicata,,,900,1000,1900,da_calcolare
+C,ottobre,2027-10-01,2027-10-31,2027-11-01,1,1150,100,1250,incluse,0,1250,1150,2400,3550,da_calcolare
+C,trimestre,2027-10-01,2027-12-31,2028-01-01,3,3450,100,3550,incluse,0,3550,1150,2400,3550,da_calcolare
+C,variante,2027-10-01,2028-01-01,2028-01-02,4,3488,100,3588,incluse,0,3588,1150,2400,3550,da_calcolare

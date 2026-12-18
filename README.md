@@ -35,6 +35,14 @@ In one Spacest listing checked on 18 December 2026, eleven months at €2,070 an
 
 Dans huit annonces de longue durée du 18 décembre 2026, deux permettaient de rejoindre la ligne 7 en dix minutes de marche estimée au plus avec un loyer de 2 000 € maximum. Deux répondaient aux mêmes critères sur la 7 bis. Une était commune, soit trois annonces distinctes. La station Jussieu est sur la 7 et la 10. Depuis Danube sur la 7 bis, une possibilité est de changer à Louis Blanc. Le temps de marche s’arrête à la station. Le calcul repose sur les données d’accès de chaque annonce.
 
+## Affitto mensile a Trieste con ingresso il 1° ottobre 2027
+
+[Quaderno in italiano](trieste-affitto-mensile.ipynb) · [Apri in Colab](https://colab.research.google.com/github/Jason-Shen2/catcasa-rental-data/blob/main/trieste-affitto-mensile.ipynb) · [Selezione](trieste/selezione.csv) · [Preventivi](trieste/preventivi.csv) · [Righe di canone](trieste/canoni.csv) · [162 ipotesi di spesa](trieste/ipotesi.csv)
+
+CatCasa rilevava cinque annunci di lunga durata a [Trieste](https://catcasa.io/it/trieste) il 18 dicembre 2026. Quattro calendari mensili di Spacest mostravano ottobre in verde. Per tre annunci era possibile selezionare il primo del mese e ottenere un riepilogo dei costi. Nove prove ripetute tra le 18:54 e le 19:03 UTC, senza inviare richieste di affitto.
+
+Per il periodo dal 1° ottobre al 31 dicembre 2027, il [monolocale B](https://spacest.com/rent-listing/180067) arriva a 3.400 € con pulizia finale e utenze stimate a 200 € al mese. L’[appartamento C](https://spacest.com/rent-listing/179164) arriva a 3.550 € con pulizia finale di 100 € già conteggiata e utenze incluse. La differenza fra i depositi è di 1.400 €. Anticipo e deposito insieme richiedono 1.900 € per B e 3.550 € per C, a scadenze diverse. L’anticipo è già compreso nei canoni. I subtotali escludono deposito e commissione di protezione. Verificare importi e date con il gestore. Le celle vuote indicano cifre da chiarire. La tabella delle ipotesi varia i consumi di due monolocali e segnala anche i pareggi.
+
 ## Tre mesi in affitto a Treviso
 
 [Quaderno in italiano](treviso-affitti-2027.ipynb) · [Apri in Colab](https://colab.research.google.com/github/Jason-Shen2/catcasa-rental-data/blob/main/treviso-affitti-2027.ipynb) · [Criteri e fonti](treviso/treviso-criteri.csv) · [Canoni](treviso/treviso-2027-mesi.csv) · [42 subtotali](treviso/treviso-2027-periodi.csv)
