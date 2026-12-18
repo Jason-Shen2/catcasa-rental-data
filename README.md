@@ -46,6 +46,14 @@ On 18 December 2026, CatCasa read the price table for one apartment in Gaeta twi
 - Run `python3 -B verify_gaeta.py` to check the arithmetic offline. The [spring and summer comparison](https://gist.github.com/Jason-Shen2/534b55cfa3a7d7d620008414ea3a50ef) covers just the 21 periods from March through August. One listing cannot establish market prices.
 - The calculator performs arithmetic in euro cents on the device. Its exported CSV compares the selected stay with all stays of equal length using the amounts entered. The two original source downloads remain unchanged.
 
+## Would five more minutes on foot or ¥5,000 more per month open up more options in Tokyo?
+
+[Run the comparison](tokyo-walk-or-rent.ipynb) · [Open in Colab](https://colab.research.google.com/github/Jason-Shen2/catcasa-rental-data/blob/main/tokyo-walk-or-rent.ipynb) · [All 352 scenarios](tokyo-walk-or-rent.csv) · [Check the monthly figures](https://jason-shen2.github.io/catcasa-rental-data/tokyo-stay/#kind=apartment&budget=65000&months=12&walk=10&extra=0)
+
+In the 12:38 UTC sample below, 27 furnished apartment quotes met a ¥65,000 monthly cap and a ten-minute station walk. Keeping the price and allowing 15 minutes added 36. Keeping ten minutes and allowing ¥70,000 added 31. A further 63 required both changes. The 157 quotes break into four disjoint groups. Starting instead at ¥70,000 and ten minutes, the walk adds 99 while the extra money adds 110.
+
+Each CSV row specifies a type of home, the low or high price endpoint, the original monthly and walking limits and both increments. The columns `base`, `walk_only`, `money_only` and `needs_both` sum to `total`. The smallest monthly cap at or above the original that matches or beats the longer walk's count at the shorter walk is `match_cap_jpy`. Its count is `match_count`. Both are empty when too few quotes meet the shorter walk at any price. The matching cap can exceed the increment tested. Results describe recurring quoted charges. They exclude one-time costs and give no assurance of an available unit or a route to a specific destination.
+
 ## Renting for a term in Tokyo
 
 [English](https://jason-shen2.github.io/catcasa-rental-data/tokyo-stay/) · [日本語](https://jason-shen2.github.io/catcasa-rental-data/tokyo-stay/ja.html) · [中文](https://jason-shen2.github.io/catcasa-rental-data/tokyo-stay/zh.html) · [Italiano](https://jason-shen2.github.io/catcasa-rental-data/tokyo-stay/it.html)
