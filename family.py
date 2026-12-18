@@ -2,6 +2,7 @@
 from pathlib import Path
 from html import escape as esc
 import json,csv
+import bus
 ROOT=Path(__file__).resolve().parent
 COPY=json.loads((ROOT/'family_copy.json').read_text(encoding='utf-8'))
 SLUG='ostuni-appartamenti-famiglie'
@@ -87,6 +88,7 @@ def show(k,t):
 <p>{tr('p1')}</p><p>{tr('p2')}</p><p>{tr('p3')}</p></section>
 <section><h2>{tr('walk')}</h2>
 <p>{tr('p4')}</p><blockquote>{tr('ask')}</blockquote><p>{tr('p5')}</p></section></div>
+<p><a href="{bus.SLUG}.html#{k}">{esc(bus.COPY[k]['toBus'])} →</a></p>
 <section class="fa-foot"><h2>{tr('sources')}</h2><div><ul>{sources}</ul><p>{tr('method')}</p></div>
 <p><a href="{FOLDER}/scenari.csv" download>{tr('data')} ↓</a> · <a href="{CODE}">{tr('formula')}</a></p></section></article>"""
 

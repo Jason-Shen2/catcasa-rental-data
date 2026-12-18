@@ -4,6 +4,22 @@
 
 CatCasa counted advertised monthly rents in its public long-term rental catalogue on 17 December 2026 UTC. This repository publishes aggregate CSV tables, an offline checker and the source for the project documentation.
 
+## What does a second search add in Milan?
+
+In the 17 December sample, M2 covered 16 room ads and the area around Bocconi had 9. Seven appeared in both searches. Adding Bocconi after M2 therefore found **2 more ads**, for 18 distinct IDs. Campus searches use a 2 km radius. Proximity does not guarantee a short walk.
+
+[Select a campus and a metro line](https://jason-shen2.github.io/catcasa-rental-data/milan-campus-after-metro.html#en/bocconi/M2) · [All 65 comparisons in CSV](docs/milan-cross/milan-campus-after-metro-2026-12-17.csv) · [52 rent rows](https://jason-shen2.github.io/catcasa-rental-data/milan-campus-after-metro.html#rents) · [110 metro pairs and price ceilings](https://jason-shen2.github.io/catcasa-rental-data/milan-campus-after-metro.html#lines)
+
+For a five-month exchange, [compare two Milan room quotes](https://jason-shen2.github.io/catcasa-rental-data/milan-room-comparison-calculator.html). The calculation keeps refundable deposits separate from stay costs and compares travel time.
+
+## Would a family spend less in Ostuni or in Villanova?
+
+[Italiano](https://jason-shen2.github.io/catcasa-rental-data/ostuni-villanova-autobus-famiglie.html) · [English](https://jason-shen2.github.io/catcasa-rental-data/ostuni-villanova-autobus-famiglie.html#en) · [中文](https://jason-shen2.github.io/catcasa-rental-data/ostuni-villanova-autobus-famiglie.html#zh)
+
+A family taking four round trips with two paying passengers would use 16 single tickets. If staying in town saves €26 on accommodation, the highest whole-cent fare that keeps the town option cheaper is €1.62. These are hypothetical quotes. Confirm the applicable fare and departure with STP Brindisi before travelling. The return-time example uses the winter timetable through 8 June 2027.
+
+[Download 2,160 examples in cents](docs/ostuni-linea-1/esempi.csv) · [Check the formulas](verify_bus.cjs) · [Compare the cost of driving and parking](https://jason-shen2.github.io/catcasa-rental-data/ostuni-appartamenti-famiglie.html#en) · [Italian worksheet](docs/ostuni-famiglie/catcasa-ostuni-famiglie.pdf)
+
 ## How can an assistant search current rentals in Milan or Paris?
 
 The [CatCasa MCP server](mcp/README.md) connects an AI assistant to read-only rental search. Its remote Streamable HTTP address is `https://catcasa.io/api/agent/v1/mcp`. It requires CatCasa OAuth with the `rentals:read` scope. [Official registry entry for io.catcasa/rentals 1.1.0](https://registry.modelcontextprotocol.io/v0.1/servers/io.catcasa%2Frentals/versions/1.1.0) · [Set up CatCasa](https://catcasa.io/ai?lang=en) · [Check the public metadata](mcp/check.py)
