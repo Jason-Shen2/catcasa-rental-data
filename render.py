@@ -9,6 +9,7 @@ import classrooms
 import valencia
 import v1
 import cash
+import catalogue
 import family
 import bus
 import cross
@@ -76,6 +77,8 @@ def page(filename, title, description, body, language="en", schema=None):
         return f'<a href="{path}"{current}>{label}</a>'
     og_type = "article" if schema["@type"] == "Article" else "website"
     atlas_css = '\n<link rel="stylesheet" href="campus.css">' if filename == "milan-campus-map.html" else ""
+    if filename == "index.html":
+        atlas_css = '\n<link rel="stylesheet" href="reading.css"><script defer src="reading.js"></script>'
     if filename == "paris-petit-echantillon.html":
         atlas_css = '\n<link rel="stylesheet" href="paris/access.css">'
     if filename == "workbook.html":
@@ -368,44 +371,23 @@ def home():
         f'<i style="width:{100 * share:.2f}%"></i></span><span>{hits} / {n}</span></div>'
         for share, name, hits, n in sorted(bars, reverse=True)
     )
-    studies = []
-    for note in NOTES:
-        language = note["lang"]
-        studies.append(f"""<li lang="{language}"><a href="{note['slug']}.html">
-<small><span>{esc(note['place'])}</span>{WORDS[language][0]}</small>
-<h3>{esc(note['title'])}</h3><p>{esc(note['intro'])}</p></a></li>""")
+    directory = catalogue.catalogue(NOTES)
     files = "".join(f'<div><dt><a href="data/{k}.csv" download>{title} ↓ CSV</a></dt><dd>{desc}</dd></div>'
                     for k, (title, desc) in FILES.items())
     body = f"""<section class="feature">
 <div><p class="kicker"><strong>Housing data</strong><time datetime="{DATE}">17 Dec 2026 · UTC</time></p>
 <h1>How far does a rent budget go?</h1>
 <p class="lede">In Milan, 27 of 56 room ads asked €650 a month or less. In Rome, 16 of 41 did. Explore monthly asking rents from 870 ads in 36 markets in CatCasa’s public catalogue.</p>
-<a class="primary" href="explore.html">Compare budgets <span aria-hidden="true">→</span></a>
-<p class="smallprint"><a href="paris-petit-echantillon.html#metro-en">Rent in Paris within a ten-minute walk of the metro?</a> Compare two lines. <a href="paris-petit-echantillon.html#metro" lang="fr">Français</a> · <a href="paris-petit-echantillon.html#metro-zh" lang="zh">中文</a></p>
-<p class="smallprint"><a href="ostuni-affitto-annuale.html#en">Can a single month change a year’s rent in Ostuni?</a> Check twelve payments and separate the deposit. <a href="ostuni-affitto-annuale.html" lang="it">Italiano</a> · <a href="ostuni-affitto-annuale.html#zh" lang="zh">中文</a></p>
-<p class="smallprint"><a href="gaeta/en.html">What do three summer months in Gaeta cost?</a> Shift the dates or enter your own quote. <a href="gaeta/" lang="it">Italiano</a> · <a href="gaeta/zh.html" lang="zh-Hans">中文</a></p>
-<p class="smallprint"><a href="lisboa/en.html">One room near two places of study in Lisbon?</a> Try ten destinations and four Metro lines. <a href="lisboa/" lang="pt">Português</a> · <a href="lisboa/it.html" lang="it">Italiano</a> · <a href="lisboa/zh.html" lang="zh-Hans">中文</a></p>
-<p class="smallprint"><a href="tokyo-stay/">Renting for five months in Tokyo?</a> See how move-in and move-out charges change a monthly limit. <a href="tokyo-stay/ja.html" lang="ja">日本語</a> · <a href="tokyo-stay/zh.html" lang="zh-Hans">中文</a> · <a href="tokyo-stay/it.html" lang="it">Italiano</a></p>
-<p class="smallprint"><a href="tokyo/">Which Tokyo rooms fit ¥65,000 after listed fees?</a> Check station walks and compare apartment costs across 21 wards and cities. <a href="tokyo/ja.html" lang="ja">日本語</a> · <a href="tokyo/zh.html" lang="zh-Hans">中文</a></p>
-<p class="smallprint"><a href="metro/">Which lines should you check next?</a> Compare all 31 Milan metro combinations. <a href="metro/it.html" lang="it">Italiano</a> · <a href="metro/zh.html" lang="zh-Hans">中文</a></p>
-<p class="smallprint"><a href="polimi-walk/">Which rooms are within a 20-minute walk of Polimi?</a> Check four campus addresses or plan the walk from five stations. <a href="polimi-walk/it.html" lang="it">Italiano</a> · <a href="polimi-walk/zh.html" lang="zh-Hans">中文</a></p>
-<p class="smallprint"><a href="milan-campus-map.html">Map 13 Milan campuses</a> and check how many room ads appear in two areas.</p>
-<p><a href="workbook.html#rent-limit">Calculate a rent limit before a viewing</a> or <a href="workbook.html">compare two offers in the free student workbook</a>.</p></div>
+<div class="rd-jump"><a class="primary" href="explore.html">Compare budgets <span aria-hidden="true">→</span></a>
+<a href="#studies">Browse by city ↓</a></div>
+<p class="rd-note">Planning a semester? <a href="workbook.html#rent-limit">Find a monthly rent limit</a> or <a href="workbook.html">download the student workbook</a>.</p></div>
 <figure class="bars">
 <h2>Rooms at €650 or less per month</h2>
 <p class="sub">Matching ads / room ads in each sample</p>
 {chart}
 <figcaption>All euro city samples with at least 10 room ads. Bar length shows the share within each sample. These are advertised rents and may exclude bills.</figcaption>
 </figure></section>
-<section id="studies" class="block">
-<h2>Studies by city and campus</h2>
-<p>Find a room within walking distance of two buildings in Milan. <a href="bocconi-room-walking-time.html">Sarfatti and Roentgen</a> · <a href="bicocca-stanza-u1-u16.html" lang="it">Bicocca, da U1 a U16</a>.</p>
-<p><a href="milan-campus-after-metro.html">After checking a metro line, how many new ads does a campus add?</a> Read or download all 65 comparisons. <a href="milan-campus-after-metro.html#it" lang="it">Italiano</a> · <a href="milan-campus-after-metro.html#zh" lang="zh-Hans">中文</a></p>
-<p>Which room fits a five-month exchange? <a href="milan-room-comparison-calculator.html">Compare move-in cash, total cost and commute time</a>. <a href="milan-room-comparison-calculator.html#it" lang="it">Italiano</a> · <a href="milan-room-comparison-calculator.html#zh" lang="zh-Hans">中文</a> · <a href="milan-room-comparison-calculator.html#fr" lang="fr">Français</a></p>
-<p>Coming back from Pescara in the evening? Compare <a href="montesilvano-pescara-ultima-v1.html#en">rent savings and the last V1 to Montesilvano</a>. <a href="montesilvano-pescara-ultima-v1.html#it" lang="it">Italiano</a> · <a href="montesilvano-pescara-ultima-v1.html#zh" lang="zh-Hans">中文</a></p>
-<p>Moving to Valencia in May? Compare the rent for <a href="valencia-affitto-maggio.html#en">two arrival dates</a>. <a href="valencia-affitto-maggio.html#it" lang="it">Italiano</a> · <a href="valencia-affitto-maggio.html#es" lang="es">Español</a> · <a href="valencia-affitto-maggio.html#zh" lang="zh-Hans">中文</a></p>
-<p>Each study links to its data table and a reference for further reading. <a href="studies.xml">Subscribe via Atom</a>.</p>
-<ul class="articles">{''.join(studies)}</ul></section>
+{directory}
 <section id="files" class="block"><h2>Download the data</h2>
 <p>{len(FILES)} aggregate tables in UTF-8. <a href="methods.html">Read the methods and limitations</a> before combining rows.</p>
 <dl class="downloads">{files}</dl>
