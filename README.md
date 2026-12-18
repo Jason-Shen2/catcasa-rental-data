@@ -17,6 +17,12 @@ The [CatCasa MCP server](mcp/README.md) connects an AI assistant to read-only re
 
 The CSVs in this project describe historical observations. No sign-in is needed to read or download them.
 
+## How can the monthly price for one home in Ostuni change over a year?
+
+[Italiano](https://jason-shen2.github.io/catcasa-rental-data/ostuni-affitto-annuale.html) · [English](https://jason-shen2.github.io/catcasa-rental-data/ostuni-affitto-annuale.html#en) · [中文](https://jason-shen2.github.io/catcasa-rental-data/ostuni-affitto-annuale.html#zh) · [Twelve rent rows](docs/ostuni/canoni-2027.csv) · [Sources and checks](docs/ostuni/README.md)
+
+In one Spacest listing checked on 18 December 2026, eleven months at €2,070 and June at €5,000 put the 2027 rent at €27,770. The deposit is a separate €5,000. The initial date selector and the payment breakdown differed by one day, worth €67 in the latter. Neither rent total covers all charges. Edit any month or check another quote in the browser. The data cannot establish an Ostuni market price.
+
 ## Paris · Comment comparer les lignes 7 et 7 bis pour aller à Jussieu ?
 
 [Comparer deux lignes](https://jason-shen2.github.io/catcasa-rental-data/paris-petit-echantillon.html#metro) · [English](https://jason-shen2.github.io/catcasa-rental-data/paris-petit-echantillon.html#metro-en) · [中文](https://jason-shen2.github.io/catcasa-rental-data/paris-petit-echantillon.html#metro-zh) · [Méthode et données](docs/paris/README.md) · [7 560 comparaisons](docs/paris/paris-line-pairs.csv) · [Guide de visite à Paris (PDF, 5 pages)](https://jason-shen2.github.io/catcasa-rental-data/paris/catcasa-paris-jussieu-fr.pdf)
