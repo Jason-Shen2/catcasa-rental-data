@@ -5,7 +5,15 @@
 <link href="https://jason-shen2.github.io/catcasa-rental-data/studies.xml" rel="self" type="application/atom+xml"/>
 <link href="https://jason-shen2.github.io/catcasa-rental-data/" rel="alternate" type="text/html"/>
 <author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
-<updated>2026-12-18T20:19:00Z</updated>
+<updated>2026-12-18T20:36:00Z</updated>
+<entry xml:lang="en">
+<id>https://jason-shen2.github.io/catcasa-rental-data/milan-room-comparison-calculator.html</id>
+<title>Milan room comparison calculator for exchange students</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/milan-room-comparison-calculator.html"/>
+<updated>2026-12-18T20:36:00Z</updated>
+<published>2026-12-18T20:36:00Z</published>
+<summary>Compare move-in cash, total rent and expenses, and commuting time for two rooms. In this five-month example, room B saves €125 and 40 hours but needs €655 more in the first month. CatCasa uses fictional offers and assumes the deposit is refunded in full.</summary>
+</entry>
 <entry xml:lang="it">
 <id>https://jason-shen2.github.io/catcasa-rental-data/montesilvano-pescara-ultima-v1.html</id>
 <title>Casa a Montesilvano. A che ora parte l’ultima V1 da Pescara?</title>
