@@ -237,6 +237,8 @@ def article(note):
         text.append(f'<p><a href="{link}" hreflang="en">{esc(label)}</a></p>')
     if note["slug"] in ("polimi-bovisa-leonardo", "bovisa-villa-simonetta"):
         text.append('<p><a href="polimi-walk/it.html">Quante stanze distano al massimo 20 minuti a piedi da via Durando 10 o da via La Masa 34?</a> Il confronto include anche via Lambruschini 4 e piazza Leonardo da Vinci 32.</p>')
+    if note["slug"] == "tokyo-room-budget":
+        text.append('<p><a href="tokyo/ja.html">共益費とサポート料を含めると、月6万5千円以内の個室は何件？</a> 12月18日の別集計では、相部屋として掲載されていても個室を選べる15件を含め、88件の料金表を比較しました。</p>')
     source, href = note["source"]
     body = f"""<article class="reading">
 <header><p class="kicker"><strong>{fields}</strong><span>CatCasa</span><time datetime="{DATE}">{date}</time></p>
@@ -314,6 +316,7 @@ def home():
 <h1>How far does a rent budget go?</h1>
 <p class="lede">In Milan, 27 of 56 room ads asked €650 a month or less. In Rome, 16 of 41 did. Explore monthly asking rents from 870 ads in 36 markets in CatCasa’s public catalogue.</p>
 <a class="primary" href="explore.html">Compare budgets <span aria-hidden="true">→</span></a>
+<p class="smallprint"><a href="tokyo/">Which Tokyo rooms fit ¥65,000 after listed fees?</a> Check station walks and compare apartment costs across 21 wards and cities. <a href="tokyo/ja.html" lang="ja">日本語</a> · <a href="tokyo/zh.html" lang="zh-Hans">中文</a></p>
 <p class="smallprint"><a href="metro/">Which lines should you check next?</a> Compare all 31 Milan metro combinations. <a href="metro/it.html" lang="it">Italiano</a> · <a href="metro/zh.html" lang="zh-Hans">中文</a></p>
 <p class="smallprint"><a href="polimi-walk/">Which rooms are within a 20-minute walk of Polimi?</a> Check four campus addresses or plan the walk from five stations. <a href="polimi-walk/it.html" lang="it">Italiano</a> · <a href="polimi-walk/zh.html" lang="zh-Hans">中文</a></p>
 <p class="smallprint"><a href="milan-campus-map.html">Map 13 Milan campuses</a> and check how many room ads appear in two areas.</p>
@@ -357,13 +360,14 @@ def methods():
 <p>On 17 December 2026 CatCasa read 191 markets page by page, comparing the reported totals with the rows read and checking membership against the public listing sitemap. The set of 2,099 public listing IDs stayed the same at the beginning and end of each collection. This check cannot prove that every listing stayed unchanged between reads.</p>
 <p>The first pass ran from 16:42 to 16:43 UTC. A second check of Milan intersections ran at 17:43–17:44. Budget counts were taken at 18:24–18:25 and Milan pairs at 18:26. The later passes matched the original published group sizes, ranges and medians, and the Milan overlap counts agreed across checks. Differences from other snapshots may reflect coverage or filters.</p>
 <h2>Who enters the sample</h2>
-<p>Each retained ad had a positive monthly price, a city and an explicit accommodation type. Missing currency values defaulted to EUR. Tokyo used JPY. The study excluded demo records, IDs outside the public sitemap, and types outside room, shared-room, studio and apartment. In Tokyo, 984 additional ads lacked a clear type and were excluded.</p>
+<p>Each retained ad had a positive monthly price, a city and an explicit accommodation type. Missing currency values defaulted to EUR. Tokyo used JPY. The study excluded demo records, IDs outside the public sitemap, and types outside room, shared-room, studio and apartment. In Tokyo, 984 additional ads had no separate type field in the search results and were excluded. The follow-up below uses price lines in the detailed listings.</p>
 <p>At three or four observations the study publishes only a range and count. At five or more it also publishes the median and budget counts. The median is the middle asking price, or the mean of two middle prices when the count is even. An omitted group is below the reporting threshold or has no eligible ads. A blank median is never a zero.</p>
 <p>The 57 city and type groups contain 870 ads across 36 markets. Of those, 35 groups covering 792 ads meet the five-ad threshold. Milan adds 52 overlapping campus and metro views, 48 of which meet that threshold. Never add those views to city totals.</p>
 <h2 id="sample-versions">Why do earlier CatCasa counts differ?</h2>
 <p><strong>Walking distance.</strong> The <a href="polimi-walk/">Polimi walking study</a> checks each of 56 Milan room ads against four street addresses. It applies the time limit to the longer of the two modelled walks between the address and the advertised point. A separate comparison traces 112 directions between public stations and those addresses. No room locations are published. The <a href="polimi-walk/gate-counts.csv" download>room counts</a> use two catalogue checks at 23:50 UTC on 17 December 2026.</p>
 <p><strong>Reading a search page.</strong> The <a href="metro/#groups">Milan filter comparison</a> shows the progression from 207 M1 results to 205 positive long-term euro rents. Of those, 195 stated Milan as their city and 29 were room ads with Milan explicitly recorded. See the <a href="metro/milan-filters.csv" download>18 filters</a> or the <a href="metro/line-groups.csv" download>341 group counts</a>. CatCasa repeated the filters at 22:35–22:36 UTC and the group counts at 22:53–22:54 UTC. These two supplementary files accompany the three-language comparison and sit outside the original nine-table release.</p>
-<p><strong>Tokyo.</strong> A <a href="https://gist.github.com/Jason-Shen2/bcf3ff8fed3c97babac916c6152ecd5b">table published at 16:09 UTC</a> reported 34 XROSS HOUSE ads, including seven private rooms with a median asking rent of ¥48,000. At 16:42–16:43 UTC the public results covered a different pool. Of 1,078 eligible XROSS HOUSE IDs before checking the type, 73 explicitly described a private room and 21 a shared bedroom. The private-room median in this second sample was ¥47,000. The remaining 984 lacked a type. A missing studio row in the later table cannot establish that no studios were offered.</p>
+<p><strong>Tokyo.</strong> A <a href="https://gist.github.com/Jason-Shen2/bcf3ff8fed3c97babac916c6152ecd5b">table published at 16:09 UTC</a> reported 34 XROSS HOUSE ads, including seven private rooms with a median asking rent of ¥48,000. At 16:42–16:43 UTC the public results covered a different pool. Of 1,078 eligible XROSS HOUSE IDs before checking the type, 73 explicitly described a private room and 21 a shared bedroom. The private-room median in this second sample was ¥47,000. The results omitted the type field for the remaining 984. A missing studio row in the later table cannot establish that no studios were offered.</p>
+<p><strong>Tokyo monthly charges.</strong> A <a href="tokyo/">separate check on 18 December at 00:32 UTC</a> matched the price lines in Japanese, English and Chinese for 1,078 XROSS HOUSE ads. The 984 listings without a search type quoted furnished apartments. Fifteen ads filed under shared accommodation also offered a private room. The <a download href="tokyo/monthly-medians.csv">new medians</a> include 88 private room options. The median starting rent was ¥48,000 and the median starting subtotal including listed common and support charges was ¥64,500. Utility and guarantee costs can fall outside the subtotal. The original data package is unchanged.</p>
 <p><strong>Milan.</strong> An <a href="https://gist.github.com/Jason-Shen2/02749d37334d9b6a8644934f914f170c">earlier table</a> counted all the room ads that matched each geographic filter. The study here also requires the city field to match Milan and the ID to appear in the listing sitemap. A check at 20:06 UTC on 17 December 2026 reproduced both sets of counts by applying these filters to the same results. Some rows in each geographic search did not have a matching city field.</p>
 <div class="scroll" role="region" aria-label="Comparison of Milan sample rules" tabindex="0"><table>
 <caption>Room ads in the two Milan samples, 17 December 2026</caption>
@@ -532,6 +536,8 @@ if __name__ == "__main__":
     PAGES.extend(render_metro.url(edition) for edition in render_metro.pages)
     import render_walk
     PAGES.extend(render_walk.publish())
+    import render_tokyo
+    PAGES.extend(render_tokyo.publish())
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sitemap.extend(f"<url><loc>{esc(url)}</loc></url>" for url in PAGES)
     sitemap.append("</urlset>")

@@ -4,6 +4,21 @@
 
 CatCasa counted advertised monthly rents in its public long-term rental catalogue on 17 December 2026 UTC. This repository publishes aggregate CSV tables, an offline checker and the source for the project documentation.
 
+## Which Tokyo rooms fit ¥65,000 after listed fees?
+
+[日本語](https://jason-shen2.github.io/catcasa-rental-data/tokyo/ja.html) · [English](https://jason-shen2.github.io/catcasa-rental-data/tokyo/) · [中文](https://jason-shen2.github.io/catcasa-rental-data/tokyo/zh.html)
+
+CatCasa checked 1,078 XROSS HOUSE ads in Tokyo twice on 18 December 2026, 00:32 UTC. The public catalogue and 46 pages of long-term search results agreed on the IDs, base prices and search types. Three demo records were excluded. The ad descriptions in Japanese, English and Chinese agreed on all 1,094 monthly options. Each option is one ad and one room type. Sixteen ads quoted two types.
+
+Among 88 private room options, 86 had starting rent at or below ¥65,000. Include the listed common and support charges and 48 passed on the lower end of the quote. Only 41 also passed on the upper end. A range can cover rooms with different prices. The subtotal excludes unlisted utilities, guarantee charges, discounts, transport and one-off expenses. This is a single provider's published sample. It cannot establish current vacancies or typical prices for the whole Tokyo market.
+
+- [Monthly limits](docs/tokyo/monthly-budgets.csv) has 672 rows. There are 23 ceilings from ¥40,000 to ¥150,000 plus `all`. Station walks use 5, 10 or 15 minutes or `any`. The limit includes equality. `ads` counts distinct IDs meeting the type and walk condition before the price filter. `rent_from` and `rent_through` count qualifying lower and upper rent endpoints. `listed_from` and `listed_through` use the corresponding subtotals. If one price is shown, its endpoints are equal. The `all` type counts each ad once if any of its options qualifies at that step.
+- [Medians](docs/tokyo/monthly-medians.csv) has 27 rows, including six Tokyo groups and 21 geographic groups. `private_primary` counts 73 ads filed under private rooms in search. `private_other` adds 15 filed under shared accommodation. Together they make up `private`. Of the 984 ads with no separate search type, every detailed price table listed a furnished apartment. These include no layout inference. The older 36-market study used only explicit search types. Its original files remain unchanged.
+- [Area comparisons](docs/tokyo/area-budgets.csv) has 504 rows. Areas follow the provider's municipality categories. Only groups with ten or more apartment ads appear, covering 915 of 984. `listed_from_walk10` also requires a station walk of at most ten minutes. CatCasa took the shortest of up to three walking times in each description. One apartment had no time and enters only the unrestricted walking sample. Times are reported by the provider and exclude riding and walking at the destination.
+- [Shared ads](docs/tokyo/option-overlap.csv) has 72 rows. Among the 16 ads quoting two options, nine paired a private room with a dorm bed, six paired it with a semi-private room, and one paired the two shared options. For each price ceiling both types must meet the starting subtotal test to enter `both`. Subtract the overlap once to obtain `either`.
+
+For provider context, see [shared accommodation charges](https://x-house.co.jp/column/sharehouse/xross-1717/) and [apartment utility arrangements](https://lp.x-house.co.jp/furnished/). Download the four CSVs and run `python3 -B verify_tokyo.py` in the repository. The checks cover bounds, budget and walking thresholds, the two private room subsets, median brackets, area totals and duplicate counting. Run `python3 -B render_tokyo.py` to rebuild the three editions. No addresses, IDs, coordinates or individual ad records appear in these tables.
+
 ## Which rooms are within a 20-minute walk of Polimi?
 
 [English](https://jason-shen2.github.io/catcasa-rental-data/polimi-walk/) · [Italiano](https://jason-shen2.github.io/catcasa-rental-data/polimi-walk/it.html) · [中文](https://jason-shen2.github.io/catcasa-rental-data/polimi-walk/zh.html)
