@@ -49,7 +49,7 @@
 .pa details+details{border-bottom:1px solid var(--hair)}
 .pa summary{cursor:pointer;font-size:1.06rem;line-height:1.43;font-weight:650;padding-block:1rem .62rem}
 .pa summary:focus-visible{outline:3px solid var(--accent)}
-#pa-context{color:var(--deep)}
+#pa-context{display:inline-block;color:var(--deep);margin-left:.65rem;padding-left:.75rem;border-left:1px solid var(--hair);white-space:nowrap}
 #pa-recap{display:grid;list-style:none;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 2rem;margin:.4rem 0 1rem;padding:0}
 #pa-recap li{display:grid;grid-template-columns:3.55rem 1fr 1.6rem;align-items:center;font-size:.91rem;padding:.36rem .2rem}
 #pa-recap b{text-align:right}
@@ -74,6 +74,7 @@
   .pa-path{font-size:.82rem}
   #pa-recap{grid-template-columns:minmax(0,1fr)}
   .pa-panel{padding:1.12rem}
+  #pa-context{display:block;padding-left:0;margin:.25rem 0 0 1.08rem;border:none;font-size:.96rem}
   .pa-sources{display:grid;gap:.6rem}
 }
 @media print{

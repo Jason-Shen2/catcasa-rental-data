@@ -10,7 +10,16 @@ import json
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "docs" / "paris"
 TABLE = DATA / "paris-line-pairs.csv"
-COPY = json.loads((ROOT / "paris_access_copy.json").read_text(encoding="utf-8"))
+
+
+def unique_keys(pairs):
+    data = dict(pairs)
+    if len(data) != len(pairs):
+        raise ValueError("Duplicate Paris translation key")
+    return data
+
+
+COPY = json.loads((ROOT / "paris_access_copy.json").read_text(encoding="utf-8"), object_pairs_hook=unique_keys)
 LINES = ["M1", "M2", "M3", "M3bis", "M4", "M5", "M6", "M7", "M7bis", "M8", "M9", "M10", "M11", "M12", "M13", "M14", "RER A", "RER B", "RER C", "RER D", "RER E"]
 PAIRS = list(combinations(LINES, 2))
 PRICES = ["1000", "1500", "1800", "2000", "2500", "all"]
@@ -161,13 +170,14 @@ def section(as_json, repo):
 <h3>{label("h32")}</h3><p>{label("meaning")}</p>
 <h3>{label("h33")}</h3><p>{label("last")}</p>
 </div></div>
-<details id="pa-all"><summary>{label("press")} · <span id="pa-context">2 000 € · 10 min</span></summary>
+<details id="pa-all"><summary>{label("press")} <span id="pa-context">2 000 € · 10 min</span></summary>
 <ul id="pa-recap">{recaps}</ul></details>
 <details><summary>{label("how")}</summary><p>{label("context")}</p></details>
 <p class="pa-note">{label("caution")}</p>
 <div class="pa-sources"><strong>{label("source")}</strong>
+<a href="paris/catcasa-paris-jussieu-fr.pdf" type="application/pdf" hreflang="fr" download>{label("handout")}</a>
 <a href="paris/paris-line-pairs.csv" download>{label("csv")} (CSV)</a>
-<a href="{repo}/tree/main/docs/paris" lang="fr">Méthode et 37 contrôles</a>
+<a href="{repo}/tree/main/docs/paris" hreflang="fr">{label("checks")}</a>
 <a href="https://data.iledefrance-mobilites.fr/explore/dataset/emplacement-des-gares-idf/">Île-de-France Mobilités · {label("lines")}</a>
 <a href="https://www.math.sorbonne-universite.fr/localisation/">Sorbonne Université · {label("place")}</a>
 <a href="https://catcasa.io/fr/paris" id="pa-browse">CatCasa · {label("browse")}</a>

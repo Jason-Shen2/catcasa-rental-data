@@ -1,6 +1,8 @@
 # Paris · Marcher jusqu’au métro
 
-[Comparer deux lignes](https://jason-shen2.github.io/catcasa-rental-data/paris-petit-echantillon.html#metro) · [English](https://jason-shen2.github.io/catcasa-rental-data/paris-petit-echantillon.html#metro-en) · [中文](https://jason-shen2.github.io/catcasa-rental-data/paris-petit-echantillon.html#metro-zh) · [Tableau CSV](paris-line-pairs.csv)
+[Comparer deux lignes](https://jason-shen2.github.io/catcasa-rental-data/paris-petit-echantillon.html#metro) · [English](https://jason-shen2.github.io/catcasa-rental-data/paris-petit-echantillon.html#metro-en) · [中文](https://jason-shen2.github.io/catcasa-rental-data/paris-petit-echantillon.html#metro-zh) · [Tableau CSV](paris-line-pairs.csv) · [Guide illustré de cinq pages](https://jason-shen2.github.io/catcasa-rental-data/paris/catcasa-paris-jussieu-fr.pdf)
+
+Le [document publié sur LinkedIn](https://fr.linkedin.com/posts/catcasa_%C3%A9tudier-%C3%A0-jussieu-se-loger-sur-la-7-ou-activity-7539736964392976384-vuxL) reprend le trajet vers Jussieu. Le PDF ci-dessus se télécharge sans compte. Les deux liens donnent accès au même guide.
 
 ## Quelles annonces permettent de rejoindre Jussieu ?
 
