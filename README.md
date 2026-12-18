@@ -4,6 +4,17 @@
 
 CatCasa counted advertised monthly rents in its public long-term rental catalogue on 17 December 2026 UTC. This repository publishes aggregate CSV tables, an offline checker and the source for the project documentation.
 
+## How does a seasonal price calendar change a rental budget?
+
+[Italiano](https://jason-shen2.github.io/catcasa-rental-data/gaeta/) · [English](https://jason-shen2.github.io/catcasa-rental-data/gaeta/en.html) · [中文](https://jason-shen2.github.io/catcasa-rental-data/gaeta/zh.html)
+
+On 18 December 2026, CatCasa read the price table for one apartment in Gaeta twice. [The listing](https://spacest.com/rent-listing/189928) showed €1,200 per month. The 2027 calendar showed €2,800 in June, €4,800 in July and €6,800 in August. Rent from May through July came to €8,800. June through August came to €14,400. These figures cover complete calendar months only. The provider must confirm the dates, part months, charges and deposit separately.
+
+- [Monthly figures](docs/gaeta/monthly.csv) capture the twelve 2027 amounts for this example, the date checked, the comparison rate and a source link.
+- [Full-month periods](docs/gaeta/periods.csv) gives 78 stays entirely within 2027. Dates are inclusive. For each stay, the final column subtracts the headline rate multiplied by the number of months from the rent calculated month by month. It is positive in 53 rows and zero in 25.
+- Run `python3 -B verify_gaeta.py` to check the arithmetic offline. The [spring and summer comparison](https://gist.github.com/Jason-Shen2/534b55cfa3a7d7d620008414ea3a50ef) covers just the 21 periods from March through August. One listing cannot establish market prices.
+- The calculator performs arithmetic in euro cents on the device. Its exported CSV compares the selected stay with all stays of equal length using the amounts entered. The two original source downloads remain unchanged.
+
 ## Renting for a term in Tokyo
 
 [English](https://jason-shen2.github.io/catcasa-rental-data/tokyo-stay/) · [日本語](https://jason-shen2.github.io/catcasa-rental-data/tokyo-stay/ja.html) · [中文](https://jason-shen2.github.io/catcasa-rental-data/tokyo-stay/zh.html) · [Italiano](https://jason-shen2.github.io/catcasa-rental-data/tokyo-stay/it.html)

@@ -1,0 +1,179 @@
+"""Static first-party full-month comparison, progressively enhanced on the device."""
+from pathlib import Path
+from html import escape
+import json
+from verify_gaeta import verify
+
+HERE = Path(__file__).resolve().parent
+COPY = json.loads((HERE / "gaeta_copy.json").read_text(encoding="utf-8"))
+OUT = HERE / "docs" / "gaeta"
+BASE = "https://jason-shen2.github.io/catcasa-rental-data/gaeta/"
+ORG = {"@type": "Organization", "name": "CatCasa", "url": "https://catcasa.io/"}
+SOURCE = "https://spacest.com/rent-listing/189928"
+CHECKER = "https://github.com/Jason-Shen2/catcasa-rental-data/blob/main/verify_gaeta.py"
+GIST = "https://gist.github.com/Jason-Shen2/534b55cfa3a7d7d620008414ea3a50ef"
+URLS = {"it": "", "en": "en.html", "zh": "zh.html"}
+
+
+def dump(obj):
+    return json.dumps(obj, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+
+
+def render(code, prices):
+    c = COPY[code]
+    home = BASE + URLS[code]
+    lang = c["lang"]
+    monthly = c["months"]
+    short = c["short"]
+    alt_links = "\n".join(
+        f'<link rel="alternate" hreflang="{entry["lang"]}" href="{BASE}{URLS[key]}">'
+        for key, entry in COPY.items()
+    )
+    langs = " ".join(
+        f'<a lang="{entry["lang"]}" hreflang="{entry["lang"]}" href="{URLS[key] or "./"}">{entry["name"]}</a>'
+        if key != code else f'<span aria-current="page">{entry["name"]}</span>'
+        for key, entry in COPY.items()
+    )
+
+    def num(value):
+        return f"{value:,}".replace(",", ".") if code == "it" else f"{value:,}"
+
+    def money(value):
+        return f"{num(value)} €" if code == "it" else f"€{num(value)}"
+
+    def options(selected, floor=0):
+        return "".join(
+            f'<option value="{i}"{" selected" if i == selected else ""}{" disabled" if i < floor else ""}>{s}</option>'
+            for i, s in enumerate(monthly)
+        )
+
+    def field(key, label, amount):
+        return (f'<label for="r{key}">{label}<span><input id="r{key}" type="text" inputmode="decimal" '
+                f'autocomplete="off" required value="{amount}" aria-describedby="hint">€</span></label>')
+
+    columns = []
+    for i, value in enumerate(prices):
+        mark = ' class="active"' if 5 <= i <= 7 else ""
+        columns.append(
+            f'<li{mark}><b>{num(value)}</b><div aria-hidden="true"><i style="height:{100 * value / max(prices):.2f}%"></i></div>'
+            f'<span>{short[i]}</span></li>'
+        )
+    fields = "".join(field(i, name, prices[i]) for i, name in enumerate(monthly))
+    table = []
+    for i in range(10):
+        s = sum(prices[i:i + 3])
+        delta = s - 14400
+        period = f"{short[i]} – {short[i+2]}"
+        mark = ' aria-current="true"' if i == 5 else ""
+        offset = "−" + money(abs(delta)) if delta < 0 else c["now"]
+        table.append(
+            f'<tr{mark}><th scope="row">{period}</th><td><i style="width:{100*s/14400:.3f}%"></i>'
+            f'<b>{money(s)}</b></td><td>{offset}</td></tr>'
+        )
+    calculation = " + ".join(money(value) for value in prices[5:8])
+    schema = {
+        "@context": "https://schema.org", "@type": "WebPage", "name": c["title"], "url": home,
+        "description": c["desc"], "datePublished": "2026-12-18", "inLanguage": lang,
+        "publisher": ORG, "author": ORG, "citation": SOURCE,
+        "mainEntity": {
+            "@type": "WebApplication", "name": c["title"], "url": home, "inLanguage": lang,
+            "applicationCategory": "FinanceApplication", "operatingSystem": "Any",
+            "isAccessibleForFree": True, "creator": ORG,
+            "isBasedOn": [SOURCE, BASE + "monthly.csv", BASE + "periods.csv"]
+        }
+    }
+    js_data = dump({k: c[k] for k in ("short", "locale", "own", "sample", "now")})
+    compare = "https://catcasa.io" + ("" if code == "zh" else "/" + code) + "/guides/rent-comparison"
+    html = f"""<!doctype html>
+<html lang="{lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{escape(c['title'])} | CatCasa</title>
+<meta name="description" content="{escape(c['desc'])}">
+<link rel="canonical" href="{home}">
+{alt_links}
+<link rel="alternate" hreflang="x-default" href="{BASE}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="CatCasa">
+<meta property="og:title" content="{escape(c['title'])}">
+<meta property="og:url" content="{home}">
+<meta property="og:description" content="{escape(c['desc'])}">
+<link rel="icon" href="../metro/catcasa.png">
+<link rel="stylesheet" href="calendar.css">
+<script type="application/ld+json">{dump(schema)}</script>
+<script type="application/json" id="labels">{js_data}</script>
+<script defer src="calendar.js"></script>
+</head>
+<body>
+<header><a class="wordmark" href="../"><img src="../metro/catcasa.png" width="36" height="36" alt="">CatCasa <span>{c['brand']}</span></a>
+<nav aria-label="{c['language']}">{langs}</nav></header>
+<main>
+<div class="hero">
+<div><p class="tag">{c['kicker']} <span> / </span> {c['year']}</p><h1>{c['title']}</h1></div>
+<div><p class="lead">{c['lead']}</p><p class="source"><a href="#method">{c['sourceBadge']}</a></p></div>
+</div>
+<noscript><p>{c['js']}</p></noscript>
+<div class="board">
+<div class="toolbar">
+<fieldset disabled id="dates"><legend>{c['choose']}</legend>
+<label>{c['first']}<select id="start">{options(5)}</select></label>
+<label>{c['last']}<select id="end">{options(7,5)}</select></label>
+</fieldset>
+<p id="state">{c['sample']}</p>
+</div>
+<div class="summary" aria-live="polite" aria-atomic="true">
+<p id="warning" hidden>{c['invalid']}</p>
+<div id="totals">
+<div class="major">{c['rent']}<strong id="total">{money(14400)}</strong></div>
+<div>{c['mean']}<strong id="mean">{money(4800)}</strong></div>
+<div>{c['flat']}<strong id="flat">{money(3600)}</strong></div>
+<div>{c['diff']}<strong id="delta">+{money(10800)}</strong></div>
+</div></div>
+<div id="chart">
+<div class="legend"><span>{c['chartLabel']}</span><span>{c['active']}</span></div>
+<ol id="bars" aria-label="{c['chartLabel']}">{''.join(columns)}</ol>
+<p class="math"><span>{c['formula']}</span> <b id="calc">{calculation} = {money(14400)}</b></p>
+</div>
+<details id="editor">
+<summary>{c['edit']}</summary>
+<p id="hint">{c['editHint']}</p>
+<fieldset disabled id="prices">{fields}{field('flat', c['benchmark'], 1200)}</fieldset>
+</details>
+<div class="tools" hidden>
+<button id="reset" type="button">{c['reset']}</button>
+<button id="save" type="button">{c['download']} ↓ CSV</button>
+<button id="print" type="button">{c['print']}</button>
+</div>
+<p class="limits">{c['length']} {c['note']}</p>
+</div>
+<div class="lower">
+<section id="comparison"><h2>{c['comparison']}</h2><p>{c['compareHint']}</p>
+<table><caption class="sr">{c['export']}</caption>
+<thead><tr><th scope="col">{c['interval']}</th><th scope="col">{c['total']}</th><th scope="col">{c['relative']}</th></tr></thead>
+<tbody id="periods">{''.join(table)}</tbody></table>
+</section>
+<article><h2>{c['caption']}</h2><p>{c['story']}</p><p>{c['count']}</p>
+<h2>{c['ask']}</h2><blockquote>{c['prompt']}</blockquote><p>{c['terms']}</p></article>
+</div>
+<section id="method"><h2>{c['method']}</h2><p>{c['methodText']}</p>
+<div class="links"><a href="{SOURCE}">{c['source']}</a><a href="{GIST}">{c['study']}</a><a href="monthly.csv" download>{c['monthsCSV']} ↓ CSV</a><a href="periods.csv" download>{c['periodsCSV']} ↓ CSV</a><a href="{CHECKER}">{c['verify']}</a></div>
+</section>
+</main>
+<footer><a href="../">{c['other']}</a><a href="{compare}">{c['compareLink']}</a><a href="https://catcasa.io/{code}/gaeta">{c['cityLink']}</a></footer>
+</body>
+</html>
+"""
+    (OUT / (URLS[code] or "index.html")).write_text(html, encoding="utf-8")
+    return home
+
+
+def publish():
+    prices = verify(OUT)
+    assert set(URLS) == set(COPY)
+    assert all(set(s) == set(COPY["it"]) for s in COPY.values())
+    assert all(len(s["short"]) == len(s["months"]) == 12 for s in COPY.values())
+    return [render(lang, prices) for lang in URLS]
+
+
+if __name__ == "__main__":
+    print(*publish(), sep="\n")
