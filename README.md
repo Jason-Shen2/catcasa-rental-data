@@ -4,6 +4,23 @@
 
 CatCasa counted advertised monthly rents in its public long-term rental catalogue on 17 December 2026 UTC. This repository publishes aggregate CSV tables, an offline checker and the source for the project documentation.
 
+## Which rooms are within a 20-minute walk of Polimi?
+
+[English](https://jason-shen2.github.io/catcasa-rental-data/polimi-walk/) · [Italiano](https://jason-shen2.github.io/catcasa-rental-data/polimi-walk/it.html) · [中文](https://jason-shen2.github.io/catcasa-rental-data/polimi-walk/zh.html)
+
+At a €700 monthly ceiling, 38 Milan room ads qualified by price. One was within a modelled 20-minute walk each way of Via Durando 10. Four met that limit at Via La Masa 34. Only one met it at both. On a timetable split across Bovisa, the choice of building changes the shortlist.
+
+CatCasa read its public Spacest catalogue in both orders on 17 December 2026 at 23:50 UTC. The two checks agreed on 56 long-term room ad IDs with Milan in the city field and a positive monthly rent in euros. Several ads may refer to one room. The calculation used advertised points, which can be approximate. No residential points, routes or IDs are included.
+
+- [120 room comparisons](docs/polimi-walk/gate-counts.csv) cover four street addresses, five euro ceilings plus unrestricted rent, and five limits from 10 to 30 minutes per leg. The longer leg must fit before rounding. `city_near_limit` counts ads within two minutes on either side of that cutoff. The campus subset uses the original 2 km search radius about a single campus reference point. Blank cells suppress campus samples below five. Zero is an observed count.
+- [90 pairs of addresses](docs/polimi-walk/gate-pairs.csv) count ads meeting the limit at both Bovisa addresses in a pair and at either address including both. The groups overlap.
+- [Four street addresses](docs/polimi-walk/addresses.csv) match [Polimi's building and reception directory](https://www.polimi.it/campus-e-servizi/spazi-e-aule-studio/spazi/portinerie) and [Design directions](https://www.dipartimentodesign.polimi.it/it/contatti) to the [Comune di Milano DS634 address register](https://dati.comune.milano.it/dataset/ds634-numeri-civici-coordinate) of 1 December 2026. Coordinates are a four-row extract rounded to six decimals under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [56 station–address pairs](docs/polimi-walk/station-metrics.csv) and [112 routes](docs/polimi-walk/station-walks.geojson) cover the public walk between 26 mapped station entrances and the relevant addresses in both directions. These counts describe a separate journey from the room comparisons. Distances are in metres and times in seconds. They exclude station corridors, waiting, riding and the walk inside campus.
+
+Valhalla 3.9.3 used a walking speed setting of 4.8 km/h. All rental points matched the routing network within 35 m. The background maps, station points and walking paths use © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). The derived station and route data are available under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Check opening hours, current works and accessible routes before relying on any estimate. CatCasa has not timed the walks on site.
+
+Run `python3 -B verify_walk.py` to check the route endpoints and lengths, totals, thresholds and pair intersections. The checker uses published files only. Run `python3 -B render_walk.py` to rebuild the three pages. This supplement was published on 18 December and sits outside the original nine tables.
+
 ## How many metro searches are enough?
 
 [English](https://jason-shen2.github.io/catcasa-rental-data/metro/) · [Italiano](https://jason-shen2.github.io/catcasa-rental-data/metro/it.html) · [中文](https://jason-shen2.github.io/catcasa-rental-data/metro/zh.html)

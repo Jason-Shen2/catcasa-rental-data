@@ -235,6 +235,8 @@ def article(note):
         a, b, cap, label = note["mapLink"]
         link = f"milan-campus-map.html#first={a}&amp;second={b}&amp;cap={cap}"
         text.append(f'<p><a href="{link}" hreflang="en">{esc(label)}</a></p>')
+    if note["slug"] in ("polimi-bovisa-leonardo", "bovisa-villa-simonetta"):
+        text.append('<p><a href="polimi-walk/it.html">Quante stanze distano al massimo 20 minuti a piedi da via Durando 10 o da via La Masa 34?</a> Il confronto include anche via Lambruschini 4 e piazza Leonardo da Vinci 32.</p>')
     source, href = note["source"]
     body = f"""<article class="reading">
 <header><p class="kicker"><strong>{fields}</strong><span>CatCasa</span><time datetime="{DATE}">{date}</time></p>
@@ -313,6 +315,7 @@ def home():
 <p class="lede">In Milan, 27 of 56 room ads asked €650 a month or less. In Rome, 16 of 41 did. Explore monthly asking rents from 870 ads in 36 markets in CatCasa’s public catalogue.</p>
 <a class="primary" href="explore.html">Compare budgets <span aria-hidden="true">→</span></a>
 <p class="smallprint"><a href="metro/">Which lines should you check next?</a> Compare all 31 Milan metro combinations. <a href="metro/it.html" lang="it">Italiano</a> · <a href="metro/zh.html" lang="zh-Hans">中文</a></p>
+<p class="smallprint"><a href="polimi-walk/">Which rooms are within a 20-minute walk of Polimi?</a> Check four campus addresses or plan the walk from five stations. <a href="polimi-walk/it.html" lang="it">Italiano</a> · <a href="polimi-walk/zh.html" lang="zh-Hans">中文</a></p>
 <p class="smallprint"><a href="milan-campus-map.html">Map 13 Milan campuses</a> and check how many room ads appear in two areas.</p>
 <p><a href="workbook.html">Compare two offers in the student rental workbook</a>. The free six-page PDF includes a fillable worksheet and viewing checklist.</p></div>
 <figure class="bars">
@@ -358,6 +361,7 @@ def methods():
 <p>At three or four observations the study publishes only a range and count. At five or more it also publishes the median and budget counts. The median is the middle asking price, or the mean of two middle prices when the count is even. An omitted group is below the reporting threshold or has no eligible ads. A blank median is never a zero.</p>
 <p>The 57 city and type groups contain 870 ads across 36 markets. Of those, 35 groups covering 792 ads meet the five-ad threshold. Milan adds 52 overlapping campus and metro views, 48 of which meet that threshold. Never add those views to city totals.</p>
 <h2 id="sample-versions">Why do earlier CatCasa counts differ?</h2>
+<p><strong>Walking distance.</strong> The <a href="polimi-walk/">Polimi walking study</a> checks each of 56 Milan room ads against four street addresses. It applies the time limit to the longer of the two modelled walks between the address and the advertised point. A separate comparison traces 112 directions between public stations and those addresses. No room locations are published. The <a href="polimi-walk/gate-counts.csv" download>room counts</a> use two catalogue checks at 23:50 UTC on 17 December 2026.</p>
 <p><strong>Reading a search page.</strong> The <a href="metro/#groups">Milan filter comparison</a> shows the progression from 207 M1 results to 205 positive long-term euro rents. Of those, 195 stated Milan as their city and 29 were room ads with Milan explicitly recorded. See the <a href="metro/milan-filters.csv" download>18 filters</a> or the <a href="metro/line-groups.csv" download>341 group counts</a>. CatCasa repeated the filters at 22:35–22:36 UTC and the group counts at 22:53–22:54 UTC. These two supplementary files accompany the three-language comparison and sit outside the original nine-table release.</p>
 <p><strong>Tokyo.</strong> A <a href="https://gist.github.com/Jason-Shen2/bcf3ff8fed3c97babac916c6152ecd5b">table published at 16:09 UTC</a> reported 34 XROSS HOUSE ads, including seven private rooms with a median asking rent of ¥48,000. At 16:42–16:43 UTC the public results covered a different pool. Of 1,078 eligible XROSS HOUSE IDs before checking the type, 73 explicitly described a private room and 21 a shared bedroom. The private-room median in this second sample was ¥47,000. The remaining 984 lacked a type. A missing studio row in the later table cannot establish that no studios were offered.</p>
 <p><strong>Milan.</strong> An <a href="https://gist.github.com/Jason-Shen2/02749d37334d9b6a8644934f914f170c">earlier table</a> counted all the room ads that matched each geographic filter. The study here also requires the city field to match Milan and the ID to appear in the listing sitemap. A check at 20:06 UTC on 17 December 2026 reproduced both sets of counts by applying these filters to the same results. Some rows in each geographic search did not have a matching city field.</p>
@@ -526,6 +530,8 @@ if __name__ == "__main__":
     check_metro(DOCS / "metro")
     import render_metro
     PAGES.extend(render_metro.url(edition) for edition in render_metro.pages)
+    import render_walk
+    PAGES.extend(render_walk.publish())
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sitemap.extend(f"<url><loc>{esc(url)}</loc></url>" for url in PAGES)
     sitemap.append("</urlset>")
