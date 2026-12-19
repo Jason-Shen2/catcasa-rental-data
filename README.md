@@ -4,6 +4,17 @@
 
 CatCasa counted advertised monthly rents in its public long-term rental catalogue on 17 December 2026 UTC. This repository publishes aggregate CSV tables, an offline checker and the source for the project documentation.
 
+## How do the exam date and bills change a housing budget?
+
+Open a [four-case rent worksheet](https://jason-shen2.github.io/catcasa-rental-data/rent-decisions/) in English, [Italiano](https://jason-shen2.github.io/catcasa-rental-data/rent-decisions/it.html#alghero), [Português](https://jason-shen2.github.io/catcasa-rental-data/rent-decisions/pt.html#lisboa), [中文](https://jason-shen2.github.io/catcasa-rental-data/rent-decisions/zh.html#bills) or [日本語](https://jason-shen2.github.io/catcasa-rental-data/rent-decisions/ja.html#tokyo). Each edition has all four calculations. Download one HTML file to work offline. The worksheet calculates locally and can export a CSV. Only the figures in a shared link travel with it.
+
+- **Alghero.** Compare extending a room through the July exams with paying nightly or taking a five-month contract. The highest competitive extension quote is the cheaper alternative minus the first four months.
+- **Lisbon.** For a €1,490 monthly total and limits of €690 and €810, the first flatmate can pay €680 to €690. Check that there are two usable bedrooms before relying on the arithmetic.
+- **Eight cities.** The [published room table](docs/data/budget-counts.csv) includes 181 room ads across the eight euro markets with at least eight ads each on 17 December 2026. A €725 rent ceiling falls between rows for €700 and €750. The count is between 113 and 128 inclusive.
+- **Tokyo.** Compare non-refundable payments over 1 to 36 billed months. The two example offers cost the same at five months. A different exit charge can change the result.
+
+The monetary offers are hypothetical. The page cites the University of Sassari calendar for academic dates. None of the calculations establishes availability. Run `node decisions/verify.cjs` to check the [calculation code](decisions/model.js).
+
 ## Can one ad reverse the Milan room rent gap between NABA and IED Sciesa?
 
 On 17 December 2026 the median asking rent was €850 near NABA (seven room ads) and €835 near IED Sciesa (eight). Four IED rents were at most €800. Four exceeded €850. With NABA fixed, omitting one of the four lower rents puts the IED median above €850. Omitting a higher rent puts it at or below €800.
@@ -273,7 +284,7 @@ python3 -B render.py
 
 ## Downloading a chart
 
-The [chart folder](docs/charts) contains 53 PNG files in eight languages. The footer of each illustrated page links to its own chart. For example, the [Milan metro chart](docs/charts/metro-index.png) counts only the room IDs that a second line would add after M1 at €650 a month. Changing a filter on the page does not change the published chart.
+The [chart folder](docs/charts) contains 58 PNG files in eight languages. The footer of each illustrated page links to its own chart. For example, the [Milan metro chart](docs/charts/metro-index.png) counts only the room IDs that a second line would add after M1 at €650 a month. Changing a filter on the page does not change the published chart.
 
 Each chart uses a fixed example or a dated sample. For ratios, a full bar represents the denominator printed on that row. For percentages it represents 100%. Other bars start at zero and use the largest value in the chart as their common scale. Values on the charts do not establish availability, signed rent or typical market prices.
 

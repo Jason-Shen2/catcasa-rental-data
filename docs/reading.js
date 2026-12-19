@@ -13,13 +13,13 @@
     "es":["Estudios y herramientas","Suscribirse vía Atom","Consulta {studies} estudios y {tools} herramientas. Filtra por ciudad o idioma para abrir la versión que prefieras.","Ciudad","Todas las ciudades","Idioma","Todos los idiomas","Buscar en la colección","Borrar filtros","Enlace a esta selección","Sin resultados. Prueba con otra palabra, ciudad o idioma.","{n} de {t} recursos","Valencia, Madrid, alquiler…"],
     "de":["Studien und Werkzeuge","Atom-Feed abonnieren","Die Sammlung umfasst {studies} Studien und {tools} Werkzeuge. Wähle eine Stadt und eine Sprache aus.","Stadt","Alle Städte","Sprache","Alle Sprachen","Sammlung durchsuchen","Filter löschen","Link zur Auswahl","Keine Treffer. Ändere den Suchbegriff, die Stadt oder die Sprache.","{n} von {t} Einträgen","Berlin, Studio, Warmmiete…"],
     "ja":["調査とツール","Atom で購読","{studies} 件の調査と {tools} 件のツールを掲載しています。都市や言語を選ぶと、該当する資料を絞り込めます。","都市","すべての都市","言語","すべての言語","資料を検索","絞り込みを解除","この一覧へのリンク","該当する資料がありません。語句、都市または言語を変更してください。","全 {t} 件中 {n} 件を表示","東京、個室、家賃…"]};
-  const names = {"zh":["柏林","博洛尼亚","佛罗伦萨","加埃塔","里斯本","马德里","米兰","蒙特西尔瓦诺","奥斯图尼","帕多瓦","巴黎","佩斯卡拉","波尔图","罗马","东京","都灵","瓦伦西亚"],
-    "ja":["ベルリン","ボローニャ","フィレンツェ","ガエータ","リスボン","マドリード","ミラノ","モンテジルヴァーノ","オストゥーニ","パドヴァ","パリ","ペスカーラ","ポルト","ローマ","東京","トリノ","バレンシア"],
-    "it":["Berlino","Bologna","Firenze","Gaeta","Lisbona","Madrid","Milano","Montesilvano","Ostuni","Padova","Parigi","Pescara","Porto","Roma","Tokyo","Torino","Valencia"],
-    "fr":["Berlin","Bologne","Florence","Gaète","Lisbonne","Madrid","Milan","Montesilvano","Ostuni","Padoue","Paris","Pescara","Porto","Rome","Tokyo","Turin","Valence"],
-    "pt":["Berlim","Bolonha","Florença","Gaeta","Lisboa","Madrid","Milão","Montesilvano","Ostuni","Pádua","Paris","Pescara","Porto","Roma","Tóquio","Turim","Valência"],
-    "es":["Berlín","Bolonia","Florencia","Gaeta","Lisboa","Madrid","Milán","Montesilvano","Ostuni","Padua","París","Pescara","Oporto","Roma","Tokio","Turín","Valencia"],
-    "de":["Berlin","Bologna","Florenz","Gaeta","Lissabon","Madrid","Mailand","Montesilvano","Ostuni","Padua","Paris","Pescara","Porto","Rom","Tokio","Turin","Valencia"]};
+  const names = {"zh":["柏林","博洛尼亚","佛罗伦萨","加埃塔","里斯本","马德里","米兰","蒙特西尔瓦诺","奥斯图尼","帕多瓦","巴黎","佩斯卡拉","波尔图","罗马","东京","都灵","瓦伦西亚","维莫德罗内","阿尔盖罗"],
+    "ja":["ベルリン","ボローニャ","フィレンツェ","ガエータ","リスボン","マドリード","ミラノ","モンテジルヴァーノ","オストゥーニ","パドヴァ","パリ","ペスカーラ","ポルト","ローマ","東京","トリノ","バレンシア","ヴィモドローネ","アルゲーロ"],
+    "it":["Berlino","Bologna","Firenze","Gaeta","Lisbona","Madrid","Milano","Montesilvano","Ostuni","Padova","Parigi","Pescara","Porto","Roma","Tokyo","Torino","Valencia","Vimodrone","Alghero"],
+    "fr":["Berlin","Bologne","Florence","Gaète","Lisbonne","Madrid","Milan","Montesilvano","Ostuni","Padoue","Paris","Pescara","Porto","Rome","Tokyo","Turin","Valence","Vimodrone","Alghero"],
+    "pt":["Berlim","Bolonha","Florença","Gaeta","Lisboa","Madrid","Milão","Montesilvano","Ostuni","Pádua","Paris","Pescara","Porto","Roma","Tóquio","Turim","Valência","Vimodrone","Alghero"],
+    "es":["Berlín","Bolonia","Florencia","Gaeta","Lisboa","Madrid","Milán","Montesilvano","Ostuni","Padua","París","Pescara","Oporto","Roma","Tokio","Turín","Valencia","Vimodrone","Alghero"],
+    "de":["Berlin","Bologna","Florenz","Gaeta","Lissabon","Madrid","Mailand","Montesilvano","Ostuni","Padua","Paris","Pescara","Porto","Rom","Tokio","Turin","Valencia","Vimodrone","Alghero"]};
   const placeCodes = [...city.options].slice(1).map(o=>o.value);
   names.en = [...city.options].slice(1).map(o=>o.textContent);
   const aliases = Object.fromEntries(placeCodes.map((key,i)=>[key,Object.values(names).map(a=>a[i]).join(" ")]));
@@ -62,7 +62,16 @@
       if (!visible) continue;
       count++;
       item.title.lang = item.description.lang = target.lang;
-      item.head.setAttribute("href",target.href);
+      let href = target.href;
+      if (href.startsWith("rent-decisions/")) {
+        const which = {alghero:"alghero",lisbon:"lisboa",tokyo:"tokyo"}[place] || "bills";
+        const focus = link => place ? link.split("#")[0] + "#" + which : link;
+        href = focus(href);
+        item.node.querySelectorAll("a[data-code]").forEach(a=>{
+          a.setAttribute("href",focus(item.editions[a.dataset.code].href));
+        });
+      }
+      item.head.setAttribute("href",href);
       item.head.textContent = target.title;
       item.node.querySelector("small span").textContent = target.place;
       item.description.textContent = target.description;

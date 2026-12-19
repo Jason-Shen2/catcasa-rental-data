@@ -1157,5 +1157,119 @@
     ],
     "unit": "€",
     "date": "2026-12"
+  },
+  "rent-decisions/index": {
+    "lang": "en",
+    "section": "Alghero · Student housing",
+    "heading": "What if exams\nrun into July?",
+    "description": "A €850 extension saves €70 against moving for 14 nights or renting for five months. Example prices include bills.",
+    "metric": "Total cost in the example",
+    "rows": [
+      [
+        "Move for 14 nights",
+        3000
+      ],
+      [
+        "Five months",
+        3000
+      ],
+      [
+        "Extend the room",
+        2930
+      ]
+    ],
+    "unit": "€",
+    "date": "2026-12-19"
+  },
+  "rent-decisions/it": {
+    "lang": "it",
+    "section": "Alghero · Affitti",
+    "heading": "Esami a luglio.\nConviene restare?",
+    "description": "Con una proroga a 850 € si risparmiano 70 € rispetto alle altre due opzioni. Importi ipotetici, spese incluse.",
+    "metric": "Spesa totale nell’esempio",
+    "rows": [
+      [
+        "14 notti altrove",
+        3000
+      ],
+      [
+        "Cinque mesi",
+        3000
+      ],
+      [
+        "Proroga",
+        2930
+      ]
+    ],
+    "unit": "€",
+    "date": "2026-12-19"
+  },
+  "rent-decisions/pt": {
+    "lang": "pt",
+    "section": "Lisboa · Partilhar casa",
+    "heading": "Dividir a renda\nsempre a meias?",
+    "description": "Com 1 490 € de renda e despesas, metade ultrapassa o limite de A. Se B pagar 810 €, A só precisa de pagar 680 €.",
+    "metric": "Parcela mensal de A no exemplo",
+    "rows": [
+      [
+        "Metade",
+        745
+      ],
+      [
+        "Limite de A",
+        690
+      ],
+      [
+        "Se B pagar 810 €",
+        680
+      ]
+    ],
+    "unit": "€",
+    "date": "2026-12-19"
+  },
+  "rent-decisions/zh": {
+    "lang": "zh",
+    "section": "八城 · 单间月租",
+    "heading": "账单留出 75 欧元，\n还能选多少间？",
+    "description": "每月总预算 800 欧元，房租最多 725 欧元。按相邻两档推算，181 条挂牌里有 113 到 128 条符合预算。",
+    "metric": "不超过各档月租的挂牌数",
+    "rows": [
+      [
+        "800 欧元",
+        154,
+        181
+      ],
+      [
+        "750 欧元",
+        128,
+        181
+      ],
+      [
+        "700 欧元",
+        113,
+        181
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-17"
+  },
+  "rent-decisions/ja": {
+    "lang": "ja",
+    "section": "東京 · 学生の部屋探し",
+    "heading": "5か月住むと\n総額は同じ？",
+    "description": "固定費はAが2万円安く、月額はBが4,000円安い例。5か月ならどちらも50万円です。",
+    "metric": "入居時と退去時の費用の合計",
+    "rows": [
+      [
+        "見積もり A",
+        85000
+      ],
+      [
+        "見積もり B",
+        105000
+      ]
+    ],
+    "unit": "円",
+    "date": "2026-12-19"
   }
 }

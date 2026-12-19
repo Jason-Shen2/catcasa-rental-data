@@ -11,6 +11,7 @@ import valencia
 import v1
 import cash
 import catalogue
+import decisions
 import family
 import bus
 import paris_budget
@@ -654,6 +655,7 @@ if __name__ == "__main__":
     PAGES.extend(render_stay.publish())
     import render_gaeta
     PAGES.extend(render_gaeta.publish())
+    PAGES.extend(decisions.publish(DOCS,BASE))
     previews.publish(DOCS, BASE)
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sitemap.extend(f"<url><loc>{esc(url)}</loc></url>" for url in PAGES)

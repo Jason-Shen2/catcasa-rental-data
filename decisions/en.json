@@ -1,0 +1,157 @@
+{
+  "title": "Four student rent decisions you can check before signing",
+  "heading": "What changes the cost of a student room?",
+  "lead": "A later exam, two different budgets, an electricity bill or one more month can change which offer works. Try four worked examples with your own figures.",
+  "tag": "Student housing · Field notes 01–04",
+  "jump": "Choose a calculation",
+  "language": "Language",
+  "short": [
+    "July exams",
+    "Two flatmates",
+    "Utility bills",
+    "Length of stay"
+  ],
+  "clear": "Reset example",
+  "csv": "Save CSV",
+  "share": "Share figures",
+  "link": "Link with these figures",
+  "offline": "Save offline",
+  "print": "Print",
+  "home": "All studies",
+  "form": "Change the figures",
+  "sample": "Worked example",
+  "error": "Enter whole numbers within the limits shown.",
+  "privacy": "On this device only. Select “Share figures” to create a link for a single example. Check the numbers before sending it.",
+  "about": "CatCasa prepared this worksheet. All offers are fictional. Only the eight-city comparison uses published listing counts. Deposits returned in full are excluded. For cash due before move-in, check the payment dates separately.",
+  "noscript": "The worked examples are visible here. Enable JavaScript to enter your own figures.",
+  "sources": "Sources and next steps",
+  "unit": "Whole numbers",
+  "saveHelp": "The HTML file works offline. The links to original sources need a connection.",
+  "up": "Back to top",
+  "published": "19 December 2026",
+  "total": "Total",
+  "money": "Amount",
+  "months": "Months",
+  "a": "A costs less",
+  "b": "B costs less",
+  "tie": "Same cost",
+  "compare": "Compare two offers on CatCasa",
+  "site": "CatCasa Rental Data",
+  "metric": "Item",
+  "guide": "Read the method",
+  "linkPdf": "Five-month worksheet (PDF)",
+  "cols": [
+    "City",
+    "At or under the rent limit",
+    "Sample"
+  ],
+  "cities": [
+    "Florence",
+    "Lisbon",
+    "Madrid",
+    "Milan",
+    "Padua",
+    "Porto",
+    "Rome",
+    "Valencia"
+  ],
+  "alghero": {
+    "where": "Alghero · Italy",
+    "title": "How much is it worth paying to keep the room in July?",
+    "intro": "The University of Sassari’s architecture department in Alghero ends second-semester teaching on 30 June 2027. Its next exam session is in July. Look up the date of your last assessment before choosing a checkout day.",
+    "fields": [
+      "March–June rent / month",
+      "March–July rent / month",
+      "Cost of moving once",
+      "Price per night elsewhere",
+      "July nights needed",
+      "Total extension quote"
+    ],
+    "example": "At €520 a month, four months cost €2,080. Moving costs €80, then 14 nights at €60 bring the total to €3,000. Five months at €600 also cost €3,000. A flat €850 extension would cut €70 from either total.",
+    "note": "Assume bills are included. The short lease covers the night of 30 June. Count from the night of 1 July. The extension must cover every extra night. Ask when you must commit to it and whether its price includes cleaning.",
+    "labels": [
+      "Move and pay nightly",
+      "Pay for five months",
+      "Extend the short lease"
+    ],
+    "result": "Maximum extension price to match or beat both options",
+    "none": "Even a free extension costs more overall than the five-month option.",
+    "checkout": "Checkout in 2027",
+    "july": "July",
+    "aug": "August",
+    "refs": [
+      "Department calendar",
+      "Study location",
+      "Alghero rentals on CatCasa"
+    ]
+  },
+  "lisboa": {
+    "where": "Lisbon · Portugal",
+    "title": "Can two flatmates with different budgets split the rent?",
+    "intro": "Start with what each person can pay including bills. Check the number of separate bedrooms before dividing a flat’s total monthly cost.",
+    "fields": [
+      "A’s monthly limit",
+      "B’s monthly limit",
+      "Rent for the flat",
+      "Shared bills / month",
+      "Confirmed bedrooms (0 if unknown)"
+    ],
+    "example": "A can spend €690, B €810. Rent of €1,390 and bills of €100 make €1,490. An equal split of €745 exceeds A’s limit. A can pay between €680 and €690. At those two endpoints, B pays €810 or €800 respectively.",
+    "note": "A’s minimum is the total minus B’s limit, never less than zero. A’s maximum is the lower of the total and A’s own limit. Pick one contribution and calculate the other as the balance. Confirm both rooms and the same move-in date in writing.",
+    "result": "Monthly amount A could pay",
+    "other": "B pays the balance",
+    "shortfall": "Monthly shortfall",
+    "half": "Each if split equally",
+    "fits": "Both can pay half.",
+    "fails": "An equal split exceeds at least one limit.",
+    "beds": "Fewer than two bedrooms confirmed. The figures alone cannot make this a two-bedroom option.",
+    "two": "Two or more bedrooms entered. Confirm that each person can use one.",
+    "refs": [
+      "Student room budget in Lisbon (English)",
+      "Lisbon rentals on CatCasa"
+    ]
+  },
+  "bills": {
+    "where": "Eight cities · Europe",
+    "title": "How many rooms still fit after allowing for bills?",
+    "intro": "The CatCasa table reports room counts at specific monthly rents. When your rent limit falls between two published amounts, the table can give a range without guessing prices.",
+    "fields": [
+      "All-in monthly limit",
+      "Allowance for bills / month"
+    ],
+    "example": "€800 minus €75 leaves €725 for rent. Across eight cities, 113 ads asked at most €700 and 128 at most €750. At €725, between 113 and 128 of the 181 ads fit. In Porto the count stays at 12 at both ends.",
+    "note": "CatCasa’s 17 December 2026 snapshot includes all euro cities with at least eight room ads. Each ad counts once. The same allowance is deducted for every ad. For included bills enter zero. No inference about vacancies, actual utility charges or the wider market is possible.",
+    "result": "Rent limit",
+    "count": "Room ads within that limit",
+    "deficit": "Bills alone exceed the budget by",
+    "refs": [
+      "Published rent thresholds (CSV)",
+      "Sampling method",
+      "Room comparison on CatCasa"
+    ],
+    "thresholds": "Published rent thresholds",
+    "explain": "Room ads at or below each monthly rent, out of 181. The highlighted rows bracket your limit."
+  },
+  "tokyo": {
+    "where": "Tokyo · Japan",
+    "title": "Does a lower monthly rent make up for the extra fees?",
+    "intro": "Compare the total at departure. Include each non-refundable charge once. Put identical bills in both offers or omit them from both. Enter zeros for charges that are already included.",
+    "fields": [
+      "A · Move-in charges",
+      "A · Monthly payment",
+      "A · Move-out charges",
+      "B · Move-in charges",
+      "B · Monthly payment",
+      "B · Move-out charges",
+      "Months billed"
+    ],
+    "example": "A saves ¥20,000 on fixed costs. B saves ¥4,000 a month. Both cost ¥500,000 at five months. At four months A saves ¥4,000. At six months B saves ¥4,000.",
+    "note": "Total = move-in charges + monthly payment × months billed + move-out charges. Compare the full months the contract charges. A minimum stay, early termination charge or change in rates requires a separate calculation. Check the due dates as well.",
+    "result": "Difference over the whole stay",
+    "terms": "Which offer costs less over 1 to 36 months?",
+    "refs": [
+      "Compare housing costs on CatCasa",
+      "Five-month budget in Tokyo"
+    ]
+  }
+}

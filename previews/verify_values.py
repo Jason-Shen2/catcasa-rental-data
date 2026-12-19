@@ -164,6 +164,17 @@ def verify():
     assert int(paris["net_a"])-int(paris["net_b"])==100
     metro = one("vimodrone/monthly-passes",standard_months=0,both_reduced_months=0,city_reduced_months=5)
     check("vimodrone-milano-m2", *(x/100 for x in fields(metro,"milan_total_cents","vimodrone_total_cents")),unit="€")
+    for code in ("index","it"):
+        check("rent-decisions/"+code,4*520+80+14*60,5*600,4*520+850,unit="€")
+    check("rent-decisions/pt",1490//2,690,1490-810,unit="€")
+    check("rent-decisions/ja",30000+55000,50000+55000,unit="円")
+    def room_totals(limit):
+        points = [row for row in rows("data/budget-counts") if row["scope"]=="city" and
+                  row["unit"]=="room" and row["currency"]=="EUR" and int(row["ads"])>=8 and
+                  int(row["monthly_ceiling"])==limit]
+        assert len(points)==8
+        return sum(int(row["at_or_below"]) for row in points), sum(int(row["ads"]) for row in points)
+    check("rent-decisions/zh",*(room_totals(k) for k in (800,750,700)))
     assert seen == set(charts), set(charts)-seen
     print(f"Checked {len(seen)} chart tables with {count} values including denominators.")
 

@@ -8,7 +8,7 @@ PLACES = {
     "berlin":"Berlin", "bologna":"Bologna", "florence":"Florence", "gaeta":"Gaeta",
     "lisbon":"Lisbon", "madrid":"Madrid", "milan":"Milan", "montesilvano":"Montesilvano",
     "ostuni":"Ostuni", "padua":"Padua", "paris":"Paris", "pescara":"Pescara", "porto":"Porto",
-    "rome":"Rome", "tokyo":"Tokyo", "turin":"Turin", "valencia":"Valencia", "vimodrone":"Vimodrone",
+    "rome":"Rome", "tokyo":"Tokyo", "turin":"Turin", "valencia":"Valencia", "vimodrone":"Vimodrone", "alghero":"Alghero",
 }
 NAMES = {"en":"English","it":"Italiano","zh":"中文","fr":"Français","es":"Español",
          "pt":"Português","ja":"日本語","de":"Deutsch"}
@@ -43,6 +43,10 @@ LOCAL = {
 }
 # Each entry is one resource, even if it has several language versions.
 OTHER = [
+    ("Student rent · Four decisions","alghero lisbon tokyo florence madrid milan padua porto rome valencia",
+     "Four student budgets for exam dates, rent shares, bills and fees",
+     "Try four student budgets, including the number of room ads within reach after bills in eight cities.",
+     {"en":"rent-decisions/","it":"rent-decisions/it.html#alghero","pt":"rent-decisions/pt.html#lisboa","zh":"rent-decisions/zh.html#bills","ja":"rent-decisions/ja.html#tokyo"}),
     ("Milan · Metro","milan","How does a second metro line change the shortlist?",
      "Check all 31 combinations of the five Milan lines. Set a ceiling for the rent and count each ad once.",
      {"en":"metro/","it":"metro/it.html","zh":"metro/zh.html"}),
@@ -70,6 +74,10 @@ OTHER = [
      {"en":"gaeta/en.html","it":"gaeta/","zh":"gaeta/zh.html"}),
 ]
 SUMMARY = {
+    "rent-decisions/":{"it":"Confronta una proroga a luglio, le quote dei coinquilini, le bollette in otto città e le spese fisse.",
+    "pt":"Divida uma renda entre duas pessoas e compare despesas, prazos e custos de uma estadia em julho.",
+    "zh":"计算七月续租上限、两人合租分摊、八城账单预算和东京租期差价。",
+    "ja":"7月の延長料、2人の家賃分担、8都市の光熱費、東京での契約期間を比べる。"},
     "metro/":{"it":"Confronta le 31 combinazioni delle linee di Milano con un limite di affitto e conta ogni annuncio una volta.","zh":"对比米兰地铁的 31 种组合，按租金上限查看去重后的挂牌数。"},
     "polimi-walk/":{"it":"Scegli tra quattro indirizzi e controlla il tragitto da cinque stazioni o dagli alloggi.","zh":"选定校区的具体地址，再从五座车站或各个房源比较步行时间。"},
     "lisboa/en.html":{"pt":"Escolhe dois de dez destinos e compara os percursos nas quatro linhas de metro.","it":"Scegli due mete fra dieci e confronta i collegamenti sulle quattro linee della metro.","zh":"在十个地点中选两处，比较四条地铁线的通勤选择。"},
@@ -80,6 +88,10 @@ SUMMARY = {
 }
 # Short labels for the dedicated tools. A language link goes directly to that edition.
 TITLES = {
+    "rent-decisions/":{"it":"Quattro calcoli per affitto, proroga, bollette e spese fisse",
+    "pt":"Quatro contas para dividir a renda e comparar prazos e despesas",
+    "zh":"学生租房的四笔账怎么算？",
+    "ja":"初期費用と家賃の分担など、部屋探しで使える4つの計算"},
     "metro/":{"it":"Su quale linea cercare ancora?", "zh":"米兰五条地铁线，下一条搜哪里？"},
     "polimi-walk/":{"it":"Al Polimi a piedi in 20 minuti?", "zh":"步行 20 分钟能到米兰理工大学吗？"},
     "lisboa/en.html":{"pt":"Um quarto para estudar em dois locais de Lisboa", "it":"Una stanza per due sedi a Lisbona", "zh":"在里斯本找一间兼顾两处校址的房"},

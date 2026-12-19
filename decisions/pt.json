@@ -1,0 +1,157 @@
+{
+  "title": "Quatro contas para fazer antes de arrendar um quarto",
+  "heading": "O que muda o custo de um quarto para estudantes?",
+  "lead": "Um exame em julho, dois orçamentos diferentes, uma fatura de luz ou mais um mês de renda podem mudar a escolha. Experimente os quatro exemplos com os seus valores.",
+  "tag": "Alojamento para estudantes · Caderno 01–04",
+  "jump": "Escolher um cálculo",
+  "language": "Idioma",
+  "short": [
+    "Exames de julho",
+    "Partilhar casa",
+    "Despesas",
+    "Duração"
+  ],
+  "clear": "Repor exemplo",
+  "csv": "Guardar CSV",
+  "share": "Partilhar valores",
+  "link": "Ligação com estes valores",
+  "offline": "Guardar para usar sem internet",
+  "print": "Imprimir",
+  "home": "Todos os estudos",
+  "form": "Alterar valores",
+  "sample": "Exemplo",
+  "error": "Introduza números inteiros dentro dos limites indicados.",
+  "privacy": "Os cálculos são feitos neste dispositivo. A opção de partilha cria uma ligação com os valores de um único exemplo. Confira os dados antes de a enviar.",
+  "about": "A CatCasa preparou esta folha de cálculo. Todas as propostas são fictícias. Só o exercício das oito cidades usa contagens de anúncios publicadas. Excluem-se cauções devolvidas na totalidade. Confirme as datas dos pagamentos para saber quanto precisa de ter à entrada.",
+  "noscript": "Pode ler os exemplos nesta página. Ative o JavaScript para alterar os valores.",
+  "sources": "Fontes e próximos passos",
+  "unit": "Números inteiros",
+  "saveHelp": "O ficheiro HTML funciona sem ligação à internet. A consulta das fontes exige acesso à rede.",
+  "up": "Voltar ao início",
+  "published": "19 de dezembro de 2026",
+  "total": "Total",
+  "money": "Valor",
+  "months": "Meses",
+  "a": "A custa menos",
+  "b": "B custa menos",
+  "tie": "Mesmo custo",
+  "compare": "Comparar duas propostas na CatCasa",
+  "site": "CatCasa · Estudos de arrendamento",
+  "metric": "Parcela",
+  "guide": "Consultar o método",
+  "linkPdf": "Folha para cinco meses (PDF em inglês)",
+  "cols": [
+    "Cidade",
+    "Anúncios dentro do limite",
+    "Amostra"
+  ],
+  "cities": [
+    "Florença",
+    "Lisboa",
+    "Madrid",
+    "Milão",
+    "Pádua",
+    "Porto",
+    "Roma",
+    "Valência"
+  ],
+  "alghero": {
+    "where": "Alghero · Itália",
+    "title": "Quanto compensa pagar para ficar no quarto em julho?",
+    "intro": "No departamento de arquitetura da Universidade de Sassari, em Alghero, as aulas do segundo semestre acabam a 30 de junho de 2027. Segue-se uma época de exames em julho. Consulte a data da última prova antes de marcar a saída.",
+    "fields": [
+      "Renda mensal de março a junho",
+      "Renda mensal de março a julho",
+      "Custo da mudança",
+      "Preço por noite noutro local",
+      "Noites de julho necessárias",
+      "Prolongamento no mesmo quarto"
+    ],
+    "example": "Quatro meses a 520 € custam 2 080 €. Com 80 € de mudança e 14 noites a 60 €, o total chega aos 3 000 €. Cinco meses a 600 € custam o mesmo. Prolongar a estadia por 850 € pouparia 70 € face a qualquer uma das alternativas.",
+    "note": "Pressupõe-se que as despesas estão incluídas e que o contrato curto abrange a noite de 30 de junho. Conte a partir da noite de 1 de julho. O prolongamento tem de cobrir todas as noites em falta. Pergunte até quando pode confirmar e se a limpeza está incluída.",
+    "labels": [
+      "Mudar e pagar por noite",
+      "Pagar cinco meses",
+      "Prolongar o contrato curto"
+    ],
+    "result": "Preço máximo do prolongamento para não ultrapassar nenhuma alternativa",
+    "none": "Mesmo com prolongamento gratuito, a opção de cinco meses custa menos.",
+    "checkout": "Saída em 2027",
+    "july": "julho",
+    "aug": "agosto",
+    "refs": [
+      "Calendário do departamento",
+      "Local das aulas",
+      "Alojamento em Alghero na CatCasa (inglês)"
+    ]
+  },
+  "lisboa": {
+    "where": "Lisboa · Portugal",
+    "title": "Como dividir a renda quando os orçamentos são diferentes?",
+    "intro": "Comece pelo limite mensal de cada pessoa, já com as despesas. Antes de fazer a divisão, confirme quantos quartos independentes tem a casa.",
+    "fields": [
+      "Limite mensal de A",
+      "Limite mensal de B",
+      "Renda da casa",
+      "Despesas comuns por mês",
+      "Quartos confirmados (0 se não souber)"
+    ],
+    "example": "A pode pagar 690 € e B pode pagar 810 €. A renda de 1 390 € e as despesas de 100 € somam 1 490 €. Metade, 745 €, ultrapassa o limite de A. Se A pagar entre 680 € e 690 €, B fica com os restantes 810 € a 800 €.",
+    "note": "A paga pelo menos o total menos o limite de B, com um mínimo de zero. No máximo paga o menor valor entre o total e o seu próprio limite. Fixe a parte de uma pessoa e subtraia-a ao total para calcular a outra. Confirme por escrito os dois quartos e a mesma data de entrada.",
+    "result": "Intervalo mensal possível para A",
+    "other": "B paga o restante",
+    "shortfall": "Quanto falta por mês",
+    "half": "Metade para cada pessoa",
+    "fits": "Ambos conseguem pagar metade.",
+    "fails": "Uma divisão a meias ultrapassa pelo menos um dos limites.",
+    "beds": "Ainda não há dois quartos confirmados. Verifique a planta antes de contar com um quarto por pessoa.",
+    "two": "Indicou dois ou mais quartos. Confirme que cada pessoa pode ocupar um.",
+    "refs": [
+      "Orçamento para um quarto em Lisboa (inglês)",
+      "Alojamento em Lisboa na CatCasa (inglês)"
+    ]
+  },
+  "bills": {
+    "where": "Oito cidades · Europa",
+    "title": "Quantos quartos cabem no orçamento depois das despesas?",
+    "intro": "A tabela da CatCasa agrupa anúncios por limites de renda. Se o seu limite ficar entre dois valores publicados, é possível dar um intervalo sem inventar preços.",
+    "fields": [
+      "Orçamento mensal total",
+      "Reserva mensal para despesas"
+    ],
+    "example": "Depois de retirar 75 € de 800 €, sobram 725 € para a renda. Nas oito cidades, 113 anúncios pediam até 700 € e 128 pediam até 750 €. Com 725 €, cabem entre 113 e 128 dos 181 anúncios. No Porto, ambos os limites dão 12.",
+    "note": "A amostra da CatCasa de 17 de dezembro de 2026 inclui todas as cidades com preços em euros e pelo menos oito anúncios de quartos. Cada anúncio conta uma vez. A reserva é igual para todos. Introduza zero se todas as despesas estiverem incluídas. A tabela não mede vagas, faturas reais ou preços de toda a cidade.",
+    "result": "Limite de renda",
+    "count": "Anúncios dentro do limite",
+    "deficit": "As despesas já excedem o orçamento em",
+    "refs": [
+      "Limites de renda publicados (CSV)",
+      "Método de amostragem",
+      "Comparar quartos na CatCasa (inglês)"
+    ],
+    "thresholds": "Limites de renda publicados",
+    "explain": "Anúncios até cada limite, num total de 181. O destaque assinala os valores publicados mais próximos do seu limite."
+  },
+  "tokyo": {
+    "where": "Tóquio · Japão",
+    "title": "Quando é que uma renda mais baixa compensa as taxas?",
+    "intro": "Some os custos até à saída. Conte cada encargo não reembolsável uma única vez. Inclua as despesas iguais em ambas as opções ou retire-as das duas. Preencha com zero os encargos já incluídos.",
+    "fields": [
+      "A · Encargos à entrada",
+      "A · Pagamento mensal",
+      "A · Encargos à saída",
+      "B · Encargos à entrada",
+      "B · Pagamento mensal",
+      "B · Encargos à saída",
+      "Meses cobrados"
+    ],
+    "example": "A poupa 20 000 ¥ em custos fixos. B poupa 4 000 ¥ por mês. Aos cinco meses, ambas custam 500 000 ¥. Aos quatro, A poupa 4 000 ¥. Aos seis, B poupa 4 000 ¥.",
+    "note": "Custo total = encargos à entrada + pagamento mensal × meses cobrados + encargos à saída. Use os meses inteiros cobrados no contrato. Calcule à parte as estadias mínimas, penalizações por saída antecipada ou alterações de preço. Confira também os prazos de pagamento.",
+    "result": "Diferença no custo da estadia",
+    "terms": "Qual custa menos entre 1 e 36 meses?",
+    "refs": [
+      "Comparar propostas na CatCasa (inglês)",
+      "Cinco meses em Tóquio (inglês)"
+    ]
+  }
+}

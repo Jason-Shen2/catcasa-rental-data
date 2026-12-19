@@ -1,0 +1,157 @@
+{
+  "title": "Quattro conti da fare prima di affittare una stanza",
+  "heading": "Quanto costa davvero una stanza per studenti?",
+  "lead": "Un esame a luglio, due budget diversi, una bolletta o un mese in più possono cambiare la scelta. Prova i quattro esempi con i tuoi preventivi.",
+  "tag": "Alloggi per studenti · Quaderno 01–04",
+  "jump": "Scegli un calcolo",
+  "language": "Lingua",
+  "short": [
+    "Esami di luglio",
+    "Due coinquilini",
+    "Bollette",
+    "Durata"
+  ],
+  "clear": "Ripristina esempio",
+  "csv": "Scarica CSV",
+  "share": "Condividi importi",
+  "link": "Link con questi importi",
+  "offline": "Salva per l’uso offline",
+  "print": "Stampa",
+  "home": "Tutti gli studi",
+  "form": "Modifica i dati",
+  "sample": "Esempio",
+  "error": "Inserisci numeri interi nei limiti indicati.",
+  "privacy": "I calcoli avvengono sul dispositivo. Il link di condivisione contiene i dati di un solo esempio. Controllali prima di inviarlo.",
+  "about": "CatCasa ha preparato questo foglio di lavoro. I preventivi sono inventati. Solo il confronto tra otto città usa conteggi pubblicati degli annunci. Le cauzioni interamente restituite sono escluse. Per sapere quanto serve all’ingresso, verifica a parte le scadenze.",
+  "noscript": "Gli esempi sono leggibili anche qui. Attiva JavaScript per inserire i tuoi dati.",
+  "sources": "Fonti e approfondimenti",
+  "unit": "Numeri interi",
+  "saveHelp": "Il file HTML funziona offline. Per consultare le fonti serve una connessione.",
+  "up": "Torna all’inizio",
+  "published": "19 dicembre 2026",
+  "total": "Totale",
+  "money": "Importo",
+  "months": "Mesi",
+  "a": "Costa meno A",
+  "b": "Costa meno B",
+  "tie": "Stesso costo",
+  "compare": "Confronta due offerte su CatCasa",
+  "site": "CatCasa · Studi sugli affitti",
+  "metric": "Voce",
+  "guide": "Leggi il metodo",
+  "linkPdf": "Foglio di lavoro per cinque mesi (PDF in inglese)",
+  "cols": [
+    "Città",
+    "Annunci entro il limite",
+    "Campione"
+  ],
+  "cities": [
+    "Firenze",
+    "Lisbona",
+    "Madrid",
+    "Milano",
+    "Padova",
+    "Porto",
+    "Roma",
+    "Valencia"
+  ],
+  "alghero": {
+    "where": "Alghero · Italia",
+    "title": "Quanto conviene pagare per tenere la stanza a luglio?",
+    "intro": "Ad Alghero, per il Dipartimento di Architettura dell’Università di Sassari, le lezioni del secondo semestre terminano il 30 giugno 2027. La seconda sessione d’esami è a luglio. Verifica la data dell’ultimo appello prima di fissare la partenza.",
+    "fields": [
+      "Affitto mensile da marzo a giugno",
+      "Affitto mensile da marzo a luglio",
+      "Spesa per il trasloco",
+      "Costo a notte altrove",
+      "Notti necessarie a luglio",
+      "Proroga nella stessa stanza"
+    ],
+    "example": "Quattro mesi a 520 € fanno 2.080 €. Con 80 € di trasloco e 14 notti a 60 €, si arriva a 3.000 €. Cinque mesi a 600 € costano altrettanto. Con una proroga a 850 € si risparmierebbero 70 € rispetto a entrambe le alternative.",
+    "note": "Si ipotizzano spese incluse e disponibilità fino alla notte del 30 giugno compresa. Conta dalla notte del 1° luglio. La proroga deve coprire tutte le notti necessarie. Chiedi entro quando confermare e se la pulizia è compresa.",
+    "labels": [
+      "Trasloco e notti altrove",
+      "Cinque mesi interi",
+      "Contratto breve e proroga"
+    ],
+    "result": "Prezzo massimo della proroga per non superare nessuna delle alternative",
+    "none": "Anche con una proroga gratuita si spenderebbe di più che con cinque mesi interi.",
+    "checkout": "Partenza nel 2027",
+    "july": "luglio",
+    "aug": "agosto",
+    "refs": [
+      "Calendario del dipartimento",
+      "Sede delle lezioni",
+      "Affitti ad Alghero su CatCasa"
+    ]
+  },
+  "lisboa": {
+    "where": "Lisbona · Portogallo",
+    "title": "Come dividere l’affitto con due budget diversi?",
+    "intro": "Parti dal limite mensile di ciascuno, spese comprese. Prima di ripartire il costo dell’intero appartamento, controlla quante camere da letto separate ci sono.",
+    "fields": [
+      "Limite mensile di A",
+      "Limite mensile di B",
+      "Affitto dell’appartamento",
+      "Spese comuni al mese",
+      "Camere confermate (0 se ignoto)"
+    ],
+    "example": "A può spendere 690 € e B 810 €. Il canone di 1.390 € e le spese di 100 € fanno 1.490 €. Dividendo a metà si arriva a 745 € a testa e A sfora. Se A versa da 680 a 690 €, B copre i restanti 810 o 800 € o una cifra intermedia.",
+    "note": "Il minimo per A è il totale meno il limite di B, mai sotto zero. Il massimo è il minore fra il totale e il limite di A. Scelta una quota, l’altra si ottiene per differenza. Chiedi conferma scritta delle due camere e della data di ingresso comune.",
+    "result": "Quota mensile possibile per A",
+    "other": "B paga la differenza",
+    "shortfall": "Quanto manca ogni mese",
+    "half": "Quota a testa dividendo a metà",
+    "fits": "Entrambi possono pagare metà.",
+    "fails": "Dividere a metà supera almeno uno dei due limiti.",
+    "beds": "Manca la conferma di due camere. Verifica la disposizione prima di contare su una stanza a testa.",
+    "two": "Hai indicato almeno due camere. Verifica che ciascuno ne possa occupare una.",
+    "refs": [
+      "Budget per una stanza a Lisbona",
+      "Affitti a Lisbona su CatCasa"
+    ]
+  },
+  "bills": {
+    "where": "Otto città · Europa",
+    "title": "Quante stanze restano nel budget dopo le bollette?",
+    "intro": "La tabella CatCasa conta gli annunci per soglie di canone mensile. Se il tuo limite cade tra due soglie pubblicate puoi ricavare un intervallo senza indovinare i prezzi.",
+    "fields": [
+      "Budget mensile complessivo",
+      "Somma mensile per le bollette"
+    ],
+    "example": "Con 800 € meno 75 € restano 725 € per l’affitto. Nelle otto città 113 annunci chiedevano fino a 700 € e 128 fino a 750 €. Con un limite di 725 € rientrano da 113 a 128 annunci su 181. A Porto sono 12 in entrambi i casi.",
+    "note": "Il campione CatCasa del 17 dicembre 2026 include tutte le città con prezzi in euro e almeno otto annunci di stanze. Ogni annuncio conta una volta. Si sottrae lo stesso importo per tutti. Indica zero se le spese sono già incluse. I dati non misurano disponibilità, bollette effettive o prezzi dell’intera città.",
+    "result": "Canone massimo",
+    "count": "Annunci entro il limite",
+    "deficit": "Le sole bollette superano il budget di",
+    "refs": [
+      "Soglie di affitto pubblicate (CSV)",
+      "Metodo di selezione",
+      "Confronta due stanze su CatCasa"
+    ],
+    "thresholds": "Soglie mensili pubblicate",
+    "explain": "Annunci entro ciascuna soglia su 181. Le righe evidenziate indicano le soglie più vicine al tuo limite."
+  },
+  "tokyo": {
+    "where": "Tokyo · Giappone",
+    "title": "Dopo quanti mesi un canone più basso recupera le spese fisse?",
+    "intro": "Confronta il costo alla partenza. Conta una sola volta ogni spesa non rimborsabile. Puoi includere gli importi uguali in entrambe le offerte oppure ometterli da entrambe. Indica zero per le voci già comprese.",
+    "fields": [
+      "A · Spese iniziali",
+      "A · Pagamento mensile",
+      "A · Spese finali",
+      "B · Spese iniziali",
+      "B · Pagamento mensile",
+      "B · Spese finali",
+      "Mesi addebitati"
+    ],
+    "example": "A fa risparmiare 20.000 ¥ di spese fisse. B fa risparmiare 4.000 ¥ al mese. A cinque mesi entrambe costano 500.000 ¥. A quattro mesi si risparmiano 4.000 ¥ con A, a sei mesi 4.000 ¥ con B.",
+    "note": "Costo totale = spese iniziali + pagamento mensile × mesi addebitati + spese finali. Conta i mesi interi fatturati dal contratto. Durata minima, penali di recesso o cambi di tariffa richiedono calcoli separati. Controlla anche le scadenze dei pagamenti.",
+    "result": "Differenza sull’intero soggiorno",
+    "terms": "Quale offerta costa meno da 1 a 36 mesi?",
+    "refs": [
+      "Confronta due offerte su CatCasa",
+      "Cinque mesi di affitto a Tokyo"
+    ]
+  }
+}
