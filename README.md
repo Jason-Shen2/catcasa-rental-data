@@ -4,6 +4,12 @@
 
 CatCasa counted advertised monthly rents in its public long-term rental catalogue on 17 December 2026 UTC. This repository publishes aggregate CSV tables, an offline checker and the source for the project documentation.
 
+## How many extra room ads fall within a €50 budget increase?
+
+[Eight-city research note](room-thresholds/README.md) · [Download the one-page PDF](room-thresholds/catcasa-room-budgets-2026-12-19.pdf) · [City totals in CSV](room-thresholds/room-thresholds.csv)
+
+On 19 December 2026, raising the rent ceiling from €750 to €800 brought 26 more of 181 advertised rooms into range in this catalogue. Rome and Florence accounted for 19 of the 26 ads. Asking rents can exclude bills.
+
 ## How do the exam date and bills change a housing budget?
 
 Open a [four-case rent worksheet](https://jason-shen2.github.io/catcasa-rental-data/rent-decisions/) in English, [Italiano](https://jason-shen2.github.io/catcasa-rental-data/rent-decisions/it.html#alghero), [Português](https://jason-shen2.github.io/catcasa-rental-data/rent-decisions/pt.html#lisboa), [中文](https://jason-shen2.github.io/catcasa-rental-data/rent-decisions/zh.html#bills) or [日本語](https://jason-shen2.github.io/catcasa-rental-data/rent-decisions/ja.html#tokyo). Each edition has all four calculations. Download one HTML file to work offline. The worksheet calculates locally and can export a CSV. Only the figures in a shared link travel with it.
