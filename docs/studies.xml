@@ -5,7 +5,7 @@
 <link href="https://jason-shen2.github.io/catcasa-rental-data/studies.xml" rel="self" type="application/atom+xml"/>
 <link href="https://jason-shen2.github.io/catcasa-rental-data/" rel="alternate" type="text/html"/>
 <author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
-<updated>2026-12-19T00:23:00Z</updated>
+<updated>2026-12-19T01:19:04Z</updated>
 <entry xml:lang="zh-Hans">
 <id>https://jason-shen2.github.io/catcasa-rental-data/milan-naba-ied-sciesa.html</id>
 <title>米兰 NABA 和 IED Sciesa 的单间月租差 €15，少一条挂牌会怎样？</title>
@@ -218,9 +218,9 @@
 <id>https://jason-shen2.github.io/catcasa-rental-data/milan-design-rooms.html</id>
 <title>米兰学设计，单间预算从 800 欧元加到 850 欧元有多大用？</title>
 <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/milan-design-rooms.html"/>
-<updated>2026-12-17T18:52:41Z</updated>
+<updated>2026-12-19T01:19:04Z</updated>
 <published>2026-12-17T18:52:41Z</published>
-<summary>按 CatCasa 的挂牌样本，预算增加 50 欧元，NABA 附近多出 1 条单间，IED Sciesa 附近没有增加，马兰欧尼设计学院和威尔第音乐学院附近各多出 1 条。四个搜索区域会重叠，不能把新增数直接相加。 数据来自 CatCasa 于 2026 年 12 月 17 日公开展示的 Spacest 长租挂牌。每个搜索内按挂牌编号去重。样本较小，具体房间是否可租、费用包含哪些项目，需要逐条确认。</summary>
+<summary>单间月租上限从 800 欧元提高到 850 欧元，只有 NABA 附近的挂牌从 3 条增至 4 条。IED Sciesa 仍为 4 条，马兰欧尼设计学院和威尔第音乐学院各自仍为 2 条。四个搜索范围可能重叠。 数据来自 CatCasa 于 2026 年 12 月 17 日公开展示的 Spacest 长租挂牌。每个搜索内按挂牌编号去重。样本较小，具体房间是否可租、费用包含哪些项目，需要逐条确认。</summary>
 </entry>
 <entry xml:lang="de">
 <id>https://jason-shen2.github.io/catcasa-rental-data/berlin-warmmiete.html</id>
