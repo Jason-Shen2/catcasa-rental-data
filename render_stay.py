@@ -47,7 +47,7 @@ def build(tag, groups, counts, middles):
         lang = tr2['lang']
         alt.append(f'<link rel="alternate" hreflang="{lang}" href="{url(code)}">')
         current = ' aria-current="page"' if tag == code else ''
-        nav.append(f'<a lang="{lang}" hreflang="{lang}" href="{tr2["file"]}"{current}>{esc(tr2["label"])}</a>')
+        nav.append(f'<a lang="{lang}" hreflang="{lang}" href="{"./" if tr2["file"] == "index.html" else tr2["file"]}"{current}>{esc(tr2["label"])}</a>')
     alt.append(f'<link rel="alternate" hreflang="x-default" href="{ROOT}">')
 
     dist = []
@@ -56,7 +56,7 @@ def build(tag, groups, counts, middles):
         dist.append({'@type':'DataDownload', 'name':desc, 'encodingFormat':'text/csv', 'contentUrl':ROOT+name+'.csv'})
     part = '' if tag == 'zh' else tag + '/'
     guide = 'en/' if tag == 'it' else part
-    report = tr['file'] if tag in ['ja','zh'] else 'index.html'
+    report = tr['file'] if tag in ['ja','zh'] else ''
     sources = [FLOW, EXIT, '../tokyo/'+report, 'https://catcasa.io/'+part+'guides/rent-comparison',
                'https://catcasa.io/'+guide+'guides/tokyo-rental-budget']
     refs = ''.join('<li><a href="' + link + '">' + t('source'+str(i)) + '</a></li>' for i,link in enumerate(sources))
@@ -121,7 +121,7 @@ def build(tag, groups, counts, middles):
 <script type="application/ld+json">{js(schema)}</script>
 <script defer src="stay.js"></script></head>
 <body id="top" tabindex="-1"><a class="skip" href="#results">{t('jump')}</a>
-<header><a href="../index.html" class="brand"><img alt="" width="30" height="30" src="../metro/catcasa.png">CatCasa <span>{t('index')}</span></a>
+<header><a href="../" class="brand"><img alt="" width="30" height="30" src="../metro/catcasa.png">CatCasa <span>{t('index')}</span></a>
 <nav>{''.join(nav)}</nav></header>
 <main><article><div class="title">
 <div class="tag"><span>{t('city')} &nbsp; / &nbsp; {t('key')}</span><time datetime="2026-12-18">{t('when')}</time></div>

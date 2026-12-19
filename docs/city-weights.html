@@ -41,7 +41,7 @@
 </div><figcaption>数据来自 2026 年 12 月 17 日 CatCasa 公开的 Spacest 长租挂牌，只取以欧元计价、明确标注为单间且同城样本至少 10 条的城市。两种算法都无法推断整个城市的市场租金或实际空置率。</figcaption></figure>
 <div class="copy"><h2>每条挂牌算一次，还是每座城市算一次？</h2><p>把面前的 173 条单间挂牌混在一起，按 650 欧元筛选，会留下 82 条。此时米兰在全部挂牌中占 56/173，约 32%。马德里只有 11 条，占约 6%。城市样本越大，对合并结果的影响越大。</p><p>另一种做法是每座城市只给一票。先用波尔图的 11 除以 12，用里斯本的 14 除以 20，其他城市也这样算。七个未经四舍五入的比例相加再除以 7，得到 49.8%。此时米兰和马德里各占七分之一。</p><h2>申请交换时，哪个比例更有用？</h2><p>假设交换生只能在罗马和帕多瓦之间选择。如果想先看看两地有多少条挂牌值得问，可以直接看 16 条和 6 条。若想知道同一预算在每份样本中筛掉了多少，就比较罗马的 16/41 和帕多瓦的 6/11。罗马留下的条数更多，帕多瓦留下的比例更高。</p><p>一旦学校分配了城市，就可以跳过跨城平均值，按当地样本、可入住日期和课程地点逐条检查。看房数量也不等于申请成功概率。</p><h2>如何复算，同时避开重复挂牌</h2><p>在 budget-counts.csv 中保留 scope 为 city、unit 为 room、currency 为 EUR、ads 至少为 10、monthly_ceiling 等于 650 的行。只剩七行。把 at_or_below 求和后除以 ads 的总和，得到第一种比例。把每行 at_or_below 除以 ads，再对七个结果求平均，得到第二种比例。</p><p>米兰校区和线路筛选与全城记录重叠。把这些区域行也放进表里，通勤选择较多的挂牌会被重复计算。</p>
 
-<aside class="smallprint">
+<p class="cc-reading-link">要核对分母，打开<a href="https://catcasa.io/rental-data/asking-rents-2026-12-17.csv" hreflang="en">CatCasa 的城市挂牌汇总表（英文 CSV）</a>，筛选 listing_type 为 room、currency 为 EUR、ads 至少为 10 的行。七城的 ads 合计 173。要核对其中月租不超过 650 欧元的 82 条，请用下方的 budget-counts.csv。</p><aside class="smallprint">
 <p>计算方法 · <a href="https://www.itl.nist.gov/div898/software/dataplot/refman2/ch2/weigmean.pdf">美国国家标准与技术研究院 · 加权平均数的计算（PDF）</a></p>
 <p>数据表 · <a href="data/budget-counts.csv" download>budget-counts.csv</a> · <a href="methods.html">统计方法 (EN)</a></p>
 <p><a href="./#studies">← 研究文章</a></p>

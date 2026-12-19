@@ -3,6 +3,7 @@ from pathlib import Path
 from html import escape
 import csv
 import json
+from reading_links import reading_link
 
 ROOT = Path(__file__).resolve().parent
 COPY = json.loads((ROOT / "bus_copy.json").read_text(encoding="utf-8"))
@@ -110,6 +111,7 @@ def view(k, t):
 <section class="bx-grid bx-cite"><div><h2>{tr("sources")}</h2><ul>{links}</ul></div>
 <div><a class="primary" download href="{FOLDER}/esempi.csv">{tr('download')} ↓</a>
 <p>{tr('about')}</p><p><a href="{CODE}">{tr('code')}</a></p>
+{reading_link("ostuni-"+k)}
 <p><a href="ostuni-appartamenti-famiglie.html#{k}">{tr('car')} →</a></p></div></section>
 </article>"""
 

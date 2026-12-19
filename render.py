@@ -1,6 +1,7 @@
 """Build the static documentation from the checked aggregate tables. Python 3.9+."""
 import json
 import campus_map
+from reading_links import reading_link
 import table_metadata
 import rent_limit
 import paris_access
@@ -337,7 +338,7 @@ def article(note):
 {table}
 <div class="copy">{''.join(text)}
 {line_tool() if note.get("kind") == "pair" else ""}
-<aside class="smallprint">
+{reading_link(note["slug"]) if not transit else ""}<aside class="smallprint">
 <p>{local} · <a href="{esc(href)}">{esc(source)}</a></p>
 <p>{data} · <a href="data/{src}.csv" download>{src}.csv</a> · <a href="methods.html">{methods} (EN)</a></p>
 <p><a href="./#studies">← {studies}</a></p>

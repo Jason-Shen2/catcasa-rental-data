@@ -140,7 +140,7 @@ def build(code,q,tables,info,coords,routes):
     downlinks = ''.join('<li><a download href="'+fn+'">'+e(label)+'</a> <small>'+('CSV' if fn.endswith('.csv') else 'UMAP')+'</small></li>' for fn,label in zip(downloads,q['files'].split('|')))
     assert downlinks.count('download')==8
     alts = '\n'.join(f'<link rel="alternate" hreflang="{v["lang"]}" href="{url(v)}">' for v in LABELS.values())
-    lang = ''.join('<a lang="'+other['lang']+'" hreflang="'+other['lang']+'" href="'+other['file']+'"'
+    lang = ''.join('<a lang="'+other['lang']+'" hreflang="'+other['lang']+'" href="'+('./' if other['file']=='index.html' else other['file'])+'"'
                    + (' aria-current="page"' if code==k else '')+'>'+other['label']+'</a>' for k,other in LABELS.items())
     guide = 'https://catcasa.io/' + ('' if code=='zh' else HOME[code]+'/') + 'guides/lisbon-student-room-budget'
     text = {k:q[k] for k in ['noStation','denom','copied','copy','mapTitle']}
@@ -160,7 +160,7 @@ def build(code,q,tables,info,coords,routes):
 <link rel="icon" href="../metro/catcasa.png"><link rel="stylesheet" href="lisboa.css">
 <script type="application/ld+json">{compact(schema)}</script><script src="lisboa.js" defer></script></head>
 <body id="top" tabindex="-1"><a class="skip" href="#results">{e(q['skip'])}</a>
-<header><a class="brand" href="../index.html"><img width="30" height="30" alt="" src="../metro/catcasa.png">{e(q['brand'])}</a><nav>{lang}</nav></header>
+<header><a class="brand" href="../"><img width="30" height="30" alt="" src="../metro/catcasa.png">{e(q['brand'])}</a><nav>{lang}</nav></header>
 <main><article>
 <div class="hero"><p class="kicker">{e(q['kicker'])} <time datetime="2026-12-18">{e(q['date'])}</time></p>
 <h1>{e(q['title'])}</h1><p class="lead">{e(q['lead'])}</p></div>

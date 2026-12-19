@@ -1,0 +1,156 @@
+{
+  "madrid-roma": {
+    "lang": "en",
+    "url": "https://catcasa.io/en/guides/madrid-somosaguas-rooms",
+    "before": "Para probar una de las habitaciones de Madrid, fija la hora de entrada en Somosaguas. En la ",
+    "label": "guía de CatCasa para llegar a Somosaguas",
+    "after": " (en inglés) puedes comparar las salidas desde Moncloa y Aluche con la opción de metro ligero. Apunta a qué hora tendrías que salir de casa en cada caso."
+  },
+  "polimi-bovisa-leonardo": {
+    "lang": "it",
+    "url": "https://catcasa.io/it/guides/polimi-renting",
+    "before": "Segna sul calendario le lezioni in via Durando e quelle in via La Masa. Con la ",
+    "label": "guida di CatCasa agli ingressi di Bovisa e Leonardo",
+    "after": " puoi confrontare i percorsi dalla stessa stanza ai diversi edifici."
+  },
+  "tokyo-room-budget": {
+    "lang": "ja",
+    "url": "https://catcasa.io/ja/guides/tokyo-rental-budget",
+    "before": "候補の物件が決まったら、",
+    "label": "CatCasaの東京の賃貸費用ガイド",
+    "after": "で個室と相部屋の違いを確認しましょう。家賃のほかに毎月かかる費用と、入居時に一度だけ払う費用を分けて書くと、同じ期間で比較できます。"
+  },
+  "porto-lisboa": {
+    "lang": "en",
+    "url": "https://catcasa.io/en/guides/lisbon-student-room-budget",
+    "before": "Se um quarto em Lisboa incluir despesas até um certo limite, anote quanto teria de pagar num mês em que o consumo ultrapassasse esse valor. O ",
+    "label": "exemplo da CatCasa para a Cidade Universitária",
+    "after": " (em inglês) mostra como incluir essa diferença no orçamento."
+  },
+  "milan-metro-overlap": {
+    "lang": "en",
+    "url": "https://catcasa.io/en/guides/milan-metro-room-rents",
+    "before": "If two lines serve a room, time both trips from the same front door. Use ",
+    "label": "CatCasa’s M1–M5 comparison",
+    "after": " to work out how many hours a shorter route would save over a term before raising the rent limit."
+  },
+  "berlin-warmmiete": {
+    "lang": "en",
+    "url": "https://catcasa.io/en/guides/berlin-warmmiete-kaltmiete",
+    "before": "Bei zwei Angeboten mit unterschiedlichen Nebenkosten hilft die ",
+    "label": "Berliner Kostenübersicht von CatCasa",
+    "after": " (auf Englisch). Tragen Sie Strom, Heizung und Internet jeweils nur dann zusätzlich ein, wenn der angegebene Preis den Posten noch nicht enthält."
+  },
+  "milan-design-rooms": {
+    "lang": "zh",
+    "url": "https://catcasa.io/guides/milan-design-school-housing",
+    "before": "筛出两三间单间后，把画板尺寸带去看房。",
+    "label": "CatCasa 的米兰设计院校租房指南",
+    "after": "列出了核对上课楼址和工作空间的方法。可以先量桌面，再确认进门、转弯和收纳时能不能放下画板。"
+  },
+  "italy-flatmates": {
+    "lang": "en",
+    "url": "https://catcasa.io/en/guides/turin-unito-polito-housing",
+    "before": "If one flatmate studies at Campus Luigi Einaudi and the other at Politecnico di Torino, check both trips before splitting the rent. ",
+    "label": "CatCasa’s Turin guide",
+    "after": " gives each person a starting point for testing a route from the same flat."
+  },
+  "florence-padua-rome": {
+    "lang": "zh",
+    "url": "https://catcasa.io/guides/padua-student-room-checklist",
+    "before": "如果最后留下的是帕多瓦的一间房，下一步可以按",
+    "label": "CatCasa 的远程看房清单",
+    "after": "安排一次视频核对。请对方从门牌连续拍到出租的房间，再逐项问清报价包含哪些费用。"
+  },
+  "porto-studio": {
+    "lang": "en",
+    "url": "https://catcasa.io/en/guides/porto-room-or-studio",
+    "before": "For a five-month stay near Asprela, use ",
+    "label": "CatCasa’s Porto comparison",
+    "after": " to price a room and a studio over the same dates. Give each its own allowance for bills before deciding how much extra space the difference would buy."
+  },
+  "bocconi-budget": {
+    "lang": "it",
+    "url": "https://catcasa.io/it/guides/bocconi-milan-housing",
+    "before": "Scegli l’ingresso delle lezioni e un orario di arrivo. La ",
+    "label": "guida di CatCasa per la Bocconi",
+    "after": " aiuta a confrontare due percorsi, da Tibaldi e da Porta Romana, fino allo stesso punto di arrivo."
+  },
+  "milan-line-coverage": {
+    "lang": "en",
+    "url": "https://catcasa.io/en/guides/milan-m2-rentals",
+    "before": "If a room near M2 appears in another line’s results, count the ad once and compare both walks. ",
+    "label": "CatCasa’s M2 station guide",
+    "after": " uses Piola and Lambrate as starting points for checking the trip beyond the station."
+  },
+  "bicocca-linee": {
+    "lang": "it",
+    "url": "https://catcasa.io/it/guides/milano-bicocca-student-rooms",
+    "before": "Prima di scartare una stanza vicina alla stazione ferroviaria, cerca il codice dell’edificio nell’orario della prima lezione. La ",
+    "label": "guida di CatCasa per la Bicocca",
+    "after": " distingue i percorsi verso U1–U7 da quelli per U16."
+  },
+  "valencia-habitaciones": {
+    "lang": "en",
+    "url": "https://catcasa.io/en/guides/valencia-campus-housing",
+    "before": "Antes de ampliar el radio de búsqueda, elige un edificio de tu facultad y calcula dos trayectos desde la misma habitación. La ",
+    "label": "guía de CatCasa para los campus de Valencia",
+    "after": " (en inglés) propone repetir la comparación un día sin bicicleta."
+  },
+  "city-weights": {
+    "lang": "en",
+    "url": "https://catcasa.io/rental-data/asking-rents-2026-12-17.csv",
+    "before": "要核对分母，打开",
+    "label": "CatCasa 的城市挂牌汇总表（英文 CSV）",
+    "after": "，筛选 listing_type 为 room、currency 为 EUR、ads 至少为 10 的行。七城的 ads 合计 173。要核对其中月租不超过 650 欧元的 82 条，请用下方的 budget-counts.csv。"
+  },
+  "milan-campus-coverage": {
+    "lang": "en",
+    "url": "https://catcasa.io/en/guides/unimi-statale-renting",
+    "before": "A single university can have several destinations. If you study at the University of Milan, use ",
+    "label": "CatCasa’s guide to Festa del Perdono and Città Studi",
+    "after": " to match the buildings on a week of classes to the area you actually need to search."
+  },
+  "bovisa-villa-simonetta": {
+    "lang": "it",
+    "url": "https://catcasa.io/it/milan/near-civica-simonetta",
+    "before": "Per controllare un annuncio di oggi, apri la ",
+    "label": "ricerca di CatCasa vicino a Villa Simonetta",
+    "after": " e verifica il tragitto fino all’ingresso di Bovisa che userai. Le disponibilità attuali possono differire da quelle del campione di dicembre."
+  },
+  "bocconi-naba": {
+    "lang": "zh",
+    "url": "https://catcasa.io/guides/bocconi-milan-housing",
+    "before": "如果一周有几天要赶博科尼的早课，先用",
+    "label": "CatCasa 的博科尼通学指南",
+    "after": "确定校门和抵达时间。再从同一间房出发试走一次去 NABA 的路线，分别记下到两处教室的时间。"
+  },
+  "milan-trois-ecoles": {
+    "lang": "fr",
+    "url": "https://catcasa.io/fr/guides/rent-comparison",
+    "before": "Pour départager deux chambres, utilisez le ",
+    "label": "comparateur de loyers de CatCasa",
+    "after": ". Saisissez pour chacune le temps de trajet jusqu’au bâtiment où vous avez cours. En modifiant le nombre de jours de présence par mois, vous verrez combien d’heures vous passerez dans les transports sur le semestre."
+  },
+  "ostuni-it": {
+    "lang": "it",
+    "url": "https://catcasa.io/it/ostuni",
+    "before": "Per sostituire i due prezzi di esempio, consulta gli ",
+    "label": "annunci di Ostuni su CatCasa",
+    "after": ". Verifica che le due offerte coprano le stesse notti e lo stesso numero di persone prima di aggiungere i biglietti."
+  },
+  "ostuni-en": {
+    "lang": "en",
+    "url": "https://catcasa.io/en/ostuni",
+    "before": "To replace the two example prices, check ",
+    "label": "CatCasa’s Ostuni listings",
+    "after": ". Confirm that both quotes cover the same nights and the same number of guests before adding the bus fares."
+  },
+  "ostuni-zh": {
+    "lang": "zh",
+    "url": "https://catcasa.io/zh/ostuni",
+    "before": "如果要用实际报价替换算例，可以从",
+    "label": "CatCasa 的奥斯图尼房源页",
+    "after": "开始，先向两家核对入住日期、晚数和同行人数，再分别加上同一行程所需的车费。"
+  }
+}
