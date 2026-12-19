@@ -98,6 +98,8 @@ In one Spacest listing checked on 18 December 2026, eleven months at €2,070 an
 
 ## Paris · Comment comparer les lignes 7 et 7 bis pour aller à Jussieu ?
 
+[Graphique des accès à pied et calcul sur les 120 paires de métro](paris-presse/README.md) · [Tableau des paires à dix et quinze minutes](paris-presse/120-paires.csv)
+
 [Comparer deux lignes](https://jason-shen2.github.io/catcasa-rental-data/paris-petit-echantillon.html#metro) · [English](https://jason-shen2.github.io/catcasa-rental-data/paris-petit-echantillon.html#metro-en) · [中文](https://jason-shen2.github.io/catcasa-rental-data/paris-petit-echantillon.html#metro-zh) · [Méthode et données](docs/paris/README.md) · [7 560 comparaisons](docs/paris/paris-line-pairs.csv) · [Guide de visite à Paris (PDF, 5 pages)](https://jason-shen2.github.io/catcasa-rental-data/paris/catcasa-paris-jussieu-fr.pdf)
 
 Dans huit annonces de longue durée du 18 décembre 2026, deux permettaient de rejoindre la ligne 7 en dix minutes de marche estimée au plus avec un loyer de 2 000 € maximum. Deux répondaient aux mêmes critères sur la 7 bis. Une était commune, soit trois annonces distinctes. La station Jussieu est sur la 7 et la 10. Depuis Danube sur la 7 bis, une possibilité est de changer à Louis Blanc. Le temps de marche s’arrête à la station. Le calcul repose sur les données d’accès de chaque annonce.
