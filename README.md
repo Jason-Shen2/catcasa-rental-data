@@ -130,6 +130,14 @@ In the 12:38 UTC sample below, 27 furnished apartment quotes met a ¥65,000 mont
 
 Each CSV row specifies a type of home, the low or high price endpoint, the original monthly and walking limits and both increments. The columns `base`, `walk_only`, `money_only` and `needs_both` sum to `total`. The smallest monthly cap at or above the original that matches or beats the longer walk's count at the shorter walk is `match_cap_jpy`. Its count is `match_count`. Both are empty when too few quotes meet the shorter walk at any price. The matching cap can exceed the increment tested. Results describe recurring quoted charges. They exclude one-time costs and give no assurance of an available unit or a route to a specific destination.
 
+## 东京每月租金怎么定？按五个月的住房总预算倒推
+
+[中文计算笔记](tokyo-housing-budget.ipynb) · [384 行门槛表](tokyo-housing-budget.csv) · [试算 57,000 日元](<https://jason-shen2.github.io/catcasa-rental-data/tokyo-stay/zh.html#kind=private&budget=57000&months=5&walk=any&extra=0>) · [Run in Colab](https://colab.research.google.com/github/Jason-Shen2/catcasa-rental-data/blob/main/tokyo-housing-budget.ipynb)
+
+At a hypothetical monthly limit of ¥57,000 over five months, one of 88 private room options in CatCasa’s December 2026 snapshot fit after standard entry and exit charges. At ¥74,799, the upper ends of 41 quotes fit. At ¥74,800, four more tied at the cutoff. The notebook uses the [2023 JASSO survey figure for Tokyo](https://www.studyinjapan.go.jp/sc/life/cost-of-living/) as a worked example. Its survey population and CatCasa’s single-provider quote sample differ. This comparison cannot establish how Tokyo rents changed.
+
+The notebook works offline with Python 3.9 or later. The [aggregate inputs](docs/tokyo-stay/price-groups.csv) contain counts by accommodation type, shortest listed walk band, monthly price endpoints and fees. The CSV reports the least monthly budget covering one quote or at least 25%, 50% or 75% of the selected quotes for one to twelve whole months. No availability is implied.
+
 ## Renting for a term in Tokyo
 
 [English](https://jason-shen2.github.io/catcasa-rental-data/tokyo-stay/) · [日本語](https://jason-shen2.github.io/catcasa-rental-data/tokyo-stay/ja.html) · [中文](https://jason-shen2.github.io/catcasa-rental-data/tokyo-stay/zh.html) · [Italiano](https://jason-shen2.github.io/catcasa-rental-data/tokyo-stay/it.html)
