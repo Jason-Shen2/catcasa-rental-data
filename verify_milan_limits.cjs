@@ -67,6 +67,12 @@ for (const [a,b,p,q,...rest] of data) {
     assert.deepEqual(parse(m,["#"+l,a,p,b,q].join("/")),[l,{a,b,i,j}]);
   }
 }
+for (const lang of Object.keys(m.copy)) {
+  assert.deepEqual(parse(m,"#pick-"+lang),[lang,{a:"naba",b:"ied-sciesa",i:8,j:7}]);
+}
+for (const bad of ["#pick-de","#pick-en/extra","#pick-it?x","#pick-zh-old","#pick-EN"]) {
+  assert.deepEqual(parse(m,bad),parse(m,""));
+}
 assert.equal(sets.size,45);
 assert.equal(seen.size,4500);
 assert.equal(matched,450);

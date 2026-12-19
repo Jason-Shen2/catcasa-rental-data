@@ -12,6 +12,9 @@
   }
   const initial = () => ({a:"naba", b:"ied-sciesa", i:8, j:7});
   function parse(m, hash) {
+    // A section link can be opened in a new tab, before a language is selected.
+    const anchor = /^#pick-([a-z]{2})$/.exec(hash);
+    if (anchor && Object.hasOwn(m.copy,anchor[1])) return [anchor[1],initial()];
     const [lang,a,p,b,q,...rest] = hash.replace(/^#/,"").split("/");
     const k = Object.hasOwn(m.copy,lang) ? lang : "zh";
     const i = m.limits.indexOf(Number(p)), j = m.limits.indexOf(Number(q));
@@ -32,7 +35,7 @@
     it:["Studi","Esplora","Metodo","Dati","18 dicembre 2026"],
     en:["Studies","Explore","Methods","Data","18 December 2026"]
   };
-  let [key,state] = parse(m,location.hash);
+  let key, state;
   const url = lang => "#" + [lang,state.a,m.limits[state.i],state.b,m.limits[state.j]].join("/");
   const msg = (tpl,obj) => tpl.replace(/{([a-z]+)}/g, (_,name) => String(obj[name]));
   function show(update = true) {
@@ -121,6 +124,7 @@
       el.querySelector("select").focus({preventScroll:true});
     };
     el.querySelector("[data-back]").onclick=e=>{
+      if (e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return;
       e.preventDefault();
       el.querySelector(".ml-calc").scrollIntoView();
       el.querySelector("select").focus({preventScroll:true});
@@ -138,10 +142,14 @@
       move(bound(+e.target.dataset.a+dr),bound(+e.target.dataset.b+dc),true);
     });
   }
-  root.addEventListener("hashchange",()=>{
-    if (location.hash==="#pick-"+key) return;
-    [key,state]=parse(m,location.hash);
+  function openLink() {
+    const keepSelection = key && location.hash === "#pick-"+key;
+    if (!keepSelection) [key,state] = parse(m,location.hash);
     show(false);
-  });
-  show(false);
+    if (location.hash === "#pick-"+key) {
+      document.getElementById("pick-"+key).scrollIntoView({block:"start"});
+    }
+  }
+  root.addEventListener("hashchange",openLink);
+  openLink();
 })(globalThis);
