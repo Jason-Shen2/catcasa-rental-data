@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CatCasa chart proofs</title>
+<style>
+body{background:#e2e7e1;color:#112c2b;margin:2rem auto;padding:0 16px;font:17px/1.5 system-ui,sans-serif;max-width:1200px}
+label{font-weight:600}select,button{font:inherit;padding:.4em .55em;border:1px solid #789;max-width:100%;margin:.25em}
+canvas{display:block;width:100%;height:auto;margin:1.5rem auto}
+button{background:#004943;color:white;cursor:pointer}output{display:block}
+</style></head><body><label for="name">CatCasa chart</label> <select id="name"></select> <button type="button">Save PNG</button>
+<canvas id="chart" width="1200" height="630"></canvas><output></output>
+<script src="draw.js"></script><script>
+const canvas=document.querySelector('canvas'), picker=document.querySelector('select'), info=document.querySelector('output');
+function renderOne(name){
+  const item=charts[name], report=drawChart(canvas,item);
+  info.textContent=report.errors.length?JSON.stringify(report.errors):"Fits the 1200 × 630 chart area.";
+  canvas.setAttribute("aria-label",item.heading.replaceAll("\n"," ")+". "+item.metric+". "+item.rows.map((row,i)=>row[0]+" "+report.vals[i]).join(", "));
+  canvas.lang=item.lang;
+  return report;
+}
+const ready=fetch("charts.json").then(r=>r.json()).then(data=>{
+  window.charts=data;
+  for(const name of Object.keys(data))picker.add(new Option(name,name));
+  picker.value=Object.hasOwn(data,location.hash.slice(1))?location.hash.slice(1):"index";
+  picker.onchange=()=>renderOne(picker.value);
+  document.querySelector("button").onclick=()=>{const a=document.createElement("a");a.download=picker.value.replaceAll("/","-")+".png";a.href=canvas.toDataURL();a.click()};
+  renderOne(picker.value);
+});
+</script></body></html>

@@ -263,6 +263,16 @@ python3 -B verify.py metro M5 room
 python3 -B render.py
 ```
 
+## Downloading a chart
+
+The [chart folder](docs/charts) contains 53 PNG files in eight languages. The footer of each illustrated page links to its own chart. For example, the [Milan metro chart](docs/charts/metro-index.png) counts only the room IDs that a second line would add after M1 at €650 a month. Changing a filter on the page does not change the published chart.
+
+Each chart uses a fixed example or a dated sample. For ratios, a full bar represents the denominator printed on that row. For percentages it represents 100%. Other bars start at zero and use the largest value in the chart as their common scale. Values on the charts do not establish availability, signed rent or typical market prices.
+
+To check the numbers against the aggregate tables and the worked examples, run `python3 -B previews/verify_values.py`. For the chart renderer, serve just the source directory from the project root with `python3 -m http.server 8080 --bind 127.0.0.1 --directory previews`. Open the local page, select a chart and use **Save PNG**. The file name matches the chart in `docs/charts`. Keep the accompanying text and the saved PNG together when revising a graphic. The browser uses local fonts. A new rendering can differ in line breaks and pixels. The standard site build uses the checked PNGs and requires no rendering service.
+
+## Workbook verification
+
 To check the workbook after rendering, run `node verify_rent_limit.cjs` with Node.js 18 or later. It tests all 70 price observations, each price in cents through the maximum in each city, CSV rows and 50,000 budget examples. The working assumption is a fully refundable deposit with fractional cents rounded up. Whole rental months paid in advance count once in the full cost.
 
 The checker tests sample thresholds, coverage, ranges, median bounds, monotonic budget counts and intersections. It recomputes the unfiltered line matrix from the exact line sets and checks both sides and unions of all 100 budgeted pairs. The checker confirms campus totals, minimum sample sizes, radii, 528 pair and budget rows, 11 city-wide counts and the two map formats. It checks bounds on the intersections. It cannot regenerate a historic listing feed. The renderer uses [notes.json](notes.json) and the CSV files to generate the static documentation in [docs](docs).

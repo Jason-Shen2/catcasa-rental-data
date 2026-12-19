@@ -1,0 +1,1161 @@
+{
+  "berlin-warmmiete": {
+    "lang": "de",
+    "section": "Berlin",
+    "heading": "Was bleibt für\ndie Studiomiete?",
+    "description": "Wer 100 € für weitere Kosten einplant, hat bei der Suche ein Angebot weniger zur Auswahl.",
+    "metric": "Angebote im Mietbudget",
+    "rows": [
+      [
+        "Bis 1.200 €",
+        2,
+        6
+      ],
+      [
+        "Bis 1.100 €",
+        1,
+        6
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-17"
+  },
+  "bicocca-linee": {
+    "lang": "it",
+    "section": "Milano",
+    "heading": "Le stanze della\nBicocca sulla M5",
+    "description": "Tutti e quattro gli annunci nel raggio di 2 km dalla Bicocca apparivano anche cercando lungo la M5.",
+    "metric": "Annunci di stanza",
+    "rows": [
+      [
+        "Sulla M5",
+        17
+      ],
+      [
+        "Vicino alla Bicocca",
+        4
+      ],
+      [
+        "In entrambe le ricerche",
+        4
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-17"
+  },
+  "bicocca-stanza-u1-u16": {
+    "lang": "it",
+    "section": "Milano  /  Bicocca",
+    "heading": "A piedi fino a\nU1 e U16",
+    "description": "Per arrivare sia a U1 sia a U16 in via Giolli 5, due minuti in più per tratta cambiano la ricerca.",
+    "metric": "Stanze entro 700 € al mese",
+    "rows": [
+      [
+        "15 minuti per tratta",
+        0
+      ],
+      [
+        "17 minuti per tratta",
+        4
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-18"
+  },
+  "bocconi-budget": {
+    "lang": "it",
+    "section": "Milano",
+    "heading": "Una stanza\ncon 750 €",
+    "description": "In un raggio di 2 km dalla Bocconi, meno della metà degli annunci rientra nel budget mensile.",
+    "metric": "Annunci entro il budget",
+    "rows": [
+      [
+        "Tutta Milano",
+        43,
+        56
+      ],
+      [
+        "Zona Bocconi",
+        4,
+        9
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-17"
+  },
+  "bocconi-naba": {
+    "lang": "zh",
+    "section": "米兰  /  单间",
+    "heading": "靠近两所学校，\n多花 €50 有用吗？",
+    "description": "单间月租上限从 €750 提到 €800，只要靠近其中一所就能多选一间。同时靠近两所的仍是 3 条。",
+    "metric": "€800 以内的挂牌数",
+    "rows": [
+      [
+        "博科尼或 NABA",
+        5
+      ],
+      [
+        "两所都在 2 公里内",
+        3
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-17"
+  },
+  "bocconi-room-walking-time": {
+    "lang": "en",
+    "section": "Milan  /  Bocconi",
+    "heading": "One campus,\ntwo walks",
+    "description": "Five rooms at up to €800 were within a 25-minute walk of Sarfatti. Three also met that limit for Roentgen.",
+    "metric": "Room ads at €800 or less",
+    "rows": [
+      [
+        "Sarfatti 25",
+        5
+      ],
+      [
+        "Both buildings",
+        3
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-18"
+  },
+  "bovisa-villa-simonetta": {
+    "lang": "it",
+    "section": "Milano  /  Stanze",
+    "heading": "Tra Bovisa e\nVilla Simonetta",
+    "description": "Con 50 € in più al mese compare un altro annuncio nel raggio di 2 km da entrambe le sedi.",
+    "metric": "Annunci in entrambe le zone",
+    "rows": [
+      [
+        "Fino a 650 €",
+        3
+      ],
+      [
+        "Fino a 700 €",
+        4
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-17"
+  },
+  "city-weights": {
+    "lang": "zh",
+    "section": "七城  /  单间样本",
+    "heading": "月租 €650，\n有多少房能选？",
+    "description": "173 条单间挂牌中有 82 条符合预算。先按城市算比例，再让每座城市权重相同，结果会稍高。",
+    "metric": "符合预算的比例",
+    "rows": [
+      [
+        "每条挂牌权重相同",
+        47.4
+      ],
+      [
+        "每座城市权重相同",
+        49.8
+      ]
+    ],
+    "unit": "%",
+    "date": "2026-12-17"
+  },
+  "explore": {
+    "lang": "en",
+    "section": "Student rooms",
+    "heading": "What fits a\n€650 budget?",
+    "description": "The same monthly limit covers seven in ten room ads in Lisbon and fewer than one in five in Madrid.",
+    "metric": "Room ads within budget",
+    "rows": [
+      [
+        "Lisbon",
+        14,
+        20
+      ],
+      [
+        "Milan",
+        27,
+        56
+      ],
+      [
+        "Madrid",
+        2,
+        11
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-17"
+  },
+  "florence-padua-rome": {
+    "lang": "zh",
+    "section": "意大利  /  单间",
+    "heading": "预算多 €50，\n哪座城市变化大？",
+    "description": "把月租上限从 €750 提到 €800。租五个月的话，最多要多准备 €250。",
+    "metric": "放宽上限后新增的挂牌数",
+    "rows": [
+      [
+        "佛罗伦萨",
+        7
+      ],
+      [
+        "帕多瓦",
+        1
+      ],
+      [
+        "罗马",
+        12
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-17"
+  },
+  "index": {
+    "lang": "en",
+    "section": "Rental data",
+    "heading": "How far does\n€650 go?",
+    "description": "In Milan, nearly half of the room ads fit that monthly rent. Explore 870 rental ads across 36 markets.",
+    "metric": "Room ads at €650 or less",
+    "rows": [
+      [
+        "Milan",
+        27,
+        56
+      ],
+      [
+        "Rome",
+        16,
+        41
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-17"
+  },
+  "italy-flatmates": {
+    "lang": "en",
+    "section": "Italy  /  Flatmates",
+    "heading": "Two people,\n€750 each",
+    "description": "Two students have €1,500 a month for rent. The next question is whether the apartment has enough bedrooms.",
+    "metric": "Apartment ads within budget",
+    "rows": [
+      [
+        "Turin",
+        13,
+        17
+      ],
+      [
+        "Bologna",
+        14,
+        23
+      ],
+      [
+        "Florence",
+        11,
+        24
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-17"
+  },
+  "lisboa/en": {
+    "lang": "en",
+    "section": "Lisbon  /  Rooms",
+    "heading": "One room for\ntwo campuses",
+    "description": "At €650 a month, five ads fit NOVA Campolide and Católica Palma de Cima. The model allows 650 m at each end and up to eight Metro stops.",
+    "metric": "Of 14 room ads within budget",
+    "rows": [
+      [
+        "At least one campus",
+        10,
+        14
+      ],
+      [
+        "Both campuses",
+        5,
+        14
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-18"
+  },
+  "lisboa/index": {
+    "lang": "pt",
+    "section": "Lisboa  /  Quartos",
+    "heading": "Um quarto para\nduas faculdades",
+    "description": "Até 650 € por mês, cinco anúncios servem a NOVA e a Católica. O cálculo admite 650 m em cada ponta e até oito paragens de metro.",
+    "metric": "Anúncios dentro do orçamento",
+    "rows": [
+      [
+        "Pelo menos uma das duas",
+        10,
+        14
+      ],
+      [
+        "Ambas",
+        5,
+        14
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-18"
+  },
+  "lisboa/it": {
+    "lang": "it",
+    "section": "Lisbona  /  Stanze",
+    "heading": "Una stanza\nper due sedi",
+    "description": "Cinque annunci entro 650 € al mese servono NOVA e Católica. Il calcolo ammette 650 m a ciascuna estremità e fino a otto fermate di metro.",
+    "metric": "Annunci nel budget",
+    "rows": [
+      [
+        "Almeno una sede",
+        10,
+        14
+      ],
+      [
+        "Entrambe le sedi",
+        5,
+        14
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-18"
+  },
+  "lisboa/zh": {
+    "lang": "zh",
+    "section": "里斯本  /  单间",
+    "heading": "两地上课，\n一间房够近吗？",
+    "description": "月租 €650 以内，5 条挂牌可兼顾 NOVA 和天主教大学。两端半径各 650 米，地铁最多 8 站，不换线。",
+    "metric": "符合通勤条件的挂牌数",
+    "rows": [
+      [
+        "至少满足一处",
+        10,
+        14
+      ],
+      [
+        "两处都满足",
+        5,
+        14
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-18"
+  },
+  "madrid-roma": {
+    "lang": "es",
+    "section": "Madrid  /  Roma",
+    "heading": "¿Y si reservas\n75 € para gastos?",
+    "description": "De 750 € al mes quedarían 675 € para el alquiler de la habitación. En Madrid solo encajan dos anuncios.",
+    "metric": "Habitaciones de hasta 675 €",
+    "rows": [
+      [
+        "Madrid",
+        2,
+        11
+      ],
+      [
+        "Roma",
+        16,
+        41
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-17"
+  },
+  "methods": {
+    "lang": "en",
+    "section": "Milan  /  Methods",
+    "heading": "Why 109 hits\nbecome 56 ads",
+    "description": "A room can turn up on several metro lines. Counting each listing ID once removes the overlap.",
+    "metric": "Five metro searches",
+    "rows": [
+      [
+        "Matches across lines",
+        109
+      ],
+      [
+        "Unique room ad IDs",
+        56
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-17"
+  },
+  "metro/index": {
+    "lang": "en",
+    "section": "Milan  /  Metro",
+    "heading": "After M1, which\nline adds more?",
+    "description": "At €650 a month, M1 returned 15 room ads. Checking M3 next brings the total to 22 distinct IDs.",
+    "metric": "New room ads after M1",
+    "rows": [
+      [
+        "M3",
+        7
+      ],
+      [
+        "M5",
+        3
+      ],
+      [
+        "M2",
+        1
+      ],
+      [
+        "M4",
+        1
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-17"
+  },
+  "metro/it": {
+    "lang": "it",
+    "section": "Milano  /  Metro",
+    "heading": "Dopo la M1,\nquale linea?",
+    "description": "Con un tetto di 650 € al mese, lungo la M1 compaiono 15 stanze. La M3 porta il totale a 22 annunci distinti.",
+    "metric": "Nuovi annunci dopo la M1",
+    "rows": [
+      [
+        "M3",
+        7
+      ],
+      [
+        "M5",
+        3
+      ],
+      [
+        "M2",
+        1
+      ],
+      [
+        "M4",
+        1
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-17"
+  },
+  "metro/zh": {
+    "lang": "zh",
+    "section": "米兰  /  地铁",
+    "heading": "查完 M1，\n下一条选哪条？",
+    "description": "单间月租上限 €650，M1 有 15 条挂牌。接着查 M3，去重后总数达到 22 条。",
+    "metric": "各线路在 M1 之外的新增数",
+    "rows": [
+      [
+        "M3",
+        7
+      ],
+      [
+        "M5",
+        3
+      ],
+      [
+        "M2",
+        1
+      ],
+      [
+        "M4",
+        1
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-17"
+  },
+  "milan-campus-after-metro": {
+    "lang": "en",
+    "section": "Milan  /  Bocconi",
+    "heading": "What does M2\nleave out?",
+    "description": "Seven of the nine room ads within 2 km of Bocconi also appeared on M2. Searching the campus adds two.",
+    "metric": "Room ads by search",
+    "rows": [
+      [
+        "M2",
+        16
+      ],
+      [
+        "Bocconi",
+        9
+      ],
+      [
+        "Both searches",
+        7
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-17"
+  },
+  "milan-campus-budgets": {
+    "lang": "zh",
+    "section": "米兰  /  两个校区",
+    "heading": "多留 €50，\n在哪边更有用？",
+    "description": "两边的单间月租上限都设为 €800。只放宽 NABA 的上限，去重后能多看一条。",
+    "metric": "两个校区合计的挂牌数",
+    "rows": [
+      [
+        "两边都限 €800",
+        7
+      ],
+      [
+        "只给 NABA 加 €50",
+        8
+      ],
+      [
+        "只给 IED Sciesa 加 €50",
+        7
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-17"
+  },
+  "milan-campus-coverage": {
+    "lang": "en",
+    "section": "Milan  /  Rooms",
+    "heading": "Beyond the\ncampus radius",
+    "description": "A €650 monthly rent limit left 27 room ads in Milan. Just over half were outside all 13 campus searches.",
+    "metric": "Room ads within budget",
+    "rows": [
+      [
+        "Inside at least one area",
+        13,
+        27
+      ],
+      [
+        "Outside every area",
+        14,
+        27
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-17"
+  },
+  "milan-campus-map": {
+    "lang": "en",
+    "section": "Milan  /  Campus map",
+    "heading": "Bocconi or\nNABA?",
+    "description": "At €750 a month, every room ad within 2 km of NABA was also in the Bocconi search.",
+    "metric": "Room ads by search",
+    "rows": [
+      [
+        "Bocconi",
+        4
+      ],
+      [
+        "NABA",
+        3
+      ],
+      [
+        "Both areas",
+        3
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-17"
+  },
+  "milan-design-rooms": {
+    "lang": "zh",
+    "section": "米兰  /  设计与艺术",
+    "heading": "从 €800 加到 €850，\n多出几条单间？",
+    "description": "四个校区中，只有 NABA 的单间挂牌从 3 条增至 4 条。马兰欧尼和威尔第各有 2 条符合预算。",
+    "metric": "各校区新增的挂牌数",
+    "rows": [
+      [
+        "NABA",
+        1
+      ],
+      [
+        "IED Sciesa",
+        0
+      ],
+      [
+        "马兰欧尼设计学院",
+        0
+      ],
+      [
+        "威尔第音乐学院",
+        0
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-17"
+  },
+  "milan-line-coverage": {
+    "lang": "en",
+    "section": "Milan  /  Metro",
+    "heading": "Two lines,\n44 room ads",
+    "description": "Among ten pairs of lines, M1 and M3 reached the most distinct room ads. Twelve still fell outside both.",
+    "metric": "Share of the Milan sample",
+    "rows": [
+      [
+        "M1 and M3",
+        44,
+        56
+      ],
+      [
+        "M3 and M5",
+        42,
+        56
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-17"
+  },
+  "milan-metro-overlap": {
+    "lang": "en",
+    "section": "Milan  /  Metro",
+    "heading": "M1 and M5\nshare seven ads",
+    "description": "Rent up to €600 a month produced 23 matches. After counting each room ad once, 16 remained.",
+    "metric": "Room ads by search",
+    "rows": [
+      [
+        "M1",
+        13
+      ],
+      [
+        "M5",
+        10
+      ],
+      [
+        "On both lines",
+        7
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-17"
+  },
+  "milan-naba-ied-sciesa": {
+    "lang": "zh",
+    "section": "米兰  /  单间月租",
+    "heading": "两校中位数，\n只差 €15",
+    "description": "从 IED Sciesa 报价较低的 4 条单间里任去一条，中位数就会反超 NABA。",
+    "metric": "挂牌月租中位数",
+    "rows": [
+      [
+        "NABA  ·  7 条",
+        850
+      ],
+      [
+        "IED Sciesa  ·  8 条",
+        835
+      ]
+    ],
+    "unit": "€",
+    "date": "2026-12-17"
+  },
+  "milan-room-comparison-calculator": {
+    "lang": "en",
+    "section": "Milan  /  Example",
+    "heading": "Cheaper stay,\nmore cash now",
+    "description": "B saves €125 after the deposits come back. Prepaying three months of rent for B changes the first bill.",
+    "metric": "Cash for the first month",
+    "rows": [
+      [
+        "A  ·  one month prepaid",
+        2255
+      ],
+      [
+        "B  ·  three months prepaid",
+        2910
+      ]
+    ],
+    "unit": "€",
+    "date": "2026-12"
+  },
+  "milan-trois-ecoles": {
+    "lang": "fr",
+    "section": "Milan  /  Études",
+    "heading": "Trois écoles,\nneuf annonces",
+    "description": "Autour de l’IED Sciesa, de Marangoni Design et du Conservatoire Verdi, une chambre peut apparaître dans trois recherches.",
+    "metric": "Annonces de chambre",
+    "rows": [
+      [
+        "Résultats cumulés",
+        21
+      ],
+      [
+        "Annonces distinctes",
+        9
+      ],
+      [
+        "Communes aux trois",
+        6
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-17"
+  },
+  "montesilvano-pescara-ultima-v1": {
+    "lang": "it",
+    "section": "Pescara  /  Montesilvano",
+    "heading": "Dopo l’ultima\ncorsa della V1",
+    "description": "In questo esempio, due rientri con un costo extra di 24 € ciascuno superano di 6 € il risparmio sull’alloggio.",
+    "metric": "Esempio di spesa",
+    "rows": [
+      [
+        "Risparmio sulla casa",
+        42
+      ],
+      [
+        "Due rientri extra",
+        48
+      ]
+    ],
+    "unit": "€",
+    "date": "2026-12"
+  },
+  "ostuni-appartamenti-famiglie": {
+    "lang": "it",
+    "section": "Ostuni  /  Esempio",
+    "heading": "Due uscite al\ngiorno al mare",
+    "description": "Sette notti e cinque giorni in spiaggia. La casa da cui si va a piedi costa 774 €. In auto, conta quante volte si paga la sosta.",
+    "metric": "Casa con auto, spesa totale",
+    "rows": [
+      [
+        "5 soste a pagamento",
+        764
+      ],
+      [
+        "10 soste a pagamento",
+        784
+      ]
+    ],
+    "unit": "€",
+    "date": "2026-12"
+  },
+  "ostuni-villanova-autobus-famiglie": {
+    "lang": "it",
+    "section": "Ostuni  /  Villanova",
+    "heading": "Quanto si spende\nper 16 biglietti?",
+    "description": "Nell’esempio la casa in città costa 26 € in meno. Un centesimo in più per biglietto cambia la scelta.",
+    "metric": "Spesa totale per i biglietti",
+    "rows": [
+      [
+        "A 1,62 € ciascuno",
+        25.92
+      ],
+      [
+        "A 1,63 € ciascuno",
+        26.08
+      ]
+    ],
+    "unit": "€",
+    "date": "2026-12"
+  },
+  "paris-petit-echantillon": {
+    "lang": "fr",
+    "section": "Paris  /  Studios",
+    "heading": "Quatre studios,\ndeux extrêmes",
+    "description": "Combien de loyers sous les 1 500 € ? Les deux extrêmes ne suffisent pas pour le savoir.",
+    "metric": "Loyers mensuels affichés",
+    "rows": [
+      [
+        "Minimum",
+        1200
+      ],
+      [
+        "Maximum",
+        2000
+      ]
+    ],
+    "unit": "€",
+    "date": "2026-12-17"
+  },
+  "paris-studio-cinq-mois": {
+    "lang": "fr",
+    "section": "Paris  /  Exemple",
+    "heading": "Cinq mois dans\nun meublé",
+    "description": "Avec 2 000 € disponibles à la signature, il manque 420 € pour le bail classique. Il coûte pourtant 100 € de moins sur cinq mois.",
+    "metric": "À verser au bailleur au départ",
+    "rows": [
+      [
+        "Bail mobilité",
+        1300
+      ],
+      [
+        "Bail classique",
+        2420
+      ]
+    ],
+    "unit": "€",
+    "date": "2026-12"
+  },
+  "polimi-bovisa-leonardo": {
+    "lang": "it",
+    "section": "Milano  /  Politecnico",
+    "heading": "Una stanza\nvicino al Polimi",
+    "description": "Passando da 650 a 700 € al mese, gli annunci aumentano di due a Bovisa e di cinque a Leonardo.",
+    "metric": "Annunci fino a 650 €",
+    "rows": [
+      [
+        "Bovisa",
+        7,
+        11
+      ],
+      [
+        "Leonardo",
+        2,
+        9
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-17"
+  },
+  "polimi-walk/index": {
+    "lang": "en",
+    "section": "Milan  /  Polimi",
+    "heading": "A 20-minute walk\nto Bovisa?",
+    "description": "The walk to class depends on the building. These estimates cover 11 room ads from the Bovisa search.",
+    "metric": "Within 20 minutes each way",
+    "rows": [
+      [
+        "Via Durando 10",
+        1,
+        11
+      ],
+      [
+        "Via La Masa 34",
+        4,
+        11
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-17"
+  },
+  "polimi-walk/it": {
+    "lang": "it",
+    "section": "Milano  /  Polimi",
+    "heading": "In 20 minuti\na Bovisa?",
+    "description": "Il percorso a piedi cambia con la sede. Le stime riguardano gli 11 annunci di stanza nella zona di Bovisa.",
+    "metric": "Entro 20 minuti per tratta",
+    "rows": [
+      [
+        "Via Durando 10",
+        1,
+        11
+      ],
+      [
+        "Via La Masa 34",
+        4,
+        11
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-17"
+  },
+  "polimi-walk/zh": {
+    "lang": "zh",
+    "section": "米兰理工  /  Bovisa",
+    "heading": "步行 20 分钟，\n能走到哪栋楼？",
+    "description": "Bovisa 周边有 11 条单间挂牌。用不同教学楼的门牌估算往返时间，符合条件的数量会变。",
+    "metric": "去程和回程各不超过 20 分钟",
+    "rows": [
+      [
+        "Via Durando 10",
+        1,
+        11
+      ],
+      [
+        "Via La Masa 34",
+        4,
+        11
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-17"
+  },
+  "porto-lisboa": {
+    "lang": "pt",
+    "section": "Porto  /  Lisboa",
+    "heading": "Um quarto\naté 600 €",
+    "description": "O Porto tem a maior proporção de anúncios dentro do orçamento mensal. Lisboa tem mais duas opções.",
+    "metric": "Anúncios até 600 € por mês",
+    "rows": [
+      [
+        "Porto",
+        11,
+        12
+      ],
+      [
+        "Lisboa",
+        13,
+        20
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-17"
+  },
+  "porto-studio": {
+    "lang": "en",
+    "section": "Porto  /  Studios",
+    "heading": "€900 for a\nstudio?",
+    "description": "The median asking rent was €910 a month. Half of the ten studio ads still came in at €900 or less.",
+    "metric": "Monthly asking rent",
+    "rows": [
+      [
+        "€900 or less",
+        5,
+        10
+      ],
+      [
+        "Over €900",
+        5,
+        10
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-17"
+  },
+  "tokyo/index": {
+    "lang": "en",
+    "section": "Tokyo  /  Private rooms",
+    "heading": "What fits\n¥65,000?",
+    "description": "The common charge and support fee change the shortlist. In 41 ads even the top of the monthly range fits.",
+    "metric": "Ads within the monthly limit",
+    "rows": [
+      [
+        "Starting rent",
+        86,
+        88
+      ],
+      [
+        "Starting cost with fees",
+        48,
+        88
+      ],
+      [
+        "Top of range with fees",
+        41,
+        88
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-18"
+  },
+  "tokyo/ja": {
+    "lang": "ja",
+    "section": "東京  /  個室",
+    "heading": "月額6万5千円で\n何件選べる？",
+    "description": "家賃に共益費とサポート料を加えて比べると、月額の上限まで予算に収まる募集は41件です。",
+    "metric": "月額予算に収まる募集数",
+    "rows": [
+      [
+        "家賃の下限",
+        86,
+        88
+      ],
+      [
+        "諸費用込みの下限",
+        48,
+        88
+      ],
+      [
+        "諸費用込みの上限",
+        41,
+        88
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-18"
+  },
+  "tokyo/zh": {
+    "lang": "zh",
+    "section": "东京  /  独立房间",
+    "heading": "每月 6.5 万日元，\n加上月费还够吗？",
+    "description": "把共益费和服务费算进去，有 41 条挂牌连所报区间的上限也在预算内。",
+    "metric": "符合月预算的挂牌数",
+    "rows": [
+      [
+        "只看起租价",
+        86,
+        88
+      ],
+      [
+        "含月费的最低报价",
+        48,
+        88
+      ],
+      [
+        "含月费的最高报价",
+        41,
+        88
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-18"
+  },
+  "tokyo-room-budget": {
+    "lang": "ja",
+    "section": "東京  /  個室",
+    "heading": "家賃の上限を\n5千円上げると？",
+    "description": "月4万5千円から5万円に広げると、候補が24件増えます。共益費などは別に確認が必要です。",
+    "metric": "家賃が予算内の募集数",
+    "rows": [
+      [
+        "月4万5千円まで",
+        31,
+        73
+      ],
+      [
+        "月5万円まで",
+        55,
+        73
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-17"
+  },
+  "tokyo-stay/index": {
+    "lang": "en",
+    "section": "Tokyo  /  Apartments",
+    "heading": "Five months at\n¥80,000 a month",
+    "description": "Of 983 furnished apartment quotes, six fit at the starting rate once standard move-in and move-out fees are included.",
+    "metric": "Starting quotes within budget",
+    "rows": [
+      [
+        "Monthly costs only",
+        526
+      ],
+      [
+        "With move-in fee",
+        160
+      ],
+      [
+        "With both fees",
+        6
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-18"
+  },
+  "tokyo-stay/it": {
+    "lang": "it",
+    "section": "Tokyo  /  Appartamenti",
+    "heading": "Cinque mesi a\n80.000 ¥ al mese",
+    "description": "Su 983 offerte di appartamenti arredati, sei rientrano nel budget al prezzo minimo con le spese standard di ingresso e uscita.",
+    "metric": "Offerte nel budget al minimo",
+    "rows": [
+      [
+        "Sole spese mensili",
+        526
+      ],
+      [
+        "Con costo di ingresso",
+        160
+      ],
+      [
+        "Con ingresso e uscita",
+        6
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-18"
+  },
+  "tokyo-stay/ja": {
+    "lang": "ja",
+    "section": "東京  /  家具家電付き",
+    "heading": "月平均8万円で\n5か月住める？",
+    "description": "家具家電付きアパート983件のうち、通常の初期費用と解約事務手数料を含めても、最低額で予算内に収まるのは6件です。",
+    "metric": "最低額が予算に収まる募集数",
+    "rows": [
+      [
+        "月額費用のみ",
+        526
+      ],
+      [
+        "初期費用を加算",
+        160
+      ],
+      [
+        "解約事務手数料も加算",
+        6
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-18"
+  },
+  "tokyo-stay/zh": {
+    "lang": "zh",
+    "section": "东京  /  带家具公寓",
+    "heading": "住五个月，\n月均八万日元",
+    "description": "983 条报价中，按最低价计算，加入标准入住和退租手续费后，仍在预算内的有 6 条。",
+    "metric": "最低价符合预算的报价数",
+    "rows": [
+      [
+        "只看每月费用",
+        526
+      ],
+      [
+        "加上入住费",
+        160
+      ],
+      [
+        "再加退租手续费",
+        6
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-18"
+  },
+  "valencia-habitaciones": {
+    "lang": "es",
+    "section": "Valencia  /  Habitaciones",
+    "heading": "¿Qué cambia\ncon 50 € más?",
+    "description": "Al subir el límite mensual de 500 a 550 € se mantienen las mismas cinco opciones. La sexta aparece a los 600 €.",
+    "metric": "Anuncios dentro del límite",
+    "rows": [
+      [
+        "Hasta 500 €",
+        5,
+        8
+      ],
+      [
+        "Hasta 550 €",
+        5,
+        8
+      ],
+      [
+        "Hasta 600 €",
+        6,
+        8
+      ]
+    ],
+    "unit": "",
+    "date": "2026-12-17"
+  },
+  "vimodrone-milano-m2": {
+    "lang": "it",
+    "section": "Milano  /  Vimodrone",
+    "heading": "Una stanza a\n20 € in meno",
+    "description": "Per uno studente di 26 anni, la differenza tra i due abbonamenti può superare il risparmio sulla stanza.",
+    "metric": "Esempio su cinque mesi",
+    "rows": [
+      [
+        "Milano con abbonamento",
+        4210
+      ],
+      [
+        "Vimodrone con abbonamento",
+        4250
+      ]
+    ],
+    "unit": "€",
+    "date": "2026-12"
+  },
+  "workbook": {
+    "lang": "en",
+    "section": "Student workbook",
+    "heading": "What will five\nmonths cost?",
+    "description": "The room at €700 a month saves €125 over the stay once bills, transport and fees are counted. Both deposits come back in full.",
+    "metric": "Five months in this example",
+    "rows": [
+      [
+        "A  ·  €650 rent",
+        3975
+      ],
+      [
+        "B  ·  €700 rent",
+        3850
+      ]
+    ],
+    "unit": "€",
+    "date": "2026-12"
+  }
+}
