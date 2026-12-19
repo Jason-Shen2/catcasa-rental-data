@@ -149,6 +149,14 @@ At a hypothetical monthly limit of ¥57,000 over five months, one of 88 private 
 
 The notebook works offline with Python 3.9 or later. The [aggregate inputs](docs/tokyo-stay/price-groups.csv) contain counts by accommodation type, shortest listed walk band, monthly price endpoints and fees. The CSV reports the least monthly budget covering one quote or at least 25%, 50% or 75% of the selected quotes for one to twelve whole months. No availability is implied.
 
+## When does a furnished Tokyo apartment fit a ¥70,000 monthly budget?
+
+At six full months the least expensive furnished apartment quote in the sample cost ¥432,000 after standard entry and exit charges, ¥12,000 over the example budget. At seven months it cost ¥486,500, leaving ¥3,500 for the whole stay. Keeping ¥5,000 a month in reserve moved the first fit to ten months. One of 983 apartment quotes fit at seven months without a reserve. The calculation cannot establish availability or contract lengths.
+
+[Run the offline Python notebook](tokyo-first-month.ipynb) · [Open in Colab](https://colab.research.google.com/github/Jason-Shen2/catcasa-rental-data/blob/main/tokyo-first-month.ipynb) · [Download 1,008 scenarios](tokyo-first-month.csv) · [Check the seven-month example](https://jason-shen2.github.io/catcasa-rental-data/tokyo-stay/#kind=apartment&budget=70000&months=7&walk=any&extra=0)
+
+The [18 December 2026 price groups](docs/tokyo-stay/price-groups.csv) come from one provider in CatCasa’s Tokyo catalogue. The table compares 4 housing types, 7 monthly budgets, 3 reserves and 12 durations. The fit columns count quotes within budget. The new columns count quotes that first qualify at that duration. Low and high refer to the two ends of each quote. See the [scope and fee assumptions](https://jason-shen2.github.io/catcasa-rental-data/tokyo-stay/#dataset) before using the figures.
+
 ## Renting for a term in Tokyo
 
 [English](https://jason-shen2.github.io/catcasa-rental-data/tokyo-stay/) · [日本語](https://jason-shen2.github.io/catcasa-rental-data/tokyo-stay/ja.html) · [中文](https://jason-shen2.github.io/catcasa-rental-data/tokyo-stay/zh.html) · [Italiano](https://jason-shen2.github.io/catcasa-rental-data/tokyo-stay/it.html)
