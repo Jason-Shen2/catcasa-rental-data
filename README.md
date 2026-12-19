@@ -149,6 +149,14 @@ At a hypothetical monthly limit of ¥57,000 over five months, one of 88 private 
 
 The notebook works offline with Python 3.9 or later. The [aggregate inputs](docs/tokyo-stay/price-groups.csv) contain counts by accommodation type, shortest listed walk band, monthly price endpoints and fees. The CSV reports the least monthly budget covering one quote or at least 25%, 50% or 75% of the selected quotes for one to twelve whole months. No availability is implied.
 
+## How much can one night change a seven-night rental?
+
+A fixed €94 nightly rate and a single €35 charge total €693 for seven nights. The second offer changes from €84 to €103 on 1 July. For 30 June to 7 July 2027 it costs €702. Moving both dates one day earlier changes that to €683. A €10 fee on the second offer would erase the saving for the earlier week.
+
+[Compare quotes in English](https://jason-shen2.github.io/catcasa-rental-data/notti/en.html) · [Calcola in italiano](https://jason-shen2.github.io/catcasa-rental-data/notti/) · [42 worked examples](docs/notti/esempi.csv)
+
+The [12 catalogue counts](docs/notti/catalogue.csv) cover all, long-term and short-stay filters in four cities at 03:20 UTC on 19 December 2026. The public count links give current results, which may change. The example prices are hypothetical. Each HTML file works offline. The model counts the arrival night and excludes departure. It keeps the length fixed, applies one price change to B, and adds each fixed charge once. The last CSV column is B minus A in euros. Run `node notti/test.cjs` after `python3 -B render.py` to compare the outputs with a night-by-night count, including daylight saving changes and leap days.
+
 ## When does a furnished Tokyo apartment fit a ¥70,000 monthly budget?
 
 At six full months the least expensive furnished apartment quote in the sample cost ¥432,000 after standard entry and exit charges, ¥12,000 over the example budget. At seven months it cost ¥486,500, leaving ¥3,500 for the whole stay. Keeping ¥5,000 a month in reserve moved the first fit to ten months. One of 983 apartment quotes fit at seven months without a reserve. The calculation cannot establish availability or contract lengths.

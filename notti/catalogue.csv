@@ -1,0 +1,13 @@
+city,term,count,url,utc
+minturno,all,1,https://catcasa.io/api/browse?view=count&city=minturno,2026-12-19T03:20:31+00:00
+minturno,long,1,https://catcasa.io/api/browse?view=count&city=minturno&term=long,2026-12-19T03:20:35+00:00
+minturno,short,0,https://catcasa.io/api/browse?view=count&city=minturno&term=short,2026-12-19T03:20:39+00:00
+gaeta,all,1,https://catcasa.io/api/browse?view=count&city=gaeta,2026-12-19T03:20:31+00:00
+gaeta,long,1,https://catcasa.io/api/browse?view=count&city=gaeta&term=long,2026-12-19T03:20:35+00:00
+gaeta,short,0,https://catcasa.io/api/browse?view=count&city=gaeta&term=short,2026-12-19T03:20:39+00:00
+ostuni,all,1,https://catcasa.io/api/browse?view=count&city=ostuni,2026-12-19T03:20:32+00:00
+ostuni,long,1,https://catcasa.io/api/browse?view=count&city=ostuni&term=long,2026-12-19T03:20:36+00:00
+ostuni,short,0,https://catcasa.io/api/browse?view=count&city=ostuni&term=short,2026-12-19T03:20:40+00:00
+montesilvano,all,1,https://catcasa.io/api/browse?view=count&city=montesilvano,2026-12-19T03:20:32+00:00
+montesilvano,long,1,https://catcasa.io/api/browse?view=count&city=montesilvano&term=long,2026-12-19T03:20:36+00:00
+montesilvano,short,0,https://catcasa.io/api/browse?view=count&city=montesilvano&term=short,2026-12-19T03:20:40+00:00

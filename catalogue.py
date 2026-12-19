@@ -43,6 +43,10 @@ LOCAL = {
 }
 # Each entry is one resource, even if it has several language versions.
 OTHER = [
+    ("Italy · Nightly rates","gaeta montesilvano ostuni",
+     "Which offer costs less if a seven-night trip moves by one day?",
+     "Change arrival and departure across two nightly rates. Count cleaning once and compare three arrival dates.",
+     {"en":"notti/en.html","it":"notti/"}),
     ("Student rent · Four decisions","alghero lisbon tokyo florence madrid milan padua porto rome valencia",
      "Four student budgets for exam dates, rent shares, bills and fees",
      "Try four student budgets, including the number of room ads within reach after bills in eight cities.",
@@ -74,6 +78,7 @@ OTHER = [
      {"en":"gaeta/en.html","it":"gaeta/","zh":"gaeta/zh.html"}),
 ]
 SUMMARY = {
+    "notti/en.html":{"it":"Sposta le date tra giugno e luglio. Confronta due tariffe a notte e aggiungi le pulizie una volta sola."},
     "rent-decisions/":{"it":"Confronta una proroga a luglio, le quote dei coinquilini, le bollette in otto città e le spese fisse.",
     "pt":"Divida uma renda entre duas pessoas e compare despesas, prazos e custos de uma estadia em julho.",
     "zh":"计算七月续租上限、两人合租分摊、八城账单预算和东京租期差价。",
@@ -88,6 +93,7 @@ SUMMARY = {
 }
 # Short labels for the dedicated tools. A language link goes directly to that edition.
 TITLES = {
+    "notti/en.html":{"it":"Sette notti tra giugno e luglio. Se cambi le date, quale preventivo conviene?"},
     "rent-decisions/":{"it":"Quattro calcoli per affitto, proroga, bollette e spese fisse",
     "pt":"Quatro contas para dividir a renda e comparar prazos e despesas",
     "zh":"学生租房的四笔账怎么算？",

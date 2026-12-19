@@ -1,0 +1,240 @@
+<!doctype html>
+    <html lang="en">
+    <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Nightly rental calculator for two quotes across a rate change | CatCasa</title>
+    <meta name="description" content="Compare two holiday rental quotes across a nightly rate change. Move arrival and departure together and include one-off charges.">
+    <meta name="author" content="CatCasa">
+    <link rel="canonical" href="https://jason-shen2.github.io/catcasa-rental-data/notti/en.html">
+<link rel="alternate" hreflang="it" href="https://jason-shen2.github.io/catcasa-rental-data/notti/">
+<link rel="alternate" hreflang="en" href="https://jason-shen2.github.io/catcasa-rental-data/notti/en.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Nightly rental calculator for two quotes across a rate change", "description": "Compare two holiday rental quotes across a nightly rate change. Move arrival and departure together and include one-off charges.", "url": "https://jason-shen2.github.io/catcasa-rental-data/notti/en.html", "inLanguage": "en", "operatingSystem": "Any", "applicationCategory": "TravelApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "author": {"@type": "Organization", "name": "CatCasa", "url": "https://catcasa.io/"}}</script>
+<style>
+    body{margin:0;color:#142f4e;background:#f5f8fc;font:17px/1.57 'Avenir Next','Segoe UI',system-ui,sans-serif}main{max-width:800px;margin:auto;padding:clamp(10px,3.5vw,30px) clamp(8px,3vw,22px) 45px}h1{font-size:clamp(28px,4.8vw,43px);line-height:1.09;letter-spacing:-.035em;margin:19px 0 12px}a{color:#124299;text-underline-offset:3px}a:hover{text-decoration-thickness:2px}a:focus-visible{outline:3px solid #006a63;outline-offset:3px}main>p,article{max-width:67ch}main>p{margin:0 0 22px}nav,footer{font-size:15px}article{padding:4px 0}article h2{font-size:23px;line-height:1.26;margin:1.3em 0 .3em}article p{margin:0 0 12px}footer{margin-top:20px;border-top:1px solid #bccbdb;padding-top:16px}li{margin-bottom:6px}
+    </style></head><body><main><nav><a href="https://jason-shen2.github.io/catcasa-rental-data/">CatCasa rental studies</a> · <a href="./" lang="it" hreflang="it">Italiano</a></nav><h1>Which rental costs less when the nightly rate changes?</h1><p>For a week from 30 June to 7 July, A costs €9 less. Move the same seven nights one day earlier and B costs €10 less. One night at a different rate changes the answer.</p><style>
+#cc-night{--ink:#142f4e;--blue:#204797;--sea:#006a63;--tint:#edf4fa;--line:#bccbdb;--paper:#fff;--err:#992246;box-sizing:border-box;max-width:800px;margin:0 auto;color:var(--ink);background:var(--paper);font:16px/1.46 'Avenir Next','Segoe UI',system-ui,sans-serif;font-variant-numeric:tabular-nums;color-scheme:light;container:cc/inline-size;border:0;text-align:left}
+#cc-night *{box-sizing:border-box}
+#cc-night .sheet{padding:clamp(10px,3cqw,24px);border:1px solid var(--line);border-radius:13px}
+#cc-night form,#cc-night p,#cc-night h2,#cc-night fieldset{margin:0;padding:0;border:0;min-width:0}
+#cc-night h2{font:700 clamp(23px,4.1cqw,30px)/1.18 'Avenir Next','Segoe UI',system-ui,sans-serif;letter-spacing:-.6px;color:inherit}
+#cc-night .tools{display:flex;align-items:center;justify-content:space-between;gap:4px 12px;flex-wrap:wrap}
+#cc-night button{border:0;border-radius:6px;background:var(--tint);color:var(--blue);cursor:pointer;min-height:42px;margin:0;padding:8px 12px;font:inherit;font-size:14px;font-weight:650;line-height:1.25;text-transform:none}
+#cc-night button:hover,#cc-night button:focus-visible{background:var(--blue);color:var(--paper)}
+#cc-night :is(button,input):focus-visible{outline:3px solid #007a61;outline-offset:3px}
+#cc-night .note{font-size:14px;color:#425a78;margin-top:8px}
+#cc-night .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:6px;align-items:end}
+#cc-night .dates{margin:17px 0 5px}
+#cc-night fieldset{margin-top:15px}
+#cc-night legend{font:700 16px/1.3 'Avenir Next','Segoe UI',system-ui,sans-serif;color:var(--ink);padding:0;width:100%}
+#cc-night label{display:block;font-size:14px;font-weight:550;color:#273f60;margin:0;min-width:0}
+#cc-night input{display:block;min-width:0;width:100%;max-width:100%;height:43px;padding:7px 9px;border:1px solid #91a8c3;border-radius:6px;background:white;font:inherit;font-size:16px;color:var(--ink);margin:4px 0 0;box-shadow:none}
+#cc-night input[type=date]{appearance:none;max-width:100%;-webkit-appearance:none}
+#cc-night input[aria-invalid=true]{border:2px solid var(--err)}
+#cc-night .flat{grid-column:span 2}
+#cc-night .answer{margin-top:18px;padding:16px 0 0;border-top:2px solid var(--ink)}
+#cc-night .split{display:flex;justify-content:space-between;gap:8px;align-items:end;font-size:14px;font-weight:650}
+#cc-night #early-txt{color:var(--blue)}
+#cc-night #late-txt{text-align:right;color:var(--sea)}
+#cc-night .rail{display:flex;width:100%;height:12px;border-radius:4px;overflow:hidden;margin:6px 0 16px;background:var(--sea)}
+#cc-night .rail span{display:block;background:var(--blue)}
+#cc-night #outcome{font-size:clamp(19px,3.5cqw,24px);font-weight:700;letter-spacing:-.4px;line-height:1.3;overflow-wrap:anywhere}
+#cc-night #average{font-size:15px;margin-top:4px;overflow-wrap:anywhere}
+#cc-night table{border-collapse:collapse;table-layout:fixed;width:100%;margin-top:13px;color:inherit;font:inherit}
+#cc-night th,#cc-night td{border:none;border-bottom:1px solid var(--line);padding:9px 5px;text-align:right;background:transparent;color:inherit;font-size:15px;overflow-wrap:anywhere;font-weight:500;line-height:1.26;vertical-align:middle}
+#cc-night th:first-child{width:35%;text-align:left}
+#cc-night thead th{font-weight:650;font-size:14px}
+#cc-night td:last-child{font-weight:650}
+#cc-night .current{background:var(--tint)}
+#cc-night .current th,#cc-night .current td{font-weight:700}
+#cc-night tbody button{width:100%;text-align:left;display:flex;gap:5px;align-items:center;justify-content:flex-start}
+#cc-night #warning{margin-top:14px;color:var(--err);font-size:15px;font-weight:650}
+#cc-night [hidden]{display:none!important}
+@container cc (max-width:535px){#cc-night .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+#cc-night .grid .flat{grid-column:auto}
+#cc-night .grid label:nth-child(3){grid-column:1/-1}
+#cc-night th:first-child{width:30%}
+#cc-night th,#cc-night td{font-size:13px;padding:8px 3px}
+#cc-night thead th{font-size:12px}
+#cc-night tbody button{font-size:13px;padding:5px}
+#cc-night .tools h2{flex:1 1 160px}}
+@container cc (max-width:370px){#cc-night .dates{grid-template-columns:100%}
+#cc-night .grid{gap:7px}
+#cc-night .grid label{font-size:13px}
+#cc-night .note{font-size:13px}
+#cc-night .tools button{padding:5px 7px;font-size:13px}
+#cc-night th,#cc-night td{font-size:12px;padding:7px 2px}
+#cc-night tbody button{font-size:12px;padding:4px 2px}
+#cc-night .split{font-size:13px}}
+@media print{#cc-night .tools button{display:none}#cc-night .sheet{border:0}#cc-night .rail{print-color-adjust:exact}#cc-night tbody tr{break-inside:avoid}}
+</style>
+<div id="cc-night" lang="en" class="tool-wrapper">
+    <div class="sheet">
+    <div class="tools"><h2>Shift your stay by a day</h2><button id="reset" type="button">Reset example</button></div>
+    <p class="note">Enter the whole group’s prices in euros. The examples are fictional. Count the arrival night and exclude checkout.</p>
+    <div class="tool-form">
+    <div class="grid dates">
+    <label class="tool-field-label ">Arrival<input class="tool-field-input" type="date" id="arrive" value="2027-06-30" min="0001-01-01" max="9999-12-31" required></label>
+    <label class="tool-field-label ">Departure<input class="tool-field-input" type="date" id="leave" value="2027-07-07" min="0001-01-01" max="9999-12-31" required></label>
+    <label class="tool-field-label ">B changes rate on<input class="tool-field-input" type="date" id="switchDay" value="2027-07-01" min="0001-01-01" max="9999-12-31" required></label>
+    </div>
+    <fieldset><legend>A · Same price every night</legend>
+    <div class="grid">
+    <label class="tool-field-label flat">Per night (€)<input class="tool-field-input" type="text" id="flat" value="94" inputmode="decimal" autocomplete="off" spellcheck="false" required></label>
+    <label class="tool-field-label ">One-time fee (€)<input class="tool-field-input" type="text" id="feeA" value="35" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="0"></label>
+    </div></fieldset>
+    <fieldset><legend>B · Two nightly rates</legend>
+    <div class="grid">
+    <label class="tool-field-label ">Before change (€)<input class="tool-field-input" type="text" id="before" value="84" inputmode="decimal" autocomplete="off" spellcheck="false" required></label>
+    <label class="tool-field-label ">From change (€)<input class="tool-field-input" type="text" id="after" value="103" inputmode="decimal" autocomplete="off" spellcheck="false" required></label>
+    <label class="tool-field-label ">One-time fee (€)<input class="tool-field-input" type="text" id="feeB" value="0" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="0"></label>
+    </div></fieldset></div>
+    <p id="warning" role="alert" hidden></p>
+    <div id="answer" class="answer tool-result" hidden>
+    <div class="split"><span id="early-txt"></span><span id="late-txt"></span></div>
+    <div class="rail" aria-hidden="true"><span id="early-band"></span></div>
+    <div aria-live="polite" aria-atomic="true"><p id="outcome"></p><p id="average"></p></div>
+    <table class="tool-table" aria-label="Cost of stays of the same length">
+    <thead><tr><th scope="col">Arrival</th><th scope="col">Total A</th><th scope="col">Total B</th><th scope="col">Savings</th></tr></thead>
+    <tbody><tr id="prev"><th scope="row"><button type="button"><span class="date"></span></button></th><td></td><td></td><td></td></tr><tr id="same" class="current"><th scope="row"><span class="date"></span></th><td></td><td></td><td></td></tr><tr id="next"><th scope="row"><button type="button"><span class="date"></span></button></th><td></td><td></td><td></td></tr></tbody>
+    </table>
+    <p class="note">Choose −1 or +1 to move both dates. B changes price on the same night in all three rows. Confirm the fees and available dates with the host.</p>
+    </div>
+    <noscript>Enable JavaScript to edit the comparison. The example totals are €693 for A and €702 for B.</noscript>
+    </div></div>
+<script>
+(function(){
+"use strict";
+const DAY = 86400000;
+function civilDay(value) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(value) || value.startsWith('0000')) return null;
+  const ms = Date.parse(value + 'T00:00:00Z');
+  return Number.isFinite(ms) && new Date(ms).toISOString().slice(0,10) === value ? ms / DAY : null;
+}
+function cents(raw, optional) {
+  const v = raw.trim();
+  if (!v && optional) return 0;
+  if (!/^\d+(?:[.,]\d{1,2})?$/.test(v)) return null;
+  const parts = v.split(/[.,]/);
+  const n = Number(parts[0]) * 100 + Number((parts[1] || '').padEnd(2,'0'));
+  return Number.isSafeInteger(n) ? n : null;
+}
+function totals(q, shift) {
+  const start = q.arrive + shift, stop = q.leave + shift;
+  if (start < civilDay('0001-01-01') || stop > civilDay('9999-12-31')) return null;
+  const n = stop - start;
+  const early = Math.min(n, Math.max(0, q.switchDay - start));
+  const late = n - early;
+  const a = q.flat * n + q.feeA;
+  const b = q.before * early + q.after * late + q.feeB;
+  if (n < 1 || !Number.isSafeInteger(a) || !Number.isSafeInteger(b)) return null;
+  return {start, stop, n, early, late, a, b, diff:b-a};
+}
+const root = document.getElementById('cc-night');
+const it = root.lang === 'it';
+const by = id => root.querySelector('#'+id);
+const euro = new Intl.NumberFormat(it?'it-IT':'en-IE',{style:'currency',currency:'EUR',minimumFractionDigits:0,maximumFractionDigits:2});
+const rate = new Intl.NumberFormat(it?'it-IT':'en-IE',{style:'currency',currency:'EUR',minimumFractionDigits:2,maximumFractionDigits:2});
+const short = new Intl.DateTimeFormat(it?'it-IT':'en-GB',{timeZone:'UTC',month:'short',day:'numeric'});
+const money = x => euro.format(x / 100);
+const iso = d => new Date(d*DAY).toISOString().slice(0,10);
+const day = d => short.format(new Date(d*DAY));
+const text = (el,v) => {el.textContent = v;};
+function nights(n) {
+  return n+' '+(it?(n===1?'notte':'notti'):(n===1?'night':'nights'));
+}
+function showError(el,s){
+  if(el) el.setAttribute('aria-invalid','true');
+  text(by('warning'),s);
+  by('warning').hidden=false;
+  by('answer').hidden=true;
+}
+function readInputs(){
+  const q={};
+  for(const e of root.querySelectorAll('input')) e.removeAttribute('aria-invalid');
+  for(const name of ['arrive','leave','switchDay']){
+    const input=by(name);
+    q[name]=civilDay(input.value);
+    if(q[name]===null) {
+      showError(input,it?'Inserisci una data completa.':'Enter a complete date.');
+      return null;
+    }
+  }
+  if(q.leave<=q.arrive){
+    showError(by('leave'),it?'La partenza deve essere successiva all’arrivo.':'Choose a departure after arrival.');
+    return null;
+  }
+  for(const name of ['flat','feeA','before','after','feeB']){
+    const input=by(name);
+    q[name]=cents(input.value,name==='feeA'||name==='feeB');
+    if(q[name]===null){
+      showError(input,it?'Usa importi da zero in su, senza separatore delle migliaia e con al massimo due decimali.':'Use zero or a positive amount, up to two decimals and no thousands separator.');
+      return null;
+    }
+  }
+  return q;
+}
+function render(){
+  const q=readInputs();
+  if(!q)return;
+  const current=totals(q,0);
+  if(!current){
+    showError(null,it?'Riduci gli importi o la durata.':'Use smaller amounts or a shorter stay.');
+    return;
+  }
+  by('warning').hidden=true;
+  by('answer').hidden=false;
+  text(by('early-txt'),nights(current.early)+(it?' prima':' before'));
+  text(by('late-txt'),nights(current.late)+(it?' dalla variazione':' from the switch'));
+  by('early-band').style.width=(100*current.early/current.n)+'%';
+  const diff=current.diff, low=diff>0?'A':'B';
+  const verdict=diff===0?(it?'Stesso totale':'Same total'):(it?'Con '+low+' risparmi '+money(Math.abs(diff)):low+' costs '+money(Math.abs(diff))+' less');
+  text(by('outcome'),verdict+(it?' per ':' for ')+nights(current.n));
+  text(by('average'),(it?'Media a notte per il gruppo':'Average per night for the group')+' · A '+rate.format(current.a/100/current.n)+' · B '+rate.format(current.b/100/current.n));
+  for(const [delta,id] of [[-1,'prev'],[0,'same'],[1,'next']]){
+    const x=totals(q,delta),tr=by(id);
+    tr.hidden=x===null;
+    if(!x)continue;
+    const span=tr.querySelector('.date');
+    const label=day(x.start)+(delta<0?' (−1)':delta>0?' (+1)':'');
+    text(span,label.trim());
+    const button=tr.querySelector('button');
+    if(button){
+      const verb=delta<0?(it?'Anticipa di un giorno':'Shift one day earlier'):(it?'Posticipa di un giorno':'Shift one day later');
+      button.setAttribute('aria-label',verb+', '+iso(x.start)+' – '+iso(x.stop));
+      button.title=verb+' · '+iso(x.start)+' – '+iso(x.stop);
+    }
+    const cells=tr.querySelectorAll('td');
+    text(cells[0],money(x.a));
+    text(cells[1],money(x.b));
+    text(cells[2],x.diff===0?(it?'Pari':'Tie'):(x.diff>0?'A ':'B ')+money(Math.abs(x.diff)));
+  }
+}
+function shiftStay(delta){
+  const q=readInputs();
+  if(!q)return;
+  const row=totals(q,delta);
+  if(!row)return;
+  by('arrive').value=iso(row.start);
+  by('leave').value=iso(row.stop);
+  render();
+}
+by('prev').querySelector('button').addEventListener('click',()=>shiftStay(-1));
+by('next').querySelector('button').addEventListener('click',()=>shiftStay(1));
+by('reset').addEventListener('click',()=>{for(const e of root.querySelectorAll('input'))e.value=e.defaultValue;render();});
+root.addEventListener('input',render);
+root.addEventListener('change',render);
+render();
+})();
+</script>
+<article><h2>Which rate applies to the night of 30 June?</h2>
+    <p>If the new rate starts on 1 July, the night beginning on 30 June still uses the old price. For a stay ending on 7 July, the last night begins on 6 July. Ask the host to specify the first night at the new rate.</p>
+    <p>Offer A costs €94 for each of seven nights plus €35 once, a total of €693. Under offer B, one night costs €84 and the remaining six cost €103 each. That comes to €702.</p>
+    <h2>How much could a cleaning fee change the answer?</h2>
+    <p>Move the stay to 29 June through 6 July. B now includes two €84 nights and five €103 nights. Its total drops to €683. A €10 cleaning fee on B would produce a tie. Try adding that fee and selecting the earlier row. Leave it at zero if cleaning is already included.</p>
+    <p>If the group arrives on 1 July and leaves on 8 July, all seven nights of B cost €103 each. The total rises to €721 before any fee. The calculator keeps one fixed rate for A, one price change for B and a single fee for each offer.</p>
+    <h2>Start with a quote for the exact dates</h2>
+    <p>At 03:20 UTC on 19 December 2026, <a href="catalogue.csv">CatCasa counted one long-term listing and no short stays</a> in each of Gaeta, Minturno, Montesilvano and Ostuni. Those counts describe this catalogue at that moment. Other offers may exist. All calculator prices are fictional.</p>
+    <p>A monthly asking rent does not establish a nightly price. Ask for a written total for the whole group. Confirm the dates, mandatory extras and what changes if you arrive a day earlier. Track any refundable deposit separately from the cost of the stay.</p>
+    <p><a href="esempi.csv" download>Download 42 worked examples as CSV</a> for five to ten nights. The last column is the total for B minus the total for A. Negative values mean B costs less.</p></article>
+    <footer>CatCasa, 19 December 2026. All prices are hypothetical. Save the HTML file to work offline. The calculation keeps entered amounts on the device. <a href="https://catcasa.io/en">Browse rentals on CatCasa</a>.</footer></main></body></html>
