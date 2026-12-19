@@ -5,7 +5,15 @@
 <link href="https://jason-shen2.github.io/catcasa-rental-data/studies.xml" rel="self" type="application/atom+xml"/>
 <link href="https://jason-shen2.github.io/catcasa-rental-data/" rel="alternate" type="text/html"/>
 <author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
-<updated>2026-12-18T23:22:00Z</updated>
+<updated>2026-12-19T00:23:00Z</updated>
+<entry xml:lang="zh-Hans">
+<id>https://jason-shen2.github.io/catcasa-rental-data/milan-naba-ied-sciesa.html</id>
+<title>米兰 NABA 和 IED Sciesa 的单间月租差 €15，少一条挂牌会怎样？</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/milan-naba-ied-sciesa.html"/>
+<updated>2026-12-19T00:23:00Z</updated>
+<published>2026-12-19T00:23:00Z</published>
+<summary>NABA 的 7 条单间挂牌月租中位数为 €850，IED Sciesa 的 8 条为 €835。从 IED 较低的 4 条报价中任意去掉一条，IED 的中位数就会超过 NABA。 CatCasa 根据 2026 年 12 月 17 日的公开汇总表计算，保持 NABA 样本不变。挂牌价不能代表成交价或今天的空房。</summary>
+</entry>
 <entry xml:lang="it">
 <id>https://jason-shen2.github.io/catcasa-rental-data/vimodrone-milano-m2.html</id>
 <title>Affitto a Vimodrone, bastano 20 € in meno al mese per risparmiare?</title>

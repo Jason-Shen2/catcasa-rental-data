@@ -4,6 +4,16 @@
 
 CatCasa counted advertised monthly rents in its public long-term rental catalogue on 17 December 2026 UTC. This repository publishes aggregate CSV tables, an offline checker and the source for the project documentation.
 
+## Can one ad reverse the Milan room rent gap between NABA and IED Sciesa?
+
+On 17 December 2026 the median asking rent was €850 near NABA (seven room ads) and €835 near IED Sciesa (eight). Four IED rents were at most €800. Four exceeded €850. With NABA fixed, omitting one of the four lower rents puts the IED median above €850. Omitting a higher rent puts it at or below €800.
+
+[中文](https://jason-shen2.github.io/catcasa-rental-data/milan-naba-ied-sciesa.html#zh) · [Italiano](https://jason-shen2.github.io/catcasa-rental-data/milan-naba-ied-sciesa.html#it) · [English](https://jason-shen2.github.io/catcasa-rental-data/milan-naba-ied-sciesa.html#en) · [139 results](docs/sciesa/milan-median-check.csv)
+
+Run Python 3 with the command below to check the output against the published rent and budget counts. The 2,114 tests each omit one ad from the original group. Budget limits are inclusive. Repeated tests do not represent distinct homes or predict vacancies.
+
+    python3 check_median.py
+
 ## Can a cheaper room in Vimodrone cost more with an M2 pass?
 
 A 26-year-old student buying new passes spends €842 a month for a hypothetical €820 Milan room and the €22 city pass. An €800 room in Vimodrone plus the €50 Mi1–Mi3 pass adds up to €850. That is €40 more over five months. Other concessions, annual passes and existing valid passes can change the result.

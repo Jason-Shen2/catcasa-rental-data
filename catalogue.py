@@ -13,6 +13,7 @@ PLACES = {
 NAMES = {"en":"English","it":"Italiano","zh":"中文","fr":"Français","es":"Español",
          "pt":"Português","ja":"日本語","de":"Deutsch"}
 CITIES = {
+    "milan-naba-ied-sciesa":"milan",
     "vimodrone-milano-m2":"milan vimodrone",
     "milan-campus-budgets":"milan",
     "paris-studio-cinq-mois":"paris",
@@ -31,6 +32,7 @@ CITIES = {
     "milan-campus-after-metro":"milan", "ostuni-villanova-autobus-famiglie":"ostuni",
 }
 LOCAL = {
+    "milan-naba-ied-sciesa":"sciesa",
     "vimodrone-milano-m2":"vimodrone",
     "milan-campus-budgets":"milan_limits",
     "paris-studio-cinq-mois":"paris_budget",
@@ -94,6 +96,9 @@ def lang(k):
 
 
 TOPICS = {
+    "milan-naba-ied-sciesa": {
+        "zh":"米兰 · NABA 与 IED Sciesa", "it":"Milano · NABA e IED Sciesa", "en":"Milan · NABA and IED Sciesa"
+    },
     "vimodrone-milano-m2": {
         "it":"Vimodrone · Milano e la M2", "en":"Vimodrone · Milan and the M2", "zh":"Vimodrone · 米兰 M2 沿线"
     },
