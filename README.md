@@ -104,6 +104,12 @@ In one Spacest listing checked on 18 December 2026, eleven months at €2,070 an
 
 Dans huit annonces de longue durée du 18 décembre 2026, deux permettaient de rejoindre la ligne 7 en dix minutes de marche estimée au plus avec un loyer de 2 000 € maximum. Deux répondaient aux mêmes critères sur la 7 bis. Une était commune, soit trois annonces distinctes. La station Jussieu est sur la 7 et la 10. Depuis Danube sur la 7 bis, une possibilité est de changer à Louis Blanc. Le temps de marche s’arrête à la station. Le calcul repose sur les données d’accès de chaque annonce.
 
+## València · ¿Qué alquiler cabe en el presupuesto de cinco meses?
+
+[Gráfico y cálculo paso a paso](valencia-entrada/README.md) · [169 ejemplos](valencia-entrada/ejemplos.csv) · [Recuentos del 19 de diciembre](valencia-entrada/catalogo.csv)
+
+Con un presupuesto total de 3.000 € y los gastos del ejemplo, pasar de 1.110 a 1.135 € disponibles al entrar elevó de tres a cinco los anuncios de habitación dentro del límite. Son ocho anuncios en un solo catálogo. Los gastos son ficticios y no se comprobó la duración mínima de los contratos.
+
 ## Valencia · Is it worth moving in one day later?
 
 [Italiano](https://jason-shen2.github.io/catcasa-rental-data/valencia-affitto-maggio.html) · [Español](https://jason-shen2.github.io/catcasa-rental-data/valencia-affitto-maggio.html#es) · [English](https://jason-shen2.github.io/catcasa-rental-data/valencia-affitto-maggio.html#en) · [中文](https://jason-shen2.github.io/catcasa-rental-data/valencia-affitto-maggio.html#zh) · [Tables and checks](docs/valencia-dates/README.md)
@@ -155,7 +161,7 @@ The notebook works offline with Python 3.9 or later. The [aggregate inputs](docs
 
 A fixed €94 nightly rate and a single €35 charge total €693 for seven nights. The second offer changes from €84 to €103 on 1 July. For 30 June to 7 July 2027 it costs €702. Moving both dates one day earlier changes that to €683. A €10 fee on the second offer would erase the saving for the earlier week.
 
-[Compare quotes in English](https://jason-shen2.github.io/catcasa-rental-data/notti/en.html) · [Calcola in italiano](https://jason-shen2.github.io/catcasa-rental-data/notti/) · [42 worked examples](docs/notti/esempi.csv)
+[Compare quotes in English](https://jason-shen2.github.io/catcasa-rental-data/notti/en.html) · [Calcola in italiano](https://jason-shen2.github.io/catcasa-rental-data/notti/) · [42 worked examples](docs/notti/esempi.csv) · [Grafico dei risparmi per durata e arrivo](notti/preventivi-42.png)
 
 The [12 catalogue counts](docs/notti/catalogue.csv) cover all, long-term and short-stay filters in four cities at 03:20 UTC on 19 December 2026. The public count links give current results, which may change. The example prices are hypothetical. Each HTML file works offline. The model counts the arrival night and excludes departure. It keeps the length fixed, applies one price change to B, and adds each fixed charge once. The last CSV column is B minus A in euros. Run `node notti/test.cjs` after `python3 -B render.py` to compare the outputs with a night-by-night count, including daylight saving changes and leap days.
 
