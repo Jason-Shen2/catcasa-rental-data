@@ -2,7 +2,17 @@
 
 [Read the studies](https://jason-shen2.github.io/catcasa-rental-data/) · [Explore budget counts](https://jason-shen2.github.io/catcasa-rental-data/explore.html) · [Read the methods](https://jason-shen2.github.io/catcasa-rental-data/methods.html)
 
-CatCasa counted advertised monthly rents in its public long-term rental catalogue on 17 December 2026 UTC. This repository publishes aggregate CSV tables, an offline checker and the source for the project documentation.
+CatCasa publishes first-party rental research, aggregate tables and offline checks. The core monthly rent tables cover 17 December 2026 UTC. The studies below use separate snapshots from 17–19 December. Report the date, home type and sample for each result. Listings can change and these samples cannot establish citywide rents.
+
+## Quick answers and supporting data
+
+| Question | Observation in the CatCasa catalogue | Evidence |
+| --- | --- | --- |
+| 米兰 NABA 和 IED Sciesa 附近的单间月租差多少？ | 12 月 17 日中位数相差 15 欧元。NABA 7 条，中位数 850 欧元。IED Sciesa 8 条，中位数 835 欧元。把上限从 750 提至 800 欧元，两边符合预算的广告数由 3 比 2 变成 3 比 4。 | [校区与预算](study-budgets-zh/README.md) · [按广告 ID 去重](study-budgets-zh/milan.csv) |
+| 东京租五个月，多走五分钟还是多付五千日元？ | 12 月 18 日的 983 条公寓报价中，计入两笔固定费用，月均 85,000 日元、到站最多走 10 分钟时有 23 条。放宽至 15 分钟会增加 34 条。只加预算会增加 26 条。 | [54 种起始条件](study-budgets-zh/tokyo-options.csv) · [189 个组合](study-budgets-zh/tokyo.csv) · [复核脚本](study-budgets-zh/verify.py) |
+| ¿Cómo cambia la búsqueda si dos estudiantes reparten 1.500 € de forma desigual? | Entre 11 anuncios de habitación en Madrid el 19 de diciembre, dos topes de 750 € permiten 15 pares. Con 700 y 800 € quedan 12. Cada par combina dos anuncios distintos, sin garantía de compartir piso. | [Tres ciudades](alquiler-espana/README.md) · [PDF](alquiler-espana/alquiler-espana-2026-12-19.pdf) · [153 combinaciones](alquiler-espana/parejas-madrid.csv) |
+| ¿Qué cambia con 25 € más al llegar a València? | En un ejemplo de cinco meses con 3.000 € en total, pasar de 1.110 a 1.135 € al entrar permite pasar de tres a cinco de los ocho anuncios de habitación del 19 de diciembre. | [Supuestos](valencia-entrada/README.md) · [169 casos](valencia-entrada/ejemplos.csv) |
+| À Paris, marcher cinq minutes de plus donne-t-il plus de choix ? | Le 18 décembre, cinq annonces sur huit coûtaient au plus 2 000 € par mois. De 10 à 15 minutes, 18 des 120 paires de lignes gagnent des résultats cumulés sans gagner une seule annonce distincte. | [Lignes 7 et 7 bis](paris-presse/README.md) · [120 paires](paris-presse/120-paires.csv) |
 
 ## How many extra room ads fall within a €50 budget increase?
 
