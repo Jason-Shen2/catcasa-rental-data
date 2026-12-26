@@ -1,0 +1,6 @@
+observed_utc,housing_type,monthly_limit_eur,eligible_area_filters,included_ads,p25_at_or_below,median_at_or_below,p75_at_or_below,source
+2026-12-26T14:03:51.896Z,room,600,154,21239,104,97,83,https://catcasa.io/rent-atlas-data/2026-12-26/all.csv
+2026-12-26T14:03:51.896Z,room,700,154,21239,120,115,102,https://catcasa.io/rent-atlas-data/2026-12-26/all.csv
+2026-12-26T14:03:51.896Z,room,900,154,21239,145,140,130,https://catcasa.io/rent-atlas-data/2026-12-26/all.csv
+2026-12-26T14:03:51.896Z,studio,1200,34,2270,25,16,9,https://catcasa.io/rent-atlas-data/2026-12-26/all.csv
+2026-12-26T14:03:51.896Z,apartment,1600,77,8924,53,35,17,https://catcasa.io/rent-atlas-data/2026-12-26/all.csv

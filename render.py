@@ -18,6 +18,7 @@ import bus
 import paris_budget
 import previews
 from studio import studio_compare
+from rent_fit import build as fit
 import milan_limits
 import vimodrone
 import sciesa
@@ -416,6 +417,13 @@ def home():
 {chart}
 <figcaption>All euro city samples with at least 10 room ads. Bar length shows the share within each sample. These are advertised rents and may exclude bills.</figcaption>
 </figure></section>
+<section class="block" id="rent-fit">
+<p class="kicker"><strong>Seven countries</strong><time datetime="2026-12-26">26 Dec 2026 · UTC</time></p>
+<h2><a href="rent-fit/">Where does €700 cover the median rent for a room?</a></h2>
+<p>In 115 of 154 search areas, the median advertised rent for a private room was at or below €700 per month. Subtract bills, spread one-off costs over your stay and compare two places using the same housing type.</p>
+<p><a href="rent-fit/#calculator">Compare your budget →</a> · <a href="rent-fit/#madrid-rome">Madrid and Rome at €695</a> · <a hreflang="zh-Hans" lang="zh-Hans" href="rent-fit/zh/">欧洲租房预算计算器 →</a></p>
+<p class="rd-note">Across private rooms, studios and apartments there were 193 search areas with a qualifying sample. Area names can overlap. Check current availability separately.</p>
+</section>
 <section class="block" id="studio-or-room">
 <p class="kicker"><strong>New comparison</strong><time datetime="2026-12-26">26 Dec 2026 · UTC</time></p>
 <h2><a href="studio-or-room/">A room or a studio for the semester?</a></h2>
@@ -630,7 +638,8 @@ def atom_feed():
     studio_url = BASE + "studio-or-room/"
     edu_url = BASE + 'mietvergleich/'
     edu_date = '2026-12-26T18:27:00Z'
-    revised = max(edu_date, studio_date, max(i.get("revised", i.get("updated", first_release)) for i in NOTES))
+    fit_date = "2026-12-26T20:26:00Z"
+    revised = max(fit_date, edu_date, studio_date, max(i.get("revised", i.get("updated", first_release)) for i in NOTES))
     parts = ['<?xml version="1.0" encoding="utf-8"?>',
              '<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">',
              f'<id>{BASE}#studies</id>',
@@ -639,6 +648,16 @@ def atom_feed():
              f'<link href="{BASE}" rel="alternate" type="text/html"/>',
              '<author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>',
              f'<updated>{revised}</updated>']
+    for zh,lang,heading,summary in [
+        (False,"en","How far does a monthly rent budget go?",
+         "Compare two search areas and calculate a monthly rent limit after bills. At €700, 115 of 154 area filters reached the median room rent."),
+        (True,"zh-Hans","欧洲七国租房预算比较",
+         "扣除每月账单和一次性费用后，比较两地挂牌月租。上限为 700 欧元时，154 个找房地区中有 115 个的单间中位数在预算内。")
+    ]:
+        parts.extend([f'<entry xml:lang="{lang}">', f'<id>{fit.canonical(zh)}</id>',
+                      f'<title>{esc(heading)}</title>', f'<link rel="alternate" type="text/html" href="{fit.canonical(zh)}"/>',
+                      f'<updated>{fit_date}</updated>', f'<published>{fit_date}</published>',
+                      f'<summary>{esc(summary)}</summary>', '</entry>'])
     parts.extend(['<entry xml:lang="de">', f'<id>{edu_url}</id>',
                   '<title>Welches Zimmer passt ins Budget?</title>',
                   f'<link rel="alternate" type="text/html" href="{edu_url}"/>',
@@ -696,6 +715,7 @@ if __name__ == "__main__":
         if not (DOCS / "mietvergleich" / asset).is_file():
             raise FileNotFoundError(asset)
     PAGES.append(BASE + "mietvergleich/")
+    PAGES.extend(fit.publish())
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sitemap.extend(f"<url><loc>{esc(url)}</loc></url>" for url in PAGES)
     sitemap.append("</urlset>")

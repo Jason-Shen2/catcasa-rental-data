@@ -5,7 +5,23 @@
 <link href="https://jason-shen2.github.io/catcasa-rental-data/studies.xml" rel="self" type="application/atom+xml"/>
 <link href="https://jason-shen2.github.io/catcasa-rental-data/" rel="alternate" type="text/html"/>
 <author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
-<updated>2026-12-26T18:27:00Z</updated>
+<updated>2026-12-26T20:26:00Z</updated>
+<entry xml:lang="en">
+<id>https://jason-shen2.github.io/catcasa-rental-data/rent-fit/</id>
+<title>How far does a monthly rent budget go?</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-fit/"/>
+<updated>2026-12-26T20:26:00Z</updated>
+<published>2026-12-26T20:26:00Z</published>
+<summary>Compare two search areas and calculate a monthly rent limit after bills. At €700, 115 of 154 area filters reached the median room rent.</summary>
+</entry>
+<entry xml:lang="zh-Hans">
+<id>https://jason-shen2.github.io/catcasa-rental-data/rent-fit/zh/</id>
+<title>欧洲七国租房预算比较</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-fit/zh/"/>
+<updated>2026-12-26T20:26:00Z</updated>
+<published>2026-12-26T20:26:00Z</published>
+<summary>扣除每月账单和一次性费用后，比较两地挂牌月租。上限为 700 欧元时，154 个找房地区中有 115 个的单间中位数在预算内。</summary>
+</entry>
 <entry xml:lang="de">
 <id>https://jason-shen2.github.io/catcasa-rental-data/mietvergleich/</id>
 <title>Welches Zimmer passt ins Budget?</title>

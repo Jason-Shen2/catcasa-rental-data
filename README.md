@@ -4,6 +4,12 @@
 
 CatCasa publishes first-party rental research, aggregate tables and offline checks. The core monthly rent tables cover 17 December 2026 UTC. The studies below use separate snapshots from 17–26 December. Report the date, home type and sample for each result. Listings can change and these samples cannot establish citywide rents.
 
+## How much rent is left after bills?
+
+[Compare areas in English](https://jason-shen2.github.io/catcasa-rental-data/rent-fit/) · [欧洲七国租房预算比较](https://jason-shen2.github.io/catcasa-rental-data/rent-fit/zh/) · [Reproduce the analysis](rent_fit/README.md)
+
+On 26 December 2026, 115 of 154 search areas had a median private-room asking rent at or below €700 per month. Both Madrid and Rome had a median of €695. Their middle ranges differed. Compare monthly ceilings, sample sizes and university cost examples without entering any contact details.
+
 ## German classroom exercise for comparing two rental offers
 
 [Welches Zimmer passt ins Budget?](https://jason-shen2.github.io/catcasa-rental-data/mietvergleich/) includes a German worksheet, solutions, teaching notes and a local browser calculation for a 45-minute class. Every amount and condition is hypothetical. None of these amounts come from rental advertisements. The two offers lead to different choices depending on the length of the placement and how much money is available before the deposit is returned.
