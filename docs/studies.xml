@@ -5,7 +5,15 @@
 <link href="https://jason-shen2.github.io/catcasa-rental-data/studies.xml" rel="self" type="application/atom+xml"/>
 <link href="https://jason-shen2.github.io/catcasa-rental-data/" rel="alternate" type="text/html"/>
 <author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
-<updated>2026-12-26T15:07:00Z</updated>
+<updated>2026-12-26T18:27:00Z</updated>
+<entry xml:lang="de">
+<id>https://jason-shen2.github.io/catcasa-rental-data/mietvergleich/</id>
+<title>Welches Zimmer passt ins Budget?</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/mietvergleich/"/>
+<updated>2026-12-26T18:27:00Z</updated>
+<published>2026-12-26T18:27:00Z</published>
+<summary>Ein Kassenplan mit zwei fiktiven Zimmerangeboten, Arbeitsblatt und Lösung für eine Unterrichtsstunde ab Klasse 9.</summary>
+</entry>
 <entry xml:lang="en">
 <id>https://jason-shen2.github.io/catcasa-rental-data/studio-or-room/</id>
 <title>Room or studio? Compare asking rents in 11 European search areas</title>

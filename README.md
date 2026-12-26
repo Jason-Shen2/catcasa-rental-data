@@ -4,6 +4,10 @@
 
 CatCasa publishes first-party rental research, aggregate tables and offline checks. The core monthly rent tables cover 17 December 2026 UTC. The studies below use separate snapshots from 17–26 December. Report the date, home type and sample for each result. Listings can change and these samples cannot establish citywide rents.
 
+## German classroom exercise for comparing two rental offers
+
+[Welches Zimmer passt ins Budget?](https://jason-shen2.github.io/catcasa-rental-data/mietvergleich/) includes a German worksheet, solutions, teaching notes and a local browser calculation for a 45-minute class. Every amount and condition is hypothetical. None of these amounts come from rental advertisements. The two offers lead to different choices depending on the length of the placement and how much money is available before the deposit is returned.
+
 ## Does the cheaper city change when you switch from a room to a studio?
 
 On 26 December, Porto's room median came in €70 below Lisbon's. For studios, Porto was €177.50 above Lisbon. The four samples range from 96 to 3,036 long-term ads. [Compare personal quotes for the same stay](https://jason-shen2.github.io/catcasa-rental-data/studio-or-room/) or [check all 11 areas](docs/studio-or-room/studio-room.csv). Each area has at least 30 published ads of each type.

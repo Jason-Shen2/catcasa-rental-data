@@ -423,6 +423,13 @@ def home():
 <p><a href="studio-or-room/#compare">Compare two offers →</a> · <a href="studio-or-room/#data">See samples and quartiles</a> · <a href="studio-or-room/studio-room.csv" download>Download CSV</a></p>
 <p class="rd-note">A separate catalogue snapshot with at least 30 long-term ads of each type in every area. The samples differ from the December 17 study above.</p>
 </section>
+<section class="block" id="unterricht" lang="de">
+<p class="kicker"><strong>Unterrichtsmaterial</strong><time datetime="2026-12-26">26. Dezember 2026</time></p>
+<h2><a href="mietvergleich/">Welches Zimmer passt ins Budget?</a></h2>
+<p>Zwei fiktive Angebote, sechs Monate Praktikum und eine Kaution in drei Raten. Vergleiche den Gesamtpreis mit dem Geld, das in den ersten Monaten tatsächlich verfügbar sein muss.</p>
+<p><a href="mietvergleich/#rechnung">Kassenplan ausprobieren →</a> · <a href="mietvergleich/zimmervergleich.pdf">Arbeitsblatt mit Lösung (PDF)</a></p>
+<p class="rd-note">45 Minuten für Klasse 9 und höher sowie berufliche Schulen. Alle Zahlen sind erfunden.</p>
+</section>
 {directory}
 <section id="files" class="block"><h2>Download the data</h2>
 <p>{len(FILES)} aggregate tables in UTF-8. <a href="methods.html">Read the methods and limitations</a> before combining rows.</p>
@@ -621,7 +628,9 @@ def atom_feed():
     first_release = "2026-12-17T18:52:41Z"
     studio_date = "2026-12-26T15:07:00Z"
     studio_url = BASE + "studio-or-room/"
-    revised = max(studio_date, max(i.get("revised", i.get("updated", first_release)) for i in NOTES))
+    edu_url = BASE + 'mietvergleich/'
+    edu_date = '2026-12-26T18:27:00Z'
+    revised = max(edu_date, studio_date, max(i.get("revised", i.get("updated", first_release)) for i in NOTES))
     parts = ['<?xml version="1.0" encoding="utf-8"?>',
              '<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">',
              f'<id>{BASE}#studies</id>',
@@ -630,6 +639,12 @@ def atom_feed():
              f'<link href="{BASE}" rel="alternate" type="text/html"/>',
              '<author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>',
              f'<updated>{revised}</updated>']
+    parts.extend(['<entry xml:lang="de">', f'<id>{edu_url}</id>',
+                  '<title>Welches Zimmer passt ins Budget?</title>',
+                  f'<link rel="alternate" type="text/html" href="{edu_url}"/>',
+                  f'<updated>{edu_date}</updated>', f'<published>{edu_date}</published>',
+                  '<summary>Ein Kassenplan mit zwei fiktiven Zimmerangeboten, Arbeitsblatt und Lösung für eine Unterrichtsstunde ab Klasse 9.</summary>',
+                  '</entry>'])
     parts.extend(['<entry xml:lang="en">', f'<id>{studio_url}</id>',
                   '<title>Room or studio? Compare asking rents in 11 European search areas</title>',
                   f'<link rel="alternate" type="text/html" href="{studio_url}"/>',
@@ -677,6 +692,10 @@ if __name__ == "__main__":
     previews.publish(DOCS, BASE)
     studio_compare.publish()
     PAGES.append(BASE + "studio-or-room/")
+    for asset in ("index.html", "zimmervergleich.pdf", "kassenplan.js", "unterricht.css"):
+        if not (DOCS / "mietvergleich" / asset).is_file():
+            raise FileNotFoundError(asset)
+    PAGES.append(BASE + "mietvergleich/")
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sitemap.extend(f"<url><loc>{esc(url)}</loc></url>" for url in PAGES)
     sitemap.append("</urlset>")
