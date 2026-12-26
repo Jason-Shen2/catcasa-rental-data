@@ -17,6 +17,7 @@ import family
 import bus
 import paris_budget
 import previews
+from studio import studio_compare
 import milan_limits
 import vimodrone
 import sciesa
@@ -415,6 +416,13 @@ def home():
 {chart}
 <figcaption>All euro city samples with at least 10 room ads. Bar length shows the share within each sample. These are advertised rents and may exclude bills.</figcaption>
 </figure></section>
+<section class="block" id="studio-or-room">
+<p class="kicker"><strong>New comparison</strong><time datetime="2026-12-26">26 Dec 2026 · UTC</time></p>
+<h2><a href="studio-or-room/">A room or a studio for the semester?</a></h2>
+<p>For a room, the median asking rent was €70 lower in Porto than in Lisbon. For a studio, it was €177.50 higher. Compare 11 search areas or enter two real offers and include monthly bills.</p>
+<p><a href="studio-or-room/#compare">Compare two offers →</a> · <a href="studio-or-room/#data">See samples and quartiles</a> · <a href="studio-or-room/studio-room.csv" download>Download CSV</a></p>
+<p class="rd-note">A separate catalogue snapshot with at least 30 long-term ads of each type in every area. The samples differ from the December 17 study above.</p>
+</section>
 {directory}
 <section id="files" class="block"><h2>Download the data</h2>
 <p>{len(FILES)} aggregate tables in UTF-8. <a href="methods.html">Read the methods and limitations</a> before combining rows.</p>
@@ -611,7 +619,9 @@ def atom_feed():
     """Emit full canonical URLs and stable IDs for the editorial articles only."""
     feed_url = BASE + "studies.xml"
     first_release = "2026-12-17T18:52:41Z"
-    revised = max(i.get("revised", i.get("updated", first_release)) for i in NOTES)
+    studio_date = "2026-12-26T15:07:00Z"
+    studio_url = BASE + "studio-or-room/"
+    revised = max(studio_date, max(i.get("revised", i.get("updated", first_release)) for i in NOTES))
     parts = ['<?xml version="1.0" encoding="utf-8"?>',
              '<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">',
              f'<id>{BASE}#studies</id>',
@@ -620,6 +630,12 @@ def atom_feed():
              f'<link href="{BASE}" rel="alternate" type="text/html"/>',
              '<author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>',
              f'<updated>{revised}</updated>']
+    parts.extend(['<entry xml:lang="en">', f'<id>{studio_url}</id>',
+                  '<title>Room or studio? Compare asking rents in 11 European search areas</title>',
+                  f'<link rel="alternate" type="text/html" href="{studio_url}"/>',
+                  f'<updated>{studio_date}</updated>', f'<published>{studio_date}</published>',
+                  '<summary>The lower room median was in Porto, the lower studio median in Lisbon. Compare long-term ads by type and check two offers with bills over a common stay. The sample covers CatCasa listings on 26 December 2026.</summary>',
+                  '</entry>'])
     for item in reversed(NOTES):
         stamp = item.get("updated", first_release)
         change = item.get("revised", stamp)
@@ -659,6 +675,8 @@ if __name__ == "__main__":
     PAGES.extend(decisions.publish(DOCS,BASE))
     PAGES.extend(notti.publish(DOCS,BASE))
     previews.publish(DOCS, BASE)
+    studio_compare.publish()
+    PAGES.append(BASE + "studio-or-room/")
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sitemap.extend(f"<url><loc>{esc(url)}</loc></url>" for url in PAGES)
     sitemap.append("</urlset>")

@@ -1,0 +1,229 @@
+{
+  "observed_utc": "2026-12-26T14:03:51.896Z",
+  "term": "long",
+  "currency": "EUR",
+  "minimum_ads_per_type": 30,
+  "source": "https://catcasa.io/en/rent-atlas",
+  "areas": [
+    {
+      "id": "barcelona",
+      "name": "Barcelona",
+      "country": "ES",
+      "browse_path": "/cities/barcelona",
+      "room": {
+        "n": 1851,
+        "p25": 690,
+        "median": 790,
+        "p75": 940
+      },
+      "studio": {
+        "n": 51,
+        "p25": 1107,
+        "median": 1500,
+        "p75": 1809.5
+      },
+      "median_gap": 710,
+      "quartile_gap": 167
+    },
+    {
+      "id": "berlin",
+      "name": "Berlin",
+      "country": "DE",
+      "browse_path": "/cities/berlin",
+      "room": {
+        "n": 624,
+        "p25": 610,
+        "median": 682.5,
+        "p75": 799
+      },
+      "studio": {
+        "n": 238,
+        "p25": 1050,
+        "median": 1192.5,
+        "p75": 1390
+      },
+      "median_gap": 510.0,
+      "quartile_gap": 251
+    },
+    {
+      "id": "bologna",
+      "name": "Bologna",
+      "country": "IT",
+      "browse_path": "/cities/bologna",
+      "room": {
+        "n": 374,
+        "p25": 615,
+        "median": 660,
+        "p75": 750
+      },
+      "studio": {
+        "n": 42,
+        "p25": 1205,
+        "median": 1400,
+        "p75": 1587.5
+      },
+      "median_gap": 740,
+      "quartile_gap": 455
+    },
+    {
+      "id": "florence",
+      "name": "Florence",
+      "country": "IT",
+      "browse_path": "/cities/florence",
+      "room": {
+        "n": 372,
+        "p25": 490,
+        "median": 600,
+        "p75": 700
+      },
+      "studio": {
+        "n": 52,
+        "p25": 1000,
+        "median": 1200,
+        "p75": 1500
+      },
+      "median_gap": 600,
+      "quartile_gap": 300
+    },
+    {
+      "id": "frankfurt-am-main",
+      "name": "Frankfurt am Main",
+      "country": "DE",
+      "browse_path": "/cities/frankfurt-am-main",
+      "studio": {
+        "n": 39,
+        "p25": 1034.5,
+        "median": 1489,
+        "p75": 1770
+      },
+      "room": {
+        "n": 154,
+        "p25": 899,
+        "median": 899,
+        "p75": 899
+      },
+      "median_gap": 590,
+      "quartile_gap": 135.5
+    },
+    {
+      "id": "lisbon",
+      "name": "Lisbon",
+      "country": "PT",
+      "browse_path": "/cities/lisbon",
+      "room": {
+        "n": 3036,
+        "p25": 490,
+        "median": 570,
+        "p75": 650
+      },
+      "studio": {
+        "n": 136,
+        "p25": 993.75,
+        "median": 1150,
+        "p75": 1400
+      },
+      "median_gap": 580,
+      "quartile_gap": 343.75
+    },
+    {
+      "id": "madrid",
+      "name": "Madrid",
+      "country": "ES",
+      "browse_path": "/cities/madrid",
+      "room": {
+        "n": 3203,
+        "p25": 605,
+        "median": 695,
+        "p75": 840
+      },
+      "studio": {
+        "n": 345,
+        "p25": 995,
+        "median": 1250,
+        "p75": 1400
+      },
+      "median_gap": 555,
+      "quartile_gap": 155
+    },
+    {
+      "id": "milan",
+      "name": "Milan",
+      "country": "IT",
+      "browse_path": "/explore",
+      "room": {
+        "n": 1946,
+        "p25": 615,
+        "median": 735,
+        "p75": 840
+      },
+      "studio": {
+        "n": 461,
+        "p25": 1000,
+        "median": 1300,
+        "p75": 1658
+      },
+      "median_gap": 565,
+      "quartile_gap": 160
+    },
+    {
+      "id": "paris",
+      "name": "Paris",
+      "country": "FR",
+      "browse_path": "/paris",
+      "room": {
+        "n": 268,
+        "p25": 1011.25,
+        "median": 1067,
+        "p75": 1175.5
+      },
+      "studio": {
+        "n": 314,
+        "p25": 1453,
+        "median": 1683.5,
+        "p75": 1895
+      },
+      "median_gap": 616.5,
+      "quartile_gap": 277.5
+    },
+    {
+      "id": "porto",
+      "name": "Porto",
+      "country": "PT",
+      "browse_path": "/cities/porto",
+      "room": {
+        "n": 188,
+        "p25": 475,
+        "median": 500,
+        "p75": 575
+      },
+      "studio": {
+        "n": 96,
+        "p25": 950,
+        "median": 1327.5,
+        "p75": 1500
+      },
+      "median_gap": 827.5,
+      "quartile_gap": 375
+    },
+    {
+      "id": "rome",
+      "name": "Rome",
+      "country": "IT",
+      "browse_path": "/cities/rome",
+      "room": {
+        "n": 522,
+        "p25": 600,
+        "median": 695,
+        "p75": 795
+      },
+      "studio": {
+        "n": 42,
+        "p25": 1250,
+        "median": 1450,
+        "p75": 1700
+      },
+      "median_gap": 755,
+      "quartile_gap": 455
+    }
+  ]
+}

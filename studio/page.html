@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Room or Studio? Compare Asking Rents in 11 European Areas | CatCasa</title>
+  <meta name="description" content="Compare room and studio asking rents across 11 European rental search areas. See the difference between medians and quartiles, then price two offers for your stay.">
+  <link rel="canonical" href="https://jason-shen2.github.io/catcasa-rental-data/studio-or-room/">
+  <meta name="theme-color" content="#13392e">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Room or studio? A rent comparison for your semester">
+  <meta property="og:description" content="An English CatCasa research tool with asking rents for 11 European search areas and a private two-offer calculator.">
+  <meta property="og:url" content="https://jason-shen2.github.io/catcasa-rental-data/studio-or-room/">
+  <meta property="og:image" content="https://jason-shen2.github.io/catcasa-rental-data/studio-or-room/porto-lisbon.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Porto and Lisbon monthly medians, respectively. Rooms €500 and €570. Studios €1,327.50 and €1,150. CatCasa long-term ads, 26 December 2026.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" type="application/atom+xml" title="CatCasa rental studies" href="../studies.xml">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","@id":"https://jason-shen2.github.io/catcasa-rental-data/studio-or-room/#data","url":"https://jason-shen2.github.io/catcasa-rental-data/studio-or-room/","name":"Room and studio asking rents in 11 European search areas, 26 December 2026","description":"CatCasa long-term asking rents in euros from 11 search areas in France, Germany, Italy, Portugal and Spain. Each housing category has at least 30 positive euro amounts per area. The table contains counts, quartiles and differences between groups. Each sample counts distinct ad IDs, which can refer to the same home.","inLanguage":"en","creator":{"@type":"Organization","name":"CatCasa","url":"https://catcasa.io/"},"image":"https://jason-shen2.github.io/catcasa-rental-data/studio-or-room/porto-lisbon.png","datePublished":"2026-12-26","temporalCoverage":"2026-12-26","isBasedOn":"https://catcasa.io/rent-atlas-data/2026-12-26/all.csv","measurementTechnique":"Linear interpolation of ordered asking rents at (n − 1) × p. Median gap equals studio median less room median. Quartile gap equals studio first quartile less room third quartile.","variableMeasured":["Public ad count","Monthly asking rent in EUR at the 25th, 50th and 75th percentiles","Median gap in EUR","Quartile gap in EUR"],"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://jason-shen2.github.io/catcasa-rental-data/studio-or-room/studio-room.csv"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://jason-shen2.github.io/catcasa-rental-data/studio-or-room/studio-room.json"}]}</script>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="compare.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap mast-inner">
+    <a class="brand" href="https://catcasa.io/en/rent-atlas">CatCasa<span>Research</span></a>
+    <nav aria-label="On this page"><a href="#compare">Compare</a><a href="#findings">Findings</a><a href="#data">Data</a></nav>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="page-title">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="dateline"><time datetime="2026-12-26">26 December 2026</time> <span></span> 11 European search areas</p>
+        <h1 id="page-title">Room or studio?</h1>
+        <p class="deck">See what the privacy of a studio adds to the rent, then compare two offers over your own stay.</p>
+        <a class="button hero-button" href="#compare">Compare your options <span aria-hidden="true">↓</span></a>
+      </div>
+      <aside class="hero-note" aria-label="Porto and Lisbon snapshot">
+        <p>When the order flips</p>
+        <table>
+          <caption>Median monthly asking rent</caption>
+          <thead><tr><th scope="col">Area</th><th scope="col">Room</th><th scope="col">Studio</th></tr></thead>
+          <tbody><tr><th scope="row">Porto</th><td>€500</td><td>€1,327.50</td></tr>
+          <tr><th scope="row">Lisbon</th><td>€570</td><td>€1,150</td></tr></tbody>
+        </table>
+        <a href="#portugal">Read the Porto–Lisbon comparison <span aria-hidden="true">↗</span></a>
+      </aside>
+    </div>
+  </section>
+  <section id="compare" class="wrap calculator" aria-labelledby="compare-title">
+    <div class="intro">
+      <div><h2 id="compare-title">Compare a room and a studio</h2>
+      <p>Choose a search area to load its advertised medians. Replace either rent with a quote and add monthly costs you would pay separately.</p></div>
+      <p class="local-note">Your entries stay on this page.</p>
+    </div>
+    <noscript><p class="notice">The Porto example and all 11 sample rows are available below. Enable JavaScript to change the inputs and copy an area link.</p></noscript>
+    <div class="workspace">
+      <form id="offer-form" autocomplete="off" aria-label="Two-offer calculator">
+        <div class="form-top">
+          <label for="area">Search area<select id="area" disabled>{{OPTIONS}}</select></label>
+          <label for="months">Months<input id="months" type="number" inputmode="numeric" min="1" max="60" step="1" value="5" required disabled></label>
+        </div>
+        <div class="offer-grid">
+          <fieldset>
+            <legend><span class="dot room-dot" aria-hidden="true"></span>Room</legend>
+            <label for="room-rent">Monthly rent (€)<input id="room-rent" type="number" inputmode="decimal" min="0" max="999999" step="0.01" value="{{ROOM_INPUT}}" required disabled></label>
+            <label for="room-extra">Other monthly costs (€)<input id="room-extra" type="number" inputmode="decimal" min="0" max="999999" step="0.01" value="0" required disabled></label>
+            <p class="subtotal">Stay total <output id="room-total" for="months room-rent room-extra">{{ROOM_TOTAL}}</output></p>
+          </fieldset>
+          <fieldset>
+            <legend><span class="dot studio-dot" aria-hidden="true"></span>Studio</legend>
+            <label for="studio-rent">Monthly rent (€)<input id="studio-rent" type="number" inputmode="decimal" min="0" max="999999" step="0.01" value="{{STUDIO_INPUT}}" required disabled></label>
+            <label for="studio-extra">Other monthly costs (€)<input id="studio-extra" type="number" inputmode="decimal" min="0" max="999999" step="0.01" value="0" required disabled></label>
+            <p class="subtotal">Stay total <output id="studio-total" for="months studio-rent studio-extra">{{STUDIO_TOTAL}}</output></p>
+          </fieldset>
+        </div>
+        <p id="invalid" class="notice" role="alert" hidden>Enter 1–60 whole months and non-negative amounts with up to two decimal places, at most €999,999 each.</p>
+        <div class="result" aria-live="polite" aria-atomic="true">
+          <output id="stay-gap" for="months studio-rent studio-extra room-rent room-extra">{{TOTAL_GAP}}</output>
+          <span id="gap-note">more for the studio over 5 months</span>
+        </div>
+        <p class="form-note">Use recurring costs such as bills and travel. For deposits and one-off fees, use the <a href="https://catcasa.io/en/guides/rent-comparison">full rent comparison calculator</a>.</p>
+        <div class="actions" id="actions" hidden>
+          <button id="reset" type="button">Reset example</button><button id="copy" type="button">Copy area link</button>
+          <p id="share-status" role="status"></p>
+          <label id="share-fallback" hidden>Area link<input type="url" id="share-url" readonly></label>
+        </div>
+      </form>
+      <article class="sample">
+        <h3 id="sample-title">{{AREA}} asking rents</h3>
+        <figure aria-labelledby="sample-title plot-caption">
+          <figcaption id="plot-caption">Middle 50% of asking rents <span>Band: 25th–75th percentile · Tick: median</span></figcaption>
+          <div class="axis" aria-hidden="true"><span>€0</span><span id="axis-mid">{{AXIS_MID}}</span><span id="axis-max">{{AXIS_MAX}}</span></div>
+          <div class="plot-row">
+            <div class="plot-label"><b>Room</b><span id="room-n">{{ROOM_N}}</span></div>
+            <div class="track" id="room-plot" style="{{ROOM_PLOT}}" aria-hidden="true"><span></span><i></i></div>
+            <div class="plot-meta"><span id="room-range">{{ROOM_RANGE}}</span><span>Median <b id="room-median">{{ROOM_MEDIAN}}</b></span></div>
+          </div>
+          <div class="plot-row">
+            <div class="plot-label"><b>Studio</b><span id="studio-n">{{STUDIO_N}}</span></div>
+            <div class="track studio-track" id="studio-plot" style="{{STUDIO_PLOT}}" aria-hidden="true"><span></span><i></i></div>
+            <div class="plot-meta"><span id="studio-range">{{STUDIO_RANGE}}</span><span>Median <b id="studio-median">{{STUDIO_MEDIAN}}</b></span></div>
+          </div>
+        </figure>
+        <dl class="gaps">
+          <div><dt>Median gap</dt><dd id="median-gap">{{MEDIAN_GAP}}</dd></div>
+          <div><dt>Quartile gap</dt><dd id="quartile-gap">{{QUARTILE_GAP}}</dd></div>
+        </dl>
+        <div class="search-links" aria-label="Find long-term rentals">
+          <a id="find-room" href="{{ROOM_BROWSE}}">Find rooms in {{AREA}} <span aria-hidden="true">↗</span></a>
+          <a id="find-studio" href="{{STUDIO_BROWSE}}">Find studios in {{AREA}} <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section id="findings" class="analysis-section" aria-labelledby="findings-title">
+    <div class="wrap">
+      <h2 id="findings-title">What the gaps tell you</h2>
+      <div class="definitions">
+        <div><h3>Median gap</h3><p>Subtract the room median from the studio median. Use this to compare the middle asking rent in each sample and set a starting budget for privacy.</p></div>
+        <div><h3>Quartile gap</h3><p>Subtract the room 75th percentile from the studio 25th percentile. This asks how the lower-priced end of the studio middle band compares with the higher-priced end of the room middle band. A positive gap puts the two bands apart. Individual ads can still overlap.</p></div>
+      </div>
+      <div class="findings">
+        <article id="portugal">
+          <h3>Porto rooms, Lisbon studios</h3>
+          <p>Porto has the lower room median (€500 versus €570), but Lisbon has the lower studio median (€1,150 versus €1,327.50). The median gap comes to €827.50 in Porto and €580 in Lisbon. At the nearer quartiles, the gaps narrow to €375 and €343.75 respectively.</p>
+          <p>If you can study in either city and still have both housing types on your list, get quotes in both. The cheaper starting point changes with the type you choose.</p>
+          <a href="https://catcasa.io/en/rent-atlas/portugal">Portugal rent atlas ↗</a> · <a href="porto-lisbon.png" download>Save chart</a>
+        </article>
+        <article>
+          <h3>Madrid and Milan look close in the middle</h3>
+          <p>The median gaps are €555 in Madrid and €565 in Milan. Their room upper quartiles both sit at €840. The studio upper quartiles spread farther apart, at €1,400 in Madrid and €1,658 in Milan.</p>
+          <p>If your studio shortlist pushes above the median, that wider Milan band matters more to your search budget than the €10 difference between median gaps.</p>
+          <a href="https://catcasa.io/en/rent-atlas/spain">Spain rent atlas ↗</a>
+          <a href="https://catcasa.io/en/rent-atlas/italy">Italy rent atlas ↗</a>
+        </article>
+        <article>
+          <h3>Berlin and Frankfurt tell two stories</h3>
+          <p>Frankfurt has the wider studio middle band (€1,034.50–€1,770 across 39 ads), compared with Berlin (€1,050–€1,390 across 238). Berlin’s middle room band runs from €610 to €799. Frankfurt’s room quartiles and median all land at €899 across 154 ads.</p>
+          <p>Frankfurt has the larger median gap (€590 versus Berlin’s €510) and the smaller quartile gap (€135.50 versus €251). Check several real offers before budgeting from a tightly clustered room sample or a broad studio band.</p>
+          <a href="https://catcasa.io/en/rent-atlas/germany">Germany rent atlas ↗</a>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section id="data" class="wrap data-section" aria-labelledby="data-title">
+    <div class="intro"><div><h2 id="data-title">All 11 search areas</h2>
+    <p>Monthly asking rents in euros. Each type shows the median, the middle 50% and the number of ad IDs.</p></div>
+    <div class="downloads"><a href="studio-room.csv" download>Download CSV</a><a href="studio-room.json" download>Download JSON</a></div></div>
+    <div class="table-scroll" role="region" aria-label="Rental data table, scroll horizontally if needed" tabindex="0">
+      <table class="dataset">
+        <caption>Long-term room and studio ad aggregates, 26 December 2026</caption>
+        <thead><tr><th scope="col">Search area</th><th scope="col">Room</th><th scope="col">Studio</th><th scope="col">Median gap</th><th scope="col">Quartile gap</th></tr></thead>
+        <tbody>{{TABLE}}</tbody>
+      </table>
+    </div>
+    <section id="method" class="method" aria-labelledby="method-title">
+      <h2 id="method-title">Source and method</h2>
+      <p>The CatCasa catalogue snapshot was taken at <time datetime="2026-12-26T14:03:51.896Z">14:03 UTC on 26 December 2026</time>. This table includes every search area with at least 30 positive euro asking rents in each of the long-term room and studio categories. Shared rooms and other property types are outside this comparison.</p>
+      <p>Each sample counts distinct public ad IDs within the area and type. Multiple ads can refer to one home. The figures represent monthly asking rents at the snapshot, with extra costs handled separately. There is no pairing of homes, signed-rent data or independent vacancy check. Differences in providers, locations and property mix limit comparisons. The areas appear alphabetically.</p>
+      <p>The snapshot used linear interpolation between sorted prices at position (n − 1) × p, where p is 0.25, 0.50 or 0.75. The downloads contain the same published aggregates and gaps as this page. They contain no addresses, individual ads or calculator entries.</p>
+      <p><a href="https://catcasa.io/en/rent-atlas">CatCasa rent atlas and source methodology ↗</a> · <a href="https://catcasa.io/en/rent-atlas/france">France rent atlas ↗</a></p>
+      <p><b>Calculator.</b> Monthly rent plus other monthly costs, multiplied by the same number of months for both offers. Changing the area reloads sample medians and keeps the months and extra costs. A copied link includes only the search area.</p>
+    </section>
+  </section>
+</main>
+<footer class="wrap footer"><a href="../">All CatCasa studies</a><a href="#main">Back to top ↑</a></footer>
+</body>
+</html>
