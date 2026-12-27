@@ -1,0 +1,72 @@
+{
+  "sources": {
+    "lmuHousing": "https://www.lmu.de/en/study/all-degrees-and-programs/programs-for-international-visiting-students/erasmus-and-lmuexchange/housing-for-exchange-students/",
+    "tumHousing": "https://www.global.tum.de/en/global/accommodation/",
+    "lmuTerm": "https://www.lmu.de/en/workspace-for-students/abc-study-guide/lecture-periods/index.html",
+    "lmuGuide": "https://cms-cdn.lmu.de/media/lmu/downloads/international/studium/lmuexchange_students_lmu-fact-sheet.pdf#page=2",
+    "tumTerm": "https://www.tum.de/en/studies/application/application-info-portal/dates-periods-and-deadlines",
+    "slbHousing": "https://uclouvain.be/en/sites/st-louis-bruxelles/le-logement-sur-le-campus",
+    "slbTerm": "https://uclouvain.be/fr/system/files/uclouvain_assetmanager/groups/cms-editors-st-louis/slb-/-sitecampus/srib/Factsheet%2026-27%20AN.pdf#page=2",
+    "slbWelcome": "https://uclouvain.be/en/sites/st-louis-bruxelles/integration-week"
+  },
+  "editions": {
+    "fr": {
+      "slbHousing": "https://uclouvain.be/fr/sites/saint-louis-bruxelles/le-logement-sur-le-campus"
+    },
+    "de": {
+      "lmuTerm": "https://www.lmu.de/de/workspace-fuer-studierende/1x1-des-studiums/vorlesungszeiten/",
+      "lmuHousing": "https://www.lmu.de/de/studium/studienangebot/angebote-fuer-internationale-gast-und-austauschstudierende/erasmus-und-lmuexchange/unterkunft/",
+      "tumHousing": "https://www.global.tum.de/global/wohnraum/"
+    }
+  },
+  "titles": {
+    "slbTerm": [
+      "Exchange calendar · p. 2",
+      "Calendrier des échanges · p. 2",
+      "Austauschkalender · S. 2",
+      "交换生日程 · 第 2 页"
+    ],
+    "slbWelcome": [
+      "Welcome week",
+      "Semaine d’accueil",
+      "Begrüßungswoche",
+      "迎新周"
+    ],
+    "slbHousing": [
+      "Exchange room schedule",
+      "Logement des étudiants en échange",
+      "Wohnheimzeiten für Austauschstudierende",
+      "校区住宿安排"
+    ],
+    "lmuTerm": [
+      "LMU lecture dates",
+      "Cours à la LMU",
+      "Vorlesungszeiten der LMU",
+      "LMU 上课日期"
+    ],
+    "lmuGuide": [
+      "LMU semester guide · p. 2",
+      "Fiche LMU · p. 2",
+      "LMU-Infoblatt · S. 2",
+      "LMU 学期说明 · 第 2 页"
+    ],
+    "lmuHousing": [
+      "LMU housing",
+      "Logement à la LMU",
+      "LMU-Wohnheimplätze",
+      "LMU 交换住宿"
+    ],
+    "tumTerm": [
+      "TUM academic dates",
+      "Calendrier de la TUM",
+      "TUM-Semestertermine",
+      "TUM 学期日程"
+    ],
+    "tumHousing": [
+      "TUM room allocation",
+      "Logement à la TUM",
+      "Wohnraum-Service der TUM",
+      "TUM 住宿服务"
+    ]
+  }
+}

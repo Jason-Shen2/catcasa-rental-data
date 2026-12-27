@@ -1,0 +1,168 @@
+[
+  {
+    "id": "brussels-june",
+    "title": [
+      "Brussels · June exams",
+      "Bruxelles · Examens de juin",
+      "Brüssel · Juni-Prüfungen",
+      "布鲁塞尔 · 6 月末考"
+    ],
+    "campus": "UCLouvain Saint-Louis Bruxelles",
+    "dates": [
+      "2027-01-24",
+      "2027-06-26",
+      "2027-01-22",
+      "2027-06-25"
+    ],
+    "label": [
+      "Spring exchange · 2027",
+      "Échange au second quadrimestre · 2027",
+      "Austausch im Frühjahr 2027",
+      "2027 年春季交换"
+    ],
+    "basis": "published",
+    "sources": [
+      "slbHousing",
+      "slbTerm",
+      "slbWelcome"
+    ],
+    "facts": [
+      "The spring room runs from 16:00 on 22 January to 16:00 on 25 June. The campus lists welcome activities on 25–28 January, compulsory orientation on 29 January and classes from 1 February. The exam period ends on 26 June.",
+      "Le logement est prévu du 22 janvier à 16 h au 25 juin à 16 h. Le campus annonce des activités d’accueil du 25 au 28 janvier, une journée d’orientation obligatoire le 29 et le début des cours le 1er février. La session s’achève le 26 juin.",
+      "Das Zimmer ist vom 22. Januar um 16 Uhr bis zum 25. Juni um 16 Uhr vorgesehen. Auf die Begrüßungstage vom 25. bis 28. Januar folgen der verpflichtende Orientierungstag am 29. Januar und der Unterricht ab 1. Februar. Die Prüfungszeit endet am 26. Juni.",
+      "该校区第二学期住宿从 1 月 22 日 16 点至 6 月 25 日 16 点。1 月 25–28 日有迎新活动，29 日的说明会要求参加，2 月 1 日开始上课。考试期到 6 月 26 日。"
+    ],
+    "example": [
+      "Arrive on 24 January and leave after an exam on 26 June. Of 153 nights, 152 are covered. Find a place for 25 June only. Leaving on 25 June instead brings the extra nights to zero.",
+      "Pour une arrivée le 24 janvier et un départ après une épreuve le 26 juin, 152 des 153 nuits sont couvertes. Il reste celle du 25 juin. En repartant le 25, aucune nuit supplémentaire n’est à prévoir.",
+      "Bei Anreise am 24. Januar und Abreise nach einer Prüfung am 26. Juni sind 152 von 153 Nächten abgedeckt. Offen bleibt die Nacht zum 26. Juni. Wer schon am 25. abreist, braucht keine zusätzliche Nacht.",
+      "假设 1 月 24 日抵达，6 月 26 日考完离开。153 晚中覆盖 152 晚，只需另找 6 月 25 日晚的住处。改为 25 日离开，就没有过夜空档。"
+    ],
+    "ask": "Si ma dernière épreuve a lieu le 26 juin, puis-je passer la nuit du 25 au 26 sur place ? Sinon, où puis-je déposer mes bagages après 16 h ?",
+    "askLang": "fr"
+  },
+  {
+    "id": "brussels-january",
+    "title": [
+      "Brussels · January exams",
+      "Bruxelles · Examens de janvier",
+      "Brüssel · Januar-Prüfungen",
+      "布鲁塞尔 · 1 月末考"
+    ],
+    "campus": "UCLouvain Saint-Louis Bruxelles",
+    "dates": [
+      "2026-09-06",
+      "2027-01-23",
+      "2026-08-31",
+      "2027-01-22"
+    ],
+    "label": [
+      "Autumn exchange · 2026/27",
+      "Échange au premier quadrimestre · 2026–2027",
+      "Austausch im Herbst 2026/27",
+      "2026–27 学年秋季交换"
+    ],
+    "basis": "published",
+    "sources": [
+      "slbHousing",
+      "slbTerm"
+    ],
+    "facts": [
+      "The first-term exchange room runs from 31 August 2026 at 10:00 to 22 January 2027 at 13:00. The published exam window lasts through 23 January. The start of the next term’s housing at 16:00 on 22 January does not extend a first-term booking.",
+      "Le logement du premier quadrimestre va du 31 août 2026 à 10 h au 22 janvier 2027 à 13 h. La session peut se prolonger jusqu’au 23 janvier. L’entrée à 16 h le 22 janvier concerne les contrats du second quadrimestre.",
+      "Die erste Wohnzeit beginnt am 31. August 2026 um 10 Uhr und endet am 22. Januar 2027 um 13 Uhr. Prüfungen sind bis 23. Januar möglich. Der Einzug ab 16 Uhr am 22. Januar betrifft das nächste Semester und verlängert den ersten Vertrag nicht.",
+      "第一学期交换住宿从 2026 年 8 月 31 日 10 点至 2027 年 1 月 22 日 13 点。考试期持续到 1 月 23 日。22 日 16 点是第二学期的入住时间，不能据此推断原合同延长。"
+    ],
+    "example": [
+      "An arrival on 6 September and departure on 23 January leave one night to cover. A 22 January afternoon exam followed by an evening train leaves a luggage question even when there is no overnight gap.",
+      "En arrivant le 6 septembre et en repartant le 23 janvier, il manque une nuit. Avec une épreuve le 22 après-midi et un train le soir même, il reste à organiser la garde des bagages après 13 h.",
+      "Bei Ankunft am 6. September und Abreise am 23. Januar fehlt eine Nacht. Bei einer Prüfung am Nachmittag des 22. Januar und Heimfahrt am selben Abend muss nur noch das Gepäck untergebracht werden.",
+      "假设 9 月 6 日抵达，1 月 23 日离开，需另住 1 晚。若 22 日下午考试、晚上就坐车离开，过夜空档为零，但还要安排 13 点之后的行李寄存。"
+    ],
+    "ask": "Je rends les clés le 22 janvier à 13 h. Est-il possible de déposer ma valise jusqu’à la fin de mon examen ?",
+    "askLang": "fr"
+  },
+  {
+    "id": "munich-lmu",
+    "title": [
+      "Munich · LMU",
+      "Munich · LMU",
+      "München · LMU",
+      "慕尼黑 · LMU"
+    ],
+    "campus": "Ludwig-Maximilians-Universität München",
+    "dates": [
+      "2027-03-29",
+      "2027-08-03",
+      "2027-03-01",
+      "2027-08-01"
+    ],
+    "label": [
+      "Exchange room · assumed handover dates",
+      "Chambre d’échange · dates de remise simulées",
+      "Austauschzimmer · angenommene Übergabetage",
+      "交换宿舍 · 交接日为假设"
+    ],
+    "basis": "assumed",
+    "sources": [
+      "lmuHousing",
+      "lmuTerm",
+      "lmuGuide"
+    ],
+    "facts": [
+      "LMU lists March through the end of July for summer exchange rooms. Places are limited. Lectures run from 12 April to 16 July 2027. Orientation can precede lectures and exams can follow them. Check your programme before setting a departure date.",
+      "La LMU indique une location de mars à fin juillet pour les chambres d’échange d’été, en nombre limité. Les cours vont du 12 avril au 16 juillet 2027. Des activités d’accueil peuvent précéder les cours et des examens avoir lieu après. Vérifiez les dates de votre filière.",
+      "Für das Sommersemester nennt die LMU März bis Ende Juli als Mietzeit für die begrenzt verfügbaren Austauschzimmer. Vorlesungen laufen vom 12. April bis 16. Juli 2027. Einführungen können früher beginnen, Prüfungen später stattfinden. Die Termine im eigenen Fach entscheiden.",
+      "LMU 的夏季交换宿舍名额有限，校方公布的租期是 3 月至 7 月底。2027 年上课期为 4 月 12 日至 7 月 16 日。迎新可能早于上课，考试也可能晚于结课。请先核对所在项目的安排。"
+    ],
+    "example": [
+      "For a stay from 29 March to 3 August, assume access on 1 March and check-out on 1 August. The nights of 1 and 2 August need cover. If the actual check-out is 31 July, that becomes three nights. LMU gives months, so replace both sample handover dates.",
+      "Pour un séjour du 29 mars au 3 août, on suppose une entrée le 1er mars et une sortie le 1er août. Les nuits des 1er et 2 août restent à couvrir. Si les clés sont à rendre le 31 juillet, il faut trois nuits. La LMU indique des mois. Remplacez les deux dates simulées.",
+      "Für einen Aufenthalt vom 29. März bis 3. August rechnen wir beispielhaft mit Zugang ab 1. März und Auszug am 1. August. Es fehlen die Nächte vom 1. und 2. August. Bei Auszug am 31. Juli wären es drei. Die LMU nennt Monate. Bitte beide Übergabetage ersetzen.",
+      "假设 3 月 29 日到达、8 月 3 日离开。算例暂按 3 月 1 日可入住、8 月 1 日退房，8 月 1 日和 2 日两晚需另住。若实际为 7 月 31 日退房，就要另住 3 晚。校方只列月份，请将交接日换成通知上的日期。"
+    ],
+    "ask": "An welchem Tag muss ich die Schlüssel abgeben? Kann ich in der Nacht vom 31. Juli auf den 1. August noch im Zimmer bleiben?",
+    "askLang": "de"
+  },
+  {
+    "id": "munich-tum",
+    "title": [
+      "Munich · TUM",
+      "Munich · TUM",
+      "München · TUM",
+      "慕尼黑 · TUM"
+    ],
+    "campus": "Technische Universität München",
+    "dates": [
+      "2027-03-29",
+      "2027-08-03",
+      "2027-04-01",
+      "2027-09-30"
+    ],
+    "label": [
+      "Service Package · summer 2027",
+      "Service Package · été 2027",
+      "Servicepaket · Sommersemester 2027",
+      "2027 年夏季 · Service Package"
+    ],
+    "basis": "published",
+    "sources": [
+      "tumHousing",
+      "tumTerm"
+    ],
+    "facts": [
+      "TUM lists a 1 April start and 30 September check-out for a summer Service Package. Most places go to TUMexchange. Other exchanges, including Erasmus+, have no guarantee. TUM lists the same 12 April to 16 July 2027 lecture period as LMU. The two housing offers serve different programmes.",
+      "Pour le Service Package d’été, la TUM indique une entrée à partir du 1er avril et une sortie le 30 septembre. Les places vont en priorité à TUMexchange. Les autres échanges, dont Erasmus+, ne sont pas assurés d’obtenir une place. Les cours vont du 12 avril au 16 juillet 2027, comme à la LMU. Les procédures de logement sont distinctes.",
+      "Die TUM nennt für ein Servicepaket im Sommersemester den 1. April als frühesten Einzug und den 30. September als Auszugstag. Vorrang haben Teilnehmende von TUMexchange. Andere Programme wie Erasmus+ bieten keine Platzgarantie. Die Vorlesungszeit vom 12. April bis 16. Juli 2027 ist dieselbe wie an der LMU. Die Wohnplätze werden getrennt vergeben.",
+      "TUM 列出的夏季住宿服务从 4 月 1 日起入住，9 月 30 日退房。优先面向 TUMexchange，其他交换项目包括 Erasmus+ 不保证有名额。2027 年上课期与 LMU 相同，均为 4 月 12 日至 7 月 16 日，但两个项目各自分配住房。"
+    ],
+    "example": [
+      "Use the same 29 March to 3 August stay. If the keys are available on 1 April, the nights of 29–31 March need separate accommodation. TUM rules out weekend and public holiday key collection. Ask for the actual appointment and check what you owe after leaving.",
+      "Reprenez le séjour du 29 mars au 3 août. Avec une remise des clés le 1er avril, les nuits des 29, 30 et 31 mars sont à prévoir ailleurs. La TUM exclut la remise des clés le week-end et les jours fériés. Vérifiez le rendez-vous et les sommes dues après votre départ.",
+      "Für denselben Aufenthalt vom 29. März bis 3. August fehlen bei Schlüsselübergabe am 1. April die Nächte vom 29., 30. und 31. März. Laut TUM ist die Schlüsselabholung an Wochenenden und Feiertagen ausgeschlossen. Termin und nach der Abreise fällige Mieten vorab klären.",
+      "仍按 3 月 29 日至 8 月 3 日停留。若 4 月 1 日能拿钥匙，3 月 29、30、31 日三晚需另找住处。TUM 说明周末和公共假日不能取钥匙。请确认实际预约及提早离开后仍应支付的租金。"
+    ],
+    "ask": "Wann kann ich den Schlüssel tatsächlich abholen, und welche Zahlungen bleiben nach meiner geplanten Abreise noch offen?",
+    "askLang": "de"
+  }
+]

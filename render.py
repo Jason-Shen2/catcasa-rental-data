@@ -20,6 +20,7 @@ import previews
 from studio import studio_compare
 from rent_fit import build as fit
 from tokyo_lines import build as tokyo_lines
+from semester_gaps import build as semester_gaps
 import milan_limits
 import vimodrone
 import sciesa
@@ -418,6 +419,13 @@ def home():
 {chart}
 <figcaption>All euro city samples with at least 10 room ads. Bar length shows the share within each sample. These are advertised rents and may exclude bills.</figcaption>
 </figure></section>
+<section class="block" id="semester-gaps">
+<p class="kicker"><strong>Brussels and Munich</strong><time datetime="2026-12-27">27 Dec 2026 · UTC</time></p>
+<h2><a href="semester-gaps/">Will your room cover the last night of exams?</a></h2>
+<p>At Saint-Louis Bruxelles the spring exchange room ends at 16:00 on Friday 25 June 2027. If you have an exam on Saturday 26 June and leave that day, where will you sleep on Friday? Check both ends of your stay against your own contract.</p>
+<p><a href="semester-gaps/#plan">Check dates and costs →</a> · <a hreflang="fr" lang="fr" href="semester-gaps/fr/">Mes nuits à prévoir →</a> · <a hreflang="de" lang="de" href="semester-gaps/de/">Einzug und Auszug prüfen →</a> · <a hreflang="zh-Hans" lang="zh-Hans" href="semester-gaps/zh/">交换生住宿日期核对 →</a></p>
+<p class="rd-note">Four worked examples use the 2026–27 university calendars. Travel dates and prices are illustrative. Housing programmes at LMU and TUM have separate eligibility rules.</p>
+</section>
 <section class="block" id="tokyo-lines">
 <p class="kicker"><strong>Tokyo</strong><time datetime="2026-12-27">27 Dec 2026 · UTC</time></p>
 <h2><a href="tokyo-lines/">Tokyo apartment search by train line</a></h2>
@@ -648,7 +656,8 @@ def atom_feed():
     edu_date = '2026-12-26T18:27:00Z'
     fit_date = "2026-12-26T20:26:00Z"
     tokyo_date = "2026-12-27T16:28:00Z"
-    revised = max(tokyo_date, fit_date, edu_date, studio_date, max(i.get("revised", i.get("updated", first_release)) for i in NOTES))
+    semester_date = "2026-12-27T17:00:00Z"
+    revised = max(semester_date, tokyo_date, fit_date, edu_date, studio_date, max(i.get("revised", i.get("updated", first_release)) for i in NOTES))
     parts = ['<?xml version="1.0" encoding="utf-8"?>',
              '<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">',
              f'<id>{BASE}#studies</id>',
@@ -657,6 +666,14 @@ def atom_feed():
              f'<link href="{BASE}" rel="alternate" type="text/html"/>',
              '<author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>',
              f'<updated>{revised}</updated>']
+    for k,lang in enumerate(semester_gaps.LANGS):
+        values=semester_gaps.COPY
+        url=semester_gaps.canonical(k)
+        parts.extend([f'<entry xml:lang="{lang}">',f'<id>{url}</id>',
+                      f'<title>{esc(values["h1"][k])}</title>',
+                      f'<link rel="alternate" type="text/html" href="{url}"/>',
+                      f'<updated>{semester_date}</updated>', f'<published>{semester_date}</published>',
+                      f'<summary>{esc(values["intro"][k])}</summary>', '</entry>'])
     for k,lang in enumerate(tokyo_lines.LANGS):
         values=tokyo_lines.COPY["ui"]
         url=tokyo_lines.canonical(k)
@@ -734,6 +751,7 @@ if __name__ == "__main__":
     PAGES.append(BASE + "mietvergleich/")
     PAGES.extend(fit.publish())
     PAGES.extend(tokyo_lines.publish())
+    PAGES.extend(semester_gaps.publish())
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sitemap.extend(f"<url><loc>{esc(url)}</loc></url>" for url in PAGES)
     sitemap.append("</urlset>")
