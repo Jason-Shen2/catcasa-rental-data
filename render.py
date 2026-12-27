@@ -19,6 +19,7 @@ import paris_budget
 import previews
 from studio import studio_compare
 from rent_fit import build as fit
+from tokyo_lines import build as tokyo_lines
 import milan_limits
 import vimodrone
 import sciesa
@@ -417,6 +418,13 @@ def home():
 {chart}
 <figcaption>All euro city samples with at least 10 room ads. Bar length shows the share within each sample. These are advertised rents and may exclude bills.</figcaption>
 </figure></section>
+<section class="block" id="tokyo-lines">
+<p class="kicker"><strong>Tokyo</strong><time datetime="2026-12-27">27 Dec 2026 · UTC</time></p>
+<h2><a href="tokyo-lines/">Tokyo apartment search by train line</a></h2>
+<p>At ¥80,000 or less per month and within a 10-minute walk of a station, 13 of the 14 ads on the Fukutoshin Line also matched the Yurakucho Line. Searching both found 16 distinct ads. Allowing a 15-minute walk raised the total to 37.</p>
+<p><a href="tokyo-lines/#compare">Compare 23 train lines →</a> · <a hreflang="ja" lang="ja" href="tokyo-lines/ja/">家賃・駅徒歩で沿線を比較 →</a> · <a hreflang="zh-Hans" lang="zh-Hans" href="tokyo-lines/zh/">东京租房线路对比 →</a></p>
+<p class="rd-note">The sample covers 955 furnished apartment ads from XROSS HOUSE in CatCasa’s Tokyo area. Of these, 695 had station data. Prices use the minimum advertised rent before fees.</p>
+</section>
 <section class="block" id="rent-fit">
 <p class="kicker"><strong>Seven countries</strong><time datetime="2026-12-26">26 Dec 2026 · UTC</time></p>
 <h2><a href="rent-fit/">Where does €700 cover the median rent for a room?</a></h2>
@@ -639,7 +647,8 @@ def atom_feed():
     edu_url = BASE + 'mietvergleich/'
     edu_date = '2026-12-26T18:27:00Z'
     fit_date = "2026-12-26T20:26:00Z"
-    revised = max(fit_date, edu_date, studio_date, max(i.get("revised", i.get("updated", first_release)) for i in NOTES))
+    tokyo_date = "2026-12-27T16:28:00Z"
+    revised = max(tokyo_date, fit_date, edu_date, studio_date, max(i.get("revised", i.get("updated", first_release)) for i in NOTES))
     parts = ['<?xml version="1.0" encoding="utf-8"?>',
              '<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">',
              f'<id>{BASE}#studies</id>',
@@ -648,6 +657,14 @@ def atom_feed():
              f'<link href="{BASE}" rel="alternate" type="text/html"/>',
              '<author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>',
              f'<updated>{revised}</updated>']
+    for k,lang in enumerate(tokyo_lines.LANGS):
+        values=tokyo_lines.COPY["ui"]
+        url=tokyo_lines.canonical(k)
+        parts.extend([f'<entry xml:lang="{lang}">',f'<id>{url}</id>',
+                      f'<title>{esc(values["heading"][k])}</title>',
+                      f'<link rel="alternate" type="text/html" href="{url}"/>',
+                      f'<updated>{tokyo_date}</updated>', f'<published>{tokyo_date}</published>',
+                      f'<summary>{esc(values["lead"][k])}</summary>', '</entry>'])
     for zh,lang,heading,summary in [
         (False,"en","How far does a monthly rent budget go?",
          "Compare two search areas and calculate a monthly rent limit after bills. At €700, 115 of 154 area filters reached the median room rent."),
@@ -716,6 +733,7 @@ if __name__ == "__main__":
             raise FileNotFoundError(asset)
     PAGES.append(BASE + "mietvergleich/")
     PAGES.extend(fit.publish())
+    PAGES.extend(tokyo_lines.publish())
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sitemap.extend(f"<url><loc>{esc(url)}</loc></url>" for url in PAGES)
     sitemap.append("</urlset>")

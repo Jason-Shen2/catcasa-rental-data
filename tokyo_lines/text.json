@@ -1,0 +1,678 @@
+{
+  "ui": {
+    "title": [
+      "Tokyo apartment search by train line · Rent and station walk | CatCasa",
+      "東京の家具付き賃貸を沿線で比較｜家賃と駅徒歩で絞り込む | CatCasa",
+      "东京带家具公寓怎么选线路？按月租和到站步行时间比较 | CatCasa"
+    ],
+    "desc": [
+      "Compare 23 Tokyo train lines across 955 furnished apartment ads. Choose a monthly rent ceiling and a walk to the station to count extra results without duplicates.",
+      "東京の家具家電付きアパート955件を対象に、家賃の上限と駅までの徒歩分数で23路線を比較。2路線に重複する掲載と、検索に加わる件数が分かります。",
+      "以东京 955 条带家具公寓挂牌为样本，按起租价和步行到站时间对比 23 条线路。查看两条线重叠多少、第二条线能多找几条，并打开相同筛选查房。"
+    ],
+    "sub": [
+      "Tokyo area · 27 Dec 2026 UTC",
+      "東京エリア · 2026年12月28日（日本時間）",
+      "东京地区 · 2026 年 12 月 27 日 UTC"
+    ],
+    "heading": [
+      "How many more Tokyo rental ads does a second train line find?",
+      "東京の賃貸探し、路線を1本増やすと何件増える？",
+      "东京租房，多查一条线能多找到多少条挂牌？"
+    ],
+    "lead": [
+      "With starting rent up to ¥80,000 and a station walk of 10 minutes or less, 15 ads matched the Yurakucho Line and 14 matched the Fukutoshin Line. Thirteen appeared in both searches. Adding Fukutoshin to Yurakucho gave just one more ad.",
+      "募集賃料の下限が月8万円以下、駅まで徒歩10分以内の条件で、有楽町線は15件、副都心線は14件。うち13件は両方に表示されました。有楽町線に副都心線を加えて新たに見つかるのは1件です。",
+      "在挂牌月租起价不超过 8 万日元、步行到站不超过 10 分钟的条件下，有乐町线匹配 15 条，副都心线匹配 14 条。两边有 13 条重复，所以在有乐町线的基础上加搜副都心线，只多找到 1 条。"
+    ],
+    "scope": [
+      "955 furnished apartment ads from XROSS HOUSE on CatCasa. The figures below count ad IDs. Rent excludes extra charges.",
+      "CatCasaに掲載されたXROSS HOUSEの家具家電付きアパート955件が対象です。掲載ID単位で集計し、家賃には別途かかる費用を含みません。",
+      "样本为 CatCasa 上来自 XROSS HOUSE 的 955 条带家具公寓挂牌。按挂牌编号去重，起租价不含另收费用。"
+    ],
+    "menu": [
+      "Research index",
+      "調査一覧",
+      "研究目录"
+    ],
+    "jump": [
+      "Skip to comparison",
+      "比較に進む",
+      "跳到比较"
+    ],
+    "data": [
+      "Data & method",
+      "集計方法",
+      "数据与方法"
+    ],
+    "calc": [
+      "Compare two lines",
+      "2路線を比較する",
+      "比较两条线路"
+    ],
+    "line": [
+      "Line",
+      "路線",
+      "线路"
+    ],
+    "base": [
+      "Start with",
+      "最初の路線",
+      "先查这条线"
+    ],
+    "second": [
+      "Add a line",
+      "追加する路線",
+      "再加这条线"
+    ],
+    "swap": [
+      "Swap lines",
+      "路線を入れ替える",
+      "交换线路"
+    ],
+    "limit": [
+      "Max starting rent per month",
+      "月額賃料の上限（最低額で判定）",
+      "月租起价上限"
+    ],
+    "foot": [
+      "Max walk to a station",
+      "駅までの徒歩分数",
+      "步行到站上限"
+    ],
+    "any": [
+      "No limit",
+      "上限なし",
+      "不限"
+    ],
+    "minutes": [
+      "min",
+      "分",
+      "分钟"
+    ],
+    "reset": [
+      "Reset",
+      "初期値に戻す",
+      "重置"
+    ],
+    "try": [
+      "Campus examples",
+      "キャンパス別の例",
+      "按校区试算"
+    ],
+    "sample": [
+      "Examples use ¥80,000 and 10 min. Always check the route to your building separately.",
+      "例は月8万円以下、駅徒歩10分以内です。学校までの経路は別にお確かめください。",
+      "算例使用 8 万日元、步行到站 10 分钟的上限。请另查从车站到教学楼的路线。"
+    ],
+    "comb": [
+      "Different ads on either line",
+      "2路線の合計（重複を除く）",
+      "两条线合计（已去重）"
+    ],
+    "increment": [
+      "Extra ads from the second line",
+      "追加した路線で増える件数",
+      "第二条线新增"
+    ],
+    "onlyA": [
+      "First line only",
+      "最初の路線だけ",
+      "仅第一条"
+    ],
+    "onlyB": [
+      "Second line only",
+      "追加した路線だけ",
+      "仅第二条"
+    ],
+    "both": [
+      "On both lines",
+      "両方に掲載",
+      "两条线都匹配"
+    ],
+    "result": [
+      "ads",
+      "件",
+      "条"
+    ],
+    "empty": [
+      "No ads matched these lines in this sample. Try a longer walk, a higher rent limit or a different line.",
+      "この条件での掲載は0件でした。駅徒歩や家賃の上限を緩めるか、別の路線をお試しください。",
+      "样本中这两条线路没有匹配结果。可放宽起租价或步行上限，也可以改选线路。"
+    ],
+    "details": [
+      "Tokyo area with these rent and walk limits",
+      "同じ家賃・駅徒歩条件での東京エリア全体",
+      "相同月租和步行条件下的东京地区总数"
+    ],
+    "coverage": [
+      "Of these, ads with station data",
+      "うち駅情報がある掲載",
+      "其中有车站信息"
+    ],
+    "live": [
+      "Run this search on CatCasa",
+      "同じ条件で掲載を検索（英語）",
+      "去 CatCasa 查同条件挂牌"
+    ],
+    "liveAll": [
+      "Remove the line filter",
+      "路線指定を外して検索（英語）",
+      "去掉线路限制再搜"
+    ],
+    "liveFirst": [
+      "Only",
+      "この路線のみ",
+      "只查"
+    ],
+    "liveSecond": [
+      "Only",
+      "この路線のみ",
+      "只查"
+    ],
+    "liveNote": [
+      "The links run a new long-term search. Confirm the actual rent, fees and move-in date with the provider.",
+      "リンク先では最新の長期賃貸を英語で検索します。実際の家賃や初期費用、入居可能日は運営会社にご確認ください。",
+      "链接会打开当前长租搜索。具体租金、费用和可入住日请与房源方确认。"
+    ],
+    "share": [
+      "Copy comparison link",
+      "この条件のリンクをコピー",
+      "复制比较链接"
+    ],
+    "done": [
+      "Link copied",
+      "コピーしました",
+      "已复制"
+    ],
+    "print": [
+      "Print",
+      "印刷",
+      "打印"
+    ],
+    "copyLabel": [
+      "Copy this link",
+      "リンクをコピーしてください",
+      "复制下方链接"
+    ],
+    "table": [
+      "What would each other line add?",
+      "追加する路線でどう変わる？",
+      "改加其他线路，会多多少选择？"
+    ],
+    "full": [
+      "Each row keeps your rent limit, walking limit and first line. Extra counts exclude ads already found on the first line.",
+      "家賃、駅徒歩、最初の路線を固定し、もう1本加えた場合の件数です。「増加」には最初の路線で見つかった掲載は含みません。",
+      "每一行都保留第一条线和同一组上限。“新增”已扣除第一条线就能找到的挂牌。"
+    ],
+    "qty": [
+      "Line ads",
+      "掲載数",
+      "该线挂牌"
+    ],
+    "overlap": [
+      "In both",
+      "重複",
+      "重复"
+    ],
+    "extra": [
+      "Extra",
+      "増加",
+      "新增"
+    ],
+    "choose": [
+      "Select",
+      "選択",
+      "选择"
+    ],
+    "ref": [
+      "First",
+      "基準",
+      "基准"
+    ],
+    "mask": [
+      "Show the other lines",
+      "残りの路線を表示",
+      "展开其余线路"
+    ],
+    "back": [
+      "Show fewer lines",
+      "表示を減らす",
+      "收起线路"
+    ],
+    "station": [
+      "University access checks",
+      "大学ごとの経路の確認",
+      "对照校方路线"
+    ],
+    "schoolNote": [
+      "Station walking time is the listed walk between the apartment and a station on that line. It omits train time, changes and the walk to class.",
+      "駅徒歩は募集情報にある物件からその路線の駅までの分数です。乗車、乗り換え、降車後の教室までの徒歩は別に見積もってください。",
+      "这里的步行时间只计算挂牌所写的住所到对应线路车站的一段。乘车、换乘和下车后走到教室的时间需另计。"
+    ],
+    "numbers": [
+      "One search in three steps",
+      "計算の例",
+      "如何复算"
+    ],
+    "see": [
+      "Use this pair",
+      "この例で比較",
+      "使用这组线路"
+    ],
+    "src": [
+      "University directions",
+      "大学のアクセス案内",
+      "校方路线说明"
+    ],
+    "method": [
+      "How CatCasa counted the ads",
+      "集計の対象と方法",
+      "统计口径与复算方法"
+    ],
+    "dataset": [
+      "Tokyo furnished apartment ads by rail line, monthly starting rent and station walk",
+      "東京の家具家電付きアパートの路線・賃料・駅徒歩別掲載数",
+      "东京带家具公寓挂牌统计，按线路、起租价和步行到站时间分组"
+    ],
+    "download": [
+      "Download all 7,590 comparisons (CSV)",
+      "7,590通りの比較をダウンロード（CSV）",
+      "下载 7,590 组比较结果（CSV）"
+    ],
+    "code": [
+      "Reproduce the counts",
+      "集計表と検算コード",
+      "汇总数据与复算代码"
+    ],
+    "read": [
+      "Tokyo rental guide",
+      "東京の部屋探し",
+      "东京租房指南"
+    ],
+    "fees": [
+      "Plan for entry and exit costs",
+      "初期費用・退去費用も試算",
+      "试算入住和退租费用"
+    ],
+    "cite": [
+      "Suggested citation",
+      "引用例",
+      "建议引用格式"
+    ],
+    "nojs": [
+      "The example, tables and downloads work as printed. Enable JavaScript to change the limits.",
+      "例と表はそのまま読めます。条件の変更にはJavaScriptが必要です。",
+      "以下算例、表格和下载无需脚本。更改条件时请启用 JavaScript。"
+    ],
+    "compareAgain": [
+      "Change the first line",
+      "最初の路線を変更",
+      "更换第一条线"
+    ],
+    "fromLine": [
+      "Base",
+      "基準",
+      "基准"
+    ],
+    "access": [
+      "Try a line pair",
+      "沿線の比較",
+      "对比线路"
+    ],
+    "explain": [
+      "For the reference line itself, overlap is the full count and extra is zero.",
+      "基準路線は全件が重複するため、増加は0件です。",
+      "基准线路本身全部重合，新增为零。"
+    ],
+    "next": [
+      "Explore Tokyo",
+      "東京の部屋探し",
+      "继续查东京租房"
+    ],
+    "stationIntro": [
+      "These are Tokyo area line filters. Each example uses ¥80,000 and a 10-minute walk to a station. Results may include transfers and homes far from campus.",
+      "以下はいずれも賃料月8万円以下、駅徒歩10分以内の東京エリア全体の路線別集計です。大学から遠い物件や乗り換えが必要な経路も含みます。",
+      "以下统一采用月租起价不超过 8 万日元、步行到站最多 10 分钟。统计覆盖东京地区对应线路，可能包含离校较远或需要换乘的房源。"
+    ],
+    "totalEq": [
+      "First + second − overlap",
+      "1路線目 ＋ 2路線目 − 重複",
+      "第一条线 + 第二条线 − 重复"
+    ],
+    "mentioned": [
+      "Matched by at least one of the 23 lines",
+      "うち23路線のいずれかに該当",
+      "其中匹配 23 条线路中至少一条"
+    ],
+    "chart": [
+      "Yurakucho and Fukutoshin matched 15 and 14 ads, including 13 shared by both. That leaves 16 distinct ads at ¥80,000 and 10 minutes.",
+      "月8万円以下、駅徒歩10分以内で有楽町線15件と副都心線14件のうち13件が重複し、計16件。",
+      "月租起价至多 8 万日元，步行到站至多 10 分钟，有乐町线 15 条与副都心线 14 条重复 13 条，两线合计 16 条。"
+    ],
+    "apply": [
+      "Apply",
+      "条件を反映",
+      "应用条件"
+    ],
+    "selected": [
+      "Selected",
+      "選択中",
+      "已选"
+    ],
+    "more": [
+      "Compare an offer",
+      "関連ツール",
+      "报价比较"
+    ],
+    "tableHint": [
+      "Select a line name to compare it with the first line.",
+      "比較したい路線名を押すと基準路線と比べられます。",
+      "点选其他线路名称，与基准线路对比。"
+    ],
+    "legend": [
+      "Line codes match this dataset. Check the operator and station before planning a route.",
+      "記号はこの表で使用する略号です。乗り換えは事業者名と駅名でも確認してください。",
+      "字母仅为表内线路简称。规划路线前请核实运营方和车站。"
+    ],
+    "noCity": [
+      "Broaden the search to all furnished apartments",
+      "家賃・駅・路線の指定を外す（英語）",
+      "放宽至全部带家具公寓"
+    ],
+    "instructions": [
+      "Changing a selection updates the counts below.",
+      "項目を選ぶと下の件数が変わります。",
+      "更改选项，下面的统计会随之更新。"
+    ],
+    "campusExample": [
+      "Use this example in the comparison",
+      "この条件を比較欄に反映",
+      "用这组条件比较"
+    ],
+    "firstLast": [
+      "No cap",
+      "上限なし",
+      "不限"
+    ],
+    "anchor": [
+      "Compare all 23 lines",
+      "全23路線を見る",
+      "查看全部 23 条线路"
+    ],
+    "sourceTime": [
+      "Sample date",
+      "集計日時",
+      "采样时间"
+    ],
+    "printDate": [
+      "27 December 2026 · 16:14 UTC",
+      "2026年12月28日 1時14分（日本時間）",
+      "2026 年 12 月 27 日 16:14 UTC"
+    ],
+    "label": [
+      "Apartment search · Tokyo",
+      "東京の住まい探し",
+      "东京公寓找房"
+    ],
+    "faq": [
+      "How far is the walk to class?",
+      "大学まで徒歩で通える？",
+      "这是步行到学校的时间吗？"
+    ],
+    "name": [
+      "CatCasa research",
+      "CatCasaの調査",
+      "CatCasa 研究"
+    ],
+    "citeSource": [
+      "Check the source catalogue",
+      "東京の掲載一覧（英語）",
+      "查看东京挂牌目录"
+    ],
+    "ads": [
+      "ads",
+      "件",
+      "条"
+    ],
+    "rowLimit": [
+      "Max rent",
+      "賃料上限",
+      "月租上限"
+    ],
+    "rowWalk": [
+      "Walk",
+      "駅徒歩",
+      "到站步行"
+    ],
+    "math2": [
+      "Second − overlap",
+      "2路線目 − 重複",
+      "第二条线 − 重复"
+    ],
+    "noteCounts": [
+      "No single line covers all ads. A blank rent or walk limit in the CSV means no limit.",
+      "1路線だけでは全掲載に該当しません。CSVの家賃・徒歩の空欄は上限なしを表します。",
+      "单条线路无法覆盖全部挂牌。CSV 中租金或步行限制一栏留空表示不限。"
+    ]
+  },
+  "methods": [
+    [
+      "At 16:14 UTC on 27 December 2026, 955 of 1,049 public long-term ads in the CatCasa Tokyo filter matched the XROSS HOUSE furnished apartment category. We required an explicit label in the source descriptions. This subtotal excludes private and shared bedrooms. The Tokyo filter can include surrounding municipalities.",
+      "2026年12月28日1時14分（日本時間、UTCでは12月27日16時14分）時点で、CatCasaの東京エリアにある長期賃貸の公開掲載1,049件のうち、XROSS HOUSEの説明文に「家具家電付きアパート」と明記された955件を対象にしました。シェアハウスの個室や相部屋は除いています。東京エリアには近隣の自治体も含まれます。",
+      "2026 年 12 月 27 日 16:14 UTC，CatCasa 的东京筛选范围内有 1,049 条公开长租挂牌。取其中 955 条由 XROSS HOUSE 在说明中明确标注的带家具公寓，排除独用卧室和多人间。东京筛选范围可包含周边市镇。"
+    ],
+    [
+      "The rent test uses the lowest advertised monthly rent, before shared charges, support fees and move-in or move-out costs. A station must have a recorded line and meet the walking limit at that same stop. An ad can qualify for two lines through two different stations. Route frequency, through services and vacancies were not checked.",
+      "月額は掲載された賃料の最低額です。共益費、サポート料、初期費用や退去費用を加える前の金額です。対象路線と徒歩条件を同じ駅で満たす場合に数えます。別々の駅を通じて2路線に該当する物件もあります。運行本数、直通運転、空室は確認していません。",
+      "租金按挂牌所列的最低月租计算，未计共益费、支持服务费、入住和退租费用。匹配一条线路时，线路和步行上限必须由同一个车站同时满足。一条挂牌可以通过不同车站匹配两条线。未核查班次、直通运行或实际空房。"
+    ],
+    [
+      "Station information was usable for 695 of 955 ads. Of those, 265 listed multiple lines. The 23 line filters with at least 10 ads before limits cover 692 distinct ad IDs. Ads without station information remain in Tokyo area totals when no walking limit is set. Small counts are sensitive to catalogue changes. One home may have several ads.",
+      "955件中、駅情報を使えたのは695件で、うち265件が複数路線に該当しました。賃料や徒歩条件を付ける前に10件以上ある23路線を採用し、重複を除くと692件です。駅情報のない260件も、徒歩条件を外したエリア全体の件数には含めます。掲載が少ない路線の結果は変わりやすく、同じ住戸に複数の掲載IDが付くこともあります。",
+      "955 条挂牌中有 695 条具备可用的车站信息，其中 265 条关联多条线路。先选出未限价、未限步行时至少有 10 条挂牌的 23 条线路，合计覆盖 692 个不同挂牌编号。未限步行时，东京地区计数保留缺少车站信息的 260 条。小样本容易波动，同一套房可能有多个挂牌编号。"
+    ],
+    [
+      "For each pair we count each ad ID once per line. Subtract the overlap from the sum of both line counts to get the total. Subtract the overlap from the second line count to get the extra ads. The download has 253 unordered pairs, six rent settings and five walking settings. The school examples use the same limits for comparison.",
+      "各路線で同じ掲載IDを1回だけ数えます。2路線の合計から重複を引いた値が全件数、追加路線の件数から重複を引いた値が増加分です。CSVには順序を区別しない253組に、家賃6通りと駅徒歩5通りを掛け合わせた結果を収録しました。大学別の例では同じ条件で比較します。",
+      "每条线路内，一个挂牌编号只计一次。两条线相加再减去交集，得到去重总数。第二条线减去交集，得到新增。下载表含 253 对线路、6 档租金条件和 5 档步行条件。校区算例统一口径，便于比较。"
+    ]
+  ],
+  "schools": [
+    {
+      "codes": [
+        "Y",
+        "F"
+      ],
+      "place": [
+        "Ikebukuro",
+        "池袋",
+        "池袋"
+      ],
+      "site": 2,
+      "title": [
+        "Rikkyo University · Ikebukuro",
+        "立教大学 池袋キャンパス",
+        "立教大学池袋校区"
+      ],
+      "body": [
+        "Rikkyo lists both Ikebukuro and Kanamecho for this campus. Both stations serve the Yurakucho and Fukutoshin lines. With only one extra ad at the same limits, try a 15-minute station walk as well. The two-line total rises from 16 to 37.",
+        "立教大学は池袋駅と要町駅を案内しています。どちらも有楽町線と副都心線の駅です。副都心線を加えて増えるのは1件ですが、2路線のまま駅徒歩を15分以内に広げると、16件から37件になります。",
+        "校方列出了池袋站和要町站，这两站都有有乐町线和副都心线。同样的上限下，增加副都心线只多 1 条。两条线都保留，将步行上限改为 15 分钟，去重结果从 16 条增至 37 条。"
+      ],
+      "links": [
+        "https://english.rikkyo.ac.jp/map/",
+        "https://www.rikkyo.ac.jp/access/ikebukuro/"
+      ]
+    },
+    {
+      "codes": [
+        "T",
+        "SS"
+      ],
+      "place": [
+        "Waseda",
+        "早稲田",
+        "早稻田"
+      ],
+      "site": 1,
+      "title": [
+        "Waseda University · Waseda Campus",
+        "早稲田大学 早稲田キャンパス",
+        "早稻田大学早稻田校区"
+      ],
+      "body": [
+        "The university gives a five-minute walk from Waseda on the Tozai Line and 20 minutes from Takadanobaba on the Seibu Shinjuku Line. The extra 56 ads are worth checking only if the longer walk at the campus end works for you.",
+        "大学の案内では東西線の早稲田駅から徒歩5分、西武新宿線の高田馬場駅から徒歩20分です。西武新宿線を加えると56件増えます。大学側で歩く時間も含めて、朝の授業に間に合うか確認してください。",
+        "校方给出的步行时间是从东西线早稻田站出发 5 分钟，从西武新宿线高田马场站出发 20 分钟。加搜西武新宿线可多看 56 条，但还要把校区这一端多走的时间计入通勤。"
+      ],
+      "links": [
+        "https://www.waseda.jp/top/en/access/waseda-campus",
+        "https://www.waseda.jp/top/access/waseda-campus"
+      ]
+    },
+    {
+      "codes": [
+        "IN",
+        "OH"
+      ],
+      "place": [
+        "Komaba",
+        "駒場",
+        "駒場"
+      ],
+      "site": 0,
+      "title": [
+        "University of Tokyo · Komaba II and III",
+        "東京大学 駒場Ⅱ・Ⅲキャンパス",
+        "东京大学駒場Ⅱ、Ⅲ校区"
+      ],
+      "body": [
+        "For Komaba II and III the university lists Komaba-todaimae on the Keio Inokashira Line and Higashi-kitazawa on the Odakyu Line. The searches had no ads in common at these limits. Check the correct gate for your building before choosing a route.",
+        "駒場Ⅱ・Ⅲでは京王井の頭線の駒場東大前駅と小田急線の東北沢駅が候補です。この条件では両方に該当する掲載はありませんでした。通う建物と使える門を地図で確かめてから経路を比べましょう。",
+        "东京大学为駒場Ⅱ、Ⅲ校区列出了京王井之头线的駒場东大前站和小田急线的东北泽站。在这组上限下，两次搜索没有重叠挂牌。请先确认教学楼和校门，再比较两条路线。"
+      ],
+      "links": [
+        "https://www.u-tokyo.ac.jp/ja/about/campus-guide/map02_02.html",
+        "https://www.u-tokyo.ac.jp/ja/about/campus-guide/map02_02.html"
+      ]
+    }
+  ],
+  "lines": {
+    "G": [
+      "Ginza",
+      "銀座線",
+      "银座线"
+    ],
+    "M": [
+      "Marunouchi",
+      "丸ノ内線",
+      "丸之内线"
+    ],
+    "Mb": [
+      "Marunouchi branch",
+      "丸ノ内線分岐線",
+      "丸之内线支线"
+    ],
+    "H": [
+      "Hibiya",
+      "日比谷線",
+      "日比谷线"
+    ],
+    "T": [
+      "Tozai",
+      "東西線",
+      "东西线"
+    ],
+    "Y": [
+      "Yurakucho",
+      "有楽町線",
+      "有乐町线"
+    ],
+    "N": [
+      "Namboku",
+      "南北線",
+      "南北线"
+    ],
+    "F": [
+      "Fukutoshin",
+      "副都心線",
+      "副都心线"
+    ],
+    "A": [
+      "Asakusa",
+      "浅草線",
+      "浅草线"
+    ],
+    "I": [
+      "Mita",
+      "三田線",
+      "三田线"
+    ],
+    "S": [
+      "Toei Shinjuku",
+      "新宿線",
+      "都营新宿线"
+    ],
+    "E": [
+      "Oedo",
+      "大江戸線",
+      "大江户线"
+    ],
+    "NT": [
+      "Nippori–Toneri Liner",
+      "日暮里・舎人ライナー",
+      "日暮里·舍人线"
+    ],
+    "JY": [
+      "JR Yamanote",
+      "JR山手線",
+      "JR山手线"
+    ],
+    "TY": [
+      "Tokyu Toyoko",
+      "東急東横線",
+      "东急东横线"
+    ],
+    "MG": [
+      "Tokyu Meguro",
+      "東急目黒線",
+      "东急目黑线"
+    ],
+    "IK": [
+      "Tokyu Ikegami",
+      "東急池上線",
+      "东急池上线"
+    ],
+    "IN": [
+      "Keio Inokashira",
+      "京王井の頭線",
+      "京王井之头线"
+    ],
+    "OH": [
+      "Odakyu Odawara",
+      "小田急小田原線",
+      "小田急小田原线"
+    ],
+    "KS": [
+      "Keisei Main",
+      "京成本線",
+      "京成本线"
+    ],
+    "SS": [
+      "Seibu Shinjuku",
+      "西武新宿線",
+      "西武新宿线"
+    ],
+    "R": [
+      "Rinkai",
+      "りんかい線",
+      "临海线"
+    ],
+    "KK": [
+      "Keikyu Main",
+      "京急本線",
+      "京急本线"
+    ]
+  }
+}

@@ -5,7 +5,31 @@
 <link href="https://jason-shen2.github.io/catcasa-rental-data/studies.xml" rel="self" type="application/atom+xml"/>
 <link href="https://jason-shen2.github.io/catcasa-rental-data/" rel="alternate" type="text/html"/>
 <author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
-<updated>2026-12-26T20:26:00Z</updated>
+<updated>2026-12-27T16:28:00Z</updated>
+<entry xml:lang="en">
+<id>https://jason-shen2.github.io/catcasa-rental-data/tokyo-lines/</id>
+<title>How many more Tokyo rental ads does a second train line find?</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/tokyo-lines/"/>
+<updated>2026-12-27T16:28:00Z</updated>
+<published>2026-12-27T16:28:00Z</published>
+<summary>With starting rent up to ¥80,000 and a station walk of 10 minutes or less, 15 ads matched the Yurakucho Line and 14 matched the Fukutoshin Line. Thirteen appeared in both searches. Adding Fukutoshin to Yurakucho gave just one more ad.</summary>
+</entry>
+<entry xml:lang="ja">
+<id>https://jason-shen2.github.io/catcasa-rental-data/tokyo-lines/ja/</id>
+<title>東京の賃貸探し、路線を1本増やすと何件増える？</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/tokyo-lines/ja/"/>
+<updated>2026-12-27T16:28:00Z</updated>
+<published>2026-12-27T16:28:00Z</published>
+<summary>募集賃料の下限が月8万円以下、駅まで徒歩10分以内の条件で、有楽町線は15件、副都心線は14件。うち13件は両方に表示されました。有楽町線に副都心線を加えて新たに見つかるのは1件です。</summary>
+</entry>
+<entry xml:lang="zh-Hans">
+<id>https://jason-shen2.github.io/catcasa-rental-data/tokyo-lines/zh/</id>
+<title>东京租房，多查一条线能多找到多少条挂牌？</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/tokyo-lines/zh/"/>
+<updated>2026-12-27T16:28:00Z</updated>
+<published>2026-12-27T16:28:00Z</published>
+<summary>在挂牌月租起价不超过 8 万日元、步行到站不超过 10 分钟的条件下，有乐町线匹配 15 条，副都心线匹配 14 条。两边有 13 条重复，所以在有乐町线的基础上加搜副都心线，只多找到 1 条。</summary>
+</entry>
 <entry xml:lang="en">
 <id>https://jason-shen2.github.io/catcasa-rental-data/rent-fit/</id>
 <title>How far does a monthly rent budget go?</title>

@@ -2,7 +2,13 @@
 
 [Read the studies](https://jason-shen2.github.io/catcasa-rental-data/) · [Explore budget counts](https://jason-shen2.github.io/catcasa-rental-data/explore.html) · [Read the methods](https://jason-shen2.github.io/catcasa-rental-data/methods.html)
 
-CatCasa publishes first-party rental research, aggregate tables and offline checks. The core monthly rent tables cover 17 December 2026 UTC. The studies below use separate snapshots from 17–26 December. Report the date, home type and sample for each result. Listings can change and these samples cannot establish citywide rents.
+CatCasa publishes first-party rental research, aggregate tables and offline checks. The core monthly rent tables cover 17 December 2026 UTC. The studies below use separate snapshots from 17–27 December. Report the date, home type and sample for each result. Listings can change and these samples cannot establish citywide rents.
+
+## How much does a second Tokyo train line add?
+
+[Compare lines in English](https://jason-shen2.github.io/catcasa-rental-data/tokyo-lines/) · [東京の沿線比較](https://jason-shen2.github.io/catcasa-rental-data/tokyo-lines/ja/) · [东京线路比较](https://jason-shen2.github.io/catcasa-rental-data/tokyo-lines/zh/) · [Method and checks](tokyo_lines/README.md)
+
+A 27 December UTC sample of 955 furnished apartment ads included 695 with station data. Set a starting rent ceiling and station walking time, then see how many ads already matched the first line. The [7,590 comparisons](docs/tokyo-lines/tokyo-line-pairs.csv) include all 253 distinct pairs of the 23 qualifying lines. Three university examples separate walking to a station from the campus end of the trip.
 
 ## How much rent is left after bills?
 
