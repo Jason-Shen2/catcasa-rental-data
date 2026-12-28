@@ -21,6 +21,7 @@ from studio import studio_compare
 from rent_fit import build as fit
 from tokyo_lines import build as tokyo_lines
 from semester_gaps import build as semester_gaps
+from term_budget import build as term_budget
 import milan_limits
 import vimodrone
 import sciesa
@@ -419,6 +420,14 @@ def home():
 {chart}
 <figcaption>All euro city samples with at least 10 room ads. Bar length shows the share within each sample. These are advertised rents and may exclude bills.</figcaption>
 </figure></section>
+<section class="block" id="term-budget">
+<p class="kicker"><strong>Eight countries · 30 currencies</strong><time datetime="2026-12-28">28 Dec 2026 · UTC</time></p>
+<h2><a href="term-budget/">Will $4,000 cover five rent payments in Milan or six in Madrid?</a></h2>
+<p>In this example a Milan room costs €40 more per month, but five payments cost €495 less than six in Madrid. Set the two contract lengths separately and compare rent per study week in your own currency.</p>
+<p><a href="term-budget/#compare">Compare two areas →</a> · <a href="term-budget/comparisons.csv" download>Download 12 examples · CSV</a></p>
+<p><a href="term-budget/" hreflang="en" lang="en">English</a> · <a href="term-budget/zh/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="term-budget/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a> · <a href="term-budget/fr/" hreflang="fr" lang="fr">Français</a> · <a href="term-budget/de/" hreflang="de" lang="de">Deutsch</a> · <a href="term-budget/it/" hreflang="it" lang="it">Italiano</a> · <a href="term-budget/es/" hreflang="es" lang="es">Español</a> · <a href="term-budget/pt/" hreflang="pt-PT" lang="pt-PT">Português</a> · <a href="term-budget/ja/" hreflang="ja" lang="ja">日本語</a> · <a href="term-budget/ko/" hreflang="ko" lang="ko">한국어</a> · <a href="term-budget/id/" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="term-budget/nl/" hreflang="nl" lang="nl">Nederlands</a></p>
+<p class="rd-note">Based on 32,506 long-term ads in 194 search areas on 26 December 2026. Currency conversions use European Central Bank reference rates from 24 December. Allow separately for bills, fees and deposits.</p>
+</section>
 <section class="block" id="semester-gaps">
 <p class="kicker"><strong>Brussels and Munich</strong><time datetime="2026-12-27">27 Dec 2026 · UTC</time></p>
 <h2><a href="semester-gaps/">Will your room cover the last night of exams?</a></h2>
@@ -657,7 +666,7 @@ def atom_feed():
     fit_date = "2026-12-26T20:26:00Z"
     tokyo_date = "2026-12-27T16:28:00Z"
     semester_date = "2026-12-27T17:00:00Z"
-    revised = max(semester_date, tokyo_date, fit_date, edu_date, studio_date, max(i.get("revised", i.get("updated", first_release)) for i in NOTES))
+    revised = max(term_budget.STAMP, semester_date, tokyo_date, fit_date, edu_date, studio_date, max(i.get("revised", i.get("updated", first_release)) for i in NOTES))
     parts = ['<?xml version="1.0" encoding="utf-8"?>',
              '<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">',
              f'<id>{BASE}#studies</id>',
@@ -666,6 +675,14 @@ def atom_feed():
              f'<link href="{BASE}" rel="alternate" type="text/html"/>',
              '<author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>',
              f'<updated>{revised}</updated>']
+    for k,lang in enumerate(term_budget.LANGS):
+        values=term_budget.COPY[lang]
+        url=term_budget.canonical(k)
+        parts.extend([f'<entry xml:lang="{lang}">',f'<id>{url}</id>',
+                      f'<title>{esc(values["title"])}</title>',
+                      f'<link rel="alternate" type="text/html" href="{url}"/>',
+                      f'<updated>{term_budget.STAMP}</updated>', f'<published>{term_budget.STAMP}</published>',
+                      f'<summary>{esc(values["intro"])}</summary>', '</entry>'])
     for k,lang in enumerate(semester_gaps.LANGS):
         values=semester_gaps.COPY
         url=semester_gaps.canonical(k)
@@ -752,6 +769,7 @@ if __name__ == "__main__":
     PAGES.extend(fit.publish())
     PAGES.extend(tokyo_lines.publish())
     PAGES.extend(semester_gaps.publish())
+    PAGES.extend(term_budget.publish())
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sitemap.extend(f"<url><loc>{esc(url)}</loc></url>" for url in PAGES)
     sitemap.append("</urlset>")

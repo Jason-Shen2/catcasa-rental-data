@@ -5,7 +5,103 @@
 <link href="https://jason-shen2.github.io/catcasa-rental-data/studies.xml" rel="self" type="application/atom+xml"/>
 <link href="https://jason-shen2.github.io/catcasa-rental-data/" rel="alternate" type="text/html"/>
 <author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
-<updated>2026-12-27T17:00:00Z</updated>
+<updated>2026-12-28T06:54:00Z</updated>
+<entry xml:lang="en">
+<id>https://jason-shen2.github.io/catcasa-rental-data/term-budget/</id>
+<title>Semester rent calculator for Milan and Madrid in US dollars</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/term-budget/"/>
+<updated>2026-12-28T06:54:00Z</updated>
+<published>2026-12-28T06:54:00Z</published>
+<summary>At the sampled room medians, five payments in Milan come to $3,930.41. Six in Madrid come to $4,459.82. Compare rent in 30 currencies using the same number of study weeks.</summary>
+</entry>
+<entry xml:lang="zh-Hans">
+<id>https://jason-shen2.github.io/catcasa-rental-data/term-budget/zh/</id>
+<title>米兰和博洛尼亚留学租房预算计算器，按人民币算一学期房租</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/term-budget/zh/"/>
+<updated>2026-12-28T06:54:00Z</updated>
+<published>2026-12-28T06:54:00Z</published>
+<summary>按独用卧室的挂牌中位数算，米兰付五个月约 26,252 元，博洛尼亚付六个月约 28,287 元。分别填两份合同要交几个月，再看每周要留多少钱。</summary>
+</entry>
+<entry xml:lang="zh-Hant">
+<id>https://jason-shen2.github.io/catcasa-rental-data/term-budget/zh-hant/</id>
+<title>東京與米蘭交換生租屋預算，換算港幣及每週租金</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/term-budget/zh-hant/"/>
+<updated>2026-12-28T06:54:00Z</updated>
+<published>2026-12-28T06:54:00Z</published>
+<summary>以獨用睡房的放租叫價中位數試算，東京付六期約 13,647 港元，米蘭付五期約 30,806 港元。可按兩份租約分別調整期數。</summary>
+</entry>
+<entry xml:lang="fr">
+<id>https://jason-shen2.github.io/catcasa-rental-data/term-budget/fr/</id>
+<title>Loyer étudiant à Lille et Lyon en dollars canadiens</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/term-budget/fr/"/>
+<updated>2026-12-28T06:54:00Z</updated>
+<published>2026-12-28T06:54:00Z</published>
+<summary>Au loyer médian affiché pour une chambre, six mensualités à Lille représentent environ 4 793 $ CA et cinq à Lyon 4 570 $ CA. Adaptez les deux durées à vos contrats.</summary>
+</entry>
+<entry xml:lang="de">
+<id>https://jason-shen2.github.io/catcasa-rental-data/term-budget/de/</id>
+<title>Semesterbudget in Franken für Studios in München und Wien</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/term-budget/de/"/>
+<updated>2026-12-28T06:54:00Z</updated>
+<published>2026-12-28T06:54:00Z</published>
+<summary>Beim Median der Inserate kosten fünf Monatsmieten für ein Münchner Studio rund 7’492 Franken. Sechs in Wien kosten rund 7’364 Franken. Vergleiche die Laufzeiten deiner Angebote.</summary>
+</entry>
+<entry xml:lang="it">
+<id>https://jason-shen2.github.io/catcasa-rental-data/term-budget/it/</id>
+<title>Affitto per un semestre a Barcellona e Valencia</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/term-budget/it/"/>
+<updated>2026-12-28T06:54:00Z</updated>
+<published>2026-12-28T06:54:00Z</published>
+<summary>Con gli affitti mediani richiesti per una stanza singola, cinque mensilità a Barcellona costano 3.950 €. A Valencia otto ne costano 3.800. Confronta le mensilità dovute con le settimane di borsa.</summary>
+</entry>
+<entry xml:lang="es">
+<id>https://jason-shen2.github.io/catcasa-rental-data/term-budget/es/</id>
+<title>Renta estudiantil en Valencia y Madrid en pesos mexicanos</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/term-budget/es/"/>
+<updated>2026-12-28T06:54:00Z</updated>
+<published>2026-12-28T06:54:00Z</published>
+<summary>Con las medianas anunciadas, siete mensualidades en Valencia suman unos 70,896 pesos mexicanos y cinco en Madrid, 74,094. Ajusta la duración de cada contrato.</summary>
+</entry>
+<entry xml:lang="pt-PT">
+<id>https://jason-shen2.github.io/catcasa-rental-data/term-budget/pt/</id>
+<title>Renda de quarto em Lisboa e no Porto em reais</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/term-budget/pt/"/>
+<updated>2026-12-28T06:54:00Z</updated>
+<published>2026-12-28T06:54:00Z</published>
+<summary>Pelas medianas anunciadas, cinco rendas de um quarto em Lisboa somam cerca de R$ 17.219. Seis rendas no Porto somam R$ 18.125. Experimente os prazos dos dois contratos.</summary>
+</entry>
+<entry xml:lang="ja">
+<id>https://jason-shen2.github.io/catcasa-rental-data/term-budget/ja/</id>
+<title>東京とグラナダの留学費用を円で比較する家賃計算機</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/term-budget/ja/"/>
+<updated>2026-12-28T06:54:00Z</updated>
+<published>2026-12-28T06:54:00Z</published>
+<summary>個室の募集賃料の中央値で試算すると、東京で6回払うと28万2,000円、グラナダで5回払うと27万7,136円です。支払い回数と授業週数を変えて比較できます。</summary>
+</entry>
+<entry xml:lang="ko">
+<id>https://jason-shen2.github.io/catcasa-rental-data/term-budget/ko/</id>
+<title>베를린과 뮌헨 교환학생 월세를 원화로 비교하기</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/term-budget/ko/"/>
+<updated>2026-12-28T06:54:00Z</updated>
+<published>2026-12-28T06:54:00Z</published>
+<summary>개인실 공고의 월세 중앙값을 적용하면 베를린 6개월은 약 585만 원, 뮌헨 5개월은 약 625만 원입니다. 계약별 월세 납부 횟수를 바꿔 보세요.</summary>
+</entry>
+<entry xml:lang="id">
+<id>https://jason-shen2.github.io/catcasa-rental-data/term-budget/id/</id>
+<title>Kalkulator sewa kamar di Paris dan Lyon dalam rupiah</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/term-budget/id/"/>
+<updated>2026-12-28T06:54:00Z</updated>
+<published>2026-12-28T06:54:00Z</published>
+<summary>Dengan median harga iklan, empat kali bayar sewa di Paris sekitar Rp84,1 juta. Tujuh kali bayar di Lyon sekitar Rp82,1 juta. Sesuaikan jumlah pembayaran dengan kontrak masing-masing.</summary>
+</entry>
+<entry xml:lang="nl">
+<id>https://jason-shen2.github.io/catcasa-rental-data/term-budget/nl/</id>
+<title>Kamerhuur in Elsene en Brussel per semester vergelijken</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/term-budget/nl/"/>
+<updated>2026-12-28T06:54:00Z</updated>
+<published>2026-12-28T06:54:00Z</published>
+<summary>De mediane vraaghuur maal vijf komt in Elsene uit op € 5.000 en in Brussel op € 5.115. Vergelijk twee looptijden en reken de huur om per studieweek.</summary>
+</entry>
 <entry xml:lang="en">
 <id>https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/</id>
 <title>Does your student room cover every night?</title>

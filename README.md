@@ -4,6 +4,12 @@
 
 CatCasa publishes first-party rental research, aggregate tables and offline checks. The core monthly rent tables cover 17 December 2026 UTC. The studies below use separate snapshots from 17–27 December. Report the date, home type and sample for each result. Listings can change and these samples cannot establish citywide rents.
 
+## Will my grant cover the whole rental period?
+
+[English](https://jason-shen2.github.io/catcasa-rental-data/term-budget/) · [简体中文](https://jason-shen2.github.io/catcasa-rental-data/term-budget/zh/) · [繁體中文](https://jason-shen2.github.io/catcasa-rental-data/term-budget/zh-hant/) · [Français](https://jason-shen2.github.io/catcasa-rental-data/term-budget/fr/) · [Deutsch](https://jason-shen2.github.io/catcasa-rental-data/term-budget/de/) · [Italiano](https://jason-shen2.github.io/catcasa-rental-data/term-budget/it/) · [Español](https://jason-shen2.github.io/catcasa-rental-data/term-budget/es/) · [Português](https://jason-shen2.github.io/catcasa-rental-data/term-budget/pt/) · [日本語](https://jason-shen2.github.io/catcasa-rental-data/term-budget/ja/) · [한국어](https://jason-shen2.github.io/catcasa-rental-data/term-budget/ko/) · [Bahasa Indonesia](https://jason-shen2.github.io/catcasa-rental-data/term-budget/id/) · [Nederlands](https://jason-shen2.github.io/catcasa-rental-data/term-budget/nl/)
+
+In the 26 December 2026 sample, a private room in Milan had a median asking rent of €735 a month. Madrid’s was €695. Five payments in Milan cost €495 less than six in Madrid. The [semester calculator](https://jason-shen2.github.io/catcasa-rental-data/term-budget/#compare) lets students compare 194 search areas and 30 currencies. It uses historical [European Central Bank reference rates](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261224.pdf). The [12 worked examples](docs/term-budget/comparisons.csv) include the contract assumptions, prices and sample sizes for each side. [Method and offline checks](term_budget/README.md).
+
 ## Can you stay in your room until the end of exams?
 
 [Check your dates](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/) · [Logement en échange](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/fr/) · [Semester und Wohnheim](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/de/) · [交换生住宿空档](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/zh/) · [Method and checks](semester_gaps/README.md)
