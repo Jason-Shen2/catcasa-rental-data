@@ -1,0 +1,39 @@
+{
+  "source": "Istat · Capacità degli esercizi ricettivi per tipo di esercizio · dati comunali",
+  "publisher": "Istituto nazionale di statistica (Istat)",
+  "year": 2025,
+  "accessed": "2026-12-28",
+  "licence_of_istat_observations": "https://creativecommons.org/licenses/by/4.0/",
+  "source_terms": "https://www.istat.it/note-legali/",
+  "source_metadata": "https://esploradati.istat.it/RefMeta/template/GenericMetadataTemplate.html?BaseUrlMDA=https%3A%2F%2Fesploradati.istat.it%2FMETADATA_API&lang=it&metadataSetId=MS_ISTAT_TOPMETA2&nodeId=DW&reportId=DCSC_TUR_C1",
+  "source_query": "https://esploradati.istat.it/SDMXWS/rest/data/IT1,122_54_DF_DCSC_TUR_1,1.0/A..NUM_EST+BEDS.N.ALL+DWELLINGS......?startPeriod=2025&endPeriod=2025",
+  "accept": "application/vnd.sdmx.data+csv;version=1.0.0;labels=both",
+  "source_sha256": "bfa43055ae546861f3fa9c807b3e5fe49ba1efed895b203d2667e9b7b7d004b4",
+  "source_observations": 32124,
+  "summary": "CatCasa selected and pivoted published municipal counts, kept the Istat dash in status fields and attached the 2025 area labels. The article calculates two separate shares.",
+  "limit": "Gross annual capacity, including seasonal establishments. No booking, occupancy, price, or current availability information. The DWELLINGS coverage changed in 2025.",
+  "units": [
+    "municipal establishments",
+    "municipal bed places"
+  ],
+  "geography": "2025 municipality codes. Treat the first field as a six-character string.",
+  "scope": "DWELLINGS includes business and non-business management in 2025. ALL covers all accommodation types.",
+  "municipalities": 7896,
+  "area_checks": 107,
+  "regional_checks": 20,
+  "status": {
+    "complete": 6973,
+    "holiday_marked": 473,
+    "all_marked": 450
+  },
+  "dash": "Istat marks a phenomenon that does not exist or did not occur. Values are left blank, never divided by a missing denominator.",
+  "published_country_counts": {
+    "holiday_establishments": 625369,
+    "all_establishments": 738751,
+    "holiday_bed_places": 3275706,
+    "all_bed_places": 7687036
+  },
+  "data_file": "istat-2025.csv",
+  "sha256": "11beede7e51539bf90ba53617e6430d07963df5ded0e37a86305118dc5291653",
+  "bytes": 375808
+}

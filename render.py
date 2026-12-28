@@ -22,6 +22,7 @@ from rent_fit import build as fit
 from tokyo_lines import build as tokyo_lines
 from semester_gaps import build as semester_gaps
 from term_budget import build as term_budget
+from italy_stays import build as italy_stays
 import milan_limits
 import vimodrone
 import sciesa
@@ -420,6 +421,14 @@ def home():
 {chart}
 <figcaption>All euro city samples with at least 10 room ads. Bar length shows the share within each sample. These are advertised rents and may exclude bills.</figcaption>
 </figure></section>
+<section class="block" id="italy-stays">
+<p class="kicker"><strong>Italy · 7,896 municipalities</strong><time datetime="2026-12-28">28 Dec 2026 · UTC</time></p>
+<h2><a href="italy-stays/en/">How much of Italy’s accommodation is in holiday rentals?</a></h2>
+<p>In 2025 holiday dwellings accounted for 84.7% of establishments and 42.6% of bed places. In Gaeta and Minturno, the order of the two towns changes when you switch from establishments to beds. Compare the two measures and ask in Italian how many people can sleep in the same flat.</p>
+<p><a href="italy-stays/en/#compare">Compare two municipalities →</a> · <a href="italy-stays/istat-2025.csv" download>Municipal data · CSV</a></p>
+<p><a href="italy-stays/" hreflang="it" lang="it">Italiano</a> · <a href="italy-stays/en/" hreflang="en" lang="en">English</a> · <a href="italy-stays/zh/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="italy-stays/de/" hreflang="de" lang="de">Deutsch</a> · <a href="italy-stays/fr/" hreflang="fr" lang="fr">Français</a> · <a href="italy-stays/es/" hreflang="es" lang="es">Español</a> · <a href="italy-stays/pt/" hreflang="pt-PT" lang="pt-PT">Português</a> · <a href="italy-stays/ja/" hreflang="ja" lang="ja">日本語</a> · <a href="italy-stays/nl/" hreflang="nl" lang="nl">Nederlands</a></p>
+<p class="rd-note">Source · Istat, 2025. CatCasa selected two categories and calculated shares. Annual capacity includes seasonal openings. Check availability with the property.</p>
+</section>
 <section class="block" id="term-budget">
 <p class="kicker"><strong>Eight countries · 30 currencies</strong><time datetime="2026-12-28">28 Dec 2026 · UTC</time></p>
 <h2><a href="term-budget/">Will $4,000 cover five rent payments in Milan or six in Madrid?</a></h2>
@@ -666,7 +675,7 @@ def atom_feed():
     fit_date = "2026-12-26T20:26:00Z"
     tokyo_date = "2026-12-27T16:28:00Z"
     semester_date = "2026-12-27T17:00:00Z"
-    revised = max(term_budget.STAMP, semester_date, tokyo_date, fit_date, edu_date, studio_date, max(i.get("revised", i.get("updated", first_release)) for i in NOTES))
+    revised = max(italy_stays.STAMP, term_budget.STAMP, semester_date, tokyo_date, fit_date, edu_date, studio_date, max(i.get("revised", i.get("updated", first_release)) for i in NOTES))
     parts = ['<?xml version="1.0" encoding="utf-8"?>',
              '<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">',
              f'<id>{BASE}#studies</id>',
@@ -675,6 +684,14 @@ def atom_feed():
              f'<link href="{BASE}" rel="alternate" type="text/html"/>',
              '<author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>',
              f'<updated>{revised}</updated>']
+    for k,values in enumerate(italy_stays.COPY):
+        lang=values['lang']
+        url=italy_stays.canonical(k)
+        parts.extend([f'<entry xml:lang="{lang}">',f'<id>{url}</id>',
+                      f'<title>{esc(values["title"])}</title>',
+                      f'<link rel="alternate" type="text/html" href="{url}"/>',
+                      f'<updated>{italy_stays.STAMP}</updated>', f'<published>{italy_stays.STAMP}</published>',
+                      f'<summary>{esc(values["intro"])}</summary>', '</entry>'])
     for k,lang in enumerate(term_budget.LANGS):
         values=term_budget.COPY[lang]
         url=term_budget.canonical(k)
@@ -770,6 +787,7 @@ if __name__ == "__main__":
     PAGES.extend(tokyo_lines.publish())
     PAGES.extend(semester_gaps.publish())
     PAGES.extend(term_budget.publish())
+    PAGES.extend(italy_stays.publish())
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sitemap.extend(f"<url><loc>{esc(url)}</loc></url>" for url in PAGES)
     sitemap.append("</urlset>")
