@@ -4,6 +4,14 @@
 
 CatCasa publishes first-party rental research, aggregate tables and offline checks. The core monthly rent tables cover 17 December 2026 UTC. The studies below use separate snapshots from 17–27 December. Report the date, home type and sample for each result. Listings can change and these samples cannot establish citywide rents.
 
+## Can an Erasmus+ grant cover five rent payments?
+
+[English](https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/) · [Français](https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/fr/) · [Nederlands](https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/nl/) · [Deutsch](https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/de/) · [Italiano](https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/it/) · [Español](https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/es/) · [Português](https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/pt/) · [简体中文](https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/zh/)
+
+For a regular 2026/27 study exchange from [Utrecht University](https://students.uu.nl/en/study-abroad/funding-and-grants/erasmus/erasmus-grants-for-studies), the monthly base rate reaches the median private-room asking rent in 9 of 154 foreign search areas. The maximum of 112 funded days covers five median payments in just one. The [calculator](https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/nl/#compare) compares eight sending universities and lets you substitute the amounts in your own agreement.
+
+[Eight examples](docs/erasmus-rent/examples.csv) · [Funding assumptions](docs/erasmus-rent/profiles.csv) · [All 1,855 calculations](docs/erasmus-rent/comparisons.csv) · [Sources and checks](erasmus/README.md)
+
 ## Holiday dwellings across 7,896 Italian municipalities
 
 [Italiano](https://jason-shen2.github.io/catcasa-rental-data/italy-stays/) · [English](https://jason-shen2.github.io/catcasa-rental-data/italy-stays/en/) · [简体中文](https://jason-shen2.github.io/catcasa-rental-data/italy-stays/zh/) · [Deutsch](https://jason-shen2.github.io/catcasa-rental-data/italy-stays/de/) · [Français](https://jason-shen2.github.io/catcasa-rental-data/italy-stays/fr/) · [Español](https://jason-shen2.github.io/catcasa-rental-data/italy-stays/es/) · [Português](https://jason-shen2.github.io/catcasa-rental-data/italy-stays/pt/) · [日本語](https://jason-shen2.github.io/catcasa-rental-data/italy-stays/ja/) · [Nederlands](https://jason-shen2.github.io/catcasa-rental-data/italy-stays/nl/)

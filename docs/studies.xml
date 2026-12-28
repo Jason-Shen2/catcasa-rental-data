@@ -5,7 +5,71 @@
 <link href="https://jason-shen2.github.io/catcasa-rental-data/studies.xml" rel="self" type="application/atom+xml"/>
 <link href="https://jason-shen2.github.io/catcasa-rental-data/" rel="alternate" type="text/html"/>
 <author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
-<updated>2026-12-28T07:42:00Z</updated>
+<updated>2026-12-28T13:31:00Z</updated>
+<entry xml:lang="en">
+<id>https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/</id>
+<title>Erasmus+ rent calculator for 2026/27 | Five months abroad</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/"/>
+<updated>2026-12-28T13:31:00Z</updated>
+<published>2026-12-28T13:31:00Z</published>
+<summary>For a KU Leuven student in Berlin, five monthly room payments of €682.50 come to €3,412.50. Five funded months at €419 leave €1,317.50 in rent to cover.</summary>
+</entry>
+<entry xml:lang="fr">
+<id>https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/fr/</id>
+<title>Bourse Erasmus+ de Lille et loyer à Madrid en 2026/27</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/fr/"/>
+<updated>2026-12-28T13:31:00Z</updated>
+<published>2026-12-28T13:31:00Z</published>
+<summary>Au départ de Lille, cinq mois d’études donnent ici trois mensualités de 225 €. Pour une chambre à 695 € par mois à Madrid, il reste 2 800 € de loyer après ces 675 € de bourse.</summary>
+</entry>
+<entry xml:lang="nl">
+<id>https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/nl/</id>
+<title>Erasmus+ in Milaan vanuit Utrecht | Huur en beurs 2026/27</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/nl/"/>
+<updated>2026-12-28T13:31:00Z</updated>
+<published>2026-12-28T13:31:00Z</published>
+<summary>Voor een kamer van € 735 per maand betaal je in vijf maanden € 3.675. Met de gewone Utrechtse limiet van 112 beursdagen voor Italië kom je uit op € 1.456 basisbeurs. Voor de huur blijft € 2.219 over.</summary>
+</entry>
+<entry xml:lang="de">
+<id>https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/de/</id>
+<title>Erasmus+ in Bologna | Miete und Zuschuss der Uni Wien 2026/27</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/de/"/>
+<updated>2026-12-28T13:31:00Z</updated>
+<published>2026-12-28T13:31:00Z</published>
+<summary>Fünf Monatsmieten für ein WG-Zimmer zu je 660 € ergeben 3.300 €. Bei der Hauptvergabe der Universität Wien decken 115 geförderte Tage zu 520 € im Monat rechnerisch 1.993,33 €. Für die Miete fehlen noch 1.306,67 €.</summary>
+</entry>
+<entry xml:lang="it">
+<id>https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/it/</id>
+<title>Erasmus+ da Bologna a Lisbona | Borsa e affitto 2026/27</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/it/"/>
+<updated>2026-12-28T13:31:00Z</updated>
+<published>2026-12-28T13:31:00Z</published>
+<summary>Con cinque canoni da 570 € il totale è 2.850 €. Se l’Università di Bologna riconosce tutti e cinque i mesi a 350 € ciascuno, il contributo UE copre 1.750 €. Restano 1.100 € di affitto.</summary>
+</entry>
+<entry xml:lang="es">
+<id>https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/es/</id>
+<title>Erasmus+ de la UPV/EHU a Lille | Alquiler y ayuda 2026/27</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/es/"/>
+<updated>2026-12-28T13:31:00Z</updated>
+<published>2026-12-28T13:31:00Z</published>
+<summary>Cinco mensualidades de 520 € suman 2.600 €. Con cuatro meses de ayuda ordinaria de 350 €, el límite previsto en la convocatoria de la UPV/EHU para un cuatrimestre, quedarían 1.200 € de alquiler por cubrir.</summary>
+</entry>
+<entry xml:lang="pt-PT">
+<id>https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/pt/</id>
+<title>Erasmus+ de Lisboa para Valência | Bolsa e renda em 2026/27</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/pt/"/>
+<updated>2026-12-28T13:31:00Z</updated>
+<published>2026-12-28T13:31:00Z</published>
+<summary>Com uma renda de 475 € por mês, cinco pagamentos somam 2 375 €. Numa simulação de 90 dias financiados a 450 € por mês, a bolsa soma 1 350 €. Ficam 1 025 € de renda por cobrir.</summary>
+</entry>
+<entry xml:lang="zh-Hans">
+<id>https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/zh/</id>
+<title>Erasmus+ 交换租房预算计算器 | 2026/27 学年房租与补助</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/zh/"/>
+<updated>2026-12-28T13:31:00Z</updated>
+<published>2026-12-28T13:31:00Z</published>
+<summary>从柏林自由大学去波尔图交换，按每月 540 欧元的基础标准，假设获批 90 天，共 1,620 欧元。按独用卧室挂牌月租中位数 500 欧元付五次，房租共 2,500 欧元，仍差 880 欧元。</summary>
+</entry>
 <entry xml:lang="it">
 <id>https://jason-shen2.github.io/catcasa-rental-data/italy-stays/</id>
 <title>Case vacanza in Italia · Dati 2025 per comune</title>

@@ -23,6 +23,7 @@ from tokyo_lines import build as tokyo_lines
 from semester_gaps import build as semester_gaps
 from term_budget import build as term_budget
 from italy_stays import build as italy_stays
+from erasmus import build as erasmus
 import milan_limits
 import vimodrone
 import sciesa
@@ -421,6 +422,13 @@ def home():
 {chart}
 <figcaption>All euro city samples with at least 10 room ads. Bar length shows the share within each sample. These are advertised rents and may exclude bills.</figcaption>
 </figure></section>
+<section class="block" id="erasmus-rent">
+<p class="kicker"><strong>Study abroad</strong><time datetime="2026-12-28">28 Dec 2026</time></p>
+<h2><a href="erasmus-rent/">Can an Erasmus+ grant cover five rent payments?</a></h2>
+<p>At Utrecht University’s standard 2026/27 maximum of 112 funded days, the basic grant for Italy works out to €1,456. Five months at Milan’s private-room median come to €3,675. Compare eight sending universities with asking rents in seven EU countries or enter the figures on your own agreement.</p>
+<p><a href="erasmus-rent/#compare">Check a lease →</a> · <a href="erasmus-rent/examples.csv" download>Eight examples · CSV</a> · <a href="erasmus-rent/#universities">University sources</a></p>
+<p><a href="erasmus-rent/" hreflang="en" lang="en">English</a> · <a href="erasmus-rent/fr/" hreflang="fr" lang="fr">Français</a> · <a href="erasmus-rent/nl/" hreflang="nl" lang="nl">Nederlands</a> · <a href="erasmus-rent/de/" hreflang="de" lang="de">Deutsch</a> · <a href="erasmus-rent/it/" hreflang="it" lang="it">Italiano</a> · <a href="erasmus-rent/es/" hreflang="es" lang="es">Español</a> · <a href="erasmus-rent/pt/" hreflang="pt-PT" lang="pt-PT">Português</a> · <a href="erasmus-rent/zh/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></p>
+</section>
 <section class="block" id="italy-stays">
 <p class="kicker"><strong>Italy · 7,896 municipalities</strong><time datetime="2026-12-28">28 Dec 2026 · UTC</time></p>
 <h2><a href="italy-stays/en/">How much of Italy’s accommodation is in holiday rentals?</a></h2>
@@ -675,7 +683,7 @@ def atom_feed():
     fit_date = "2026-12-26T20:26:00Z"
     tokyo_date = "2026-12-27T16:28:00Z"
     semester_date = "2026-12-27T17:00:00Z"
-    revised = max(italy_stays.STAMP, term_budget.STAMP, semester_date, tokyo_date, fit_date, edu_date, studio_date, max(i.get("revised", i.get("updated", first_release)) for i in NOTES))
+    revised = max(erasmus.STAMP, italy_stays.STAMP, term_budget.STAMP, semester_date, tokyo_date, fit_date, edu_date, studio_date, max(i.get("revised", i.get("updated", first_release)) for i in NOTES))
     parts = ['<?xml version="1.0" encoding="utf-8"?>',
              '<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">',
              f'<id>{BASE}#studies</id>',
@@ -684,6 +692,14 @@ def atom_feed():
              f'<link href="{BASE}" rel="alternate" type="text/html"/>',
              '<author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>',
              f'<updated>{revised}</updated>']
+    for k,lang in enumerate(erasmus.LANGS):
+        values=erasmus.COPY[lang]
+        url=erasmus.canonical(k)
+        parts.extend([f'<entry xml:lang="{lang}">',f'<id>{url}</id>',
+                      f'<title>{esc(values["title"])}</title>',
+                      f'<link rel="alternate" type="text/html" href="{url}"/>',
+                      f'<updated>{erasmus.STAMP}</updated>', f'<published>{erasmus.STAMP}</published>',
+                      f'<summary>{esc(values["intro"])}</summary>', '</entry>'])
     for k,values in enumerate(italy_stays.COPY):
         lang=values['lang']
         url=italy_stays.canonical(k)
@@ -788,6 +804,7 @@ if __name__ == "__main__":
     PAGES.extend(semester_gaps.publish())
     PAGES.extend(term_budget.publish())
     PAGES.extend(italy_stays.publish())
+    PAGES.extend(erasmus.publish())
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sitemap.extend(f"<url><loc>{esc(url)}</loc></url>" for url in PAGES)
     sitemap.append("</urlset>")

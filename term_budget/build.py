@@ -181,6 +181,20 @@ def build(k, all_rows):
 <p>Over 18 weeks that gives you £3,240. Five Milan payments use £3,076.64, leaving £163.36 before bills. Six Madrid payments cost £3,491.04, a shortfall of £251.04 on rent alone.</p>
 <a href="#unit=room&amp;a=milan&amp;ma=5&amp;b=madrid&amp;mb=6&amp;w=18&amp;fx=GBP" data-gbp>Run the example in pounds ↑</a></div>"""
     atlas=SITE+'/'+target+'/rent-atlas'
+    grant_lang,grant_label,grant_path={
+        'en': ('en','Compare Erasmus+ grants and rent',''),
+        'fr': ('fr','Bourse Erasmus+ et loyer','fr/'),
+        'it': ('it','Borsa Erasmus+ e affitto','it/'),
+        'nl': ('nl','Erasmus+ en kamerhuur','nl/'),
+        'de': ('de','Erasmus+ Zuschuss und Miete','de/'),
+        'zh-Hans': ('zh-Hans','Erasmus+ 交换补助和房租','zh/'),
+        'es': ('es','Ayuda Erasmus+ y alquiler','es/'),
+        'pt-PT': ('pt-PT','Bolsa Erasmus+ e renda','pt/'),
+        'zh-Hant': ('zh-Hans','Erasmus+ 交換補助與房租（簡體中文）','zh/'),
+        'ja': ('en','Erasmus+ 奨学金と家賃の比較（英語）',''),
+        'ko': ('en','Erasmus+ 지원금과 월세 비교 (영어)',''),
+        'id': ('en','Bandingkan dana Erasmus+ dan sewa (bahasa Inggris)','')
+    }[lang]
     actual=SITE+('' if target=='zh' else '/'+target)+'/guides/rent-comparison'
     currencies=(set([fx])|{r['currency'] for r in chosen.values()})-{'EUR'}
     rate_text=' · '.join([f'{v} {RATES[v]}' for v in sorted(currencies)])
@@ -267,6 +281,7 @@ def build(k, all_rows):
 <p><a href="{atlas}" hreflang="{target}">CatCasa Rent Atlas</a> · 2026-12-26 UTC<br>
 <a href="{SOURCE}.csv">{ui['snapshots']} · CSV</a> / <a href="{SOURCE}.meta.json">JSON</a></p>
 <p><a href="{ECB['pdf']}">European Central Bank · {ui['rates']} · PDF</a><br>2026-12-24 · <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html">ECB</a></p>
+<p><a href="{HOME}erasmus-rent/{grant_path}" hreflang="{grant_lang}">{grant_label} · 2026/27 ↗</a></p>
 <p><a href="{prefix}comparisons.csv" download>12 × {ui['example']} · CSV ↓</a><br>
 <a href="{CODE}">GitHub · Python / JavaScript</a>
 </p></div></section>
