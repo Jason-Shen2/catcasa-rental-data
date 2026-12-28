@@ -2,7 +2,15 @@
 
 [Read the studies](https://jason-shen2.github.io/catcasa-rental-data/) · [Explore budget counts](https://jason-shen2.github.io/catcasa-rental-data/explore.html) · [Read the methods](https://jason-shen2.github.io/catcasa-rental-data/methods.html)
 
-CatCasa publishes first-party rental research, aggregate tables and offline checks. The core monthly rent tables cover 17 December 2026 UTC. The studies below use separate snapshots from 17–27 December. Report the date, home type and sample for each result. Listings can change and these samples cannot establish citywide rents.
+CatCasa publishes first-party rental research, aggregate tables and offline checks. The core monthly rent tables cover 17 December 2026 UTC. The studies below use separate snapshots from 17–28 December. Report the date, home type and sample for each result. Listings can change and these samples cannot establish citywide rents.
+
+## Is two months’ rent enough for the first payment?
+
+[English](https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/) · [Italiano](https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/it/) · [Español](https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/es/) · [Português](https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/pt/) · [Français](https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/fr/) · [Deutsch](https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/de/) · [Nederlands](https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/nl/) · [简体中文](https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/zh/) · [日本語](https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/ja/)
+
+In the Milan private-room sample, 1,357 ads met an €800 monthly limit. Just 685 of them also met a €1,600 cap on rent plus the full deposit. Explore 27,376 matched ads in 101 groups, compare payment dates and see which figures change when small or unusual amounts are included.
+
+[101 groups](rent_deposit/pairs.csv) · [Country coverage](rent_deposit/coverage.csv) · [What we measured](rent_deposit/README.md)
 
 ## Can an Erasmus+ grant cover five rent payments?
 

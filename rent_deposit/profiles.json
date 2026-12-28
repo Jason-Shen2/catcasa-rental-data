@@ -1,0 +1,137 @@
+[
+  {
+    "lang": "en",
+    "name": "English",
+    "slug": "",
+    "site": "en",
+    "id": "milan",
+    "sample": [
+      740,
+      1100,
+      1100,
+      60,
+      1600
+    ],
+    "contrast": "lyon"
+  },
+  {
+    "lang": "it",
+    "name": "Italiano",
+    "slug": "it",
+    "site": "it",
+    "id": "rome",
+    "sample": [
+      690,
+      1000,
+      1000,
+      70,
+      1400
+    ],
+    "contrast": "milan"
+  },
+  {
+    "lang": "es",
+    "name": "Español",
+    "slug": "es",
+    "site": "en",
+    "id": "madrid",
+    "sample": [
+      680,
+      810,
+      810,
+      40,
+      1400
+    ],
+    "contrast": "barcelona"
+  },
+  {
+    "lang": "pt-PT",
+    "name": "Português",
+    "slug": "pt",
+    "site": "en",
+    "id": "porto",
+    "sample": [
+      490,
+      450,
+      450,
+      35,
+      1000
+    ],
+    "contrast": "lisbon"
+  },
+  {
+    "lang": "fr",
+    "name": "Français",
+    "slug": "fr",
+    "site": "fr",
+    "id": "lyon",
+    "sample": [
+      590,
+      830,
+      830,
+      80,
+      1200
+    ],
+    "contrast": "lille"
+  },
+  {
+    "lang": "de",
+    "name": "Deutsch",
+    "slug": "de",
+    "site": "en",
+    "id": "berlin",
+    "sample": [
+      660,
+      960,
+      320,
+      55,
+      1400
+    ],
+    "contrast": "munich"
+  },
+  {
+    "lang": "nl",
+    "name": "Nederlands",
+    "slug": "nl",
+    "site": "en",
+    "id": "valencia",
+    "sample": [
+      490,
+      540,
+      540,
+      20,
+      1000
+    ],
+    "contrast": "bruxelles"
+  },
+  {
+    "lang": "zh-Hans",
+    "name": "简体中文",
+    "slug": "zh",
+    "site": "zh",
+    "id": "barcelona",
+    "sample": [
+      780,
+      860,
+      860,
+      50,
+      1600
+    ],
+    "contrast": "madrid"
+  },
+  {
+    "lang": "ja",
+    "name": "日本語",
+    "slug": "ja",
+    "site": "en",
+    "id": "paris",
+    "sample": [
+      1050,
+      1200,
+      1200,
+      80,
+      2200
+    ],
+    "contrast": "lille"
+  }
+]

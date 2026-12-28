@@ -1,0 +1,42 @@
+{
+  "DE": {
+    "name": "Gesetze im Internet · BGB \u00a7 551 Abs. 2",
+    "url": "https://www.gesetze-im-internet.de/bgb/__551.html",
+    "match": "Teilzahlungen"
+  },
+  "FR": {
+    "name": "Service Public · Bail mobilité",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34759",
+    "match": "dépôt de garantie"
+  },
+  "ES": {
+    "name": "Boletín Oficial del Estado · LAU, art. 36",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-26003#a36",
+    "match": "fianza en metálico"
+  },
+  "IT": {
+    "name": "Università di Bologna · Costo della vita",
+    "url": "https://www.unibo.it/it/studiare/vivere-luniversita-e-la-citta/vivere-in-citta/costo-della-vita-a-bologna",
+    "match": "spese"
+  },
+  "BE": {
+    "name": "Région de Bruxelles-Capitale · Garantie locative",
+    "url": "https://be.brussels/fr/logement/location/bail-dhabitation/garantie-locative",
+    "match": "garantie locative"
+  },
+  "PT": {
+    "name": "Autoridade Tributária e Aduaneira · Recibos de renda",
+    "url": "https://info.portaldasfinancas.gov.pt/pt/apoio_ao_contribuinte/Cidadaos/Casa_e_propriedades/Arrendamento/Recibos/Paginas/default.aspx",
+    "match": "adiantamento"
+  },
+  "AT": {
+    "name": "Stadt Wien · Wohnungsmiete in Wien",
+    "url": "https://www.wien.gv.at/video/4460/Wohnungsmiete-in-Wien",
+    "match": "Ablöse"
+  },
+  "JP": {
+    "name": "JASSO · Study in Japan",
+    "url": "https://www.studyinjapan.go.jp/en/life/accomodation/",
+    "match": "rei-kin"
+  }
+}

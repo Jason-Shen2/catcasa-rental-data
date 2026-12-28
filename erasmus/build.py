@@ -41,6 +41,10 @@ def page(k,rows):
     v=outputs(p,r)
     fmt=lambda q:show(q,lang)
     target=native(k)
+    dep=ROOT+'rent-deposit/'+(p['slug']+'/' if p['slug'] else '')
+    next_title={'en':'First month and security deposit','it':'Primo canone e deposito cauzionale',
+        'fr':'Premier loyer et dépôt de garantie','de':'Erste Miete und Kaution','nl':'Eerste huur en borg',
+        'es':'Primer mes y fianza','pt-PT':'Primeira renda e caução','zh-Hans':'首月租金与全额押金'}[lang]
     reader=lang.split('-')[0]
     def lang_tag(code):
         return ' · '+code.upper() if code!=reader else ''
@@ -227,6 +231,7 @@ def page(k,rows):
 <footer><div class="box">
 <p>{u['cite']} · CatCasa, <a href="{url}"><cite>{esc(u['title'])}</cite></a>, <time datetime="{DATE}">{DATE}</time>.</p>
 <p>{esc(u['foot'])}</p>
+<p><a href="{dep}" hreflang="{lang}">{esc(next_title)} →</a></p>
 <a href="#compare">{u['top']} ↑</a></div>
 </footer></body></html>
 """
