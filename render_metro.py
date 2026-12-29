@@ -1,5 +1,6 @@
 # Static guide builder. Uses Python 3.9+, CSV, and local route geometry.
 import json,csv,math,sys,re
+import campus_revision
 from pathlib import Path
 from html import escape as e
 from urllib.parse import urljoin
@@ -131,7 +132,7 @@ def render(q):
     downloads=''.join(f'<a href="{f}" download>{t} <span>CSV</span></a>' for f,t in zip(tables,q['files']))
     also=''.join(f'<a href="{h}">{t}</a>' for h,t in zip(more,q['more']))
     org={'@type':'Organization','name':'CatCasa','url':'https://catcasa.io/'}
-    ld=json.dumps({'@context':'https://schema.org','@type':'Article','url':u,'mainEntityOfPage':u,'headline':q['intro'],'description':q['desc'],'author':org,'publisher':org,'inLanguage':lang,'isBasedOn':[base+t for t in ['line-groups.csv','milan-filters.csv','common-ads.csv','line-pairs.csv']],'about':{'@type':'City','name':'Milano'},'citation':repo+'methods.html'},ensure_ascii=False)
+    ld=json.dumps({'@context':'https://schema.org','@type':'Article','dateModified':campus_revision.EDITED,'url':u,'mainEntityOfPage':u,'headline':q['intro'],'description':q['desc'],'author':org,'publisher':org,'inLanguage':lang,'isBasedOn':[base+t for t in ['line-groups.csv','milan-filters.csv','common-ads.csv','line-pairs.csv']],'about':{'@type':'City','name':'Milano'},'citation':repo+'methods.html'},ensure_ascii=False)
     return f'''<!doctype html>
 <html lang="{lang}">
 <head>
@@ -201,5 +202,5 @@ def render(q):
 </body></html>
 '''
 for page in pages:
-    (dist/page['file']).write_text(render(page),encoding='utf8')
+    (dist/page['file']).write_text(campus_revision.annotate('metro/'+page['file'],render(page)),encoding='utf8')
 print("Wrote three editions",len(data),"rent settings")

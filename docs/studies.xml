@@ -5,7 +5,7 @@
 <link href="https://jason-shen2.github.io/catcasa-rental-data/studies.xml" rel="self" type="application/atom+xml"/>
 <link href="https://jason-shen2.github.io/catcasa-rental-data/" rel="alternate" type="text/html"/>
 <author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
-<updated>2026-12-28T16:10:00Z</updated>
+<updated>2026-12-29T08:30:41Z</updated>
 <entry xml:lang="en">
 <id>https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/</id>
 <title>Milan rent and deposits | 78 European areas | CatCasa</title>
@@ -402,7 +402,7 @@
 <id>https://jason-shen2.github.io/catcasa-rental-data/milan-naba-ied-sciesa.html</id>
 <title>米兰 NABA 和 IED Sciesa 的单间月租差 €15，少一条挂牌会怎样？</title>
 <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/milan-naba-ied-sciesa.html"/>
-<updated>2026-12-19T00:23:00Z</updated>
+<updated>2026-12-29T08:30:41Z</updated>
 <published>2026-12-19T00:23:00Z</published>
 <summary>NABA 的 7 条单间挂牌月租中位数为 €850，IED Sciesa 的 8 条为 €835。从 IED 较低的 4 条报价中任意去掉一条，IED 的中位数就会超过 NABA。 CatCasa 根据 2026 年 12 月 17 日的公开汇总表计算，保持 NABA 样本不变。挂牌价不能代表成交价或今天的空房。</summary>
 </entry>
@@ -418,7 +418,7 @@
 <id>https://jason-shen2.github.io/catcasa-rental-data/milan-campus-budgets.html</id>
 <title>米兰找单间，NABA 和 IED 哪边值得多留 50 欧元？</title>
 <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/milan-campus-budgets.html"/>
-<updated>2026-12-18T22:48:00Z</updated>
+<updated>2026-12-29T08:30:41Z</updated>
 <published>2026-12-18T22:48:00Z</published>
 <summary>两个校区都限每月 800 欧元，合并后有 7 条不同的单间挂牌。只把 NABA 的上限提到 850 欧元，结果增至 8 条。只放宽 IED Sciesa，仍是 7 条。 CatCasa 统计了 2026 年 12 月 17 日各校区直线两公里内的历史挂牌，无法据此判断今天的空房。</summary>
 </entry>
@@ -442,7 +442,7 @@
 <id>https://jason-shen2.github.io/catcasa-rental-data/milan-campus-after-metro.html</id>
 <title>After a Milan metro search, how many room ads does a campus search add?</title>
 <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/milan-campus-after-metro.html"/>
-<updated>2026-12-18T21:01:00Z</updated>
+<updated>2026-12-29T08:30:41Z</updated>
 <published>2026-12-18T21:01:00Z</published>
 <summary>M2 found 16 room ads. A second search within 2 km of Bocconi found nine, seven of them already on M2. That adds two IDs and brings the combined list to 18. CatCasa compared 13 campuses with five metro lines in a 17 December 2026 snapshot of 56 Milan room ads.</summary>
 </entry>
@@ -506,9 +506,9 @@
 <id>https://jason-shen2.github.io/catcasa-rental-data/milan-trois-ecoles.html</id>
 <title>À Milan, trois recherches près des écoles donnent 21 résultats. Combien reste-t-il d’annonces ?</title>
 <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/milan-trois-ecoles.html"/>
-<updated>2026-12-17T20:40:20Z</updated>
+<updated>2026-12-29T08:30:41Z</updated>
 <published>2026-12-17T20:40:20Z</published>
-<summary>Dans le relevé de CatCasa, les filtres IED Sciesa, Marangoni Design et Conservatorio Giuseppe Verdi renvoient respectivement huit, sept et six annonces de chambre. Après suppression des doublons, il reste neuf identifiants. Six figurent dans les trois recherches. CatCasa a relevé les annonces publiques de chambres Spacest pour des séjours longs le 17 décembre 2026 UTC. Les filtres couvrent un rayon de 2 km à vol d’oiseau. Deux identifiants distincts peuvent désigner le même logement. Le relevé ne mesure pas les disponibilités actuelles.</summary>
+<summary>Le 17 décembre 2026, CatCasa a compté huit annonces de chambre près de l’IED Sciesa, sept autour de l’ancien site de Marangoni Design (via Cerva 24) et six près du Conservatorio Giuseppe Verdi. Sur neuf annonces distinctes, six figurent dans les trois recherches. CatCasa a relevé les annonces publiques de chambres Spacest pour des séjours longs le 17 décembre 2026 UTC. Les filtres couvrent un rayon de 2 km à vol d’oiseau. Deux identifiants distincts peuvent désigner le même logement. Le relevé ne mesure pas les disponibilités actuelles.</summary>
 </entry>
 <entry xml:lang="zh-Hans">
 <id>https://jason-shen2.github.io/catcasa-rental-data/bocconi-naba.html</id>
@@ -610,9 +610,9 @@
 <id>https://jason-shen2.github.io/catcasa-rental-data/milan-design-rooms.html</id>
 <title>米兰学设计，单间预算从 800 欧元加到 850 欧元有多大用？</title>
 <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/milan-design-rooms.html"/>
-<updated>2026-12-19T01:19:04Z</updated>
+<updated>2026-12-29T08:30:41Z</updated>
 <published>2026-12-17T18:52:41Z</published>
-<summary>单间月租上限从 800 欧元提高到 850 欧元，只有 NABA 附近的挂牌从 3 条增至 4 条。IED Sciesa 仍为 4 条，马兰欧尼设计学院和威尔第音乐学院各自仍为 2 条。四个搜索范围可能重叠。 数据来自 CatCasa 于 2026 年 12 月 17 日公开展示的 Spacest 长租挂牌。每个搜索内按挂牌编号去重。样本较小，具体房间是否可租、费用包含哪些项目，需要逐条确认。</summary>
+<summary>2026 年 12 月 17 日的单间样本中，月租上限从 800 欧元调到 850 欧元后，NABA 附近从 3 条增至 4 条。IED Sciesa 仍为 4 条，马兰欧尼设计学院旧址 Via Cerva 24 和威尔第音乐学院各为 2 条。四个搜索范围可能重叠。 数据来自 CatCasa 于 2026 年 12 月 17 日公开展示的 Spacest 长租挂牌。每个搜索内按挂牌编号去重。样本较小，具体房间是否可租、费用包含哪些项目，需要逐条确认。</summary>
 </entry>
 <entry xml:lang="de">
 <id>https://jason-shen2.github.io/catcasa-rental-data/berlin-warmmiete.html</id>

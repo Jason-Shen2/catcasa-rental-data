@@ -209,6 +209,10 @@
       "properties": {
         "name": "Marangoni Design",
         "campus": "marangoni-design",
+        "historical_search_centre": true,
+        "scope_note": "This marker is the centre of the historical CatCasa search at Via Cerva 24 on 17 December 2026. The school now lists Via Pietro Verri 4.",
+        "source_address": "https://www.istitutomarangoni.com/en/milano-school-of-design-pre-arrival",
+        "current_area": "https://catcasa.io/en/milan/near-marangoni-design",
         "area": "Marangoni - Design",
         "date_utc": "2026-12-17",
         "radius_metres": 2000,

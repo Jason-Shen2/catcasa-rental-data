@@ -1,6 +1,7 @@
 """Build the static documentation from the checked aggregate tables. Python 3.9+."""
 import json
 import campus_map
+import campus_revision
 from reading_links import reading_link
 import table_metadata
 import rent_limit
@@ -72,6 +73,10 @@ RENTS, CAPS = verify()
 PAIRS = {(r["line_a"], r["line_b"], int(r["ceiling_eur"])): r for r in read("milan-line-pairs")}
 NOTES = json.loads((ROOT / "notes.json").read_text(encoding="utf-8")) + [ostuni.NOTE] + classrooms.NOTES + [valencia.NOTE, v1.NOTE, cash.NOTE, family.NOTE, cross.NOTE, bus.NOTE, paris_budget.NOTE, milan_limits.NOTE, vimodrone.NOTE, sciesa.NOTE]
 
+for note in NOTES:
+    if note["slug"] + ".html" in campus_revision.TARGETS:
+        note["revised"] = max(campus_revision.EDITED, note.get("revised", ""))
+
 
 def as_json(value):
     return json.dumps(value, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
@@ -86,6 +91,8 @@ def page(filename, title, description, body, language="en", schema=None):
         schema = {"@type": "WebPage", "name": title}
     schema = {"@context": "https://schema.org", "url": url, "inLanguage": language,
               "description": description, "publisher": ORG, "datePublished": DATE, **schema}
+    if filename in campus_revision.TARGETS or filename == "index.html":
+        schema["dateModified"] = max(schema.get("dateModified", ""), campus_revision.EDITED)
     _, studies, explore, methods, data, _, date = WORDS[language]
     def link(path, label):
         current = ' aria-current="page"' if path == target else ""
@@ -163,7 +170,7 @@ def page(filename, title, description, body, language="en", schema=None):
 <a href="./#studies">{studies}</a><a href="methods.html">{methods}</a><a href="studies.xml">Atom</a><a href="{REPO}">GitHub ↗</a></footer>
 </body></html>
 """
-    (DOCS / filename).write_text(content, encoding="utf-8")
+    (DOCS / filename).write_text(campus_revision.annotate(filename, content), encoding="utf-8")
 
 
 def money(amount, lang="en", currency="EUR"):
@@ -810,4 +817,8 @@ if __name__ == "__main__":
     sitemap.append("</urlset>")
     (DOCS / "sitemap.xml").write_text("\n".join(sitemap) + "\n", encoding="utf-8")
     (DOCS / ".nojekyll").touch()
-    print(f"Wrote {len(PAGES)} HTML pages and sitemap.xml.")
+    from rent_deposit import build as deposits
+    from rent_deposit.attach import attach
+    deposits.build()
+    attach()
+    print(f"Wrote {len(PAGES) + len(deposits.PROFILES)} HTML pages and sitemap.xml.")

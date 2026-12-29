@@ -1,0 +1,33 @@
+.campus-revision {
+  max-width: 74ch;
+  margin: 1.35rem 0;
+  padding: 1rem clamp(.8rem, 2vw, 1.45rem);
+  background: #eef4ec;
+  color: #193939;
+  border-left: 4px solid #276556;
+  overflow-wrap: anywhere;
+  font: 1rem/1.58 system-ui, sans-serif;
+  letter-spacing: normal;
+  text-align: start;
+}
+.campus-revision p {
+  margin: .25rem 0;
+  color: inherit;
+  font: inherit;
+}
+.campus-revision a {
+  display: inline-block;
+  margin-inline-end: 1.1rem;
+  padding-block: .45rem;
+  max-width: 100%;
+  color: #004b46;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+.campus-revision a:focus-visible { outline: 3px solid #99431e; outline-offset: 3px }
+html:lang(en) .campus-revision.school-switch:not(:lang(en)),
+html:lang(zh) .campus-revision.school-switch:not(:lang(zh)),
+html:lang(it) .campus-revision.school-switch:not(:lang(it)) { display: none }
+@media print {
+  .campus-revision { break-inside: avoid; background: transparent; font-size: 10pt }
+}

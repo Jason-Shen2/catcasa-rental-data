@@ -322,6 +322,8 @@ On 17 December 2026 UTC, CatCasa checked the filter totals in both orders at 22:
 
 ## Milan campus map
 
+**Marangoni Design.** The 17 December 2026 sample used a 2 km circle around the former site at Via Cerva 24. This includes the historical map files and comparisons with other campuses and metro lines. On 29 December CatCasa moved the live search centre to [Via Pietro Verri 4](https://www.istitutomarangoni.com/en/milano-school-of-design-pre-arrival). Use the [current campus search](https://catcasa.io/en/milan/near-marangoni-design) to check new listings. The historical counts still refer to seven room ads. The downloadable files contain search centres only.
+
 [Compare any two campuses](https://jason-shen2.github.io/catcasa-rental-data/milan-campus-map.html). The map uses local SVG and requires no account, trackers, external tiles or API keys. All 13 campus areas together returned 82 matches for 40 distinct ad IDs. Another 16 room ads appeared outside all 13 areas. The tables distinguish hits, ads in either search and ads in both searches.
 
 [Campus marker file](docs/data/milan-campus-rooms.geojson) · [Map app file](docs/data/milan-campus-rooms.kml). Search centres only. Coordinates © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). [Metro lines](docs/data/milan-transit.json) regrouped, rounded and cropped for the map, © [Comune di Milano / AMAT](https://dati.comune.milano.it/dataset/ds539_atm-percorsi-linee-metropolitane), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). These licences apply to the specified geographic data.

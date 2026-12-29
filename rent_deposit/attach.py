@@ -60,7 +60,8 @@ def attach():
 ''')
     if extra:
         assert len(extra)==len(PROFILES)
-        raw=re.sub(r'<updated>[^<]+</updated>',f'<updated>{EDITED}</updated>',raw,count=1)
+        edited=max(EDITED,ET.fromstring(raw).find('{*}updated').text)
+        raw=re.sub(r'<updated>[^<]+</updated>',f'<updated>{edited}</updated>',raw,count=1)
         raw=raw.replace('<entry ',''.join(extra)+'<entry ',1)
     urls=[e.text for e in ET.fromstring(sx).findall('{*}url/{*}loc')]
     ids=[e.find('{*}id').text for e in ET.fromstring(raw).findall('{*}entry')]
