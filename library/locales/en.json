@@ -1,0 +1,117 @@
+{
+  "title": "Rental data by city and home type | CatCasa",
+  "headline": "Find a rent figure you can cite",
+  "summary": "Check monthly asking rents for 194 search areas in eight countries. Copy a figure with its source or explore 25 downloadable tables.",
+  "research": "Rental research",
+  "language": "Language",
+  "browse": "Data library",
+  "block": "Rent Atlas",
+  "country": "Country",
+  "area": "Search area",
+  "unit": "Home type",
+  "stat": "Monthly asking rent",
+  "median": "Median",
+  "lower": "Lower quartile",
+  "upper": "Upper quartile",
+  "count": "Ads",
+  "select": "Choose a sample",
+  "cite": "Copy with source",
+  "share": "Share selection",
+  "copied": "Copied",
+  "manual": "Select and copy the text below",
+  "marketing": "View current rentals",
+  "allTokyo": "All Tokyo rentals",
+  "openStudy": "Read study",
+  "raw": "Original data",
+  "browseData": "Find a table",
+  "all": "All topics",
+  "price": "Rent",
+  "cash": "Move-in costs and budgets",
+  "transit": "Transport",
+  "results": "{n} studies",
+  "noResults": "No tables match both filters.",
+  "clear": "Reset filters",
+  "file": "File",
+  "rows": "Rows",
+  "checksum": "Check files",
+  "methods": "How to read the figures",
+  "index": "Table index",
+  "guide": "Study",
+  "permalink": "Copy link",
+  "csv": "CSV files",
+  "download": "Download selection",
+  "sourcelink": "Source",
+  "quote": "On 26 December 2026, CatCasa recorded {n} long-term rental ads in its {area} search area ({country}) for the category “{unit}”. The median monthly asking rent was {mid}. The middle half ranged from {lo} to {hi}.",
+  "note": "The area is a search filter. Different filters can overlap, and a home may appear in more than one ad. These figures describe listings in this sample only.",
+  "limits": "Asking rent can exclude bills and fees. Confirm the total, dates and availability with the provider.",
+  "jp": "The Tokyo sample covers private and shared bedrooms only. Current search opens all long-term rentals in Tokyo.",
+  "method": "The Atlas groups distinct ad IDs by area, home type and currency. Each group has at least 10 ads. Quartiles use linear interpolation between sorted amounts. All dates are in UTC.",
+  "notice": "A table row may represent a group, a filter combination or an example. Do not add rows or studies to count homes.",
+  "policy": "CatCasa publishes these tables. Check the terms of each source before reusing its data.",
+  "load": "All ten studies and their downloads are available below. Enable JavaScript to choose another sample.",
+  "menu": "The first date is when CatCasa observed the rent data. Open any file list for its column names and checksums.",
+  "switch": "A change in one filter can change the available home types.",
+  "unsupported": "Rental search opens in {lang}.",
+  "update": "This selection is unavailable. Showing the original example.",
+  "countries": {
+    "AT": "Austria",
+    "BE": "Belgium",
+    "DE": "Germany",
+    "ES": "Spain",
+    "FR": "France",
+    "IT": "Italy",
+    "JP": "Japan",
+    "PT": "Portugal"
+  },
+  "types": {
+    "room": "Private bedroom",
+    "shared-room": "Shared bedroom",
+    "studio": "Studio",
+    "apartment": "Apartment with bedrooms"
+  },
+  "studies": {
+    "atlas": [
+      "Rent Atlas by area",
+      "Monthly asking rents for 267 groups. Each row gives the sample size, median and quartiles. Japan covers two bedroom groups in Tokyo."
+    ],
+    "deposit": [
+      "First month and deposit",
+      "Compare the monthly rent and deposit from the same ad. The 101 groups cover seven European countries. Other moving costs are excluded."
+    ],
+    "campus": [
+      "Two lines near campus",
+      "Check how many ads two transport filters share around 19 campuses in Milan and Paris. A line tag cannot establish a direct trip."
+    ],
+    "areas": [
+      "Milan and Paris by area",
+      "Rent quartiles for 172 groups near campuses, along metro lines and in Paris districts. The study link opens the Bocconi example."
+    ],
+    "rail": [
+      "Tokyo station walks",
+      "See how a rent ceiling and a walk to the station change the overlap between two lines. Furnished apartments only. Ads can quote starting rents."
+    ],
+    "studio": [
+      "A room or a studio?",
+      "Compare private bedrooms and studios in 11 European search areas. Each category has at least 30 ads per area."
+    ],
+    "grants": [
+      "Erasmus+ and five rent payments",
+      "Compare five monthly rents with eight example funding arrangements. The calculations depend on the sending institution and do not establish eligibility."
+    ],
+    "stay": [
+      "Tokyo by length of stay",
+      "Explore standard charges for one to twelve months. Scenarios use the listed fee schedule and exclude individual offers."
+    ],
+    "metro": [
+      "Milan by campus or metro",
+      "Check 65 combinations of campus and line filters for rooms without a price cap. This uses the earlier campus reference points."
+    ],
+    "archive": [
+      "The original 36 markets",
+      "Nine historical tables on asking rents, budget limits and Milan searches. Keep this snapshot separate from the later Rent Atlas."
+    ]
+  },
+  "anyCountry": "All countries",
+  "topic": "Topic",
+  "preview": "The link opens your selection. Its preview shows the initial example for this language."
+}

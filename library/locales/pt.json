@@ -1,0 +1,117 @@
+{
+  "title": "Rendas por cidade e tipo de alojamento | Dados da CatCasa",
+  "headline": "Rendas com fonte para citar",
+  "summary": "Consulte as rendas mensais anunciadas em 194 zonas de pesquisa de oito países. Copie os valores com a fonte ou descarregue as 25 tabelas.",
+  "research": "Estudos de arrendamento",
+  "language": "Idioma",
+  "browse": "Dados",
+  "block": "Atlas das rendas",
+  "country": "País",
+  "area": "Zona de pesquisa",
+  "unit": "Tipo de alojamento",
+  "stat": "Renda mensal anunciada",
+  "median": "Mediana",
+  "lower": "Primeiro quartil",
+  "upper": "Terceiro quartil",
+  "count": "Anúncios",
+  "select": "Escolher amostra",
+  "cite": "Copiar com a fonte",
+  "share": "Partilhar seleção",
+  "copied": "Copiado",
+  "manual": "Selecione e copie o texto abaixo",
+  "marketing": "Ver anúncios atuais",
+  "allTokyo": "Todos os arrendamentos de longa duração em Tóquio",
+  "openStudy": "Ler estudo",
+  "raw": "Dados originais",
+  "browseData": "Encontrar uma tabela",
+  "all": "Todos os temas",
+  "price": "Rendas",
+  "cash": "Custos de entrada e orçamento",
+  "transit": "Transportes",
+  "results": "Estudos encontrados · {n}",
+  "noResults": "Nenhuma tabela corresponde aos dois filtros.",
+  "clear": "Limpar filtros",
+  "file": "Ficheiro",
+  "rows": "Linhas",
+  "checksum": "Verificar ficheiros",
+  "methods": "Como ler os dados",
+  "index": "Índice das tabelas",
+  "guide": "Estudo",
+  "permalink": "Copiar ligação",
+  "csv": "Ficheiros CSV",
+  "download": "Descarregar seleção",
+  "sourcelink": "Fonte",
+  "quote": "Em 26 de dezembro de 2026, a CatCasa registou {n} anúncios de arrendamento de longa duração na zona de pesquisa de {area} ({country}), na categoria «{unit}». A mediana da renda mensal anunciada era de {mid}. A metade central dos valores situava-se entre {lo} e {hi}.",
+  "note": "As zonas correspondem aos filtros da plataforma e podem sobrepor-se. Pode haver vários anúncios do mesmo alojamento. Os valores referem-se apenas à amostra.",
+  "limits": "A renda pode não incluir contas e outras despesas. Confirme o valor total, as datas e a disponibilidade com o anunciante.",
+  "jp": "Em Tóquio, a amostra só inclui quartos individuais e partilhados. A pesquisa abre todos os arrendamentos de longa duração em Tóquio.",
+  "method": "O Atlas agrupa os anúncios por zona, tipo e moeda. Cada identificador conta uma vez. Só se publicam grupos com pelo menos 10 anúncios. Os quartis resultam da interpolação linear das rendas ordenadas. As datas seguem a hora UTC.",
+  "notice": "Uma linha pode representar um grupo, uma combinação de filtros ou um exemplo. Somar linhas ou estudos pode contar o mesmo alojamento várias vezes.",
+  "policy": "A CatCasa publica estas tabelas. Consulte as condições de cada fonte antes de reutilizar os dados.",
+  "load": "Os dez estudos e ficheiros estão disponíveis abaixo. Ative o JavaScript para mudar de amostra.",
+  "menu": "A data indica quando se observaram as rendas. Expanda a lista de ficheiros para consultar os campos e os códigos de verificação.",
+  "switch": "As opções de alojamento dependem dos filtros selecionados.",
+  "unsupported": "Idioma da pesquisa · {lang}",
+  "update": "Seleção indisponível. É apresentado o exemplo inicial.",
+  "countries": {
+    "AT": "Áustria",
+    "BE": "Bélgica",
+    "DE": "Alemanha",
+    "ES": "Espanha",
+    "FR": "França",
+    "IT": "Itália",
+    "JP": "Japão",
+    "PT": "Portugal"
+  },
+  "types": {
+    "room": "Quarto individual",
+    "shared-room": "Quarto partilhado",
+    "studio": "Estúdio",
+    "apartment": "Apartamento com quarto separado"
+  },
+  "studies": {
+    "atlas": [
+      "Atlas das rendas por zona",
+      "Número de anúncios, mediana e quartis de 267 grupos. No Japão, os dados abrangem dois tipos de quarto em Tóquio."
+    ],
+    "deposit": [
+      "Primeira renda e caução",
+      "Renda e caução do mesmo anúncio em 101 grupos de sete países europeus. Outras despesas de entrada ficam de fora."
+    ],
+    "campus": [
+      "Duas linhas junto ao campus",
+      "Anúncios em comum em duas linhas de transporte perto de 19 polos em Milão e Paris. A linha indicada não garante uma viagem direta."
+    ],
+    "areas": [
+      "Zonas de Milão e Paris",
+      "Quartis de 172 grupos junto a universidades, linhas de metro e nos bairros de Paris. A ligação abre o exemplo da Bocconi."
+    ],
+    "rail": [
+      "Tóquio a pé até à estação",
+      "Varie o teto da renda e o tempo a pé para comparar anúncios em duas linhas. Só inclui apartamentos mobilados. Alguns preços são valores mínimos."
+    ],
+    "studio": [
+      "Quarto ou estúdio?",
+      "Quartos individuais e estúdios em 11 zonas europeias. Pelo menos 30 anúncios por categoria em cada zona."
+    ],
+    "grants": [
+      "Erasmus+ e cinco rendas",
+      "Compare cinco pagamentos com oito exemplos de apoio das instituições de origem. O cálculo não determina o direito à bolsa."
+    ],
+    "stay": [
+      "Duração da estadia em Tóquio",
+      "Simulações de um a doze meses com os encargos habituais publicados. Excluem propostas individuais."
+    ],
+    "metro": [
+      "Milão por campus ou metro",
+      "65 combinações de polos e linhas para quartos sem limite de renda. Usam-se os pontos de referência da recolha inicial."
+    ],
+    "archive": [
+      "Os primeiros 36 mercados",
+      "Nove tabelas históricas sobre rendas, orçamentos e pesquisas em Milão. Consulte esta amostra separadamente do Atlas posterior."
+    ]
+  },
+  "anyCountry": "Todos os países",
+  "topic": "Tema",
+  "preview": "A ligação abre a amostra escolhida. A pré-visualização mostra o exemplo inicial neste idioma."
+}

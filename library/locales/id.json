@@ -1,0 +1,117 @@
+{
+  "title": "Data sewa menurut kota dan jenis hunian | CatCasa",
+  "headline": "Temukan angka sewa yang bisa dikutip",
+  "summary": "Lihat harga sewa bulanan yang ditawarkan di 194 wilayah pencarian di delapan negara. Salin angka beserta sumbernya atau unduh data dari 25 tabel.",
+  "research": "Riset sewa",
+  "language": "Bahasa",
+  "browse": "Koleksi data",
+  "block": "Atlas sewa",
+  "country": "Negara",
+  "area": "Wilayah pencarian",
+  "unit": "Jenis hunian",
+  "stat": "Harga sewa yang ditawarkan per bulan",
+  "median": "Median",
+  "lower": "Kuartil bawah",
+  "upper": "Kuartil atas",
+  "count": "Iklan",
+  "select": "Pilih sampel",
+  "cite": "Salin beserta sumber",
+  "share": "Bagikan pilihan",
+  "copied": "Tersalin",
+  "manual": "Pilih dan salin teks di bawah ini",
+  "marketing": "Lihat iklan saat ini",
+  "allTokyo": "Semua iklan di Tokyo",
+  "openStudy": "Baca kajian",
+  "raw": "Data asli",
+  "browseData": "Cari tabel",
+  "all": "Semua topik",
+  "price": "Sewa",
+  "cash": "Biaya awal dan anggaran",
+  "transit": "Transportasi",
+  "results": "{n} kajian",
+  "noResults": "Tidak ada tabel yang memenuhi kedua kriteria.",
+  "clear": "Atur ulang filter",
+  "file": "Berkas",
+  "rows": "Baris",
+  "checksum": "Periksa berkas",
+  "methods": "Cara membaca angka",
+  "index": "Indeks tabel",
+  "guide": "Kajian",
+  "permalink": "Salin tautan",
+  "csv": "Berkas CSV",
+  "download": "Unduh pilihan",
+  "sourcelink": "Sumber",
+  "quote": "Pada 26 Desember 2026, CatCasa mencatat {n} iklan sewa jangka panjang untuk kategori “{unit}” di wilayah pencarian {area} ({country}). Median harga sewa bulanan yang ditawarkan sebesar {mid}. Separuh tengah penawaran berada di kisaran {lo} hingga {hi}.",
+  "note": "Wilayah pencarian ditentukan oleh filter. Beberapa wilayah bisa tumpang tindih dan satu hunian bisa muncul di lebih dari satu iklan. Angka ini hanya menggambarkan iklan dalam sampel.",
+  "limits": "Harga sewa belum tentu mencakup tagihan dan biaya lain. Pastikan biaya total, tanggal dan ketersediaan dengan penyedia.",
+  "jp": "Sampel Tokyo hanya mencakup kamar tidur pribadi dan kamar tidur bersama. Pencarian terkini menampilkan semua iklan sewa jangka panjang di Tokyo.",
+  "method": "Atlas mengelompokkan ID iklan unik menurut wilayah, jenis hunian dan mata uang. Setiap kelompok berisi sedikitnya 10 iklan. Kuartil dihitung dengan interpolasi linier atas harga yang sudah diurutkan. Semua tanggal menggunakan UTC.",
+  "notice": "Satu baris bisa mewakili satu kelompok, gabungan filter atau contoh. Jangan menjumlahkan baris atau kajian untuk menghitung jumlah hunian.",
+  "policy": "CatCasa menerbitkan tabel ini. Periksa ketentuan masing-masing sumber sebelum menggunakan kembali datanya.",
+  "load": "Sepuluh kajian beserta berkasnya tersedia di bawah ini. Aktifkan JavaScript untuk memilih sampel lain.",
+  "menu": "Tanggal pertama menunjukkan kapan CatCasa mencatat data sewa. Buka daftar berkas untuk melihat nama kolom dan nilai pemeriksa integritas berkas.",
+  "switch": "Mengubah satu filter bisa mengubah pilihan jenis hunian.",
+  "unsupported": "Pencarian hunian akan terbuka dalam bahasa {lang}.",
+  "update": "Pilihan ini tidak tersedia. Contoh awal ditampilkan kembali.",
+  "countries": {
+    "AT": "Austria",
+    "BE": "Belgia",
+    "DE": "Jerman",
+    "ES": "Spanyol",
+    "FR": "Prancis",
+    "IT": "Italia",
+    "JP": "Jepang",
+    "PT": "Portugal"
+  },
+  "types": {
+    "room": "Kamar tidur pribadi",
+    "shared-room": "Kamar tidur bersama",
+    "studio": "Apartemen studio",
+    "apartment": "Apartemen dengan kamar tidur terpisah"
+  },
+  "studies": {
+    "atlas": [
+      "Atlas sewa menurut wilayah",
+      "Harga sewa bulanan yang ditawarkan dalam 267 kelompok. Tiap baris mencantumkan ukuran sampel, median dan kuartil. Jepang diwakili dua kelompok kamar tidur di Tokyo."
+    ],
+    "deposit": [
+      "Bulan pertama dan uang jaminan",
+      "Bandingkan sewa bulanan dan uang jaminan dalam iklan yang sama. Sebanyak 101 kelompok mencakup tujuh negara Eropa. Biaya pindah lain tidak termasuk."
+    ],
+    "campus": [
+      "Dua jalur dekat kampus",
+      "Periksa iklan yang muncul dalam dua filter transportasi di sekitar 19 kampus di Milan dan Paris. Label jalur belum menjamin perjalanan langsung."
+    ],
+    "areas": [
+      "Milan dan Paris menurut wilayah",
+      "Kuartil sewa untuk 172 kelompok di dekat kampus, sepanjang jalur metro dan di distrik Paris. Tautan kajian membuka contoh Bocconi."
+    ],
+    "rail": [
+      "Jalan kaki ke stasiun di Tokyo",
+      "Lihat pengaruh batas sewa dan lama berjalan kaki terhadap jumlah iklan yang muncul di dua jalur. Hanya apartemen berperabot. Sebagian iklan mencantumkan harga mulai."
+    ],
+    "studio": [
+      "Kamar atau studio?",
+      "Bandingkan kamar tidur pribadi dengan apartemen studio di 11 wilayah pencarian di Eropa. Setiap kategori memuat sedikitnya 30 iklan per wilayah."
+    ],
+    "grants": [
+      "Erasmus+ dan lima bulan sewa",
+      "Bandingkan sewa lima bulan dengan delapan contoh pendanaan. Perhitungan bergantung pada lembaga pengirim dan tidak menentukan kelayakan."
+    ],
+    "stay": [
+      "Tokyo menurut lama tinggal",
+      "Telusuri biaya standar untuk satu hingga dua belas bulan. Contoh memakai daftar biaya yang diterbitkan tanpa memperhitungkan penawaran khusus."
+    ],
+    "metro": [
+      "Milan menurut kampus atau metro",
+      "Periksa 65 kombinasi filter kampus dan jalur untuk kamar tanpa batas harga. Data ini memakai titik acuan kampus yang lebih lama."
+    ],
+    "archive": [
+      "36 pasar pertama",
+      "Sembilan tabel historis tentang harga penawaran, batas anggaran dan pencarian di Milan. Pisahkan data ini dari Atlas sewa yang lebih baru."
+    ]
+  },
+  "anyCountry": "Semua negara",
+  "topic": "Topik",
+  "preview": "Tautan membuka sampel pilihan Anda. Pratinjau menampilkan contoh awal untuk bahasa ini."
+}

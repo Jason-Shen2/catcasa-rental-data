@@ -1,0 +1,517 @@
+{
+  "files": {
+    "atlas": [
+      {
+        "url": "https://catcasa.io/rent-atlas-data/2026-12-26/all.csv",
+        "rows": 267,
+        "bytes": 33185,
+        "sha256": "c6eeba3648f7e14bf1c89e1ad39d9ae8084751e6fe8313a50ad97470062ba5b4",
+        "columns": [
+          "observed_utc",
+          "country_code",
+          "area_id",
+          "area_label",
+          "listing_type",
+          "currency",
+          "listing_count",
+          "monthly_p25",
+          "monthly_median",
+          "monthly_p75",
+          "source"
+        ]
+      }
+    ],
+    "deposit": [
+      {
+        "url": "https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/pairs.csv",
+        "rows": 101,
+        "bytes": 11730,
+        "sha256": "b9f0e1ccbc7fbbb999d84bed8260476a4ac38d79a6ae28d50588a59aed88a65e",
+        "columns": [
+          "observed_utc",
+          "country",
+          "area_id",
+          "area_label",
+          "type",
+          "listed",
+          "matched",
+          "rent_mid",
+          "deposit_mid",
+          "pair_q1",
+          "pair_mid",
+          "pair_q3",
+          "above_one",
+          "cap",
+          "within_rent",
+          "within_both",
+          "all_pairs_mid",
+          "concentrated"
+        ]
+      },
+      {
+        "url": "https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/coverage.csv",
+        "rows": 7,
+        "bytes": 442,
+        "sha256": "d74951fb0e7874ab0778f4a5362c5529e897763c7c7456546fd6c6865b46cd17",
+        "columns": [
+          "observed_utc",
+          "country",
+          "all_long",
+          "clean_pairs",
+          "published_groups",
+          "listed_in_groups",
+          "matched_in_groups"
+        ]
+      }
+    ],
+    "campus": [
+      {
+        "url": "https://jason-shen2.github.io/catcasa-rental-data/campus-lines/pairs.csv",
+        "rows": 2332,
+        "bytes": 174665,
+        "sha256": "27f96892b9906f62c1ee51e5f75e67a35df8909d0e7a86da5f4c1ebcb064247c",
+        "columns": [
+          "observed_utc",
+          "city",
+          "campus",
+          "home_type",
+          "max_eur",
+          "line_a",
+          "line_b",
+          "a_ads",
+          "b_ads",
+          "both",
+          "either",
+          "a_only",
+          "b_only",
+          "neither",
+          "campus_ads"
+        ]
+      },
+      {
+        "url": "https://jason-shen2.github.io/catcasa-rental-data/campus-lines/routes.csv",
+        "rows": 1237,
+        "bytes": 60518,
+        "sha256": "7e99d3a07201ded9da11d1724d7819dadfe88aacf6236fe5972f0c80c550f38f",
+        "columns": [
+          "observed_utc",
+          "city",
+          "campus",
+          "home_type",
+          "max_eur",
+          "line",
+          "ads"
+        ]
+      },
+      {
+        "url": "https://jason-shen2.github.io/catcasa-rental-data/campus-lines/samples.csv",
+        "rows": 281,
+        "bytes": 12677,
+        "sha256": "5639b478cfbe77eaf67aff3221ca4a80fbffe569ab01646946e5dd6b8c7b2552",
+        "columns": [
+          "observed_utc",
+          "city",
+          "campus",
+          "home_type",
+          "max_eur",
+          "campus_ads"
+        ]
+      }
+    ],
+    "areas": [
+      {
+        "url": "https://catcasa.io/rent-atlas-data/2026-12-29/milan-paris-areas.csv",
+        "rows": 172,
+        "bytes": 33697,
+        "sha256": "a181320f5d2ab87765eccbd083712556152e716aeb00f9ff1089a22e8f7c7578",
+        "columns": [
+          "city_key",
+          "filter_slug",
+          "filter_kind",
+          "filter_value",
+          "home_type",
+          "listing_count",
+          "monthly_p25_eur",
+          "monthly_median_eur",
+          "monthly_p75_eur",
+          "date_utc",
+          "information_url",
+          "search_url"
+        ]
+      }
+    ],
+    "rail": [
+      {
+        "url": "https://jason-shen2.github.io/catcasa-rental-data/tokyo-lines/tokyo-line-pairs.csv",
+        "rows": 7590,
+        "bytes": 702098,
+        "sha256": "7dd1f930a3ac3f594ee62517591c1d77eb67cb1a18f8d7dabe174186f5b36330",
+        "columns": [
+          "observed_utc",
+          "max_yen",
+          "walk_minutes",
+          "area_ads",
+          "with_station",
+          "covered_by_23",
+          "a_code",
+          "a_name",
+          "b_code",
+          "b_name",
+          "ads_a",
+          "ads_b",
+          "only_a",
+          "both",
+          "only_b",
+          "union"
+        ]
+      }
+    ],
+    "studio": [
+      {
+        "url": "https://jason-shen2.github.io/catcasa-rental-data/studio-or-room/studio-room.csv",
+        "rows": 11,
+        "bytes": 1195,
+        "sha256": "9b9e6edd5d620f9c42014ef342e08fea7c4e5be9a947d6a01f4c6bde70490efc",
+        "columns": [
+          "observed_utc",
+          "currency",
+          "area_id",
+          "area_name",
+          "country_code",
+          "room_n",
+          "room_p25",
+          "room_median",
+          "room_p75",
+          "studio_n",
+          "studio_p25",
+          "studio_median",
+          "studio_p75",
+          "median_gap",
+          "quartile_gap"
+        ]
+      }
+    ],
+    "grants": [
+      {
+        "url": "https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/comparisons.csv",
+        "rows": 1855,
+        "bytes": 427512,
+        "sha256": "c4d233a271252594fdca8b0988432b5ef58c49bcdd38717e74161ea5be82f262",
+        "columns": [
+          "profile",
+          "area_id",
+          "area_label",
+          "destination",
+          "type",
+          "listing_count",
+          "monthly_p25_EUR",
+          "monthly_median_EUR",
+          "monthly_p75_EUR",
+          "rent_payments",
+          "rent_total_EUR",
+          "monthly_rate_EUR",
+          "funded_days",
+          "model_grant_EUR",
+          "rent_minus_grant_EUR",
+          "observed_utc",
+          "scenario"
+        ]
+      },
+      {
+        "url": "https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/profiles.csv",
+        "rows": 8,
+        "bytes": 2535,
+        "sha256": "90064d259fbebe99f005f3407b528c1cd46bc3b100f1dce9941f40d16695683d",
+        "columns": [
+          "profile",
+          "institution",
+          "home_country",
+          "study_year",
+          "case_study_days",
+          "funded_days",
+          "basis",
+          "AT_EUR",
+          "BE_EUR",
+          "DE_EUR",
+          "ES_EUR",
+          "FR_EUR",
+          "IT_EUR",
+          "PT_EUR",
+          "room_areas",
+          "one_rate_meets_one_room_median",
+          "grant_meets_five_room_medians",
+          "primary_source",
+          "duration_or_context"
+        ]
+      },
+      {
+        "url": "https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/examples.csv",
+        "rows": 8,
+        "bytes": 3819,
+        "sha256": "ae91276a525c699b7b10f612c680bba8b86d96fc9821bb11d940b1c92d284eb8",
+        "columns": [
+          "edition",
+          "language",
+          "profile",
+          "institution",
+          "destination",
+          "area_id",
+          "type",
+          "listing_count",
+          "monthly_median_EUR",
+          "rent_payments",
+          "rent_total_EUR",
+          "monthly_rate_EUR",
+          "funded_days",
+          "basis",
+          "model_grant_EUR",
+          "rent_minus_grant_EUR",
+          "observed_utc",
+          "rate_source",
+          "context",
+          "rent_source"
+        ]
+      }
+    ],
+    "stay": [
+      {
+        "url": "https://jason-shen2.github.io/catcasa-rental-data/tokyo-stay/term-budgets.csv",
+        "rows": 4608,
+        "bytes": 173615,
+        "sha256": "9d5f2be623042abc0bfc0569ac44d7e2108b5315209fc24735da0cc3cf15e459",
+        "columns": [
+          "option",
+          "max_walk_min",
+          "months",
+          "monthly_budget_jpy",
+          "quotes",
+          "recurring_low",
+          "recurring_high",
+          "with_initial_low",
+          "with_initial_high",
+          "with_both_low",
+          "with_both_high"
+        ]
+      },
+      {
+        "url": "https://jason-shen2.github.io/catcasa-rental-data/tokyo-stay/term-medians.csv",
+        "rows": 192,
+        "bytes": 10375,
+        "sha256": "926cc90bfc1843e41902602397e6a7d6052117aa5dc54de2c085be374959267b",
+        "columns": [
+          "option",
+          "max_walk_min",
+          "months",
+          "quotes",
+          "median_monthly_low_jpy",
+          "median_monthly_high_jpy",
+          "standard_initial_jpy",
+          "exit_incl_tax_jpy",
+          "median_stay_low_jpy",
+          "median_stay_high_jpy"
+        ]
+      },
+      {
+        "url": "https://jason-shen2.github.io/catcasa-rental-data/tokyo-stay/price-groups.csv",
+        "rows": 238,
+        "bytes": 12634,
+        "sha256": "59f543eb667089b55dc8e370e8dff8f1275da3b967e8d2f5e61fc2a2524480ec",
+        "columns": [
+          "option",
+          "walk_band",
+          "monthly_low_jpy",
+          "monthly_high_jpy",
+          "standard_initial_jpy",
+          "exit_before_tax_jpy",
+          "exit_incl_tax_jpy",
+          "quotes"
+        ]
+      }
+    ],
+    "metro": [
+      {
+        "url": "https://jason-shen2.github.io/catcasa-rental-data/milan-cross/milan-campus-after-metro-2026-12-17.csv",
+        "rows": 65,
+        "bytes": 4329,
+        "sha256": "cf9df7d2eb887a51584c6247ad3a1cc3c04b6ad9e36e56f8f133c5c28a28dda3",
+        "columns": [
+          "date_utc",
+          "campus_filter",
+          "campus_name",
+          "line",
+          "city_room_ads",
+          "campus_ads",
+          "metro_ads",
+          "both",
+          "add_campus_after_line",
+          "add_line_after_campus",
+          "either",
+          "neither"
+        ]
+      }
+    ],
+    "archive": [
+      {
+        "url": "https://jason-shen2.github.io/catcasa-rental-data/data/asking-rents.csv",
+        "rows": 109,
+        "bytes": 6920,
+        "sha256": "ea261138652ca3ad34f181325a56a4b074a1172850e740c13b3c048c1d516aba",
+        "columns": [
+          "date_utc",
+          "scope",
+          "area",
+          "unit",
+          "currency",
+          "ads",
+          "minimum",
+          "median",
+          "maximum",
+          "provider"
+        ]
+      },
+      {
+        "url": "https://jason-shen2.github.io/catcasa-rental-data/data/budget-counts.csv",
+        "rows": 769,
+        "bytes": 37883,
+        "sha256": "6fcb3da56aeedd26d3e135ff71ad6aa9c7f3cc1fda320a513ec5ee7a360700a3",
+        "columns": [
+          "date_utc",
+          "scope",
+          "area",
+          "unit",
+          "currency",
+          "monthly_ceiling",
+          "at_or_below",
+          "ads"
+        ]
+      },
+      {
+        "url": "https://jason-shen2.github.io/catcasa-rental-data/data/campus-and-line.csv",
+        "rows": 13,
+        "bytes": 364,
+        "sha256": "4e08e4f915d66524df6c18aa7178bec2454e53e072c92ed8214bf0d462c2a11f",
+        "columns": [
+          "campus_filter",
+          "distinct_room_ads",
+          "M1",
+          "M2",
+          "M3",
+          "M4",
+          "M5"
+        ]
+      },
+      {
+        "url": "https://jason-shen2.github.io/catcasa-rental-data/data/campus-coverage.csv",
+        "rows": 11,
+        "bytes": 311,
+        "sha256": "e3d0e70700ceff106c4599c39c5310c63201b4bf6eb47567db02dd6197c850d9",
+        "columns": [
+          "ceiling_eur",
+          "city_room_ads",
+          "filter_hits",
+          "in_any",
+          "one_campus",
+          "multiple_campuses",
+          "outside_all"
+        ]
+      },
+      {
+        "url": "https://jason-shen2.github.io/catcasa-rental-data/data/campus-distances.csv",
+        "rows": 78,
+        "bytes": 2965,
+        "sha256": "6e8fd381fc34fd881cbfbf444a23099125d8919f1ce5f64f9a65161a6d99dc76",
+        "columns": [
+          "campus_a",
+          "campus_b",
+          "centre_distance_m",
+          "circles_meet",
+          "shared_ads_all",
+          "shared_ads_650_eur",
+          "shared_ads_750_eur"
+        ]
+      },
+      {
+        "url": "https://jason-shen2.github.io/catcasa-rental-data/data/campus-pairs.csv",
+        "rows": 528,
+        "bytes": 20027,
+        "sha256": "1a4d13a61e8ba1ebcb8afee418bf5e2b4b7251cacd7f9e6a44d07b81e37d3e02",
+        "columns": [
+          "campus_a",
+          "campus_b",
+          "ceiling_eur",
+          "hits_a",
+          "hits_b",
+          "both",
+          "distinct_ids"
+        ]
+      },
+      {
+        "url": "https://jason-shen2.github.io/catcasa-rental-data/data/common-ads.csv",
+        "rows": 5,
+        "bytes": 102,
+        "sha256": "364bfe8561eee09a44eeaedf2e6bb7d16bfccbfd89898e6948ea19d9df42d735",
+        "columns": [
+          "line",
+          "M1",
+          "M2",
+          "M3",
+          "M4",
+          "M5"
+        ]
+      },
+      {
+        "url": "https://jason-shen2.github.io/catcasa-rental-data/data/line-sets.csv",
+        "rows": 13,
+        "bytes": 144,
+        "sha256": "a219a032f40ce0e220e53e7aedfc4d7d8be97f4796e341737126a351eb5c50d4",
+        "columns": [
+          "exact_line_set",
+          "distinct_room_ads"
+        ]
+      },
+      {
+        "url": "https://jason-shen2.github.io/catcasa-rental-data/data/milan-line-pairs.csv",
+        "rows": 100,
+        "bytes": 2066,
+        "sha256": "e2af460ad015dc1e9d30bc6f8df2f98c412f44f76fa382092aab81381dca24f2",
+        "columns": [
+          "line_a",
+          "line_b",
+          "ceiling_eur",
+          "hits_a",
+          "hits_b",
+          "both",
+          "distinct_ids"
+        ]
+      }
+    ]
+  },
+  "japan": [
+    {
+      "observed_utc": "2026-12-26T14:03:51.896Z",
+      "country_code": "JP",
+      "area_id": "tokyo",
+      "area_label": "東京",
+      "listing_type": "room",
+      "currency": "JPY",
+      "listing_count": "73",
+      "monthly_p25": "41000",
+      "monthly_median": "47000",
+      "monthly_p75": "50000",
+      "source": "https://catcasa.io/en/rent-atlas"
+    },
+    {
+      "observed_utc": "2026-12-26T14:03:51.896Z",
+      "country_code": "JP",
+      "area_id": "tokyo",
+      "area_label": "東京",
+      "listing_type": "shared-room",
+      "currency": "JPY",
+      "listing_count": "21",
+      "monthly_p25": "30000",
+      "monthly_median": "34000",
+      "monthly_p75": "39000",
+      "source": "https://catcasa.io/en/rent-atlas"
+    }
+  ]
+}

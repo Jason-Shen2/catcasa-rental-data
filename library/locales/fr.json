@@ -1,0 +1,117 @@
+{
+  "title": "Loyers par ville et par type de logement | Données CatCasa",
+  "headline": "Un loyer médian à citer",
+  "summary": "Consultez les loyers affichés dans 194 zones de recherche de huit pays. Copiez les chiffres avec leur source ou téléchargez les 25 tableaux.",
+  "research": "Études sur les loyers",
+  "language": "Langue",
+  "browse": "Données",
+  "block": "Atlas des loyers",
+  "country": "Pays",
+  "area": "Zone de recherche",
+  "unit": "Type de logement",
+  "stat": "Loyer mensuel affiché",
+  "median": "Médiane",
+  "lower": "Premier quartile",
+  "upper": "Troisième quartile",
+  "count": "Annonces",
+  "select": "Choisir un échantillon",
+  "cite": "Copier avec la source",
+  "share": "Partager la sélection",
+  "copied": "Copié",
+  "manual": "Sélectionnez puis copiez le texte ci-dessous",
+  "marketing": "Voir les annonces actuelles",
+  "allTokyo": "Toutes les locations longue durée à Tokyo",
+  "openStudy": "Lire l’étude",
+  "raw": "Données d’origine",
+  "browseData": "Trouver un tableau",
+  "all": "Tous les thèmes",
+  "price": "Loyers",
+  "cash": "Frais d’entrée et budget",
+  "transit": "Transports",
+  "results": "Études trouvées · {n}",
+  "noResults": "Aucun tableau ne correspond à ces deux critères.",
+  "clear": "Effacer les filtres",
+  "file": "Fichier",
+  "rows": "Lignes",
+  "checksum": "Vérifier les fichiers",
+  "methods": "Comment lire les chiffres",
+  "index": "Index des tableaux",
+  "guide": "Étude",
+  "permalink": "Copier le lien",
+  "csv": "Fichiers CSV",
+  "download": "Télécharger la sélection",
+  "sourcelink": "Source",
+  "quote": "Le 26 décembre 2026, CatCasa a relevé {n} annonces de location longue durée dans la zone de recherche {area} ({country}), catégorie « {unit} ». Le loyer mensuel médian affiché était de {mid}. La moitié centrale des loyers se situait entre {lo} et {hi}.",
+  "note": "Les zones correspondent aux filtres du site et peuvent se chevaucher. Un logement peut faire l’objet de plusieurs annonces. Ces chiffres décrivent uniquement cet échantillon.",
+  "limits": "Les charges et les frais peuvent s’ajouter au loyer. Vérifiez le montant total, les dates et la disponibilité auprès du bailleur.",
+  "jp": "À Tokyo, seuls deux groupes de chambres sont étudiés. La recherche ouvre toutes les locations longue durée de Tokyo.",
+  "method": "L’Atlas regroupe les annonces par zone, type de logement et devise. Chaque identifiant compte une fois. Il faut au moins 10 annonces par groupe. Les quartiles sont interpolés linéairement entre les loyers classés. Les dates sont en UTC.",
+  "notice": "Une ligne peut représenter un groupe, une combinaison de filtres ou un exemple. Additionner les lignes ou les études peut compter plusieurs fois le même logement.",
+  "policy": "CatCasa publie ces tableaux. Avant de les réutiliser, consultez les conditions propres à chaque source.",
+  "load": "Les dix études et leurs fichiers sont accessibles ci-dessous. Activez JavaScript pour changer d’échantillon.",
+  "menu": "La date correspond au relevé des loyers. Dépliez la liste des fichiers pour consulter les colonnes et les empreintes de contrôle.",
+  "switch": "Les types de logement disponibles dépendent des filtres.",
+  "unsupported": "Langue de la recherche · {lang}",
+  "update": "Sélection indisponible. L’exemple initial est affiché.",
+  "countries": {
+    "AT": "Autriche",
+    "BE": "Belgique",
+    "DE": "Allemagne",
+    "ES": "Espagne",
+    "FR": "France",
+    "IT": "Italie",
+    "JP": "Japon",
+    "PT": "Portugal"
+  },
+  "types": {
+    "room": "Chambre individuelle",
+    "shared-room": "Chambre partagée",
+    "studio": "Studio",
+    "apartment": "Appartement avec chambre séparée"
+  },
+  "studies": {
+    "atlas": [
+      "Atlas des loyers par zone",
+      "Effectifs, médianes et quartiles pour 267 groupes. Le Japon se limite à deux types de chambres à Tokyo."
+    ],
+    "deposit": [
+      "Premier mois et dépôt de garantie",
+      "Les loyers et les dépôts sont associés annonce par annonce, pour 101 groupes dans sept pays européens. Les autres frais d’entrée sont exclus."
+    ],
+    "campus": [
+      "Deux lignes près du campus",
+      "Annonces communes à deux lignes autour de 19 campus à Milan et Paris. Une ligne associée à une annonce ne garantit pas de trajet direct."
+    ],
+    "areas": [
+      "Quartiers de Milan et de Paris",
+      "Quartiles de loyer de 172 groupes près des campus, le long du métro et dans les arrondissements parisiens. Le lien ouvre l’exemple de la Bocconi."
+    ],
+    "rail": [
+      "Tokyo à pied depuis la gare",
+      "Mesurez le chevauchement de deux lignes en modulant le loyer et le temps de marche. Appartements meublés uniquement, parfois au tarif de départ."
+    ],
+    "studio": [
+      "Chambre ou studio ?",
+      "Loyers des chambres individuelles et des studios dans 11 zones européennes. Chaque catégorie compte au moins 30 annonces par zone."
+    ],
+    "grants": [
+      "Erasmus+ et cinq mois de loyer",
+      "Cinq loyers comparés à huit exemples de financement selon l’établissement d’origine. Ces simulations ne déterminent pas les droits à une bourse."
+    ],
+    "stay": [
+      "Durée du séjour à Tokyo",
+      "Simulation des frais habituels pour un à douze mois à partir des tarifs affichés. Les devis individuels sont exclus."
+    ],
+    "metro": [
+      "Milan par campus ou ligne de métro",
+      "65 combinaisons de filtres pour des chambres sans plafond de loyer. Les points de référence des campus sont ceux du relevé initial."
+    ],
+    "archive": [
+      "Les 36 marchés d’origine",
+      "Neuf tableaux historiques sur les loyers, les budgets et les recherches à Milan. Relevé distinct de l’Atlas paru plus tard."
+    ]
+  },
+  "anyCountry": "Tous les pays",
+  "topic": "Thème",
+  "preview": "Le lien ouvre l’échantillon choisi. L’aperçu affiche l’exemple initial de cette langue."
+}

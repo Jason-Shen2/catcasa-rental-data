@@ -1,0 +1,117 @@
+{
+  "title": "Huurprijzen per stad en woningtype | Cijfers van CatCasa",
+  "headline": "Huurcijfers met bronvermelding",
+  "summary": "Bekijk de gevraagde maandhuur in 194 zoekgebieden in acht landen. Kopieer de cijfers met bron of download de 25 tabellen.",
+  "research": "Huuronderzoek",
+  "language": "Taal",
+  "browse": "Databibliotheek",
+  "block": "Huuratlas",
+  "country": "Land",
+  "area": "Zoekgebied",
+  "unit": "Woningtype",
+  "stat": "Gevraagde maandhuur",
+  "median": "Mediaan",
+  "lower": "Eerste kwartiel",
+  "upper": "Derde kwartiel",
+  "count": "Advertenties",
+  "select": "Kies een steekproef",
+  "cite": "Kopieer met bron",
+  "share": "Deel selectie",
+  "copied": "Gekopieerd",
+  "manual": "Selecteer en kopieer de tekst hieronder",
+  "marketing": "Bekijk het huidige aanbod",
+  "allTokyo": "Alle langetermijnhuur in Tokio",
+  "openStudy": "Lees het onderzoek",
+  "raw": "Brongegevens",
+  "browseData": "Zoek een tabel",
+  "all": "Alle onderwerpen",
+  "price": "Huur",
+  "cash": "Startkosten en budget",
+  "transit": "Vervoer",
+  "results": "Onderzoeken · {n}",
+  "noResults": "Geen tabellen voor deze combinatie.",
+  "clear": "Wis filters",
+  "file": "Bestand",
+  "rows": "Rijen",
+  "checksum": "Bestanden controleren",
+  "methods": "Zo lees je de cijfers",
+  "index": "Tabellenoverzicht",
+  "guide": "Onderzoek",
+  "permalink": "Kopieer link",
+  "csv": "CSV-bestanden",
+  "download": "Download selectie",
+  "sourcelink": "Bron",
+  "quote": "Op 26 december 2026 telde CatCasa in het zoekgebied {area} ({country}) {n} advertenties voor langdurige huur in de categorie ‘{unit}’. De mediaan van de gevraagde maandhuur was {mid}. De middelste helft lag tussen {lo} en {hi}.",
+  "note": "Zoekgebieden volgen de filters van het platform en kunnen overlappen. Eenzelfde woning kan in meerdere advertenties staan. De cijfers gelden alleen voor deze steekproef.",
+  "limits": "Gas, water, licht en andere kosten kunnen apart worden gerekend. Vraag de verhuurder naar de totaalprijs, huurperiode en beschikbaarheid.",
+  "jp": "De steekproef voor Tokio omvat alleen privékamers en gedeelde slaapkamers. De zoeklink toont alle langetermijnhuur in Tokio.",
+  "method": "De atlas groepeert op gebied, woningtype en valuta. Elke advertentiecode telt één keer. Een groep bevat minstens 10 advertenties. De kwartielen volgen uit lineaire interpolatie van de gesorteerde huurprijzen. Alle datums in UTC.",
+  "notice": "Een rij kan een groep, een combinatie van filters of een voorbeeld zijn. Wie rijen of onderzoeken bij elkaar optelt, kan woningen dubbel tellen.",
+  "policy": "CatCasa publiceert deze tabellen. Bekijk voor hergebruik de voorwaarden van elke bron.",
+  "load": "Alle tien onderzoeken en downloads staan hieronder. Zet JavaScript aan om een andere steekproef te kiezen.",
+  "menu": "De datum geeft aan wanneer de huurprijzen zijn verzameld. Open de bestandenlijst voor kolomnamen en controlesommen.",
+  "switch": "De beschikbare woningtypen kunnen veranderen als je een filter wijzigt.",
+  "unsupported": "Taal van de woningzoeker · {lang}",
+  "update": "Deze selectie is niet beschikbaar. Je ziet het oorspronkelijke voorbeeld.",
+  "countries": {
+    "AT": "Oostenrijk",
+    "BE": "België",
+    "DE": "Duitsland",
+    "ES": "Spanje",
+    "FR": "Frankrijk",
+    "IT": "Italië",
+    "JP": "Japan",
+    "PT": "Portugal"
+  },
+  "types": {
+    "room": "Privékamer",
+    "shared-room": "Gedeelde slaapkamer",
+    "studio": "Studio",
+    "apartment": "Appartement met aparte slaapkamer"
+  },
+  "studies": {
+    "atlas": [
+      "Huuratlas per gebied",
+      "Aantallen, mediaan en kwartielen voor 267 groepen. De cijfers voor Japan beslaan twee kamertypen in Tokio."
+    ],
+    "deposit": [
+      "Eerste maand en borg",
+      "Maandhuur en borg uit dezelfde advertentie voor 101 groepen in zeven Europese landen. Andere startkosten blijven buiten beschouwing."
+    ],
+    "campus": [
+      "Twee lijnen bij de campus",
+      "Overlap tussen twee lijnen rond 19 campussen in Milaan en Parijs. Een vermelde lijn garandeert geen rechtstreekse verbinding."
+    ],
+    "areas": [
+      "Buurten in Milaan en Parijs",
+      "Huurkwartielen voor 172 groepen bij campussen, langs metrolijnen en in Parijse districten. De link opent het voorbeeld van Bocconi."
+    ],
+    "rail": [
+      "Lopen naar het station in Tokio",
+      "Bekijk hoe huurgrens en looptijd de overlap tussen lijnen beïnvloeden. Alleen gemeubileerde appartementen. Soms gaat het om vanafprijzen."
+    ],
+    "studio": [
+      "Kamer of studio?",
+      "Privékamers en studio’s in elf Europese zoekgebieden, met minstens 30 advertenties per type per gebied."
+    ],
+    "grants": [
+      "Erasmus+ en vijf keer huur",
+      "Vijf huurbetalingen vergeleken met acht voorbeelden van de thuisinstellingen. De berekening bepaalt geen recht op een beurs."
+    ],
+    "stay": [
+      "Verblijfsduur in Tokio",
+      "Standaardkosten voor één tot twaalf maanden aan de hand van gepubliceerde tarieven. Persoonlijke offertes zijn uitgesloten."
+    ],
+    "metro": [
+      "Milaan per campus of metro",
+      "65 combinaties van campussen en lijnen voor kamers zonder huurgrens. De referentiepunten zijn die van de oorspronkelijke meting."
+    ],
+    "archive": [
+      "De eerste 36 markten",
+      "Negen historische tabellen over vraaghuur, budget en zoeken in Milaan. Gebruik dit bestand los van de latere Huuratlas."
+    ]
+  },
+  "anyCountry": "Alle landen",
+  "topic": "Onderwerp",
+  "preview": "De link opent je selectie. De afbeelding toont de standaardkeuze voor deze taal."
+}

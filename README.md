@@ -4,6 +4,12 @@
 
 CatCasa publishes first-party rental research, aggregate tables and offline checks. The core monthly rent tables cover 17 December 2026 UTC. The studies below use separate snapshots from 17–28 December. Report the date, home type and sample for each result. Listings can change and these samples cannot establish citywide rents.
 
+## Rental data library
+
+[Choose a rent figure](https://jason-shen2.github.io/catcasa-rental-data/rent-library/) · [查月租和出处](https://jason-shen2.github.io/catcasa-rental-data/rent-library/zh/) · [CSV index](https://jason-shen2.github.io/catcasa-rental-data/rent-library/tables.csv) · [JSON-LD catalog](https://jason-shen2.github.io/catcasa-rental-data/rent-library/catalog.jsonld)
+
+The [library](library/README.md) brings together 25 CSV tables from ten studies. Pick an area and a home type to cite one of 267 Rent Atlas groups from 26 December 2026 or download its row. Each of the 12 language editions shows the date, sample size, currency, quartiles and original data source. The Tokyo sample covers two bedroom groups. Other studies on budgets, deposits and transport have their own observation dates.
+
 ## Which second line adds more rentals near campus?
 
 [English](https://jason-shen2.github.io/catcasa-rental-data/campus-lines/) · [Italiano](https://jason-shen2.github.io/catcasa-rental-data/campus-lines/it/) · [Français](https://jason-shen2.github.io/catcasa-rental-data/campus-lines/fr/) · [中文](https://jason-shen2.github.io/catcasa-rental-data/campus-lines/zh/) · [Español](https://jason-shen2.github.io/catcasa-rental-data/campus-lines/es/) · [Deutsch](https://jason-shen2.github.io/catcasa-rental-data/campus-lines/de/) · [Português](https://jason-shen2.github.io/catcasa-rental-data/campus-lines/pt/) · [日本語](https://jason-shen2.github.io/catcasa-rental-data/campus-lines/ja/) · [Nederlands](https://jason-shen2.github.io/catcasa-rental-data/campus-lines/nl/)

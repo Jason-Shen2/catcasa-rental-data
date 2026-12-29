@@ -825,4 +825,8 @@ if __name__ == "__main__":
     from campus_lines.attach import attach as attach_lines
     comparison_pages = publish_lines()
     attach_lines()
-    print(f"Wrote {len(PAGES) + len(deposits.PROFILES) + len(comparison_pages)} HTML pages and sitemap.xml.")
+    from library.build import publish as publish_library
+    from library.attach import attach as attach_library
+    library_pages = publish_library()
+    attach_library()
+    print(f"Wrote {len(PAGES) + len(deposits.PROFILES) + len(comparison_pages) + len(library_pages)} HTML pages and sitemap.xml.")

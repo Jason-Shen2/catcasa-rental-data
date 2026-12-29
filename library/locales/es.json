@@ -1,0 +1,117 @@
+{
+  "title": "Alquileres por ciudad y tipo de vivienda | Datos de CatCasa",
+  "headline": "Cifras del alquiler para citar",
+  "summary": "Consulta precios mensuales anunciados en 194 zonas de búsqueda de ocho países. Copia los datos con su fuente o descarga las 25 tablas.",
+  "research": "Estudios de alquiler",
+  "language": "Idioma",
+  "browse": "Datos",
+  "block": "Atlas del alquiler",
+  "country": "País",
+  "area": "Zona de búsqueda",
+  "unit": "Tipo de vivienda",
+  "stat": "Alquiler mensual anunciado",
+  "median": "Mediana",
+  "lower": "Primer cuartil",
+  "upper": "Tercer cuartil",
+  "count": "Anuncios",
+  "select": "Elegir muestra",
+  "cite": "Copiar con la fuente",
+  "share": "Compartir selección",
+  "copied": "Copiado",
+  "manual": "Selecciona y copia el texto de abajo",
+  "marketing": "Ver anuncios actuales",
+  "allTokyo": "Todo el alquiler de larga duración en Tokio",
+  "openStudy": "Leer el estudio",
+  "raw": "Datos originales",
+  "browseData": "Buscar una tabla",
+  "all": "Todos los temas",
+  "price": "Alquiler",
+  "cash": "Gastos iniciales y presupuesto",
+  "transit": "Transporte",
+  "results": "Estudios encontrados · {n}",
+  "noResults": "Ninguna tabla coincide con ambos filtros.",
+  "clear": "Borrar filtros",
+  "file": "Archivo",
+  "rows": "Filas",
+  "checksum": "Verificar archivos",
+  "methods": "Cómo leer las cifras",
+  "index": "Índice de tablas",
+  "guide": "Estudio",
+  "permalink": "Copiar enlace",
+  "csv": "Archivos CSV",
+  "download": "Descargar selección",
+  "sourcelink": "Fuente",
+  "quote": "El 26 de diciembre de 2026, CatCasa registró {n} anuncios de alquiler de larga duración en la zona de búsqueda de {area} ({country}), en la categoría «{unit}». La mediana del alquiler mensual anunciado fue de {mid}. La mitad central de los precios se situó entre {lo} y {hi}.",
+  "note": "Las zonas corresponden a filtros del sitio y pueden solaparse. Una vivienda puede tener varios anuncios. Las cifras solo describen esta muestra.",
+  "limits": "El alquiler puede excluir suministros y otros gastos. Confirma el coste total, las fechas y la disponibilidad.",
+  "jp": "La muestra de Tokio incluye únicamente habitaciones privadas y compartidas. La búsqueda muestra todos los alquileres de larga duración en Tokio.",
+  "method": "El Atlas agrupa por zona, tipo de vivienda y moneda. Cada identificador de anuncio cuenta una vez. Solo se publican grupos de al menos 10 anuncios. Los cuartiles se obtienen por interpolación lineal de los importes ordenados. Las fechas se expresan en UTC.",
+  "notice": "Una fila puede representar un grupo, una combinación de filtros o un ejemplo. Sumar filas o estudios puede contar una vivienda varias veces.",
+  "policy": "CatCasa publica estas tablas. Antes de reutilizarlas, consulta las condiciones de cada fuente.",
+  "load": "Más abajo encontrarás los diez estudios y sus archivos. Activa JavaScript para cambiar de muestra.",
+  "menu": "La fecha corresponde a la observación de los alquileres. Despliega los archivos para ver los campos y las sumas de verificación.",
+  "switch": "Los tipos de vivienda disponibles pueden cambiar al modificar los filtros.",
+  "unsupported": "Idioma del buscador · {lang}",
+  "update": "Esta selección no está disponible. Se muestra el ejemplo inicial.",
+  "countries": {
+    "AT": "Austria",
+    "BE": "Bélgica",
+    "DE": "Alemania",
+    "ES": "España",
+    "FR": "Francia",
+    "IT": "Italia",
+    "JP": "Japón",
+    "PT": "Portugal"
+  },
+  "types": {
+    "room": "Habitación privada",
+    "shared-room": "Habitación compartida",
+    "studio": "Estudio",
+    "apartment": "Piso con dormitorio independiente"
+  },
+  "studies": {
+    "atlas": [
+      "Atlas del alquiler por zona",
+      "Número de anuncios, mediana y cuartiles de 267 grupos. Los datos de Japón abarcan dos tipos de habitación en Tokio."
+    ],
+    "deposit": [
+      "Primer mes y depósito",
+      "Alquiler y depósito del mismo anuncio en 101 grupos de siete países europeos. Se excluyen otros gastos de entrada."
+    ],
+    "campus": [
+      "Dos líneas cerca del campus",
+      "Anuncios que coinciden en dos líneas cerca de 19 campus de Milán y París. La etiqueta de una línea no garantiza un trayecto directo."
+    ],
+    "areas": [
+      "Zonas de Milán y París",
+      "Cuartiles de 172 grupos cerca de campus, líneas de metro y distritos de París. El enlace abre el ejemplo de la Bocconi."
+    ],
+    "rail": [
+      "Tokio a pie desde la estación",
+      "Ajusta el alquiler máximo y el tiempo a pie para comparar las coincidencias entre dos líneas. Solo pisos amueblados, a veces con precios mínimos."
+    ],
+    "studio": [
+      "¿Habitación o estudio?",
+      "Habitaciones privadas y estudios en 11 zonas europeas. Al menos 30 anuncios por categoría y zona."
+    ],
+    "grants": [
+      "Erasmus+ y cinco mensualidades",
+      "Cinco pagos frente a ocho ejemplos de ayudas de las universidades de origen. El cálculo no determina si se tiene derecho a beca."
+    ],
+    "stay": [
+      "Duración de la estancia en Tokio",
+      "Gastos habituales de uno a doce meses según las tarifas publicadas. Se excluyen presupuestos individuales."
+    ],
+    "metro": [
+      "Milán por campus o metro",
+      "65 combinaciones de campus y líneas para habitaciones sin tope de precio. Se conservan los puntos de referencia del estudio original."
+    ],
+    "archive": [
+      "Los primeros 36 mercados",
+      "Nueve tablas históricas de alquiler, presupuesto y búsquedas en Milán. Esta muestra es anterior al Atlas y se consulta por separado."
+    ]
+  },
+  "anyCountry": "Todos los países",
+  "topic": "Tema",
+  "preview": "El enlace abre la muestra elegida. La vista previa muestra el ejemplo inicial del idioma seleccionado."
+}

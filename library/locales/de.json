@@ -1,0 +1,117 @@
+{
+  "title": "Mietdaten nach Stadt und Wohnform | CatCasa",
+  "headline": "Mietpreise mit Quellenangabe",
+  "summary": "Vergleichen Sie monatliche Angebotsmieten in 194 Suchgebieten in acht Ländern. Kopieren Sie die Zahlen mit Quelle oder laden Sie die 25 Tabellen herunter.",
+  "research": "Mietforschung",
+  "language": "Sprache",
+  "browse": "Datensammlung",
+  "block": "Mietatlas",
+  "country": "Land",
+  "area": "Suchgebiet",
+  "unit": "Wohnform",
+  "stat": "Monatliche Angebotsmiete",
+  "median": "Median",
+  "lower": "Unteres Quartil",
+  "upper": "Oberes Quartil",
+  "count": "Anzeigen",
+  "select": "Stichprobe wählen",
+  "cite": "Mit Quelle kopieren",
+  "share": "Auswahl teilen",
+  "copied": "Kopiert",
+  "manual": "Text unten markieren und kopieren",
+  "marketing": "Aktuelle Angebote",
+  "allTokyo": "Alle Langzeitangebote in Tokio",
+  "openStudy": "Zur Studie",
+  "raw": "Originaldaten",
+  "browseData": "Tabelle suchen",
+  "all": "Alle Themen",
+  "price": "Mieten",
+  "cash": "Einzugskosten und Budget",
+  "transit": "Verkehr",
+  "results": "Studien · {n}",
+  "noResults": "Für diese Filter gibt es keine Tabelle.",
+  "clear": "Filter löschen",
+  "file": "Datei",
+  "rows": "Zeilen",
+  "checksum": "Dateien prüfen",
+  "methods": "So lesen Sie die Zahlen",
+  "index": "Tabellenverzeichnis",
+  "guide": "Studie",
+  "permalink": "Link kopieren",
+  "csv": "CSV-Dateien",
+  "download": "Auswahl herunterladen",
+  "sourcelink": "Quelle",
+  "quote": "Am 26. Dezember 2026 erfasste CatCasa im Suchgebiet {area} ({country}) in der Kategorie „{unit}“ {n} Anzeigen für Langzeitmieten. Der Median der monatlichen Angebotsmieten lag bei {mid}. Die mittleren 50 % lagen zwischen {lo} und {hi}.",
+  "note": "Die Suchgebiete entsprechen den Filtern der Plattform und können sich überschneiden. Eine Wohnung kann mehrfach inseriert sein. Die Zahlen beschreiben nur diese Stichprobe.",
+  "limits": "Nebenkosten und Gebühren können hinzukommen. Fragen Sie nach Gesamtpreis, Mietzeitraum und Verfügbarkeit.",
+  "jp": "Für Tokio sind nur Einzelzimmer und geteilte Zimmer erfasst. Die Suche zeigt alle Langzeitangebote in Tokio.",
+  "method": "Der Atlas gruppiert nach Suchgebiet, Wohnform und Währung. Jede Anzeigen-ID zählt einmal. Jede Gruppe umfasst mindestens 10 Anzeigen. Die Quartile werden aus den sortierten Mieten linear interpoliert. Datumsangaben in UTC.",
+  "notice": "Eine Zeile kann eine Gruppe, eine Filterkombination oder ein Beispiel enthalten. Beim Addieren über Zeilen und Studien hinweg können Wohnungen mehrfach gezählt werden.",
+  "policy": "CatCasa veröffentlicht diese Tabellen. Prüfen Sie vor der Weiterverwendung die Bedingungen der jeweiligen Quelle.",
+  "load": "Alle zehn Studien und Downloads finden Sie unten. Für die Auswahl einer anderen Stichprobe ist JavaScript erforderlich.",
+  "menu": "Das Datum gibt den Zeitpunkt der Mietenerhebung an. Klappen Sie die Dateiliste für Spaltennamen und Prüfsummen auf.",
+  "switch": "Die verfügbaren Wohnformen hängen von den Filtern ab.",
+  "unsupported": "Sprache der Wohnungssuche · {lang}",
+  "update": "Auswahl nicht verfügbar. Das Ausgangsbeispiel wird angezeigt.",
+  "countries": {
+    "AT": "Österreich",
+    "BE": "Belgien",
+    "DE": "Deutschland",
+    "ES": "Spanien",
+    "FR": "Frankreich",
+    "IT": "Italien",
+    "JP": "Japan",
+    "PT": "Portugal"
+  },
+  "types": {
+    "room": "Einzelzimmer",
+    "shared-room": "Geteiltes Schlafzimmer",
+    "studio": "Einzimmerwohnung",
+    "apartment": "Wohnung mit separatem Schlafzimmer"
+  },
+  "studies": {
+    "atlas": [
+      "Mietatlas nach Suchgebiet",
+      "Anzahl der Anzeigen, Median und Quartile für 267 Gruppen. Aus Japan sind zwei Zimmerkategorien in Tokio enthalten."
+    ],
+    "deposit": [
+      "Erste Miete und Kaution",
+      "Miete und Kaution aus derselben Anzeige für 101 Gruppen in sieben europäischen Ländern. Weitere Einzugskosten fehlen."
+    ],
+    "campus": [
+      "Zwei Linien in Campusnähe",
+      "Gemeinsame Treffer zweier Linien bei 19 Hochschulstandorten in Mailand und Paris. Die Zuordnung zu einer Linie garantiert keine Direktverbindung."
+    ],
+    "areas": [
+      "Mailand und Paris nach Lage",
+      "Mietquartile für 172 Gruppen nahe Hochschulen, entlang der Metro und in Pariser Bezirken. Der Link führt zum Beispiel der Bocconi."
+    ],
+    "rail": [
+      "Tokio und der Weg zum Bahnhof",
+      "Wie verändern Mietobergrenze und Fußweg die gemeinsamen Treffer zweier Linien? Nur möblierte Wohnungen. Manche Angaben sind Mindestpreise."
+    ],
+    "studio": [
+      "Zimmer oder Einzimmerwohnung?",
+      "Vergleich für elf europäische Suchgebiete mit mindestens 30 Anzeigen je Kategorie und Gebiet."
+    ],
+    "grants": [
+      "Erasmus+ und fünf Monatsmieten",
+      "Vergleich von fünf Mietzahlungen mit acht Förderbeispielen der Heimathochschulen. Daraus ergibt sich kein Anspruch auf Förderung."
+    ],
+    "stay": [
+      "Mietdauer in Tokio",
+      "Rechenbeispiele für ein bis zwölf Monate nach veröffentlichten Standardgebühren. Individuelle Angebote bleiben außen vor."
+    ],
+    "metro": [
+      "Mailand nach Campus oder Metro",
+      "65 Kombinationen von Hochschulstandort und Linie für Zimmer ohne Mietobergrenze. Es gelten die damaligen Campusbezugspunkte."
+    ],
+    "archive": [
+      "Die ersten 36 Märkte",
+      "Neun historische Tabellen zu Mieten, Budgets und der Suche in Mailand. Getrennt vom späteren Mietatlas auswerten."
+    ]
+  },
+  "anyCountry": "Alle Länder",
+  "topic": "Thema",
+  "preview": "Der Link öffnet die Auswahl. Die Vorschau zeigt das Ausgangsbeispiel dieser Sprachversion."
+}

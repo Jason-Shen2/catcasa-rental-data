@@ -1,0 +1,117 @@
+{
+  "title": "Dati sugli affitti per città e tipo di alloggio | CatCasa",
+  "headline": "Quanto chiedono per l’affitto?",
+  "summary": "Consulta i canoni mensili di 194 zone di ricerca in otto Paesi. Copia i dati con la fonte oppure scarica le 25 tabelle.",
+  "research": "Ricerche sugli affitti",
+  "language": "Lingua",
+  "browse": "Archivio dati",
+  "block": "Atlante degli affitti",
+  "country": "Paese",
+  "area": "Zona di ricerca",
+  "unit": "Tipo di alloggio",
+  "stat": "Canone mensile richiesto",
+  "median": "Mediana",
+  "lower": "Primo quartile",
+  "upper": "Terzo quartile",
+  "count": "Annunci",
+  "select": "Scegli un campione",
+  "cite": "Copia dati e fonte",
+  "share": "Condividi la ricerca",
+  "copied": "Copiato",
+  "manual": "Seleziona e copia il testo qui sotto",
+  "marketing": "Vedi gli annunci attuali",
+  "allTokyo": "Tutti gli affitti a lungo termine a Tokyo",
+  "openStudy": "Leggi lo studio",
+  "raw": "Dati originali",
+  "browseData": "Trova una tabella",
+  "all": "Tutti i temi",
+  "price": "Canoni",
+  "cash": "Spese iniziali e budget",
+  "transit": "Trasporti",
+  "results": "Studi trovati · {n}",
+  "noResults": "Nessuna tabella corrisponde a entrambi i filtri.",
+  "clear": "Azzera filtri",
+  "file": "File",
+  "rows": "Righe",
+  "checksum": "Verifica i file",
+  "methods": "Come leggere i dati",
+  "index": "Indice delle tabelle",
+  "guide": "Studio",
+  "permalink": "Copia link",
+  "csv": "File CSV",
+  "download": "Scarica la selezione",
+  "sourcelink": "Fonte",
+  "quote": "Il 26 dicembre 2026 CatCasa ha rilevato {n} annunci di affitto a lungo termine nella zona di ricerca {area} ({country}), categoria «{unit}». Il canone mensile mediano richiesto era di {mid}. La metà centrale degli importi andava da {lo} a {hi}.",
+  "note": "Le zone corrispondono ai filtri della piattaforma e possono sovrapporsi. Uno stesso alloggio può avere più annunci. I dati descrivono solo il campione.",
+  "limits": "Al canone possono aggiungersi utenze e altre spese. Chiedi conferma di importo totale, date e disponibilità.",
+  "jp": "A Tokyo il campione comprende solo camere private e condivise. Il link mostra tutti gli affitti a lungo termine in città.",
+  "method": "L’Atlante raggruppa gli annunci per zona, tipologia e valuta. Conta una volta ciascun identificativo e pubblica gruppi di almeno 10 annunci. I quartili si calcolano per interpolazione lineare sui canoni ordinati. Le date sono in UTC.",
+  "notice": "Una riga può indicare un gruppo, una combinazione di filtri o un esempio. Sommando righe o studi si rischia di contare più volte lo stesso alloggio.",
+  "policy": "CatCasa pubblica queste tabelle. Prima del riutilizzo consulta le condizioni delle singole fonti.",
+  "load": "Qui sotto trovi i dieci studi e i file. Attiva JavaScript per cambiare campione.",
+  "menu": "La data indica quando sono stati osservati i canoni. Apri i file di uno studio per vedere campi e codici di verifica.",
+  "switch": "Cambiando filtro possono cambiare le tipologie disponibili.",
+  "unsupported": "Lingua della ricerca · {lang}",
+  "update": "Campione non disponibile. Vedi l’esempio iniziale.",
+  "countries": {
+    "AT": "Austria",
+    "BE": "Belgio",
+    "DE": "Germania",
+    "ES": "Spagna",
+    "FR": "Francia",
+    "IT": "Italia",
+    "JP": "Giappone",
+    "PT": "Portogallo"
+  },
+  "types": {
+    "room": "Camera privata",
+    "shared-room": "Camera condivisa",
+    "studio": "Monolocale",
+    "apartment": "Appartamento con camere da letto"
+  },
+  "studies": {
+    "atlas": [
+      "Atlante dei canoni per zona",
+      "Numero di annunci, mediana e quartili in 267 gruppi. In Giappone sono incluse solo due tipologie di camera a Tokyo."
+    ],
+    "deposit": [
+      "Primo mese e deposito",
+      "Canone e deposito provengono dallo stesso annuncio. I 101 gruppi coprono sette Paesi europei. Altri costi iniziali esclusi."
+    ],
+    "campus": [
+      "Due linee vicino all’università",
+      "Quanti annunci ricompaiono cercando lungo due linee? Dati per 19 sedi di Milano e Parigi. La presenza di una linea non garantisce un collegamento diretto."
+    ],
+    "areas": [
+      "Milano e Parigi per zona",
+      "Quartili dei canoni in 172 gruppi vicino alle università, lungo le linee della metro e negli arrondissement parigini. Il link apre l’esempio della Bocconi."
+    ],
+    "rail": [
+      "Tokyo a piedi dalla stazione",
+      "Confronta gli annunci comuni a due linee variando canone massimo e minuti a piedi. Solo appartamenti arredati, anche con prezzi a partire da una cifra minima."
+    ],
+    "studio": [
+      "Camera o monolocale?",
+      "Confronto fra camere private e monolocali in 11 zone europee. Almeno 30 annunci per tipologia in ogni zona."
+    ],
+    "grants": [
+      "Erasmus+ e cinque mensilità",
+      "Confronto fra cinque mensilità e otto esempi di contributi degli atenei di partenza. Le simulazioni non determinano il diritto alla borsa."
+    ],
+    "stay": [
+      "Quanto costa restare a Tokyo?",
+      "Spese standard per soggiorni da uno a dodici mesi. Le simulazioni seguono il tariffario e non includono preventivi individuali."
+    ],
+    "metro": [
+      "Milano per sede o metro",
+      "65 combinazioni di sedi e linee per le camere senza limite di canone. Sono usati i riferimenti geografici dell’epoca."
+    ],
+    "archive": [
+      "I primi 36 mercati",
+      "Nove tabelle storiche su affitti richiesti, budget e ricerche a Milano. Tieni questa rilevazione separata dall’Atlante successivo."
+    ]
+  },
+  "anyCountry": "Tutti i Paesi",
+  "topic": "Argomento",
+  "preview": "Il link apre il campione scelto. Nell’anteprima compare l’esempio iniziale della lingua selezionata."
+}
