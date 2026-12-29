@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ko">
+  <id>https://jason-shen2.github.io/catcasa-rental-data/feeds/ko.xml</id>
+  <title>CatCasa · 유학생 주거 정보와 임대료 자료</title>
+  <link href="https://jason-shen2.github.io/catcasa-rental-data/feeds/ko.xml" rel="self" type="application/atom+xml" />
+  <link href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/ko/" rel="alternate" type="text/html" />
+  <author>
+    <name>CatCasa</name>
+    <uri>https://catcasa.io/</uri>
+  </author>
+  <updated>2026-12-29T12:55:00Z</updated>
+  <category term="주거" />
+  <entry xml:lang="ko">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/ko/</id>
+    <title>계약 만료일이 시험보다 빠르다면? 추가 숙박비 계산기</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/ko/" />
+    <updated>2026-12-29T12:55:00Z</updated>
+    <published>2026-12-29T12:55:00Z</published>
+    <summary>8개국 대학 학사 일정 16개를 확인하고 마지막 시험까지 필요한 숙박 일수를 계산하세요. 연장 비용과 다른 숙소 가격을 비교하고 현지어로 연장을 문의할 수 있습니다.</summary>
+    <category term="학사 일정" />
+  </entry>
+  <entry xml:lang="ko">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/ko/</id>
+    <title>도시와 주거 유형별 월세 자료 | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/ko/" />
+    <updated>2026-12-29T11:40:00Z</updated>
+    <published>2026-12-29T11:40:00Z</published>
+    <summary>8개국 194개 검색 지역의 월세를 확인하세요. 통계와 출처를 함께 복사하거나 원본 표 25개를 내려받을 수 있습니다.</summary>
+    <category term="임대료 자료" />
+  </entry>
+  <entry xml:lang="ko">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/term-budget/ko/</id>
+    <title>베를린과 뮌헨 교환학생 월세를 원화로 비교하기</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/term-budget/ko/" />
+    <updated>2026-12-28T06:54:00Z</updated>
+    <published>2026-12-28T06:54:00Z</published>
+    <summary>개인실 공고의 월세 중앙값을 적용하면 베를린 6개월은 약 585만 원, 뮌헨 5개월은 약 625만 원입니다. 계약별 월세 납부 횟수를 바꿔 보세요.</summary>
+    <category term="예산 관리" />
+  </entry>
+</feed>

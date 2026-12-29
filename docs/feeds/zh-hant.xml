@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
+  <id>https://jason-shen2.github.io/catcasa-rental-data/feeds/zh-hant.xml</id>
+  <title>CatCasa · 留學生租屋與租金資料</title>
+  <link href="https://jason-shen2.github.io/catcasa-rental-data/feeds/zh-hant.xml" rel="self" type="application/atom+xml" />
+  <link href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/zh-hant/" rel="alternate" type="text/html" />
+  <author>
+    <name>CatCasa</name>
+    <uri>https://catcasa.io/</uri>
+  </author>
+  <updated>2026-12-29T12:55:00Z</updated>
+  <category term="住宅" />
+  <entry xml:lang="zh-Hant">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/zh-hant/</id>
+    <title>大學考試前租約到期怎麼辦？續租晚數與費用試算</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/zh-hant/" />
+    <updated>2026-12-29T12:55:00Z</updated>
+    <published>2026-12-29T12:55:00Z</published>
+    <summary>查閱八國 16 份大學校曆，依最後一場考試和交還鑰匙的日期算出還要住幾晚，比較續租與暫時搬家的花費，並用當地語言詢價。</summary>
+    <category term="行事曆" />
+  </entry>
+  <entry xml:lang="zh-Hant">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/zh-hant/</id>
+    <title>八國各地租屋行情與房型資料｜CatCasa 租屋研究</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/zh-hant/" />
+    <updated>2026-12-29T11:40:00Z</updated>
+    <published>2026-12-29T11:40:00Z</published>
+    <summary>依地區與房型查看刊登租金，涵蓋 8 國、194 個搜尋範圍。可連同來源複製數據，或下載 25 份原始統計表。</summary>
+    <category term="租金資料" />
+  </entry>
+  <entry xml:lang="zh-Hant">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/term-budget/zh-hant/</id>
+    <title>東京與米蘭交換生租屋預算，換算港幣及每週租金</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/term-budget/zh-hant/" />
+    <updated>2026-12-28T06:54:00Z</updated>
+    <published>2026-12-28T06:54:00Z</published>
+    <summary>以獨用睡房的放租叫價中位數試算，東京付六期約 13,647 港元，米蘭付五期約 30,806 港元。可按兩份租約分別調整期數。</summary>
+    <category term="租屋預算" />
+  </entry>
+</feed>

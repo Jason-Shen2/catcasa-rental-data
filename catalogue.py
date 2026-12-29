@@ -2,6 +2,7 @@
 import json
 from html import escape as esc
 from pathlib import Path
+from subscriptions.atom import chooser as feed_chooser
 
 ROOT = Path(__file__).resolve().parent
 PLACES = {
@@ -212,6 +213,7 @@ def catalogue(notes):
     return f"""<section id="studies" class="block rd">
 <div class="rd-label"><h2>Studies and tools</h2><a href="studies.xml">Subscribe via Atom</a></div>
 <p>Explore {len(notes)} studies and {len(OTHER)} calculators, maps and worksheets. Choose a city or language to narrow the list. Each language link opens that edition.</p>
+{feed_chooser()}
 <div id="rd-filters" hidden>
 <label><span id="rd-city-label">City</span><select id="rd-city"><option value="">All cities</option>{options(PLACES)}</select></label>
 <label><span id="rd-lang-label">Language</span><select id="rd-lang"><option value="">All languages</option>{options(NAMES)}</select></label>

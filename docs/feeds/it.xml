@@ -1,0 +1,148 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="it">
+  <id>https://jason-shen2.github.io/catcasa-rental-data/feeds/it.xml</id>
+  <title>CatCasa · Alloggi per studenti e dati sugli affitti</title>
+  <link href="https://jason-shen2.github.io/catcasa-rental-data/feeds/it.xml" rel="self" type="application/atom+xml" />
+  <link href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/it/" rel="alternate" type="text/html" />
+  <author>
+    <name>CatCasa</name>
+    <uri>https://catcasa.io/</uri>
+  </author>
+  <updated>2026-12-29T12:55:00Z</updated>
+  <category term="Abitare" />
+  <entry xml:lang="it">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/it/</id>
+    <title>Affitto ed esami universitari, quante notti in più servono?</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/it/" />
+    <updated>2026-12-29T12:55:00Z</updated>
+    <published>2026-12-29T12:55:00Z</published>
+    <summary>Consulta 16 calendari in otto Paesi. Calcola le notti fino all’ultimo esame, confronta due preventivi e chiedi una proroga nella lingua del posto.</summary>
+    <category term="Calendari accademici" />
+  </entry>
+  <entry xml:lang="it">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/it/</id>
+    <title>Dati sugli affitti per città e tipo di alloggio | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/it/" />
+    <updated>2026-12-29T11:40:00Z</updated>
+    <published>2026-12-29T11:40:00Z</published>
+    <summary>Consulta i canoni mensili di 194 zone di ricerca in otto Paesi. Copia i dati con la fonte oppure scarica le 25 tabelle.</summary>
+    <category term="Dati sugli affitti" />
+  </entry>
+  <entry xml:lang="it">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/campus-lines/it/</id>
+    <title>Affitti a Milano e Parigi per campus e linea della metro</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/campus-lines/it/" />
+    <updated>2026-12-29T08:39:42Z</updated>
+    <published>2026-12-29T08:39:42Z</published>
+    <summary>Al Politecnico di Milano Leonardo, con un tetto di 850 € al mese, M3 e M4 danno 186 annunci ciascuna. Insieme sono 243. Confronta 19 sedi universitarie.</summary>
+    <category term="Trasporti pubblici" />
+  </entry>
+  <entry xml:lang="it">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/it/</id>
+    <title>Affitto e deposito a Roma e in altre 77 zone europee</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/it/" />
+    <updated>2026-12-28T16:10:00Z</updated>
+    <published>2026-12-28T16:10:00Z</published>
+    <summary>Tra 427 annunci di camere a Roma, 268 rispettavano il limite di 700 € al mese. Con il deposito, solo 37 restavano entro 1.400 €. Confronta 101 gruppi.</summary>
+    <category term="Bilancio personale" />
+  </entry>
+  <entry xml:lang="it">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/it/</id>
+    <title>Erasmus+ da Bologna a Lisbona | Borsa e affitto 2026/27</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/it/" />
+    <updated>2026-12-28T13:31:00Z</updated>
+    <published>2026-12-28T13:31:00Z</published>
+    <summary>Con cinque canoni da 570 € il totale è 2.850 €. Se l’Università di Bologna riconosce tutti e cinque i mesi a 350 € ciascuno, il contributo UE copre 1.750 €. Restano 1.100 € di affitto.</summary>
+    <category term="Bilancio personale" />
+  </entry>
+  <entry xml:lang="it">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/italy-stays/</id>
+    <title>Case vacanza in Italia · Dati 2025 per comune</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/italy-stays/" />
+    <updated>2026-12-28T07:42:00Z</updated>
+    <published>2026-12-28T07:42:00Z</published>
+    <summary>Nel 2025 gli alloggi in affitto rappresentavano l’84,7% degli esercizi ricettivi in Italia. Contando i posti letto, la quota scendeva al 42,6%. Per una famiglia che vuole dormire insieme, il passo successivo è verificare quanti letti si trovano nella stessa casa.</summary>
+    <category term="Dati sugli affitti" />
+  </entry>
+  <entry xml:lang="it">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/term-budget/it/</id>
+    <title>Affitto per un semestre a Barcellona e Valencia</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/term-budget/it/" />
+    <updated>2026-12-28T06:54:00Z</updated>
+    <published>2026-12-28T06:54:00Z</published>
+    <summary>Con gli affitti mediani richiesti per una stanza singola, cinque mensilità a Barcellona costano 3.950 €. A Valencia otto ne costano 3.800. Confronta le mensilità dovute con le settimane di borsa.</summary>
+    <category term="Bilancio personale" />
+  </entry>
+  <entry xml:lang="it">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/vimodrone-milano-m2.html</id>
+    <title>Affitto a Vimodrone, bastano 20 € in meno al mese per risparmiare?</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/vimodrone-milano-m2.html" />
+    <updated>2026-12-18T23:22:00Z</updated>
+    <published>2026-12-18T23:22:00Z</published>
+    <summary>A 26 anni, una stanza da 800 € a Vimodrone può costare 8 € al mese in più di una da 820 € a Milano. Cambia il prezzo dell’abbonamento per andare a lezione. In cinque mesi la differenza arriva a 40 €. Esempio di CatCasa con canoni ipotetici e abbonamenti mensili ATM, tariffe verificate il 18 dicembre 2026.</summary>
+  </entry>
+  <entry xml:lang="it">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/ostuni-villanova-autobus-famiglie.html</id>
+    <title>Ostuni o Villanova? Quanto incidono i biglietti sulla casa vacanze</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/ostuni-villanova-autobus-famiglie.html" />
+    <updated>2026-12-18T21:36:00Z</updated>
+    <published>2026-12-18T21:36:00Z</published>
+    <summary>Con 26 € di differenza tra due case e 16 biglietti da acquistare, 1,62 € è il prezzo massimo per corsa che lascia un risparmio in città. A 1,63 € conviene già la casa sulla costa. CatCasa usa due preventivi ipotetici e l’orario invernale STP. Verifica titolo di viaggio e corse per le tue date.</summary>
+  </entry>
+  <entry xml:lang="it">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/ostuni-appartamenti-famiglie.html</id>
+    <title>Appartamenti per famiglie a Ostuni. Quanto costa tornare a casa per pranzo?</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/ostuni-appartamenti-famiglie.html" />
+    <updated>2026-12-18T20:51:00Z</updated>
+    <published>2026-12-18T20:51:00Z</published>
+    <summary>Per sette notti la casa con il tragitto a piedi costa 70 € in più. Su cinque giornate al mare basta cambiare la validità del parcheggio perché convenga l’altra casa. CatCasa confronta due preventivi di fantasia. Il parcheggio e i tempi di viaggio sono ipotesi.</summary>
+  </entry>
+  <entry xml:lang="it">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/montesilvano-pescara-ultima-v1.html</id>
+    <title>Casa a Montesilvano. A che ora parte l’ultima V1 da Pescara?</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/montesilvano-pescara-ultima-v1.html" />
+    <updated>2026-12-18T20:19:00Z</updated>
+    <published>2026-12-18T20:19:00Z</published>
+    <summary>Un alloggio costa 42 € in meno. Due rientri da Pescara a 24 € in più ciascuno ribaltano il confronto. CatCasa fa i conti per le sere del 24, 25 e 26 dicembre 2026. Calcolo con importi ipotetici e orari pubblicati. Verifica le variazioni con TUA prima di partire.</summary>
+  </entry>
+  <entry xml:lang="it">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/bicocca-stanza-u1-u16.html</id>
+    <title>Bicocca, una stanza a 700 € a piedi da U1 e U16?</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/bicocca-stanza-u1-u16.html" />
+    <updated>2026-12-18T18:26:13Z</updated>
+    <published>2026-12-18T18:26:13Z</published>
+    <summary>A 700 € al mese o meno e con 15 minuti a piedi per tratta, un annuncio rientrava nel limite per U1 e tre per U16 in via Giolli 5. Nessuno per entrambi. Con 17 minuti, tutti e quattro servivano le due sedi. CatCasa ha esaminato 56 annunci di stanza Spacest a Milano il 18 dicembre 2026. I tempi a piedi sono stime fino al civico.</summary>
+  </entry>
+  <entry xml:lang="it">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/bovisa-villa-simonetta.html</id>
+    <title>Una stanza fra Bovisa e Villa Simonetta. Conviene allargare la ricerca o il budget?</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/bovisa-villa-simonetta.html" />
+    <updated>2026-12-17T20:40:20Z</updated>
+    <published>2026-12-17T20:40:20Z</published>
+    <summary>Con 650 € al mese CatCasa ha trovato sette annunci di stanza nell’area di Bovisa. Tre rientravano anche nella ricerca intorno a Villa Simonetta. Aumentando il tetto a 700 € si aggiunge una sola stanza comune alle due ricerche. Campione CatCasa del 17 dicembre 2026 UTC. Annunci Spacest di stanza per soggiorni lunghi entro 2 km in linea d’aria dai due punti di ricerca. Il limite è incluso. Ogni codice è contato una sola volta nel totale. Disponibilità e spese vanno verificate.</summary>
+  </entry>
+  <entry xml:lang="it">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/polimi-bovisa-leonardo.html</id>
+    <title>Al Politecnico, cosa cambia passando da 650 a 700 € al mese?</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/polimi-bovisa-leonardo.html" />
+    <updated>2026-12-17T20:07:40Z</updated>
+    <published>2026-12-17T18:52:41Z</published>
+    <summary>Entro 650 € rientrano 7 degli 11 annunci di stanza vicino a Bovisa e 2 dei 9 vicino a Leonardo. Con altri 50 € al mese la lista di Leonardo cresce di cinque annunci, quella di Bovisa di due. CatCasa ha contato i codici degli annunci Spacest per soggiorni lunghi presenti nel suo catalogo pubblico il 17 dicembre 2026. Le aree possono sovrapporsi. Gli importi richiesti e i tempi di percorrenza vanno verificati sul singolo alloggio.</summary>
+  </entry>
+  <entry xml:lang="it">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/bicocca-linee.html</id>
+    <title>Bicocca e M5. Quanti annunci di stanza si ritrovano in entrambe le ricerche?</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/bicocca-linee.html" />
+    <updated>2026-12-17T19:26:00Z</updated>
+    <published>2026-12-17T19:26:00Z</published>
+    <summary>Tutti e quattro gli annunci di stanza trovati da CatCasa nell’area della Bicocca comparivano anche nella ricerca M5. La ricerca M5 ne comprendeva 17 in tutta Milano. Invertendo il punto di partenza, solo quattro di quei 17 rientravano nel raggio dell’ateneo. Rilevazione CatCasa del 17 dicembre 2026 su annunci di stanza Spacest per soggiorni lunghi. Il filtro per campus usa un raggio di due chilometri in linea d’aria. Le colonne si sovrappongono. Le quattro osservazioni della Bicocca sono troppo poche per pubblicare una mediana con questo metodo.</summary>
+  </entry>
+  <entry xml:lang="it">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/bocconi-budget.html</id>
+    <title>Una stanza a 750 € vicino alla Bocconi. Cosa significa “vicino”?</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/bocconi-budget.html" />
+    <updated>2026-12-17T18:52:41Z</updated>
+    <published>2026-12-17T18:52:41Z</published>
+    <summary>Nel catalogo pubblico di CatCasa, 43 annunci di stanza su 56 a Milano chiedevano al massimo 750 € al mese. Limitando la ricerca a due chilometri in linea d’aria dal punto di riferimento della Bocconi, rientravano nel budget 4 annunci su 9. Rilevazione CatCasa del 17 dicembre 2026 su annunci Spacest per soggiorni lunghi. Un codice identifica un annuncio. Gli importi sono richiesti dai fornitori e non garantiscono che una stanza sia libera.</summary>
+  </entry>
+</feed>

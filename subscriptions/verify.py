@@ -1,0 +1,75 @@
+"""An offline check for the per-language subscription feeds and their readers."""
+from collections import Counter
+from html.parser import HTMLParser
+import json
+from xml.etree import ElementTree as ET
+from library.model import DOCS, SITE, EDITIONS, canonical, path, language
+from .atom import articles, feed, filename, NS, LANG, XML, HOLD, chooser, title
+
+class Reader(HTMLParser):
+    def __init__(self, file):
+        super().__init__()
+        self.feeds = []
+        self.links = []
+        self.canonicals = []
+        self.feed(file.read_text(encoding='utf-8'))
+        self.close()
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == 'link' and a.get('rel') == 'canonical':
+            self.canonicals.append(a['href'])
+        if a.get('type') == XML and tag in ('link', 'a'):
+            if tag == 'link':
+                assert a['rel'] == 'alternate'
+                self.feeds.append(a['href'])
+            else:
+                self.links.append(a['href'])
+
+def verify():
+    if not __debug__:
+        raise RuntimeError('Run with assertions enabled')
+    original = ET.parse(DOCS/'studies.xml')
+    rows = {x.findtext('{*}id'): x for x in original.findall('{*}entry')}
+    expected = set(rows) - {SITE+name for name in HOLD}
+    checked = Counter()
+    root = DOCS/'index.html'
+    assert chooser() in root.read_text(encoding='utf-8')
+    assert Reader(root).links == [filename(tag) for tag in EDITIONS]
+    assert {x.name for x in (DOCS/'feeds').glob('*.xml')} == {k+'.xml' for k in EDITIONS}
+    sizes = {}
+    for tag, parts in articles().items():
+        data = (DOCS/filename(tag)).read_bytes()
+        assert feed(tag,parts) == data
+        url = SITE+filename(tag)
+        doc = ET.fromstring(data)
+        assert doc.tag == '{'+NS+'}feed' and doc.attrib[LANG] == language(tag)
+        assert doc.findtext('{*}id') == url and doc.findtext('{*}title') == title(tag)
+        assert doc.findtext('{*}author/{*}name') == 'CatCasa'
+        assert doc.findtext('{*}author/{*}uri') == 'https://catcasa.io/'
+        assert [a.attrib['href'] for a in doc.findall('{*}link') if a.attrib['rel'] == 'self'] == [url]
+        assert doc.find("{*}link[@rel='alternate']").attrib['href'] == canonical(tag)
+        dates = []
+        for item in doc.findall('{*}entry'):
+            link = item.findtext('{*}id')
+            assert link in expected
+            checked[link] += 1
+            lang = item.attrib[LANG]
+            assert lang == language(tag) or (tag == 'pt' and lang == 'pt')
+            assert item.find('{*}link').attrib == {'rel':'alternate','type':'text/html','href':link}
+            for name in ('title','summary','published','updated'):
+                value = item.findtext('{*}'+name)
+                assert value and value == rows[link].findtext('{*}'+name)
+            dates.append(item.findtext('{*}updated'))
+        assert dates == sorted(dates,reverse=True)
+        assert dates[0] == doc.findtext('{*}updated')
+        sizes[tag] = len(dates)
+        for section in ('exam-rent','rent-library'):
+            reader = Reader(DOCS/section/path(tag)/'index.html')
+            assert reader.feeds == [url,SITE+'studies.xml']
+            assert reader.links == [url]
+            assert reader.canonicals == [SITE+section+'/'+path(tag)]
+    assert Counter(expected) == checked
+    return dict(languageFeeds=sizes, linkedPages=2*len(EDITIONS), articles=len(checked))
+
+if __name__ == '__main__':
+    print(json.dumps(verify(), indent=2))

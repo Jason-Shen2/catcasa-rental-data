@@ -4,6 +4,7 @@ import csv
 import io
 import json
 from exam_dates.model import source_text as exam_copy
+from subscriptions.atom import footer as feed_link, metadata as feed_metadata
 from .model import (HERE, OUT, EDITIONS, DATA_LABELS, FIRST, GROUPS, SITE, URL,
                     DATE, SOURCE, STAMP, landing, language, canonical, path,
                     create_row, atlas, format_num, file_catalog, source_catalog)
@@ -142,6 +143,7 @@ def page(tag,rows):
 <link rel="canonical" href="{here}">
 {alternatives(tag)}
 <link rel="alternate" type="application/ld+json" href="{URL}catalog.jsonld" title="{l('index')}">
+{feed_metadata(tag)}
 <link rel="alternate" type="application/atom+xml" href="{SITE}studies.xml" title="CatCasa">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="CatCasa">
@@ -231,7 +233,7 @@ def page(tag,rows):
 </section>
 </main>
 <footer><div class="wrap bar"><a class="brand" href="{SITE}">{icon('mark')}CatCasa</a>
-<p>{l('policy')}</p><a href="#reader">{l('select')} ↑</a></div></footer>
+<p>{l('policy')}</p>{feed_link(tag)}<a href="#reader">{l('select')} ↑</a></div></footer>
 <script id="samples" type="application/json">{as_json(d)}</script>
 </body>
 </html>

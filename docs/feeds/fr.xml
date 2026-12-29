@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="fr">
+  <id>https://jason-shen2.github.io/catcasa-rental-data/feeds/fr.xml</id>
+  <title>CatCasa · Logement étudiant et données sur les loyers</title>
+  <link href="https://jason-shen2.github.io/catcasa-rental-data/feeds/fr.xml" rel="self" type="application/atom+xml" />
+  <link href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/fr/" rel="alternate" type="text/html" />
+  <author>
+    <name>CatCasa</name>
+    <uri>https://catcasa.io/</uri>
+  </author>
+  <updated>2026-12-29T12:55:00Z</updated>
+  <category term="Logement" />
+  <entry xml:lang="fr">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/fr/</id>
+    <title>Fin du bail et examens, combien de nuits faut-il prévoir en plus ?</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/fr/" />
+    <updated>2026-12-29T12:55:00Z</updated>
+    <published>2026-12-29T12:55:00Z</published>
+    <summary>Consultez 16 calendriers universitaires dans huit pays, calculez les nuits à couvrir, comparez deux devis et demandez une prolongation dans la langue du pays.</summary>
+    <category term="Calendriers universitaires" />
+  </entry>
+  <entry xml:lang="fr">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/fr/</id>
+    <title>Loyers par ville et par type de logement | Données CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/fr/" />
+    <updated>2026-12-29T11:40:00Z</updated>
+    <published>2026-12-29T11:40:00Z</published>
+    <summary>Consultez les loyers affichés dans 194 zones de recherche de huit pays. Copiez les chiffres avec leur source ou téléchargez les 25 tableaux.</summary>
+    <category term="Données sur les loyers" />
+  </entry>
+  <entry xml:lang="fr">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/campus-lines/fr/</id>
+    <title>Location étudiante à Paris et Milan par campus et ligne de métro</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/campus-lines/fr/" />
+    <updated>2026-12-29T08:39:42Z</updated>
+    <published>2026-12-29T08:39:42Z</published>
+    <summary>Près de Duperré, 39 annonces de studio à 1 750 € par mois maximum correspondent à la ligne 2. La ligne 14 en ajoute 12. Comparez 19 sites à Paris et Milan.</summary>
+    <category term="Transports en commun" />
+  </entry>
+  <entry xml:lang="fr">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/milan-trois-ecoles.html</id>
+    <title>À Milan, trois recherches près des écoles donnent 21 résultats. Combien reste-t-il d’annonces ?</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/milan-trois-ecoles.html" />
+    <updated>2026-12-29T08:30:41Z</updated>
+    <published>2026-12-17T20:40:20Z</published>
+    <summary>Le 17 décembre 2026, CatCasa a compté huit annonces de chambre près de l’IED Sciesa, sept autour de l’ancien site de Marangoni Design (via Cerva 24) et six près du Conservatorio Giuseppe Verdi. Sur neuf annonces distinctes, six figurent dans les trois recherches. CatCasa a relevé les annonces publiques de chambres Spacest pour des séjours longs le 17 décembre 2026 UTC. Les filtres couvrent un rayon de 2 km à vol d’oiseau. Deux identifiants distincts peuvent désigner le même logement. Le relevé ne mesure pas les disponibilités actuelles.</summary>
+  </entry>
+  <entry xml:lang="fr">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/fr/</id>
+    <title>Premier loyer et dépôt de garantie à Lyon et dans 77 autres zones</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/fr/" />
+    <updated>2026-12-28T16:10:00Z</updated>
+    <published>2026-12-28T16:10:00Z</published>
+    <summary>À Lyon, 146 annonces de chambre respectaient un loyer de 600 € maximum. En ajoutant tout le dépôt, 54 tenaient dans 1 200 €. Comparez 101 groupes dans sept pays.</summary>
+    <category term="Budget" />
+  </entry>
+  <entry xml:lang="fr">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/fr/</id>
+    <title>Bourse Erasmus+ de Lille et loyer à Madrid en 2026/27</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/fr/" />
+    <updated>2026-12-28T13:31:00Z</updated>
+    <published>2026-12-28T13:31:00Z</published>
+    <summary>Au départ de Lille, cinq mois d’études donnent ici trois mensualités de 225 €. Pour une chambre à 695 € par mois à Madrid, il reste 2 800 € de loyer après ces 675 € de bourse.</summary>
+    <category term="Budget" />
+  </entry>
+  <entry xml:lang="fr">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/italy-stays/fr/</id>
+    <title>Locations de vacances en Italie par commune · Istat 2025</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/italy-stays/fr/" />
+    <updated>2026-12-28T07:42:00Z</updated>
+    <published>2026-12-28T07:42:00Z</published>
+    <summary>En 2025, les locations de vacances représentaient 84,7 % des établissements d’hébergement en Italie et 42,6 % des lits. Pour partir en famille, il reste à vérifier combien de couchages se trouvent dans le même logement.</summary>
+    <category term="Données sur les loyers" />
+  </entry>
+  <entry xml:lang="fr">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/term-budget/fr/</id>
+    <title>Loyer étudiant à Lille et Lyon en dollars canadiens</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/term-budget/fr/" />
+    <updated>2026-12-28T06:54:00Z</updated>
+    <published>2026-12-28T06:54:00Z</published>
+    <summary>Au loyer médian affiché pour une chambre, six mensualités à Lille représentent environ 4 793 $ CA et cinq à Lyon 4 570 $ CA. Adaptez les deux durées à vos contrats.</summary>
+    <category term="Budget" />
+  </entry>
+  <entry xml:lang="fr">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/fr/</id>
+    <title>Votre logement couvre-t-il tout le séjour ?</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/fr/" />
+    <updated>2026-12-27T17:00:00Z</updated>
+    <published>2026-12-27T17:00:00Z</published>
+    <summary>À Saint-Louis Bruxelles, le logement du second quadrimestre pour les étudiants en échange prend fin le 25 juin 2027 à 16 h. La session d’examens court jusqu’au 26 juin. Si votre dernière épreuve tombe ce samedi et que vous repartez ensuite, prévoyez où dormir le vendredi soir.</summary>
+    <category term="Calendriers universitaires" />
+  </entry>
+  <entry xml:lang="fr">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/paris-studio-cinq-mois.html</id>
+    <title>Cinq mois à Paris, faut‑il avancer un dépôt de garantie ?</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/paris-studio-cinq-mois.html" />
+    <updated>2026-12-18T22:19:00Z</updated>
+    <published>2026-12-18T22:19:00Z</published>
+    <summary>Dans deux exemples de studio meublé, le bail classique coûte 100 € de moins sur cinq mois. Pourtant, avec 2 000 € à verser au bailleur au départ, seul le bail mobilité passe. Exemples fictifs avec loyer payé chaque mois d’avance, cinq mois complets et restitution intégrale du dépôt. Les conditions de chaque bail restent à vérifier.</summary>
+  </entry>
+  <entry xml:lang="fr">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/paris-petit-echantillon.html</id>
+    <title>Quatre studios à Paris suffisent-ils pour comparer deux loyers ?</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/paris-petit-echantillon.html" />
+    <updated>2026-12-18T16:52:00Z</updated>
+    <published>2026-12-17T18:52:41Z</published>
+    <summary>Les quatre studios parisiens de l’échantillon CatCasa étaient affichés entre 1 200 et 2 000 € par mois. Avec les deux extrêmes et le nombre d’annonces, impossible de savoir combien de studios coûtaient au plus 1 500 €. Relevé du 17 décembre 2026. CatCasa a retenu les annonces Spacest pour des locations de longue durée. Les prix affichés ne suffisent pas à établir un loyer de marché. Les simulations de loyers et de charges sont fictives.</summary>
+  </entry>
+</feed>

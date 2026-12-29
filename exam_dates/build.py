@@ -2,6 +2,7 @@
 from datetime import date
 from html import escape as esc
 import json, shutil
+from subscriptions.atom import footer as feed_link, metadata as feed_metadata
 from .model import (HERE, OUT, CASES, CHECKED, EDITIONS, BASE, SITE, HOST, START, REQUEST,
                     MESSAGES, source_text, path, language, canonical, label_date, route, entries,
                     table, digest)
@@ -105,6 +106,7 @@ def page(tag):
 <meta name="description" content="{l('desc')}">
 <link rel="canonical" href="{site}">
 {head}
+{feed_metadata(tag)}
 <link rel="alternate" type="application/atom+xml" href="{SITE}studies.xml" title="CatCasa">
 <link rel="alternate" type="text/csv" href="{BASE}calendar.csv" title="{l('data')}">
 <link rel="stylesheet" href="{prefix}exam.css">
@@ -186,7 +188,7 @@ def page(tag):
 <p>{l('cite')}</p>
 <p class="small">CSV · SHA-256 <code>{digest(table())}</code></p></section>
 </main>
-<footer><a href="{SITE}">CatCasa ↗</a><a href="{langlib}">{l('linked')} ↗</a><a href="#calendars">{l('more')} ↑</a></footer>
+<footer><a href="{SITE}">CatCasa ↗</a><a href="{langlib}">{l('linked')} ↗</a>{feed_link(tag)}<a href="#calendars">{l('more')} ↑</a></footer>
 </body></html>
 '''
 

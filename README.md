@@ -4,6 +4,8 @@
 
 CatCasa publishes rental research, aggregate tables and offline checks. The core monthly rent tables cover 17 December 2026 UTC. Later publications have their own dates. Report the date, home type and sample for each result. Listings can change and these samples cannot establish citywide rents.
 
+[Read in your feed reader](subscriptions/README.md) · [English Atom feed](https://jason-shen2.github.io/catcasa-rental-data/feeds/en.xml) · [简体中文订阅](https://jason-shen2.github.io/catcasa-rental-data/feeds/zh.xml)
+
 ## Will your lease last through exams?
 
 [Calculate extra nights](https://jason-shen2.github.io/catcasa-rental-data/exam-rent/) · [按考试日期算续租晚数](https://jason-shen2.github.io/catcasa-rental-data/exam-rent/zh/) · [Calendar CSV](docs/exam-rent/calendar.csv) · [Method and scope](exam_dates/README.md)

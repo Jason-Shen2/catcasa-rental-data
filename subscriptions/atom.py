@@ -1,0 +1,130 @@
+"""One Atom feed per language, retaining the original publication record."""
+from copy import deepcopy
+from datetime import datetime
+from html import escape
+from xml.etree import ElementTree as ET
+import re
+
+from library.model import DOCS, SITE, EDITIONS, canonical, language
+
+LANG = '{http://www.w3.org/XML/1998/namespace}lang'
+NS = 'http://www.w3.org/2005/Atom'
+ATOM = '{'+NS+'}'
+XML = 'application/atom+xml'
+ET.register_namespace('', NS)
+
+# Do not syndicate the two older supplier quotations under review.
+HOLD = {'ostuni-affitto-annuale.html', 'valencia-affitto-maggio.html'}
+# Title, housing category, budget, transport, dates and market data.
+TERMS = {
+    'en': ('Student housing and rental data', 'Housing', 'Budgeting', 'Public transport', 'Academic calendars', 'Rental data'),
+    'zh': ('留学生租房与租金数据', '住房', '租房预算', '公共交通', '校历', '租金数据'),
+    'zh-hant': ('留學生租屋與租金資料', '住宅', '租屋預算', '大眾運輸', '行事曆', '租金資料'),
+    'it': ('Alloggi per studenti e dati sugli affitti', 'Abitare', 'Bilancio personale', 'Trasporti pubblici', 'Calendari accademici', 'Dati sugli affitti'),
+    'fr': ('Logement étudiant et données sur les loyers', 'Logement', 'Budget', 'Transports en commun', 'Calendriers universitaires', 'Données sur les loyers'),
+    'es': ('Alojamiento para estudiantes y datos de alquiler', 'Vivienda', 'Presupuesto', 'Transporte público', 'Calendarios académicos', 'Datos de alquiler'),
+    'pt': ('Alojamento para estudantes e dados sobre rendas', 'Habitação', 'Orçamento', 'Transportes públicos', 'Calendários académicos', 'Dados sobre rendas'),
+    'de': ('Studentisches Wohnen und Mietdaten', 'Wohnen', 'Budgetplanung', 'Nahverkehr', 'Semestertermine', 'Mietdaten'),
+    'ja': ('学生の部屋探しと家賃データ', '住まい', '家計管理', '公共交通', '学年暦', '家賃データ'),
+    'nl': ('Studentenhuisvesting en huurprijzen', 'Wonen', 'Budgetteren', 'Openbaar vervoer', 'Academische kalenders', 'Huurprijzen'),
+    'ko': ('유학생 주거 정보와 임대료 자료', '주거', '예산 관리', '대중교통', '학사 일정', '임대료 자료'),
+    'id': ('Hunian mahasiswa dan data biaya sewa', 'Hunian', 'Anggaran', 'Transportasi umum', 'Kalender akademik', 'Data biaya sewa'),
+}
+KINDS = {
+    'exam-rent':4, 'semester-gaps':4, 'campus-lines':3, 'tokyo-lines':3,
+    'rent-deposit':2, 'term-budget':2, 'erasmus-rent':2, 'rent-fit':2,
+    'studio-or-room':2, 'mietvergleich':2, 'rent-library':5, 'italy-stays':5,
+}
+TO_TAG = {language(k):k for k in EDITIONS}
+TO_TAG['pt'] = 'pt'
+
+def slots(entry):
+    """Read the permanent ID. Never derive a new article URL from a feed title."""
+    url = entry.findtext(ATOM+'id', '')
+    if not url.startswith(SITE):
+        raise ValueError('Unexpected host or base path')
+    part = url[len(SITE):]
+    if not re.fullmatch(r'[a-z0-9-]+(?:/[a-z0-9-]+)*(?:\.html|/)', part):
+        raise ValueError('Unrecognized path')
+    stamp = entry.findtext(ATOM+'updated')
+    first = entry.findtext(ATOM+'published')
+    if not (url == entry.find(ATOM+'link').attrib['href'] and
+            datetime.fromisoformat(first.replace('Z','+00:00')) <= datetime.fromisoformat(stamp.replace('Z','+00:00'))):
+        raise ValueError('Article date or address mismatch')
+    return TO_TAG[entry.attrib[LANG]], part, stamp
+
+def articles():
+    source = ET.parse(DOCS/'studies.xml').getroot()
+    seen = set()
+    sets = {k:[] for k in EDITIONS}
+    for entry in source.findall(ATOM+'entry'):
+        tag, part, updated = slots(entry)
+        if part in seen:
+            raise ValueError('Duplicate article ID')
+        seen.add(part)
+        if part in HOLD:
+            continue
+        leaf = DOCS/part
+        if part.endswith('/'):
+            leaf /= 'index.html'
+        body = leaf.read_text(encoding='utf-8')
+        if ('<link rel="canonical" href="'+SITE+part+'">' not in body or
+                'noindex' in body.lower() or '<html lang="'+entry.attrib[LANG]+'"' not in body):
+            raise ValueError('Check the language and indexing status of '+part)
+        copy = deepcopy(entry)
+        category = KINDS.get(part.split('/')[0])
+        if category:
+            ET.SubElement(copy, ATOM+'category', term=TERMS[tag][category])
+        sets[tag].append((updated,copy))
+    return sets
+
+def filename(tag):
+    return 'feeds/'+tag+'.xml'
+
+def title(tag):
+    return 'CatCasa · '+TERMS[tag][0]
+
+def badge(tag):
+    return 'Atom · '+escape(EDITIONS[tag][1])
+
+def metadata(tag):
+    return f'<link rel="alternate" type="{XML}" href="{SITE}{filename(tag)}" title="{escape(title(tag))}">'
+
+def footer(tag):
+    return f'<a href="{SITE}{filename(tag)}" type="{XML}" rel="alternate">{badge(tag)}</a>'
+
+def chooser():
+    anchors = []
+    for tag, (_, label, *_) in EDITIONS.items():
+        anchors.append(f'<a href="{filename(tag)}" type="{XML}" hreflang="{language(tag)}" lang="{language(tag)}">{escape(label)}</a>')
+    # Remains available with JavaScript disabled.
+    return ('<details id="rd-feeds" lang="en"><summary>Follow one language in your feed reader</summary>\n'
+            '<p>Copy a link below into your reader. Each Atom feed links to the original studies in that language.</p>\n'
+            '<div class="rd-editions">' + ' '.join(anchors) + '</div></details>')
+
+def feed(tag, items):
+    url = SITE+filename(tag)
+    root = ET.Element(ATOM+'feed', {LANG:language(tag)})
+    ET.SubElement(root, ATOM+'id').text = url
+    ET.SubElement(root, ATOM+'title').text = title(tag)
+    ET.SubElement(root, ATOM+'link', href=url, rel='self', type=XML)
+    ET.SubElement(root, ATOM+'link', href=canonical(tag), rel='alternate', type='text/html')
+    owner = ET.SubElement(root, ATOM+'author')
+    ET.SubElement(owner, ATOM+'name').text = 'CatCasa'
+    ET.SubElement(owner, ATOM+'uri').text = 'https://catcasa.io/'
+    ET.SubElement(root, ATOM+'updated').text = max(when for when,_ in items)
+    ET.SubElement(root, ATOM+'category', term=TERMS[tag][1])
+    for _,item in sorted(items,key=lambda row:row[0],reverse=True):
+        root.append(item)
+    ET.indent(root,space='  ')
+    return ET.tostring(root,encoding='utf-8',xml_declaration=True)+b'\n'
+
+def publish():
+    groups = articles()
+    (DOCS/'feeds').mkdir(exist_ok=True)
+    for tag,rows in groups.items():
+        (DOCS/filename(tag)).write_bytes(feed(tag,rows))
+    return {k:len(v) for k,v in groups.items()}
+
+if __name__ == '__main__':
+    print(publish())

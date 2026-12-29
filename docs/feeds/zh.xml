@@ -1,0 +1,151 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hans">
+  <id>https://jason-shen2.github.io/catcasa-rental-data/feeds/zh.xml</id>
+  <title>CatCasa · 留学生租房与租金数据</title>
+  <link href="https://jason-shen2.github.io/catcasa-rental-data/feeds/zh.xml" rel="self" type="application/atom+xml" />
+  <link href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/zh/" rel="alternate" type="text/html" />
+  <author>
+    <name>CatCasa</name>
+    <uri>https://catcasa.io/</uri>
+  </author>
+  <updated>2026-12-29T12:55:00Z</updated>
+  <category term="住房" />
+  <entry xml:lang="zh-Hans">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/zh/</id>
+    <title>大学考试前租约到期怎么办？续租晚数和费用计算器</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/zh/" />
+    <updated>2026-12-29T12:55:00Z</updated>
+    <published>2026-12-29T12:55:00Z</published>
+    <summary>查八国 16 份大学校历，按自己的最后一场考试和交钥匙日期算出还要住几晚，比较续租与临时搬家的花费，并用当地语言询价。</summary>
+    <category term="校历" />
+  </entry>
+  <entry xml:lang="zh-Hans">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/zh/</id>
+    <title>八国城市租金中位数与房型数据｜CatCasa 租房研究</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/zh/" />
+    <updated>2026-12-29T11:40:00Z</updated>
+    <published>2026-12-29T11:40:00Z</published>
+    <summary>按地区和房型查挂牌月租。覆盖 8 个国家的 194 个找房范围，可复制带出处的数据，也可下载 25 张原表。</summary>
+    <category term="租金数据" />
+  </entry>
+  <entry xml:lang="zh-Hans">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/campus-lines/zh/</id>
+    <title>米兰和巴黎校区租房，地铁多选一条线能多找到几条挂牌？</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/campus-lines/zh/" />
+    <updated>2026-12-29T08:39:42Z</updated>
+    <published>2026-12-29T08:39:42Z</published>
+    <summary>马兰戈尼设计校区周边，月租不超过 €850 的单间有 139 条匹配 M3。加选 M5 后一条也没增加。对比米兰、巴黎 19 个校区不同线路的重复挂牌。</summary>
+    <category term="公共交通" />
+  </entry>
+  <entry xml:lang="zh-Hans">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/milan-naba-ied-sciesa.html</id>
+    <title>米兰 NABA 和 IED Sciesa 的单间月租差 €15，少一条挂牌会怎样？</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/milan-naba-ied-sciesa.html" />
+    <updated>2026-12-29T08:30:41Z</updated>
+    <published>2026-12-19T00:23:00Z</published>
+    <summary>NABA 的 7 条单间挂牌月租中位数为 €850，IED Sciesa 的 8 条为 €835。从 IED 较低的 4 条报价中任意去掉一条，IED 的中位数就会超过 NABA。 CatCasa 根据 2026 年 12 月 17 日的公开汇总表计算，保持 NABA 样本不变。挂牌价不能代表成交价或今天的空房。</summary>
+  </entry>
+  <entry xml:lang="zh-Hans">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/milan-campus-budgets.html</id>
+    <title>米兰找单间，NABA 和 IED 哪边值得多留 50 欧元？</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/milan-campus-budgets.html" />
+    <updated>2026-12-29T08:30:41Z</updated>
+    <published>2026-12-18T22:48:00Z</published>
+    <summary>两个校区都限每月 800 欧元，合并后有 7 条不同的单间挂牌。只把 NABA 的上限提到 850 欧元，结果增至 8 条。只放宽 IED Sciesa，仍是 7 条。 CatCasa 统计了 2026 年 12 月 17 日各校区直线两公里内的历史挂牌，无法据此判断今天的空房。</summary>
+  </entry>
+  <entry xml:lang="zh-Hans">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/milan-design-rooms.html</id>
+    <title>米兰学设计，单间预算从 800 欧元加到 850 欧元有多大用？</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/milan-design-rooms.html" />
+    <updated>2026-12-29T08:30:41Z</updated>
+    <published>2026-12-17T18:52:41Z</published>
+    <summary>2026 年 12 月 17 日的单间样本中，月租上限从 800 欧元调到 850 欧元后，NABA 附近从 3 条增至 4 条。IED Sciesa 仍为 4 条，马兰欧尼设计学院旧址 Via Cerva 24 和威尔第音乐学院各为 2 条。四个搜索范围可能重叠。 数据来自 CatCasa 于 2026 年 12 月 17 日公开展示的 Spacest 长租挂牌。每个搜索内按挂牌编号去重。样本较小，具体房间是否可租、费用包含哪些项目，需要逐条确认。</summary>
+  </entry>
+  <entry xml:lang="zh-Hans">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/zh/</id>
+    <title>欧洲七国租房，押金和首月租金要准备多少？</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/zh/" />
+    <updated>2026-12-28T16:10:00Z</updated>
+    <published>2026-12-28T16:10:00Z</published>
+    <summary>巴塞罗那有 1,004 条单间挂牌月租不超过 €800，其中 815 条在加上全额押金后仍不超过 €1,600。可查欧洲七国 78 个地区的对照表。</summary>
+    <category term="租房预算" />
+  </entry>
+  <entry xml:lang="zh-Hans">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/zh/</id>
+    <title>Erasmus+ 交换租房预算计算器 | 2026/27 学年房租与补助</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/zh/" />
+    <updated>2026-12-28T13:31:00Z</updated>
+    <published>2026-12-28T13:31:00Z</published>
+    <summary>从柏林自由大学去波尔图交换，按每月 540 欧元的基础标准，假设获批 90 天，共 1,620 欧元。按独用卧室挂牌月租中位数 500 欧元付五次，房租共 2,500 欧元，仍差 880 欧元。</summary>
+    <category term="租房预算" />
+  </entry>
+  <entry xml:lang="zh-Hans">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/italy-stays/zh/</id>
+    <title>意大利短租住宿与床位怎么查？7,896 个市镇对比</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/italy-stays/zh/" />
+    <updated>2026-12-28T07:42:00Z</updated>
+    <published>2026-12-28T07:42:00Z</published>
+    <summary>在意大利统计局 2025 年的全国数据里，旅游出租类住宿占住宿单位总数的 84.7%，占全部床位的 42.6%。一家人想住在一起，先用这两项数据了解当地供应结构，再向房东确认同一套房里有几张床。</summary>
+    <category term="租金数据" />
+  </entry>
+  <entry xml:lang="zh-Hans">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/term-budget/zh/</id>
+    <title>米兰和博洛尼亚留学租房预算计算器，按人民币算一学期房租</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/term-budget/zh/" />
+    <updated>2026-12-28T06:54:00Z</updated>
+    <published>2026-12-28T06:54:00Z</published>
+    <summary>按独用卧室的挂牌中位数算，米兰付五个月约 26,252 元，博洛尼亚付六个月约 28,287 元。分别填两份合同要交几个月，再看每周要留多少钱。</summary>
+    <category term="租房预算" />
+  </entry>
+  <entry xml:lang="zh-Hans">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/zh/</id>
+    <title>宿舍住到哪一天？算算交换期间有几晚要另找住处</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/zh/" />
+    <updated>2026-12-27T17:00:00Z</updated>
+    <published>2026-12-27T17:00:00Z</published>
+    <summary>布鲁塞尔 Saint-Louis 校区的交换生春季住宿在 2027 年 6 月 25 日 16 点结束，考试期到 6 月 26 日。如果你周六考完就走，还要确认周五晚上住在哪里。</summary>
+    <category term="校历" />
+  </entry>
+  <entry xml:lang="zh-Hans">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/tokyo-lines/zh/</id>
+    <title>东京租房，多查一条线能多找到多少条挂牌？</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/tokyo-lines/zh/" />
+    <updated>2026-12-27T16:28:00Z</updated>
+    <published>2026-12-27T16:28:00Z</published>
+    <summary>在挂牌月租起价不超过 8 万日元、步行到站不超过 10 分钟的条件下，有乐町线匹配 15 条，副都心线匹配 14 条。两边有 13 条重复，所以在有乐町线的基础上加搜副都心线，只多找到 1 条。</summary>
+    <category term="公共交通" />
+  </entry>
+  <entry xml:lang="zh-Hans">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-fit/zh/</id>
+    <title>欧洲七国租房预算比较</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-fit/zh/" />
+    <updated>2026-12-26T20:26:00Z</updated>
+    <published>2026-12-26T20:26:00Z</published>
+    <summary>扣除每月账单和一次性费用后，比较两地挂牌月租。上限为 700 欧元时，154 个找房地区中有 115 个的单间中位数在预算内。</summary>
+    <category term="租房预算" />
+  </entry>
+  <entry xml:lang="zh-Hans">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/bocconi-naba.html</id>
+    <title>在博科尼和 NABA 之间找房，每月多留 50 欧元能多看几间？</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/bocconi-naba.html" />
+    <updated>2026-12-17T20:40:20Z</updated>
+    <published>2026-12-17T20:40:20Z</published>
+    <summary>如果希望单间同时落在两所学校的搜索范围内，月租上限从 750 欧元增至 800 欧元，候选数仍是 3 条。如果只要求靠近其中一所，候选数则从 4 条增至 5 条。差别来自选房条件。 数据取自 2026 年 12 月 17 日 UTC 的 CatCasa 公开目录，只统计 Spacest 长租单间广告。以两个参考点各自直线 2 公里为范围，月租上限含等值，按挂牌编号去重。不同编号仍可能指向相同住房。</summary>
+  </entry>
+  <entry xml:lang="zh-Hans">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/city-weights.html</id>
+    <title>650 欧元够租单间吗？七个城市的挂牌该怎么算</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/city-weights.html" />
+    <updated>2026-12-17T19:26:00Z</updated>
+    <published>2026-12-17T19:26:00Z</published>
+    <summary>在 CatCasa 样本中，七个城市共有 173 条单间挂牌，其中 82 条月租不超过 650 欧元，占 47.4%。先算每个城市符合预算的比例，再给七个城市相同权重，结果是 49.8%。两个数字回答的是不同问题。 数据来自 2026 年 12 月 17 日 CatCasa 公开的 Spacest 长租挂牌，只取以欧元计价、明确标注为单间且同城样本至少 10 条的城市。两种算法都无法推断整个城市的市场租金或实际空置率。</summary>
+  </entry>
+  <entry xml:lang="zh-Hans">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/florence-padua-rome.html</id>
+    <title>每月多出 50 欧元，在佛罗伦萨、帕多瓦和罗马能多看几间房？</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/florence-padua-rome.html" />
+    <updated>2026-12-17T18:52:41Z</updated>
+    <published>2026-12-17T18:52:41Z</published>
+    <summary>把单间月租上限从 750 提到 800 欧元，CatCasa 样本里佛罗伦萨多出 7 条挂牌，帕多瓦多出 1 条，罗马多出 12 条。对租五个月的学生来说，这一步意味着最多再留出 250 欧元。 CatCasa 于 2026 年 12 月 17 日统计了平台公开的 Spacest 长租挂牌。每个城市只计算房型标为单间的记录，同一个挂牌编号只计一次。不同编号仍可能对应同一间房。</summary>
+  </entry>
+</feed>

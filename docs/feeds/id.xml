@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="id">
+  <id>https://jason-shen2.github.io/catcasa-rental-data/feeds/id.xml</id>
+  <title>CatCasa · Hunian mahasiswa dan data biaya sewa</title>
+  <link href="https://jason-shen2.github.io/catcasa-rental-data/feeds/id.xml" rel="self" type="application/atom+xml" />
+  <link href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/id/" rel="alternate" type="text/html" />
+  <author>
+    <name>CatCasa</name>
+    <uri>https://catcasa.io/</uri>
+  </author>
+  <updated>2026-12-29T12:55:00Z</updated>
+  <category term="Hunian" />
+  <entry xml:lang="id">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/id/</id>
+    <title>Sewa berakhir sebelum ujian? Hitung tambahan malam dan biaya</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/id/" />
+    <updated>2026-12-29T12:55:00Z</updated>
+    <published>2026-12-29T12:55:00Z</published>
+    <summary>Lihat 16 kalender kampus di delapan negara. Hitung biaya menginap sampai ujian terakhir, bandingkan dua penawaran dan tanyakan perpanjangan dalam bahasa setempat.</summary>
+    <category term="Kalender akademik" />
+  </entry>
+  <entry xml:lang="id">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/id/</id>
+    <title>Data sewa menurut kota dan jenis hunian | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/id/" />
+    <updated>2026-12-29T11:40:00Z</updated>
+    <published>2026-12-29T11:40:00Z</published>
+    <summary>Lihat harga sewa bulanan yang ditawarkan di 194 wilayah pencarian di delapan negara. Salin angka beserta sumbernya atau unduh data dari 25 tabel.</summary>
+    <category term="Data biaya sewa" />
+  </entry>
+  <entry xml:lang="id">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/term-budget/id/</id>
+    <title>Kalkulator sewa kamar di Paris dan Lyon dalam rupiah</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/term-budget/id/" />
+    <updated>2026-12-28T06:54:00Z</updated>
+    <published>2026-12-28T06:54:00Z</published>
+    <summary>Dengan median harga iklan, empat kali bayar sewa di Paris sekitar Rp84,1 juta. Tujuh kali bayar di Lyon sekitar Rp82,1 juta. Sesuaikan jumlah pembayaran dengan kontrak masing-masing.</summary>
+    <category term="Anggaran" />
+  </entry>
+</feed>

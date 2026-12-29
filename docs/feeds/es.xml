@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
+  <id>https://jason-shen2.github.io/catcasa-rental-data/feeds/es.xml</id>
+  <title>CatCasa · Alojamiento para estudiantes y datos de alquiler</title>
+  <link href="https://jason-shen2.github.io/catcasa-rental-data/feeds/es.xml" rel="self" type="application/atom+xml" />
+  <link href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/es/" rel="alternate" type="text/html" />
+  <author>
+    <name>CatCasa</name>
+    <uri>https://catcasa.io/</uri>
+  </author>
+  <updated>2026-12-29T12:55:00Z</updated>
+  <category term="Vivienda" />
+  <entry xml:lang="es">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/es/</id>
+    <title>Alquiler y exámenes, ¿cuántas noches más necesitas?</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/es/" />
+    <updated>2026-12-29T12:55:00Z</updated>
+    <published>2026-12-29T12:55:00Z</published>
+    <summary>Consulta 16 calendarios de ocho países. Calcula las noches hasta el último examen, compara dos presupuestos y pide una prórroga en el idioma local.</summary>
+    <category term="Calendarios académicos" />
+  </entry>
+  <entry xml:lang="es">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/es/</id>
+    <title>Alquileres por ciudad y tipo de vivienda | Datos de CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/es/" />
+    <updated>2026-12-29T11:40:00Z</updated>
+    <published>2026-12-29T11:40:00Z</published>
+    <summary>Consulta precios mensuales anunciados en 194 zonas de búsqueda de ocho países. Copia los datos con su fuente o descarga las 25 tablas.</summary>
+    <category term="Datos de alquiler" />
+  </entry>
+  <entry xml:lang="es">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/campus-lines/es/</id>
+    <title>Alquiler para estudiantes en Milán y París por campus y metro</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/campus-lines/es/" />
+    <updated>2026-12-29T08:39:42Z</updated>
+    <published>2026-12-29T08:39:42Z</published>
+    <summary>Cerca de NABA, con un tope de 850 € al mes, la M3 da 55 anuncios de habitación. Al añadir la M1 aparecen otros 27. Compara búsquedas de 19 campus.</summary>
+    <category term="Transporte público" />
+  </entry>
+  <entry xml:lang="es">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/es/</id>
+    <title>Primer mes y fianza en Madrid y otras 77 zonas europeas</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/es/" />
+    <updated>2026-12-28T16:10:00Z</updated>
+    <published>2026-12-28T16:10:00Z</published>
+    <summary>En Madrid, 1.717 anuncios de habitación no superaban 700 € de alquiler. Al sumar el depósito completo, 1.496 cabían en 1.400 €. Consulta 101 grupos.</summary>
+    <category term="Presupuesto" />
+  </entry>
+  <entry xml:lang="es">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/es/</id>
+    <title>Erasmus+ de la UPV/EHU a Lille | Alquiler y ayuda 2026/27</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/es/" />
+    <updated>2026-12-28T13:31:00Z</updated>
+    <published>2026-12-28T13:31:00Z</published>
+    <summary>Cinco mensualidades de 520 € suman 2.600 €. Con cuatro meses de ayuda ordinaria de 350 €, el límite previsto en la convocatoria de la UPV/EHU para un cuatrimestre, quedarían 1.200 € de alquiler por cubrir.</summary>
+    <category term="Presupuesto" />
+  </entry>
+  <entry xml:lang="es">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/italy-stays/es/</id>
+    <title>Alquiler vacacional en Italia por municipio · Istat 2025</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/italy-stays/es/" />
+    <updated>2026-12-28T07:42:00Z</updated>
+    <published>2026-12-28T07:42:00Z</published>
+    <summary>En 2025 el alquiler vacacional representaba el 84,7 % de los establecimientos de alojamiento de Italia y el 42,6 % de las plazas. Si viajas en familia, confirma cuántas de esas plazas están en el mismo apartamento.</summary>
+    <category term="Datos de alquiler" />
+  </entry>
+  <entry xml:lang="es">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/term-budget/es/</id>
+    <title>Renta estudiantil en Valencia y Madrid en pesos mexicanos</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/term-budget/es/" />
+    <updated>2026-12-28T06:54:00Z</updated>
+    <published>2026-12-28T06:54:00Z</published>
+    <summary>Con las medianas anunciadas, siete mensualidades en Valencia suman unos 70,896 pesos mexicanos y cinco en Madrid, 74,094. Ajusta la duración de cada contrato.</summary>
+    <category term="Presupuesto" />
+  </entry>
+  <entry xml:lang="es">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/valencia-habitaciones.html</id>
+    <title>En Valencia, ¿qué deja fuera un filtro de 500 € por habitación?</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/valencia-habitaciones.html" />
+    <updated>2026-12-17T19:26:00Z</updated>
+    <published>2026-12-17T19:26:00Z</published>
+    <summary>Con un tope de 500 € al mes entraban cinco de ocho anuncios de habitación de Valencia. Subir el límite a 550 € no añadía ninguno. A 600 € aparecía uno más. En Madrid, ninguno de los once anuncios de la muestra entraba siquiera en esos 600 €. Las cifras corresponden a anuncios de larga duración de Spacest en el catálogo público de CatCasa el 17 de diciembre de 2026. Los límites incluyen las cantidades iguales al tope. Las muestras son pequeñas y no miden la oferta total de la ciudad.</summary>
+  </entry>
+  <entry xml:lang="es">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/madrid-roma.html</id>
+    <title>Madrid y Roma. ¿Cuántas habitaciones quedan al reservar 75 € para gastos?</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/madrid-roma.html" />
+    <updated>2026-12-17T18:52:41Z</updated>
+    <published>2026-12-17T18:52:41Z</published>
+    <summary>Con un límite de 750 € de alquiler al mes entran 6 de 11 anuncios de habitación en Madrid y 22 de 41 en Roma. Al bajar el tope a 675 €, quedan 2 en Madrid y 16 en Roma. Muestra de anuncios de larga estancia de CatCasa, con datos de Spacest del 17 de diciembre de 2026. Un anuncio puede incluir gastos distintos. El recuento no garantiza disponibilidad ni representa toda la oferta de cada ciudad.</summary>
+  </entry>
+</feed>

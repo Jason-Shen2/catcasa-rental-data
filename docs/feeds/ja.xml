@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+  <id>https://jason-shen2.github.io/catcasa-rental-data/feeds/ja.xml</id>
+  <title>CatCasa · 学生の部屋探しと家賃データ</title>
+  <link href="https://jason-shen2.github.io/catcasa-rental-data/feeds/ja.xml" rel="self" type="application/atom+xml" />
+  <link href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/ja/" rel="alternate" type="text/html" />
+  <author>
+    <name>CatCasa</name>
+    <uri>https://catcasa.io/</uri>
+  </author>
+  <updated>2026-12-29T12:55:00Z</updated>
+  <category term="住まい" />
+  <entry xml:lang="ja">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/ja/</id>
+    <title>退去日が試験より早いとき、あと何泊必要？学生向け宿泊費計算</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/ja/" />
+    <updated>2026-12-29T12:55:00Z</updated>
+    <published>2026-12-29T12:55:00Z</published>
+    <summary>8か国、16の大学の学年暦を確認。鍵の返却日から最終試験の翌朝までに必要な泊数と費用を計算し、現地の言葉で延長を相談できます。</summary>
+    <category term="学年暦" />
+  </entry>
+  <entry xml:lang="ja">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/ja/</id>
+    <title>都市・住まいのタイプ別の家賃データ｜CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/ja/" />
+    <updated>2026-12-29T11:40:00Z</updated>
+    <published>2026-12-29T11:40:00Z</published>
+    <summary>8か国、194の検索エリアで募集家賃を比較できます。出典と一緒に数値をコピーするか、25件の集計表をダウンロードできます。</summary>
+    <category term="家賃データ" />
+  </entry>
+  <entry xml:lang="ja">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/campus-lines/ja/</id>
+    <title>ミラノ・パリの学生向け賃貸をキャンパスと地下鉄路線で比較</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/campus-lines/ja/" />
+    <updated>2026-12-29T08:39:42Z</updated>
+    <published>2026-12-29T08:39:42Z</published>
+    <summary>ミラノのブレラ美術学院周辺で月850ユーロ以下の個室を探すと、M4は79件。M5を加えると27件増えます。19のキャンパスで重複を除いて比較できます。</summary>
+    <category term="公共交通" />
+  </entry>
+  <entry xml:lang="ja">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/ja/</id>
+    <title>パリの初月家賃と保証金はいくら？ 欧州78エリアの比較</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/ja/" />
+    <updated>2026-12-28T16:10:00Z</updated>
+    <published>2026-12-28T16:10:00Z</published>
+    <summary>パリで家賃が月1,100ユーロ以下の個室は168件。保証金全額を加えて2,200ユーロ以内に収まるのは123件でした。欧州7か国、101区分で比較できます。</summary>
+    <category term="家計管理" />
+  </entry>
+  <entry xml:lang="ja">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/italy-stays/ja/</id>
+    <title>イタリアの貸別荘・旅行者向け賃貸の割合を市町村別に比較</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/italy-stays/ja/" />
+    <updated>2026-12-28T07:42:00Z</updated>
+    <published>2026-12-28T07:42:00Z</published>
+    <summary>2025年、イタリア全国の宿泊施設のうち、旅行者向け賃貸の割合は施設数で84.7%、ベッド数で42.6%でした。家族で滞在する場合は、同じ住戸の中に何人分の寝具があるかを確かめましょう。</summary>
+    <category term="家賃データ" />
+  </entry>
+  <entry xml:lang="ja">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/term-budget/ja/</id>
+    <title>東京とグラナダの留学費用を円で比較する家賃計算機</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/term-budget/ja/" />
+    <updated>2026-12-28T06:54:00Z</updated>
+    <published>2026-12-28T06:54:00Z</published>
+    <summary>個室の募集賃料の中央値で試算すると、東京で6回払うと28万2,000円、グラナダで5回払うと27万7,136円です。支払い回数と授業週数を変えて比較できます。</summary>
+    <category term="家計管理" />
+  </entry>
+  <entry xml:lang="ja">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/tokyo-lines/ja/</id>
+    <title>東京の賃貸探し、路線を1本増やすと何件増える？</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/tokyo-lines/ja/" />
+    <updated>2026-12-27T16:28:00Z</updated>
+    <published>2026-12-27T16:28:00Z</published>
+    <summary>募集賃料の下限が月8万円以下、駅まで徒歩10分以内の条件で、有楽町線は15件、副都心線は14件。うち13件は両方に表示されました。有楽町線に副都心線を加えて新たに見つかるのは1件です。</summary>
+    <category term="公共交通" />
+  </entry>
+  <entry xml:lang="ja">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/tokyo-room-budget.html</id>
+    <title>東京の個室探し、月4万5千円から5万円にすると何件増える？</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/tokyo-room-budget.html" />
+    <updated>2026-12-17T20:07:40Z</updated>
+    <published>2026-12-17T18:52:41Z</published>
+    <summary>CatCasaの東京の募集データでは、個室73件のうち月4万5千円以内は31件、5万円以内は55件でした。上限を5千円上げると、候補は24件増えます。 2026年12月17日にCatCasaが公開していたXROSS HOUSEの長期募集が対象です。金額は募集家賃で、契約後の総支払額や現在の空室を示すものではありません。</summary>
+  </entry>
+</feed>

@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="pt-PT">
+  <id>https://jason-shen2.github.io/catcasa-rental-data/feeds/pt.xml</id>
+  <title>CatCasa · Alojamento para estudantes e dados sobre rendas</title>
+  <link href="https://jason-shen2.github.io/catcasa-rental-data/feeds/pt.xml" rel="self" type="application/atom+xml" />
+  <link href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/pt/" rel="alternate" type="text/html" />
+  <author>
+    <name>CatCasa</name>
+    <uri>https://catcasa.io/</uri>
+  </author>
+  <updated>2026-12-29T12:55:00Z</updated>
+  <category term="Habitação" />
+  <entry xml:lang="pt-PT">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/pt/</id>
+    <title>Renda e exames, de quantas noites extra precisas?</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/pt/" />
+    <updated>2026-12-29T12:55:00Z</updated>
+    <published>2026-12-29T12:55:00Z</published>
+    <summary>Consulta 16 calendários em oito países. Calcula as noites até ao último exame, compara dois preços e pede para prolongar a estadia na língua local.</summary>
+    <category term="Calendários académicos" />
+  </entry>
+  <entry xml:lang="pt-PT">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/pt/</id>
+    <title>Rendas por cidade e tipo de alojamento | Dados da CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/pt/" />
+    <updated>2026-12-29T11:40:00Z</updated>
+    <published>2026-12-29T11:40:00Z</published>
+    <summary>Consulte as rendas mensais anunciadas em 194 zonas de pesquisa de oito países. Copie os valores com a fonte ou descarregue as 25 tabelas.</summary>
+    <category term="Dados sobre rendas" />
+  </entry>
+  <entry xml:lang="pt-PT">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/campus-lines/pt/</id>
+    <title>Quartos para estudantes em Milão e Paris por campus e linha de metro</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/campus-lines/pt/" />
+    <updated>2026-12-29T08:39:42Z</updated>
+    <published>2026-12-29T08:39:42Z</published>
+    <summary>Perto de Milano-Bicocca, a M1 reúne 70 anúncios de quartos até 850 € por mês. A M5 acrescenta 24. Compare as pesquisas de 19 polos universitários.</summary>
+    <category term="Transportes públicos" />
+  </entry>
+  <entry xml:lang="pt-PT">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/pt/</id>
+    <title>Primeira renda e caução no Porto e em mais 77 zonas europeias</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/pt/" />
+    <updated>2026-12-28T16:10:00Z</updated>
+    <published>2026-12-28T16:10:00Z</published>
+    <summary>No Porto, 98 anúncios de quartos não ultrapassavam os 500 € por mês. Somando a caução total, 85 ficavam até 1 000 €. Compare 101 grupos.</summary>
+    <category term="Orçamento" />
+  </entry>
+  <entry xml:lang="pt-PT">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/pt/</id>
+    <title>Erasmus+ de Lisboa para Valência | Bolsa e renda em 2026/27</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/pt/" />
+    <updated>2026-12-28T13:31:00Z</updated>
+    <published>2026-12-28T13:31:00Z</published>
+    <summary>Com uma renda de 475 € por mês, cinco pagamentos somam 2 375 €. Numa simulação de 90 dias financiados a 450 € por mês, a bolsa soma 1 350 €. Ficam 1 025 € de renda por cobrir.</summary>
+    <category term="Orçamento" />
+  </entry>
+  <entry xml:lang="pt-PT">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/italy-stays/pt/</id>
+    <title>Alojamento de férias por município em Itália · Istat 2025</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/italy-stays/pt/" />
+    <updated>2026-12-28T07:42:00Z</updated>
+    <published>2026-12-28T07:42:00Z</published>
+    <summary>Em 2025, os alojamentos para arrendamento representavam 84,7% dos estabelecimentos turísticos em Itália e 42,6% das camas. Se viajar em família, confirme quantas pessoas podem ficar no mesmo apartamento.</summary>
+    <category term="Dados sobre rendas" />
+  </entry>
+  <entry xml:lang="pt-PT">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/term-budget/pt/</id>
+    <title>Renda de quarto em Lisboa e no Porto em reais</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/term-budget/pt/" />
+    <updated>2026-12-28T06:54:00Z</updated>
+    <published>2026-12-28T06:54:00Z</published>
+    <summary>Pelas medianas anunciadas, cinco rendas de um quarto em Lisboa somam cerca de R$ 17.219. Seis rendas no Porto somam R$ 18.125. Experimente os prazos dos dois contratos.</summary>
+    <category term="Orçamento" />
+  </entry>
+  <entry xml:lang="pt">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/porto-lisboa.html</id>
+    <title>Até 600 € por mês, quantos quartos aparecem no Porto e em Lisboa?</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/porto-lisboa.html" />
+    <updated>2026-12-17T18:52:41Z</updated>
+    <published>2026-12-17T18:52:41Z</published>
+    <summary>No levantamento da CatCasa, 11 de 12 anúncios de quarto no Porto e 13 de 20 em Lisboa tinham uma renda anunciada até 600 €. A maior proporção aparece no Porto, mas a lista de Lisboa ainda tem mais dois anúncios dentro desse limite. A CatCasa contou anúncios da Spacest para arrendamentos de longa duração no seu catálogo público, a 17 de dezembro de 2026. A amostra é pequena e não representa a oferta total das duas cidades.</summary>
+  </entry>
+</feed>
