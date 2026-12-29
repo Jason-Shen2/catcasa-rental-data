@@ -3,6 +3,7 @@ from html import escape as e
 import csv
 import io
 import json
+from exam_dates.model import source_text as exam_copy
 from .model import (HERE, OUT, EDITIONS, DATA_LABELS, FIRST, GROUPS, SITE, URL,
                     DATE, SOURCE, STAMP, landing, language, canonical, path,
                     create_row, atlas, format_num, file_catalog, source_catalog)
@@ -211,6 +212,7 @@ def page(tag,rows):
 <div class="notes">
 <p id="tokyo"{' hidden' if c!='JP' else ''}>{l('jp')}</p>
 <p>{l('note')} {l('limits')}</p>
+<p><a href="{SITE}exam-rent/{path(tag)}">{e(exam_copy(tag)['heading'])} →</a></p>
 <details><summary>{l('methods')}</summary><p>{l('method')}</p><a href="{SOURCE}.meta.json">{l('raw')} · JSON</a></details>
 </div>
 <section id="tables" aria-labelledby="data-title">

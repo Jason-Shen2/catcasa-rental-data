@@ -829,4 +829,9 @@ if __name__ == "__main__":
     from library.attach import attach as attach_library
     library_pages = publish_library()
     attach_library()
-    print(f"Wrote {len(PAGES) + len(deposits.PROFILES) + len(comparison_pages) + len(library_pages)} HTML pages and sitemap.xml.")
+    from exam_dates.build import publish as publish_dates
+    from exam_dates.attach import attach as attach_dates
+    date_pages = publish_dates()
+    attach_dates()
+    total = len(PAGES) + len(deposits.PROFILES) + len(comparison_pages) + len(library_pages) + len(date_pages)
+    print(f"Wrote {total} HTML pages and sitemap.xml.")

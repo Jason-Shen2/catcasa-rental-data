@@ -1,0 +1,17 @@
+id,country,institution,programme,teaching_end,exam_start,exam_end,checkout_after_teaching,checkout_after_exams,nights,checked,source
+verona,IT,Università di Verona,Lingue e letterature straniere · II,2027-05-20,2027-05-24,2027-07-24,2027-05-21,2027-07-25,65,2026-12-29,https://www.corsi.univr.it/?aa=2026%2F2027&ent=cs&id=1323&lang=it&menu=studiare&tab=calendario
+novara,IT,Università del Piemonte Orientale,DISEI · II,2027-05-28,2027-06-03,2027-06-30,2027-05-29,2027-07-01,33,2026-12-29,https://disei.uniupo.it/media/24299/download
+bologna,IT,Università di Bologna,Giurisprudenza · Bologna · II,2027-05-14,2027-05-24,2027-07-22,2027-05-15,2027-07-23,69,2026-12-29,https://corsi.unibo.it/magistralecu/Giurisprudenza-Bologna/calendario-didattico/calendario-didattico-bologna-26-27-da-pubblicare-1.pdf
+padua,IT,Università di Padova,Corsi semestrali · II,2027-06-12,2027-06-14,2027-07-17,2027-06-13,2027-07-18,35,2026-12-29,https://www.unipd.it/calendario-accademico-2026-2027
+barcelona,ES,Universitat Pompeu Fabra,Traducció · grau · III,2027-06-09,2027-06-14,2027-06-22,2027-06-10,2027-06-23,13,2026-12-29,https://www.upf.edu/documents/d/traduccio/indicacions-docencia-2026-2027-curs-academic-complet
+madrid,ES,Universidad Complutense de Madrid,Grado · II,2027-05-07,2027-05-10,2027-05-28,2027-05-08,2027-05-29,21,2026-12-29,https://www.ucm.es/baes/file/5975-calendario-organizacion-docente-26-27
+lisbon,PT,Universidade de Lisboa,Ciências · II,2027-05-28,2027-06-07,2027-06-22,2027-05-29,2027-06-23,25,2026-12-29,https://ciencias.ulisboa.pt/ensino/estudantes-atuais/informacoes-academicas/calendarios-prazos-e-horarios/calendario-escolar
+porto,PT,Universidade do Porto,FPCEUP · II,2027-05-25,2027-05-31,2027-06-18,2027-05-26,2027-06-19,24,2026-12-29,https://www.up.pt/fpceup/documents/465/Calendario_Escolar_1.pdf
+paris,FR,Université Paris Cité,UFR Mathématiques · L1/L2 · S2,2027-05-05,2027-05-18,2027-05-28,2027-05-06,2027-05-29,23,2026-12-29,https://staticweb.math.u-paris.fr/informations/calendrier/
+lyon,FR,Université Lumière Lyon 2,CM & TD · S2,2027-05-05,2027-05-18,2027-05-31,2027-05-06,2027-06-01,26,2026-12-29,https://www.univ-lyon2.fr/formation/calendrier-universitaire-1
+brussels,BE,UCLouvain,Saint-Louis Bruxelles · Q2,2027-05-15,2027-05-31,2027-06-26,2027-05-16,2027-06-27,42,2026-12-29,https://www.uclouvain.be/fr/system/files/uclouvain_assetmanager/groups/cms-editors-uclouvain/Formation/Comprendre%20l%27universit%C3%A9/CalAc2026-2027_%20adopteCac20251215_20260205_FR.pdf
+vienna,AT,MedUni Wien,Incoming · Sommersemester,2027-06-18,2027-06-28,2027-07-02,2027-06-19,2027-07-03,14,2026-12-29,https://www.meduniwien.ac.at/web/fileadmin/content/serviceeinrichtungen/forschungsservice/international_office/studierende/Information_for_Incoming_Students_2026_27.pdf
+mannheim,DE,Universität Mannheim,Frühjahrssemester,2027-06-04,2027-06-07,2027-06-19,2027-06-05,2027-06-20,15,2026-12-29,https://www.uni-mannheim.de/en/academics/dates/academic-calendar
+stuttgart,DE,Universität Hohenheim,Sommersemester · 1,2027-07-17,2027-07-19,2027-08-06,2027-07-18,2027-08-07,20,2026-12-29,https://www.uni-hohenheim.de/en/semester-dates
+fukuoka,JP,福岡大学,学部 · 2026年度 後期,2027-01-12,2027-01-13,2027-01-26,2027-01-13,2027-01-27,14,2026-12-29,https://www.fukuoka-u.ac.jp/support/institution/schedule_undergraduate.html
+tokyo,JP,Temple University Japan,Undergraduate · Spring,2027-04-12,2027-04-15,2027-04-21,2027-04-13,2027-04-22,9,2026-12-29,https://www.tuj.ac.jp/ug/academics/semester-info/calendar/2027-spring-calendar

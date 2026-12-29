@@ -5,7 +5,103 @@
 <link href="https://jason-shen2.github.io/catcasa-rental-data/studies.xml" rel="self" type="application/atom+xml"/>
 <link href="https://jason-shen2.github.io/catcasa-rental-data/" rel="alternate" type="text/html"/>
 <author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
-<updated>2026-12-29T11:40:00Z</updated>
+<updated>2026-12-29T12:55:00Z</updated>
+<entry xml:lang="en">
+<id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/</id>
+<title>How many extra nights do you need for exams? Rental calculator</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/"/>
+<updated>2026-12-29T12:55:00Z</updated>
+<published>2026-12-29T12:55:00Z</published>
+<summary>Check 16 university calendars in eight countries. Compare your lease end with your last exam, price the extra nights and ask for an extension in the local language.</summary>
+</entry>
+<entry xml:lang="zh-Hans">
+<id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/zh/</id>
+<title>大学考试前租约到期怎么办？续租晚数和费用计算器</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/zh/"/>
+<updated>2026-12-29T12:55:00Z</updated>
+<published>2026-12-29T12:55:00Z</published>
+<summary>查八国 16 份大学校历，按自己的最后一场考试和交钥匙日期算出还要住几晚，比较续租与临时搬家的花费，并用当地语言询价。</summary>
+</entry>
+<entry xml:lang="zh-Hant">
+<id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/zh-hant/</id>
+<title>大學考試前租約到期怎麼辦？續租晚數與費用試算</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/zh-hant/"/>
+<updated>2026-12-29T12:55:00Z</updated>
+<published>2026-12-29T12:55:00Z</published>
+<summary>查閱八國 16 份大學校曆，依最後一場考試和交還鑰匙的日期算出還要住幾晚，比較續租與暫時搬家的花費，並用當地語言詢價。</summary>
+</entry>
+<entry xml:lang="it">
+<id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/it/</id>
+<title>Affitto ed esami universitari, quante notti in più servono?</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/it/"/>
+<updated>2026-12-29T12:55:00Z</updated>
+<published>2026-12-29T12:55:00Z</published>
+<summary>Consulta 16 calendari in otto Paesi. Calcola le notti fino all’ultimo esame, confronta due preventivi e chiedi una proroga nella lingua del posto.</summary>
+</entry>
+<entry xml:lang="fr">
+<id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/fr/</id>
+<title>Fin du bail et examens, combien de nuits faut-il prévoir en plus ?</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/fr/"/>
+<updated>2026-12-29T12:55:00Z</updated>
+<published>2026-12-29T12:55:00Z</published>
+<summary>Consultez 16 calendriers universitaires dans huit pays, calculez les nuits à couvrir, comparez deux devis et demandez une prolongation dans la langue du pays.</summary>
+</entry>
+<entry xml:lang="es">
+<id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/es/</id>
+<title>Alquiler y exámenes, ¿cuántas noches más necesitas?</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/es/"/>
+<updated>2026-12-29T12:55:00Z</updated>
+<published>2026-12-29T12:55:00Z</published>
+<summary>Consulta 16 calendarios de ocho países. Calcula las noches hasta el último examen, compara dos presupuestos y pide una prórroga en el idioma local.</summary>
+</entry>
+<entry xml:lang="pt-PT">
+<id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/pt/</id>
+<title>Renda e exames, de quantas noites extra precisas?</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/pt/"/>
+<updated>2026-12-29T12:55:00Z</updated>
+<published>2026-12-29T12:55:00Z</published>
+<summary>Consulta 16 calendários em oito países. Calcula as noites até ao último exame, compara dois preços e pede para prolongar a estadia na língua local.</summary>
+</entry>
+<entry xml:lang="de">
+<id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/de/</id>
+<title>Mietende vor den Prüfungen? Zusätzliche Nächte berechnen</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/de/"/>
+<updated>2026-12-29T12:55:00Z</updated>
+<published>2026-12-29T12:55:00Z</published>
+<summary>16 Hochschulkalender aus acht Ländern. Berechne die Nächte bis zur letzten Prüfung, vergleiche zwei Angebote und frage in der Landessprache nach einer Verlängerung.</summary>
+</entry>
+<entry xml:lang="ja">
+<id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/ja/</id>
+<title>退去日が試験より早いとき、あと何泊必要？学生向け宿泊費計算</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/ja/"/>
+<updated>2026-12-29T12:55:00Z</updated>
+<published>2026-12-29T12:55:00Z</published>
+<summary>8か国、16の大学の学年暦を確認。鍵の返却日から最終試験の翌朝までに必要な泊数と費用を計算し、現地の言葉で延長を相談できます。</summary>
+</entry>
+<entry xml:lang="nl">
+<id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/nl/</id>
+<title>Hoeveel nachten moet je bijboeken voor je tentamens?</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/nl/"/>
+<updated>2026-12-29T12:55:00Z</updated>
+<published>2026-12-29T12:55:00Z</published>
+<summary>Bekijk 16 academische kalenders in acht landen. Bereken de extra nachten, vergelijk twee prijzen en vraag in de plaatselijke taal of je langer kunt blijven.</summary>
+</entry>
+<entry xml:lang="ko">
+<id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/ko/</id>
+<title>계약 만료일이 시험보다 빠르다면? 추가 숙박비 계산기</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/ko/"/>
+<updated>2026-12-29T12:55:00Z</updated>
+<published>2026-12-29T12:55:00Z</published>
+<summary>8개국 대학 학사 일정 16개를 확인하고 마지막 시험까지 필요한 숙박 일수를 계산하세요. 연장 비용과 다른 숙소 가격을 비교하고 현지어로 연장을 문의할 수 있습니다.</summary>
+</entry>
+<entry xml:lang="id">
+<id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/id/</id>
+<title>Sewa berakhir sebelum ujian? Hitung tambahan malam dan biaya</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/id/"/>
+<updated>2026-12-29T12:55:00Z</updated>
+<published>2026-12-29T12:55:00Z</published>
+<summary>Lihat 16 kalender kampus di delapan negara. Hitung biaya menginap sampai ujian terakhir, bandingkan dua penawaran dan tanyakan perpanjangan dalam bahasa setempat.</summary>
+</entry>
 <entry xml:lang="en">
 <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/</id>
 <title>Rental data by city and home type | CatCasa</title>

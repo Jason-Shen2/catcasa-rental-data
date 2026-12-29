@@ -2,7 +2,13 @@
 
 [Read the studies](https://jason-shen2.github.io/catcasa-rental-data/) · [Explore budget counts](https://jason-shen2.github.io/catcasa-rental-data/explore.html) · [Read the methods](https://jason-shen2.github.io/catcasa-rental-data/methods.html)
 
-CatCasa publishes first-party rental research, aggregate tables and offline checks. The core monthly rent tables cover 17 December 2026 UTC. The studies below use separate snapshots from 17–28 December. Report the date, home type and sample for each result. Listings can change and these samples cannot establish citywide rents.
+CatCasa publishes rental research, aggregate tables and offline checks. The core monthly rent tables cover 17 December 2026 UTC. Later publications have their own dates. Report the date, home type and sample for each result. Listings can change and these samples cannot establish citywide rents.
+
+## Will your lease last through exams?
+
+[Calculate extra nights](https://jason-shen2.github.io/catcasa-rental-data/exam-rent/) · [按考试日期算续租晚数](https://jason-shen2.github.io/catcasa-rental-data/exam-rent/zh/) · [Calendar CSV](docs/exam-rent/calendar.csv) · [Method and scope](exam_dates/README.md)
+
+The regular undergraduate calendar at Temple University Japan has nine nights between checkout after classes and checkout after the spring exam period. A student can substitute their actual key return date and final exam to compare the cost of an extension with moving. The table covers 16 university calendars across eight countries. Check the official source in each row before booking.
 
 ## Rental data library
 
