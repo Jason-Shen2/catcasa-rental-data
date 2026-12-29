@@ -1,0 +1,135 @@
+{
+  "bicocca": {
+    "city": "milan",
+    "name": "Università di Milano-Bicocca",
+    "zh": "米兰比可卡大学",
+    "place": "Piazza dell’Ateneo Nuovo · Milano",
+    "source": "https://www.unimib.it/dove-siamo/polo-milano"
+  },
+  "bocconi": {
+    "city": "milan",
+    "name": "Università Bocconi",
+    "zh": "博科尼大学",
+    "place": "Via Sarfatti 25 / Via Roentgen 1",
+    "source": "https://www.unibocconi.it/en/campus/buildings-and-classrooms/buildings"
+  },
+  "brera-academy": {
+    "city": "milan",
+    "name": "Accademia di Brera · Palazzo",
+    "zh": "布雷拉美院 · 主校区",
+    "place": "Palazzo di Brera · Via Brera 28",
+    "source": "https://www.accademiadibrera.milano.it/index.php/it/sede-centrale"
+  },
+  "cattolica": {
+    "city": "milan",
+    "name": "Università Cattolica",
+    "zh": "圣心天主教大学",
+    "place": "Largo A. Gemelli 1",
+    "source": "https://milano.unicatt.it/elenco-sede-centrale-di-largo-gemelli"
+  },
+  "civica-jazz": {
+    "city": "milan",
+    "name": "Civica · Jazz",
+    "zh": "Civica · 爵士与 CEM",
+    "place": "Via Decorati al Valor Civile 10",
+    "source": "https://musica.fondazionemilano.eu/contatti"
+  },
+  "civica-simonetta": {
+    "city": "milan",
+    "name": "Civica · Villa Simonetta",
+    "zh": "Civica · Villa Simonetta",
+    "place": "Villa Simonetta · Via Stilicone 36",
+    "source": "https://musica.fondazionemilano.eu/sedi-strutture"
+  },
+  "conservatorio-verdi": {
+    "city": "milan",
+    "name": "Conservatorio Giuseppe Verdi",
+    "zh": "米兰威尔第音乐学院",
+    "place": "Via Conservatorio 12",
+    "source": "https://international.consmilano.it/contatti/"
+  },
+  "ied-sciesa": {
+    "city": "milan",
+    "name": "IED · Sciesa",
+    "zh": "IED · Sciesa 校区",
+    "place": "Via Amatore Sciesa 4",
+    "source": "https://www.ied.it/milano"
+  },
+  "marangoni-design": {
+    "city": "milan",
+    "name": "Istituto Marangoni · Design",
+    "zh": "马兰戈尼 · 设计校区",
+    "place": "Via Pietro Verri 4",
+    "source": "https://www.istitutomarangoni.com/en/milano-school-of-design-pre-arrival"
+  },
+  "naba": {
+    "city": "milan",
+    "name": "NABA · Milan",
+    "zh": "NABA 米兰校区",
+    "place": "Via Carlo Darwin 20",
+    "source": "https://www.naba.it/it/chi-siamo/campus-milano"
+  },
+  "polimi-bovisa": {
+    "city": "milan",
+    "name": "Politecnico di Milano · Bovisa",
+    "zh": "米兰理工 · Bovisa",
+    "place": "Bovisa · Durando / La Masa",
+    "source": "https://www.polimi.it/en/il-politecnico/governance/strutture/poli-territoriali/milano-bovisa"
+  },
+  "polimi-leonardo": {
+    "city": "milan",
+    "name": "Politecnico di Milano · Leonardo",
+    "zh": "米兰理工 · Leonardo",
+    "place": "Piazza Leonardo da Vinci 32",
+    "source": "https://www.polimi.it/en/il-politecnico/governance/strutture/poli-territoriali/milano-leonardo"
+  },
+  "statale": {
+    "city": "milan",
+    "name": "Università degli Studi di Milano · Statale",
+    "zh": "米兰大学 · 市中心",
+    "place": "Via Festa del Perdono 7",
+    "source": "https://www.unimi.it/en/international/coming-abroad/how-reach-us"
+  },
+  "beaux-arts-paris": {
+    "city": "paris",
+    "name": "Beaux-Arts de Paris",
+    "zh": "巴黎国立高等美术学院",
+    "place": "14 rue Bonaparte · Paris",
+    "source": "https://beauxartsparis.fr/fr/venir-aux-beaux-arts"
+  },
+  "cnsmd-paris": {
+    "city": "paris",
+    "name": "Conservatoire de Paris",
+    "zh": "巴黎国立高等音乐舞蹈学院",
+    "place": "209 avenue Jean-Jaurès",
+    "source": "https://www.conservatoiredeparis.fr/fr/ecole/le-conservatoire/organisation"
+  },
+  "duperre-paris": {
+    "city": "paris",
+    "name": "École Duperré",
+    "zh": "Duperré 应用艺术学院",
+    "place": "11 rue Dupetit-Thouars",
+    "source": "https://www.duperre.org/informations/acces-plan"
+  },
+  "louvre-rohan": {
+    "city": "paris",
+    "name": "École du Louvre · Rohan",
+    "zh": "卢浮宫学院 · Rohan 教学点",
+    "place": "École du Louvre · Amphithéâtre Rohan",
+    "source": "https://www.ecoledulouvre.fr/fr/infos-pratiques"
+  },
+  "sciences-po-paris": {
+    "city": "paris",
+    "name": "Sciences Po · Paris",
+    "zh": "巴黎政治学院 · 巴黎校区",
+    "place": "27 rue Saint-Guillaume / 1 place Saint-Thomas-d’Aquin",
+    "source": "https://www.sciencespo.fr/fr/actualites/sciences-po-a-paris-decouvrez-nos-sites-au-coeur-de-saint-germain-des-pres/"
+  },
+  "sorbonne-jussieu": {
+    "city": "paris",
+    "name": "Sorbonne Université · Jussieu",
+    "zh": "索邦大学 · Jussieu 校区",
+    "place": "4 place Jussieu · Campus Pierre et Marie Curie",
+    "source": "https://www.math.sorbonne-universite.fr/localisation/"
+  }
+}

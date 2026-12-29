@@ -1,0 +1,85 @@
+{
+  "title": "Location étudiante à Paris et Milan par campus et ligne de métro",
+  "description": "Près de Duperré, 39 annonces de studio à 1 750 € par mois maximum correspondent à la ligne 2. La ligne 14 en ajoute 12. Comparez 19 sites à Paris et Milan.",
+  "heading": "Combien d’annonces gagnez-vous avec une deuxième ligne ?",
+  "deck": "Un studio peut apparaître sur deux lignes. Choisissez un établissement et un loyer plafond pour voir ce que la seconde recherche ajoute à la première.",
+  "fields": [
+    "Ville",
+    "Site universitaire",
+    "Logement",
+    "Loyer mensuel maximal",
+    "Première ligne"
+  ],
+  "types": [
+    "Milan",
+    "Paris",
+    "Chambre privative",
+    "Studio",
+    "Appartement avec chambre séparée"
+  ],
+  "pieces": [
+    "{a} seule",
+    "Les deux lignes",
+    "{b} seule",
+    "Aucune des deux"
+  ],
+  "results": [
+    "Deuxième ligne",
+    "Sans plafond",
+    "Annonces en plus avec {b}",
+    "Au moins une ligne",
+    "Total autour du site"
+  ],
+  "actions": [
+    "Inverser les lignes",
+    "Copier le lien du comparatif",
+    "Lien copié",
+    "Imprimer",
+    "Copiez le lien ci-dessous"
+  ],
+  "ranking": [
+    "Autres lignes à ajouter à {a}",
+    "Essayer",
+    "En plus",
+    "Total distinct"
+  ],
+  "go": [
+    "Voir les annonces des deux recherches",
+    "Filtrer par {a}",
+    "Enlever le filtre de ligne",
+    "Vérifier l’adresse de l’école",
+    "Loyers du secteur"
+  ],
+  "read": [
+    "Exemples par site",
+    "Lire les résultats",
+    "Télécharger les données",
+    "Méthode",
+    "À demander en visite"
+  ],
+  "explain": "Le filtre {a} donne {first} annonces et {b} en donne {second}. On en retrouve {both} dans les deux listes. Il reste {either} annonces distinctes.",
+  "filters": "Les choix proposés dépendent des données disponibles. Vérifiez les sélections après chaque changement. La carte reprend le site, le logement et le budget. Les annonces peuvent évoluer.",
+  "sample": "19 sites · 26 filtres de ligne · 29 décembre 2026",
+  "why": "Vérifiez le parcours jusqu’à la salle de cours, les deux trajets à pied et le retour du soir. Le filtre de ligne ne garantit ni trajet direct ni temps de parcours.",
+  "method": "CatCasa a compté les annonces publiques de location longue durée en euros dans un rayon de 2 km à vol d’oiseau autour du point de référence de chaque site. Un identifiant compte une fois par recherche. Un logement peut avoir plusieurs annonces. Les prix « à partir de » sont exclus. Le plafond inclut le montant exact et porte sur le loyer mensuel affiché.",
+  "standard": "Une ligne correspond à une station associée à l’annonce. Deux lignes sélectionnées retiennent les annonces qui correspondent à l’une ou à l’autre. Chacune des quatre parts contient zéro ou au moins dix annonces. Un choix absent ne permet pas de conclure à une absence de logements.",
+  "check": "Vérifiez le bâtiment sur votre emploi du temps. Consultez les indications de l’école et les plans du réseau.",
+  "story": "Autour de l’École Duperré, pour un studio à 1 750 € par mois maximum, la ligne 2 donne 39 annonces et la 14 en donne 37. Les deux listes en partagent 25. En partant de la 2, vous en trouvez 12 de plus. En partant de la 14, vous en gagnez 14. Dans les deux cas, vous arrivez à 51.",
+  "question": "Si un atelier finit tard, demandez quelle entrée reste accessible le soir. Calculez le trajet de retour à partir de cette porte.",
+  "more": [
+    "Louer près du campus",
+    "Lire la carte",
+    "Rechercher sur CatCasa",
+    "Loyer mensuel affiché",
+    "Les 19 sites",
+    "Exemple",
+    "Comparer les frais",
+    "Comparateur de loyers",
+    "Partager le comparatif",
+    "Ville et site",
+    "Ajouter",
+    "Recherche sur deux lignes",
+    "Demande au propriétaire"
+  ],
+  "hint": "Enlevez le filtre de ligne pour retrouver les annonces écartées autour du campus."
+}

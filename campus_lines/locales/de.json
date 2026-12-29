@@ -1,0 +1,85 @@
+{
+  "title": "Studentenwohnungen in Paris und Mailand nach Campus und Bahnlinie",
+  "description": "Am Campus Jussieu in Paris liefert die M6 bei Studios bis 1.750 € pro Monat 20 Anzeigen. Die RER A ergänzt 16 weitere. Vergleiche 19 Standorte.",
+  "heading": "Wie viele zusätzliche Anzeigen bringt eine zweite Linie?",
+  "deck": "Ein Studio kann in beiden Suchen auftauchen. Wähle den Standort, die Wohnform und deine Mietobergrenze. So siehst du, welche Linie deine Auswahl erweitert.",
+  "fields": [
+    "Stadt",
+    "Standort",
+    "Wohnform",
+    "Monatliche Mietobergrenze",
+    "Erste Linie"
+  ],
+  "types": [
+    "Mailand",
+    "Paris",
+    "Privatzimmer",
+    "Studio",
+    "Wohnung mit separatem Schlafzimmer"
+  ],
+  "pieces": [
+    "Nur {a}",
+    "Beide Linien",
+    "Nur {b}",
+    "Keine der beiden"
+  ],
+  "results": [
+    "Zweite Linie",
+    "Ohne Obergrenze",
+    "Zusätzlich mit {b}",
+    "Mindestens eine Linie",
+    "Gesamt im Umkreis"
+  ],
+  "actions": [
+    "Linien tauschen",
+    "Link zum Vergleich kopieren",
+    "Link kopiert",
+    "Drucken",
+    "Link unten kopieren"
+  ],
+  "ranking": [
+    "Weitere Linien zu {a}",
+    "Testen",
+    "Zusätzlich",
+    "Gesamt"
+  ],
+  "go": [
+    "Anzeigen beider Suchen öffnen",
+    "Nach {a} filtern",
+    "Linienfilter entfernen",
+    "Adresse der Hochschule prüfen",
+    "Mieten im Umkreis"
+  ],
+  "read": [
+    "Beispiele nach Standort",
+    "Zahlen verstehen",
+    "Daten herunterladen",
+    "Methode",
+    "Fragen bei der Besichtigung"
+  ],
+  "explain": "Für {a} gibt es {first} Anzeigen und für {b} sind es {second}. Davon erscheinen {both} in beiden Listen. Insgesamt bleiben {either} verschiedene Anzeigen.",
+  "filters": "Nur Kombinationen mit genügend Daten sind wählbar. Prüfe nach jeder Änderung die weiteren Filter. Die englische Karte übernimmt Standort, Wohnform und Budget. Die Anzeigen können sich ändern.",
+  "sample": "19 Standorte · 26 Linienfilter · 29. Dezember 2026",
+  "why": "Prüfe den Weg bis zum Hörsaal mit beiden Fußwegen und der Rückfahrt am Abend. Der Linienfilter sagt nichts über Fahrzeit oder Umstiege aus.",
+  "method": "CatCasa zählte öffentliche Langzeitangebote mit Europreisen im Umkreis von 2 km Luftlinie um den jeweiligen Bezugspunkt. Jede Anzeigen-ID zählt pro Suche einmal. Mehrere Anzeigen können dieselbe Wohnung betreffen. Ab-Preise sind ausgeschlossen. Die Grenze gilt einschließlich des gewählten Monatsbetrags und bezieht sich auf die angegebene Miete.",
+  "standard": "Für den Linienfilter zählen die Haltestellen, die der Anzeige zugeordnet sind. Eine der beiden Linien genügt. Jede der vier Gruppen enthält null oder mindestens zehn Anzeigen. Fehlende Optionen bedeuten, dass sich der Vergleich nicht ausweisen lässt.",
+  "check": "Gleiche das Gebäude mit deinem Stundenplan ab. Hier findest du die Angaben der Hochschule und die Netzpläne.",
+  "story": "Rund um den Campus Jussieu der Sorbonne Université liefert die M6 bei Studios bis 1.750 € im Monat 20 Anzeigen. Die RER A hat 26 Treffer, davon kennst du schon zehn. Mit der zweiten Linie kommen also 16 hinzu. Zusammen decken beide alle 36 Anzeigen in dieser Auswahl ab.",
+  "question": "Bei späten Seminaren lohnt sich die Frage, welcher Ausgang am Abend geöffnet bleibt. Plane den Heimweg ab diesem Ausgang.",
+  "more": [
+    "Mieten am Campus",
+    "Karte lesen",
+    "Auf CatCasa suchen",
+    "Angebotene Monatsmiete",
+    "Alle 19 Standorte",
+    "Rechenbeispiel",
+    "Gesamtkosten vergleichen",
+    "Mietvergleich",
+    "Vergleich teilen",
+    "Stadt und Standort",
+    "Ergänzen",
+    "Suche mit zwei Linien",
+    "Frage an die Vermietung"
+  ],
+  "hint": "Ohne Linienfilter findest du auch die übrigen Anzeigen im Umkreis."
+}

@@ -1,0 +1,85 @@
+{
+  "title": "Alquiler para estudiantes en Milán y París por campus y metro",
+  "description": "Cerca de NABA, con un tope de 850 € al mes, la M3 da 55 anuncios de habitación. Al añadir la M1 aparecen otros 27. Compara búsquedas de 19 campus.",
+  "heading": "¿Cuántos anuncios más aparecen al añadir otra línea?",
+  "deck": "Una habitación puede salir en dos búsquedas. Elige campus, tipo de vivienda y presupuesto para ver qué añade una segunda línea.",
+  "fields": [
+    "Ciudad",
+    "Campus",
+    "Alojamiento",
+    "Alquiler máximo al mes",
+    "Primera línea"
+  ],
+  "types": [
+    "Milán",
+    "París",
+    "Habitación privada",
+    "Estudio",
+    "Piso con dormitorio independiente"
+  ],
+  "pieces": [
+    "Solo {a}",
+    "Ambas líneas",
+    "Solo {b}",
+    "Ninguna de las dos"
+  ],
+  "results": [
+    "Segunda línea",
+    "Sin límite",
+    "Anuncios nuevos al añadir {b}",
+    "En al menos una línea",
+    "Total cerca del campus"
+  ],
+  "actions": [
+    "Invertir las líneas",
+    "Copiar enlace",
+    "Enlace copiado",
+    "Imprimir",
+    "Copia este enlace"
+  ],
+  "ranking": [
+    "Otras líneas que puedes añadir a {a}",
+    "Probar",
+    "Adicionales",
+    "Total sin repetir"
+  ],
+  "go": [
+    "Ver los anuncios de ambas búsquedas",
+    "Filtrar por {a}",
+    "Quitar el filtro de línea",
+    "Comprobar la dirección",
+    "Alquileres en la zona"
+  ],
+  "read": [
+    "Ejemplos por campus",
+    "Cómo leer los datos",
+    "Descargar tablas",
+    "Método",
+    "Preguntas para la visita"
+  ],
+  "explain": "Con {a} aparecen {first} anuncios y con {b}, {second}. Hay {both} en común. Al contar cada anuncio una sola vez quedan {either}.",
+  "filters": "Se muestran las combinaciones con datos suficientes. Revisa las demás opciones al cambiar un filtro. El mapa en inglés conserva campus, alojamiento y presupuesto. Los anuncios pueden cambiar.",
+  "sample": "19 campus · 26 filtros de línea · 29 de diciembre de 2026",
+  "why": "Comprueba el trayecto hasta el aula, incluidos los tramos a pie y el regreso por la noche. Que un anuncio aparezca en una línea no garantiza un viaje directo ni una duración concreta.",
+  "method": "CatCasa contó anuncios públicos de larga duración en euros dentro de un radio de 2 km en línea recta desde la referencia de cada campus. Cada identificador cuenta una vez por búsqueda. Una vivienda puede tener varios anuncios. Se excluyen los precios «desde». El tope incluye el importe exacto y solo se aplica al alquiler mensual anunciado.",
+  "standard": "El filtro usa las líneas de las estaciones asociadas al anuncio. Basta con que coincida una de las dos. Cada una de las cuatro partes contiene cero o al menos diez anuncios. Si falta una opción, no hay datos suficientes para publicarla.",
+  "check": "Confirma el edificio con tu horario. Consulta las indicaciones del centro y los planos de la red de transporte.",
+  "story": "En torno a NABA, con un máximo de 850 € al mes por habitación, la M3 reúne 55 anuncios y la M1, 61. Hay 34 repetidos. Si ya revisaste la M3, te quedan 27 anuncios por ver en la M1. Juntas cubren 82 de los 216 del campus.",
+  "question": "Si vuelves de clase con material de taller, pregunta qué acceso tiene ascensor y si puedes utilizarlo por la noche.",
+  "more": [
+    "Alquiler cerca del campus",
+    "Cómo leer el mapa",
+    "Buscar en CatCasa",
+    "Alquiler mensual anunciado",
+    "Los 19 campus",
+    "Ejemplo",
+    "Comparar el coste total",
+    "Comparador de alquileres",
+    "Compartir el cálculo",
+    "Ciudad y campus",
+    "Añadir",
+    "Búsqueda con dos líneas",
+    "Pregunta al propietario"
+  ],
+  "hint": "Quita el filtro de línea para ver también los anuncios cercanos que se quedaron fuera."
+}

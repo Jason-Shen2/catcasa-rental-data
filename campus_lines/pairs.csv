@@ -1,0 +1,2333 @@
+observed_utc,city,campus,home_type,max_eur,line_a,line_b,a_ads,b_ads,both,either,a_only,b_only,neither,campus_ads
+2026-12-29,milan,bicocca,room,750,M1,M2,65,10,10,65,55,0,19,84
+2026-12-29,milan,bicocca,room,750,M2,M3,10,35,0,45,10,35,39,84
+2026-12-29,milan,bicocca,room,750,M1,M5,65,72,53,84,12,19,0,84
+2026-12-29,milan,bicocca,room,750,M3,M5,35,72,35,72,0,37,12,84
+2026-12-29,milan,bicocca,room,850,M1,M2,70,10,10,70,60,0,24,94
+2026-12-29,milan,bicocca,room,850,M2,M3,10,40,0,50,10,40,44,94
+2026-12-29,milan,bicocca,room,850,M1,M5,70,82,58,94,12,24,0,94
+2026-12-29,milan,bicocca,room,850,M3,M5,40,82,40,82,0,42,12,94
+2026-12-29,milan,bicocca,room,1000,M1,M2,71,10,10,71,61,0,25,96
+2026-12-29,milan,bicocca,room,1000,M2,M3,10,41,0,51,10,41,45,96
+2026-12-29,milan,bicocca,room,1000,M1,M5,71,84,59,96,12,25,0,96
+2026-12-29,milan,bicocca,room,1000,M3,M5,41,84,41,84,0,43,12,96
+2026-12-29,milan,bicocca,room,1200,M1,M2,71,10,10,71,61,0,25,96
+2026-12-29,milan,bicocca,room,1200,M2,M3,10,41,0,51,10,41,45,96
+2026-12-29,milan,bicocca,room,1200,M1,M5,71,84,59,96,12,25,0,96
+2026-12-29,milan,bicocca,room,1200,M3,M5,41,84,41,84,0,43,12,96
+2026-12-29,milan,bicocca,room,,M1,M2,71,10,10,71,61,0,25,96
+2026-12-29,milan,bicocca,room,,M2,M3,10,41,0,51,10,41,45,96
+2026-12-29,milan,bicocca,room,,M1,M5,71,84,59,96,12,25,0,96
+2026-12-29,milan,bicocca,room,,M3,M5,41,84,41,84,0,43,12,96
+2026-12-29,milan,bocconi,room,650,M1,M3,18,34,18,34,0,16,53,87
+2026-12-29,milan,bocconi,room,650,M2,M3,67,34,14,87,53,20,0,87
+2026-12-29,milan,bocconi,room,750,M1,M2,26,101,13,114,13,88,16,130
+2026-12-29,milan,bocconi,room,750,M1,M3,26,52,26,52,0,26,78,130
+2026-12-29,milan,bocconi,room,750,M1,M4,26,51,26,51,0,25,79,130
+2026-12-29,milan,bocconi,room,750,M2,M4,101,51,35,117,66,16,13,130
+2026-12-29,milan,bocconi,room,750,M3,M4,52,51,34,69,18,17,61,130
+2026-12-29,milan,bocconi,room,850,M1,M2,83,158,38,203,45,120,23,226
+2026-12-29,milan,bocconi,room,850,M1,M3,83,125,83,125,0,42,101,226
+2026-12-29,milan,bocconi,room,850,M1,M4,83,140,83,140,0,57,86,226
+2026-12-29,milan,bocconi,room,850,M2,M4,158,140,90,208,68,50,18,226
+2026-12-29,milan,bocconi,room,850,M3,M4,125,140,102,163,23,38,63,226
+2026-12-29,milan,bocconi,room,1000,M1,M2,173,256,105,324,68,151,31,355
+2026-12-29,milan,bocconi,room,1000,M1,M3,173,226,173,226,0,53,129,355
+2026-12-29,milan,bocconi,room,1000,M1,M4,173,259,173,259,0,86,96,355
+2026-12-29,milan,bocconi,room,1000,M2,M4,256,259,180,335,76,79,20,355
+2026-12-29,milan,bocconi,room,1000,M3,M4,226,259,201,284,25,58,71,355
+2026-12-29,milan,bocconi,room,1200,M1,M2,224,296,143,377,81,153,37,414
+2026-12-29,milan,bocconi,room,1200,M1,M3,224,283,224,283,0,59,131,414
+2026-12-29,milan,bocconi,room,1200,M1,M4,224,317,224,317,0,93,97,414
+2026-12-29,milan,bocconi,room,1200,M2,M4,296,317,219,394,77,98,20,414
+2026-12-29,milan,bocconi,room,1200,M3,M4,283,317,258,342,25,59,72,414
+2026-12-29,milan,bocconi,room,,M1,M2,231,304,149,386,82,155,37,423
+2026-12-29,milan,bocconi,room,,M1,M3,231,290,231,290,0,59,133,423
+2026-12-29,milan,bocconi,room,,M1,M4,231,326,231,326,0,95,97,423
+2026-12-29,milan,bocconi,room,,M2,M4,304,326,227,403,77,99,20,423
+2026-12-29,milan,bocconi,room,,M3,M4,290,326,265,351,25,61,72,423
+2026-12-29,milan,bocconi,studio,1250,M2,M3,39,31,19,51,20,12,0,51
+2026-12-29,milan,bocconi,studio,1250,M1,M4,20,34,20,34,0,14,17,51
+2026-12-29,milan,bocconi,studio,1500,M2,M3,69,67,45,91,24,22,0,91
+2026-12-29,milan,bocconi,studio,1500,M1,M4,47,69,47,69,0,22,22,91
+2026-12-29,milan,bocconi,studio,1750,M1,M2,58,78,47,89,11,31,15,104
+2026-12-29,milan,bocconi,studio,1750,M2,M3,78,80,54,104,24,26,0,104
+2026-12-29,milan,bocconi,studio,1750,M1,M4,58,81,58,81,0,23,23,104
+2026-12-29,milan,bocconi,studio,2000,M1,M2,63,85,51,97,12,34,16,113
+2026-12-29,milan,bocconi,studio,2000,M2,M3,85,89,61,113,24,28,0,113
+2026-12-29,milan,bocconi,studio,2000,M1,M4,63,89,63,89,0,26,24,113
+2026-12-29,milan,bocconi,studio,,M1,M2,69,92,56,105,13,36,16,121
+2026-12-29,milan,bocconi,studio,,M2,M3,92,96,67,121,25,29,0,121
+2026-12-29,milan,bocconi,studio,,M1,M4,69,97,69,97,0,28,24,121
+2026-12-29,milan,bocconi,apartment,1500,M2,M3,89,80,52,117,37,28,0,117
+2026-12-29,milan,bocconi,apartment,1500,M1,M4,45,79,45,79,0,34,38,117
+2026-12-29,milan,bocconi,apartment,1500,M2,M4,89,79,64,104,25,15,13,117
+2026-12-29,milan,bocconi,apartment,1500,M3,M4,80,79,67,92,13,12,25,117
+2026-12-29,milan,bocconi,apartment,1800,M1,M2,93,153,77,169,16,76,36,205
+2026-12-29,milan,bocconi,apartment,1800,M2,M3,153,153,101,205,52,52,0,205
+2026-12-29,milan,bocconi,apartment,1800,M1,M4,93,156,93,156,0,63,49,205
+2026-12-29,milan,bocconi,apartment,1800,M2,M4,153,156,122,187,31,34,18,205
+2026-12-29,milan,bocconi,apartment,1800,M3,M4,153,156,135,174,18,21,31,205
+2026-12-29,milan,bocconi,apartment,2200,M1,M2,152,218,120,250,32,98,48,298
+2026-12-29,milan,bocconi,apartment,2200,M2,M3,218,233,153,298,65,80,0,298
+2026-12-29,milan,bocconi,apartment,2200,M1,M4,152,242,152,242,0,90,56,298
+2026-12-29,milan,bocconi,apartment,2200,M2,M4,218,242,182,278,36,60,20,298
+2026-12-29,milan,bocconi,apartment,2200,M3,M4,233,242,212,263,21,30,35,298
+2026-12-29,milan,bocconi,apartment,2800,M1,M2,209,276,165,320,44,111,61,381
+2026-12-29,milan,bocconi,apartment,2800,M2,M3,276,307,202,381,74,105,0,381
+2026-12-29,milan,bocconi,apartment,2800,M1,M4,209,322,209,322,0,113,59,381
+2026-12-29,milan,bocconi,apartment,2800,M2,M4,276,322,238,360,38,84,21,381
+2026-12-29,milan,bocconi,apartment,2800,M3,M4,307,322,285,344,22,37,37,381
+2026-12-29,milan,bocconi,apartment,3500,M1,M2,244,312,192,364,52,120,66,430
+2026-12-29,milan,bocconi,apartment,3500,M2,M3,312,355,237,430,75,118,0,430
+2026-12-29,milan,bocconi,apartment,3500,M1,M4,244,370,244,370,0,126,60,430
+2026-12-29,milan,bocconi,apartment,3500,M2,M4,312,370,273,409,39,97,21,430
+2026-12-29,milan,bocconi,apartment,3500,M3,M4,355,370,333,392,22,37,38,430
+2026-12-29,milan,bocconi,apartment,,M1,M2,317,382,258,441,59,124,70,511
+2026-12-29,milan,bocconi,apartment,,M2,M3,382,434,305,511,77,129,0,511
+2026-12-29,milan,bocconi,apartment,,M1,M4,317,447,317,447,0,130,64,511
+2026-12-29,milan,bocconi,apartment,,M2,M4,382,447,343,486,39,104,25,511
+2026-12-29,milan,bocconi,apartment,,M3,M4,434,447,408,473,26,39,38,511
+2026-12-29,milan,brera-academy,room,650,M1,M4,25,14,14,25,11,0,0,25
+2026-12-29,milan,brera-academy,room,850,M2,M3,96,93,83,106,13,10,0,106
+2026-12-29,milan,brera-academy,room,850,M2,M4,96,79,69,106,27,10,0,106
+2026-12-29,milan,brera-academy,room,850,M2,M5,96,73,73,96,23,0,10,106
+2026-12-29,milan,brera-academy,room,850,M3,M5,93,73,60,106,33,13,0,106
+2026-12-29,milan,brera-academy,room,850,M4,M5,79,73,46,106,33,27,0,106
+2026-12-29,milan,brera-academy,room,1000,M2,M3,176,176,163,189,13,13,0,189
+2026-12-29,milan,brera-academy,room,1000,M2,M4,176,153,140,189,36,13,0,189
+2026-12-29,milan,brera-academy,room,1000,M2,M5,176,107,107,176,69,0,13,189
+2026-12-29,milan,brera-academy,room,1000,M3,M5,176,107,94,189,82,13,0,189
+2026-12-29,milan,brera-academy,room,1000,M4,M5,153,107,71,189,82,36,0,189
+2026-12-29,milan,brera-academy,room,1200,M2,M3,203,206,190,219,13,16,0,219
+2026-12-29,milan,brera-academy,room,1200,M2,M4,203,183,167,219,36,16,0,219
+2026-12-29,milan,brera-academy,room,1200,M2,M5,203,115,115,203,88,0,16,219
+2026-12-29,milan,brera-academy,room,1200,M3,M5,206,115,102,219,104,13,0,219
+2026-12-29,milan,brera-academy,room,1200,M4,M5,183,115,79,219,104,36,0,219
+2026-12-29,milan,brera-academy,room,,M2,M3,206,209,193,222,13,16,0,222
+2026-12-29,milan,brera-academy,room,,M2,M4,206,186,170,222,36,16,0,222
+2026-12-29,milan,brera-academy,room,,M2,M5,206,118,118,206,88,0,16,222
+2026-12-29,milan,brera-academy,room,,M3,M5,209,118,105,222,104,13,0,222
+2026-12-29,milan,brera-academy,room,,M4,M5,186,118,82,222,104,36,0,222
+2026-12-29,milan,brera-academy,studio,1250,M1,M3,22,22,22,22,0,0,0,22
+2026-12-29,milan,brera-academy,studio,1500,M1,M3,53,53,53,53,0,0,0,53
+2026-12-29,milan,brera-academy,studio,1500,M1,M4,53,43,43,53,10,0,0,53
+2026-12-29,milan,brera-academy,studio,1500,M3,M4,53,43,43,53,10,0,0,53
+2026-12-29,milan,brera-academy,studio,1500,M1,M5,53,26,26,53,27,0,0,53
+2026-12-29,milan,brera-academy,studio,1500,M3,M5,53,26,26,53,27,0,0,53
+2026-12-29,milan,brera-academy,studio,1500,M4,M5,43,26,16,53,27,10,0,53
+2026-12-29,milan,brera-academy,studio,1750,M1,M3,70,70,70,70,0,0,0,70
+2026-12-29,milan,brera-academy,studio,1750,M1,M4,70,56,56,70,14,0,0,70
+2026-12-29,milan,brera-academy,studio,1750,M3,M4,70,56,56,70,14,0,0,70
+2026-12-29,milan,brera-academy,studio,1750,M1,M5,70,34,34,70,36,0,0,70
+2026-12-29,milan,brera-academy,studio,1750,M3,M5,70,34,34,70,36,0,0,70
+2026-12-29,milan,brera-academy,studio,1750,M4,M5,56,34,20,70,36,14,0,70
+2026-12-29,milan,brera-academy,studio,2000,M1,M3,107,107,107,107,0,0,0,107
+2026-12-29,milan,brera-academy,studio,2000,M1,M4,107,92,92,107,15,0,0,107
+2026-12-29,milan,brera-academy,studio,2000,M3,M4,107,92,92,107,15,0,0,107
+2026-12-29,milan,brera-academy,studio,2000,M1,M5,107,39,39,107,68,0,0,107
+2026-12-29,milan,brera-academy,studio,2000,M3,M5,107,39,39,107,68,0,0,107
+2026-12-29,milan,brera-academy,studio,2000,M4,M5,92,39,24,107,68,15,0,107
+2026-12-29,milan,brera-academy,studio,,M1,M3,125,125,125,125,0,0,0,125
+2026-12-29,milan,brera-academy,studio,,M1,M4,125,108,108,125,17,0,0,125
+2026-12-29,milan,brera-academy,studio,,M3,M4,125,108,108,125,17,0,0,125
+2026-12-29,milan,brera-academy,studio,,M1,M5,125,50,50,125,75,0,0,125
+2026-12-29,milan,brera-academy,studio,,M3,M5,125,50,50,125,75,0,0,125
+2026-12-29,milan,brera-academy,studio,,M4,M5,108,50,33,125,75,17,0,125
+2026-12-29,milan,brera-academy,apartment,1500,M4,M5,27,39,14,52,13,25,0,52
+2026-12-29,milan,brera-academy,apartment,1800,M4,M5,73,79,34,118,39,45,0,118
+2026-12-29,milan,brera-academy,apartment,2200,M2,M3,204,195,185,214,19,10,0,214
+2026-12-29,milan,brera-academy,apartment,2200,M2,M4,204,135,125,214,79,10,0,214
+2026-12-29,milan,brera-academy,apartment,2200,M2,M5,204,142,142,204,62,0,10,214
+2026-12-29,milan,brera-academy,apartment,2200,M3,M5,195,142,123,214,72,19,0,214
+2026-12-29,milan,brera-academy,apartment,2200,M4,M5,135,142,63,214,72,79,0,214
+2026-12-29,milan,brera-academy,apartment,2800,M1,M2,337,327,316,348,21,11,0,348
+2026-12-29,milan,brera-academy,apartment,2800,M1,M3,337,324,313,348,24,11,0,348
+2026-12-29,milan,brera-academy,apartment,2800,M2,M3,327,324,303,348,24,21,0,348
+2026-12-29,milan,brera-academy,apartment,2800,M1,M4,337,236,236,337,101,0,11,348
+2026-12-29,milan,brera-academy,apartment,2800,M2,M4,327,236,215,348,112,21,0,348
+2026-12-29,milan,brera-academy,apartment,2800,M1,M5,337,215,204,348,133,11,0,348
+2026-12-29,milan,brera-academy,apartment,2800,M2,M5,327,215,215,327,112,0,21,348
+2026-12-29,milan,brera-academy,apartment,2800,M3,M5,324,215,191,348,133,24,0,348
+2026-12-29,milan,brera-academy,apartment,2800,M4,M5,236,215,103,348,133,112,0,348
+2026-12-29,milan,brera-academy,apartment,3500,M1,M2,426,412,401,437,25,11,0,437
+2026-12-29,milan,brera-academy,apartment,3500,M1,M3,426,411,400,437,26,11,0,437
+2026-12-29,milan,brera-academy,apartment,3500,M2,M3,412,411,386,437,26,25,0,437
+2026-12-29,milan,brera-academy,apartment,3500,M1,M4,426,307,307,426,119,0,11,437
+2026-12-29,milan,brera-academy,apartment,3500,M2,M4,412,307,282,437,130,25,0,437
+2026-12-29,milan,brera-academy,apartment,3500,M1,M5,426,263,252,437,174,11,0,437
+2026-12-29,milan,brera-academy,apartment,3500,M2,M5,412,263,263,412,149,0,25,437
+2026-12-29,milan,brera-academy,apartment,3500,M3,M5,411,263,237,437,174,26,0,437
+2026-12-29,milan,brera-academy,apartment,3500,M4,M5,307,263,133,437,174,130,0,437
+2026-12-29,milan,brera-academy,apartment,,M1,M2,600,580,569,611,31,11,0,611
+2026-12-29,milan,brera-academy,apartment,,M1,M3,600,584,573,611,27,11,0,611
+2026-12-29,milan,brera-academy,apartment,,M2,M3,580,584,553,611,27,31,0,611
+2026-12-29,milan,brera-academy,apartment,,M1,M4,600,466,466,600,134,0,11,611
+2026-12-29,milan,brera-academy,apartment,,M2,M4,580,466,435,611,145,31,0,611
+2026-12-29,milan,brera-academy,apartment,,M1,M5,600,357,346,611,254,11,0,611
+2026-12-29,milan,brera-academy,apartment,,M2,M5,580,357,357,580,223,0,31,611
+2026-12-29,milan,brera-academy,apartment,,M3,M5,584,357,330,611,254,27,0,611
+2026-12-29,milan,brera-academy,apartment,,M4,M5,466,357,212,611,254,145,0,611
+2026-12-29,milan,cattolica,room,850,M2,M3,123,74,64,133,59,10,0,133
+2026-12-29,milan,cattolica,room,850,M2,M5,123,47,47,123,76,0,10,133
+2026-12-29,milan,cattolica,room,850,M3,M5,74,47,10,111,64,37,22,133
+2026-12-29,milan,cattolica,room,1000,M2,M3,220,167,152,235,68,15,0,235
+2026-12-29,milan,cattolica,room,1000,M2,M5,220,71,71,220,149,0,15,235
+2026-12-29,milan,cattolica,room,1000,M3,M5,167,71,30,208,137,41,27,235
+2026-12-29,milan,cattolica,room,1200,M2,M3,274,215,200,289,74,15,0,289
+2026-12-29,milan,cattolica,room,1200,M2,M5,274,80,80,274,194,0,15,289
+2026-12-29,milan,cattolica,room,1200,M3,M5,215,80,36,259,179,44,30,289
+2026-12-29,milan,cattolica,room,,M1,M2,289,284,274,299,15,10,0,299
+2026-12-29,milan,cattolica,room,,M2,M3,284,224,209,299,75,15,0,299
+2026-12-29,milan,cattolica,room,,M1,M5,289,83,83,289,206,0,10,299
+2026-12-29,milan,cattolica,room,,M2,M5,284,83,83,284,201,0,15,299
+2026-12-29,milan,cattolica,room,,M3,M5,224,83,39,268,185,44,31,299
+2026-12-29,milan,cattolica,studio,1250,M2,M3,33,22,22,33,11,0,0,33
+2026-12-29,milan,cattolica,studio,2000,M1,M3,123,117,107,133,16,10,0,133
+2026-12-29,milan,cattolica,studio,2000,M1,M5,123,19,19,123,104,0,10,133
+2026-12-29,milan,cattolica,studio,,M1,M3,135,128,118,145,17,10,0,145
+2026-12-29,milan,cattolica,studio,,M1,M5,135,23,23,135,112,0,10,145
+2026-12-29,milan,cattolica,apartment,1500,M1,M5,73,17,17,73,56,0,15,88
+2026-12-29,milan,cattolica,apartment,1800,M1,M5,135,34,34,135,101,0,29,164
+2026-12-29,milan,cattolica,apartment,1800,M3,M5,124,34,22,136,102,12,28,164
+2026-12-29,milan,cattolica,apartment,2200,M1,M3,202,183,153,232,49,30,10,242
+2026-12-29,milan,cattolica,apartment,2200,M1,M4,202,231,191,242,11,40,0,242
+2026-12-29,milan,cattolica,apartment,2200,M1,M5,202,50,50,202,152,0,40,242
+2026-12-29,milan,cattolica,apartment,2200,M3,M5,183,50,29,204,154,21,38,242
+2026-12-29,milan,cattolica,apartment,2200,M4,M5,231,50,39,242,192,11,0,242
+2026-12-29,milan,cattolica,apartment,2800,M1,M3,300,268,236,332,64,32,11,343
+2026-12-29,milan,cattolica,apartment,2800,M1,M4,300,323,280,343,20,43,0,343
+2026-12-29,milan,cattolica,apartment,2800,M1,M5,300,90,90,300,210,0,43,343
+2026-12-29,milan,cattolica,apartment,2800,M3,M5,268,90,61,297,207,29,46,343
+2026-12-29,milan,cattolica,apartment,2800,M4,M5,323,90,70,343,253,20,0,343
+2026-12-29,milan,cattolica,apartment,3500,M1,M2,374,410,362,422,12,48,0,422
+2026-12-29,milan,cattolica,apartment,3500,M1,M3,374,336,299,411,75,37,11,422
+2026-12-29,milan,cattolica,apartment,3500,M2,M3,410,336,324,422,86,12,0,422
+2026-12-29,milan,cattolica,apartment,3500,M1,M4,374,398,350,422,24,48,0,422
+2026-12-29,milan,cattolica,apartment,3500,M2,M4,410,398,386,422,24,12,0,422
+2026-12-29,milan,cattolica,apartment,3500,M1,M5,374,121,121,374,253,0,48,422
+2026-12-29,milan,cattolica,apartment,3500,M2,M5,410,121,121,410,289,0,12,422
+2026-12-29,milan,cattolica,apartment,3500,M3,M5,336,121,86,371,250,35,51,422
+2026-12-29,milan,cattolica,apartment,3500,M4,M5,398,121,97,422,301,24,0,422
+2026-12-29,milan,cattolica,apartment,,M1,M2,540,574,526,588,14,48,0,588
+2026-12-29,milan,cattolica,apartment,,M1,M3,540,488,451,577,89,37,11,588
+2026-12-29,milan,cattolica,apartment,,M2,M3,574,488,474,588,100,14,0,588
+2026-12-29,milan,cattolica,apartment,,M1,M4,540,562,514,588,26,48,0,588
+2026-12-29,milan,cattolica,apartment,,M2,M4,574,562,548,588,26,14,0,588
+2026-12-29,milan,cattolica,apartment,,M1,M5,540,200,200,540,340,0,48,588
+2026-12-29,milan,cattolica,apartment,,M2,M5,574,200,200,574,374,0,14,588
+2026-12-29,milan,cattolica,apartment,,M3,M5,488,200,155,533,333,45,55,588
+2026-12-29,milan,cattolica,apartment,,M4,M5,562,200,174,588,388,26,0,588
+2026-12-29,milan,civica-jazz,room,750,M1,M3,15,10,0,25,15,10,13,38
+2026-12-29,milan,civica-jazz,room,750,M2,M3,18,10,0,28,18,10,10,38
+2026-12-29,milan,civica-jazz,room,850,M2,M3,42,12,0,54,42,12,12,66
+2026-12-29,milan,civica-jazz,room,1000,M2,M3,53,18,0,71,53,18,14,85
+2026-12-29,milan,civica-jazz,room,1200,M2,M3,54,18,0,72,54,18,17,89
+2026-12-29,milan,civica-jazz,room,,M2,M3,54,18,0,72,54,18,18,90
+2026-12-29,milan,civica-jazz,studio,1250,M2,M4,11,31,11,31,0,20,0,31
+2026-12-29,milan,civica-jazz,studio,1250,M3,M4,20,31,20,31,0,11,0,31
+2026-12-29,milan,civica-jazz,studio,1500,M1,M4,10,34,10,34,0,24,0,34
+2026-12-29,milan,civica-jazz,studio,1500,M2,M4,13,34,13,34,0,21,0,34
+2026-12-29,milan,civica-jazz,studio,1500,M3,M4,20,34,20,34,0,14,0,34
+2026-12-29,milan,civica-jazz,studio,1750,M1,M4,10,36,10,36,0,26,0,36
+2026-12-29,milan,civica-jazz,studio,1750,M2,M4,14,36,14,36,0,22,0,36
+2026-12-29,milan,civica-jazz,studio,1750,M3,M4,20,36,20,36,0,16,0,36
+2026-12-29,milan,civica-jazz,studio,2000,M1,M4,10,36,10,36,0,26,0,36
+2026-12-29,milan,civica-jazz,studio,2000,M2,M4,14,36,14,36,0,22,0,36
+2026-12-29,milan,civica-jazz,studio,2000,M3,M4,20,36,20,36,0,16,0,36
+2026-12-29,milan,civica-jazz,studio,,M1,M4,10,36,10,36,0,26,0,36
+2026-12-29,milan,civica-jazz,studio,,M2,M4,14,36,14,36,0,22,0,36
+2026-12-29,milan,civica-jazz,studio,,M3,M4,20,36,20,36,0,16,0,36
+2026-12-29,milan,civica-jazz,apartment,,M1,M3,52,50,10,92,42,40,46,138
+2026-12-29,milan,civica-simonetta,room,650,M1,M2,56,38,17,77,39,21,40,117
+2026-12-29,milan,civica-simonetta,room,650,M1,M3,56,57,13,100,43,44,17,117
+2026-12-29,milan,civica-simonetta,room,650,M2,M5,38,99,38,99,0,61,18,117
+2026-12-29,milan,civica-simonetta,room,750,M1,M2,90,58,29,119,61,29,52,171
+2026-12-29,milan,civica-simonetta,room,750,M1,M3,90,78,19,149,71,59,22,171
+2026-12-29,milan,civica-simonetta,room,750,M2,M3,58,78,45,91,13,33,80,171
+2026-12-29,milan,civica-simonetta,room,750,M1,M4,90,11,11,90,79,0,81,171
+2026-12-29,milan,civica-simonetta,room,750,M2,M4,58,11,11,58,47,0,113,171
+2026-12-29,milan,civica-simonetta,room,750,M2,M5,58,148,58,148,0,90,23,171
+2026-12-29,milan,civica-simonetta,room,750,M4,M5,11,148,11,148,0,137,23,171
+2026-12-29,milan,civica-simonetta,room,850,M1,M2,111,75,41,145,70,34,53,198
+2026-12-29,milan,civica-simonetta,room,850,M1,M3,111,84,20,175,91,64,23,198
+2026-12-29,milan,civica-simonetta,room,850,M2,M3,75,84,51,108,24,33,90,198
+2026-12-29,milan,civica-simonetta,room,850,M1,M4,111,20,20,111,91,0,87,198
+2026-12-29,milan,civica-simonetta,room,850,M2,M4,75,20,20,75,55,0,123,198
+2026-12-29,milan,civica-simonetta,room,850,M2,M5,75,175,75,175,0,100,23,198
+2026-12-29,milan,civica-simonetta,room,850,M4,M5,20,175,20,175,0,155,23,198
+2026-12-29,milan,civica-simonetta,room,1000,M1,M2,121,86,46,161,75,40,53,214
+2026-12-29,milan,civica-simonetta,room,1000,M1,M3,121,95,25,191,96,70,23,214
+2026-12-29,milan,civica-simonetta,room,1000,M2,M3,86,95,62,119,24,33,95,214
+2026-12-29,milan,civica-simonetta,room,1000,M1,M4,121,21,21,121,100,0,93,214
+2026-12-29,milan,civica-simonetta,room,1000,M2,M4,86,21,21,86,65,0,128,214
+2026-12-29,milan,civica-simonetta,room,1000,M2,M5,86,191,86,191,0,105,23,214
+2026-12-29,milan,civica-simonetta,room,1000,M4,M5,21,191,21,191,0,170,23,214
+2026-12-29,milan,civica-simonetta,room,1200,M1,M2,122,89,47,164,75,42,54,218
+2026-12-29,milan,civica-simonetta,room,1200,M1,M3,122,99,26,195,96,73,23,218
+2026-12-29,milan,civica-simonetta,room,1200,M2,M3,89,99,65,123,24,34,95,218
+2026-12-29,milan,civica-simonetta,room,1200,M1,M4,122,22,22,122,100,0,96,218
+2026-12-29,milan,civica-simonetta,room,1200,M2,M4,89,22,22,89,67,0,129,218
+2026-12-29,milan,civica-simonetta,room,1200,M2,M5,89,194,89,194,0,105,24,218
+2026-12-29,milan,civica-simonetta,room,1200,M4,M5,22,194,22,194,0,172,24,218
+2026-12-29,milan,civica-simonetta,room,,M1,M2,125,91,49,167,76,42,54,221
+2026-12-29,milan,civica-simonetta,room,,M1,M3,125,101,28,198,97,73,23,221
+2026-12-29,milan,civica-simonetta,room,,M2,M3,91,101,67,125,24,34,96,221
+2026-12-29,milan,civica-simonetta,room,,M1,M4,125,24,24,125,101,0,96,221
+2026-12-29,milan,civica-simonetta,room,,M2,M4,91,24,24,91,67,0,130,221
+2026-12-29,milan,civica-simonetta,room,,M2,M5,91,197,91,197,0,106,24,221
+2026-12-29,milan,civica-simonetta,room,,M4,M5,24,197,24,197,0,173,24,221
+2026-12-29,milan,civica-simonetta,studio,1750,M1,M5,22,35,22,35,0,13,11,46
+2026-12-29,milan,civica-simonetta,studio,1750,M2,M5,25,35,25,35,0,10,11,46
+2026-12-29,milan,civica-simonetta,studio,2000,M1,M5,25,38,25,38,0,13,11,49
+2026-12-29,milan,civica-simonetta,studio,2000,M2,M5,27,38,27,38,0,11,11,49
+2026-12-29,milan,civica-simonetta,studio,,M1,M5,28,42,28,42,0,14,12,54
+2026-12-29,milan,civica-simonetta,studio,,M2,M5,30,42,30,42,0,12,12,54
+2026-12-29,milan,civica-simonetta,studio,,M3,M5,44,42,32,54,12,10,0,54
+2026-12-29,milan,civica-simonetta,apartment,1500,M1,M2,51,47,31,67,20,16,38,105
+2026-12-29,milan,civica-simonetta,apartment,1500,M1,M3,51,53,16,88,35,37,17,105
+2026-12-29,milan,civica-simonetta,apartment,1500,M2,M3,47,53,23,77,24,30,28,105
+2026-12-29,milan,civica-simonetta,apartment,1500,M1,M5,51,86,51,86,0,35,19,105
+2026-12-29,milan,civica-simonetta,apartment,1500,M2,M5,47,86,47,86,0,39,19,105
+2026-12-29,milan,civica-simonetta,apartment,1500,M3,M5,53,86,34,105,19,52,0,105
+2026-12-29,milan,civica-simonetta,apartment,1800,M1,M2,86,80,53,113,33,27,46,159
+2026-12-29,milan,civica-simonetta,apartment,1800,M1,M3,86,84,33,137,53,51,22,159
+2026-12-29,milan,civica-simonetta,apartment,1800,M2,M3,80,84,49,115,31,35,44,159
+2026-12-29,milan,civica-simonetta,apartment,1800,M1,M5,86,139,86,139,0,53,20,159
+2026-12-29,milan,civica-simonetta,apartment,1800,M2,M5,80,139,80,139,0,59,20,159
+2026-12-29,milan,civica-simonetta,apartment,1800,M3,M5,84,139,64,159,20,75,0,159
+2026-12-29,milan,civica-simonetta,apartment,2200,M1,M2,137,133,87,183,50,46,59,242
+2026-12-29,milan,civica-simonetta,apartment,2200,M1,M3,137,133,55,215,82,78,27,242
+2026-12-29,milan,civica-simonetta,apartment,2200,M2,M3,133,133,85,181,48,48,61,242
+2026-12-29,milan,civica-simonetta,apartment,2200,M1,M5,137,213,137,213,0,76,29,242
+2026-12-29,milan,civica-simonetta,apartment,2200,M2,M5,133,213,133,213,0,80,29,242
+2026-12-29,milan,civica-simonetta,apartment,2200,M3,M5,133,213,104,242,29,109,0,242
+2026-12-29,milan,civica-simonetta,apartment,2800,M1,M2,182,179,127,234,55,52,65,299
+2026-12-29,milan,civica-simonetta,apartment,2800,M1,M3,182,178,90,270,92,88,29,299
+2026-12-29,milan,civica-simonetta,apartment,2800,M2,M3,179,178,124,233,55,54,66,299
+2026-12-29,milan,civica-simonetta,apartment,2800,M1,M4,182,17,17,182,165,0,117,299
+2026-12-29,milan,civica-simonetta,apartment,2800,M2,M4,179,17,17,179,162,0,120,299
+2026-12-29,milan,civica-simonetta,apartment,2800,M1,M5,182,265,182,265,0,83,34,299
+2026-12-29,milan,civica-simonetta,apartment,2800,M2,M5,179,265,179,265,0,86,34,299
+2026-12-29,milan,civica-simonetta,apartment,2800,M3,M5,178,265,144,299,34,121,0,299
+2026-12-29,milan,civica-simonetta,apartment,2800,M4,M5,17,265,17,265,0,248,34,299
+2026-12-29,milan,civica-simonetta,apartment,3500,M1,M2,205,204,149,260,56,55,66,326
+2026-12-29,milan,civica-simonetta,apartment,3500,M1,M3,205,202,110,297,95,92,29,326
+2026-12-29,milan,civica-simonetta,apartment,3500,M2,M3,204,202,147,259,57,55,67,326
+2026-12-29,milan,civica-simonetta,apartment,3500,M1,M4,205,22,22,205,183,0,121,326
+2026-12-29,milan,civica-simonetta,apartment,3500,M2,M4,204,22,22,204,182,0,122,326
+2026-12-29,milan,civica-simonetta,apartment,3500,M1,M5,205,291,205,291,0,86,35,326
+2026-12-29,milan,civica-simonetta,apartment,3500,M2,M5,204,291,204,291,0,87,35,326
+2026-12-29,milan,civica-simonetta,apartment,3500,M3,M5,202,291,167,326,35,124,0,326
+2026-12-29,milan,civica-simonetta,apartment,3500,M4,M5,22,291,22,291,0,269,35,326
+2026-12-29,milan,civica-simonetta,apartment,,M1,M2,238,233,176,295,62,57,69,364
+2026-12-29,milan,civica-simonetta,apartment,,M1,M3,238,228,135,331,103,93,33,364
+2026-12-29,milan,civica-simonetta,apartment,,M2,M3,233,228,173,288,60,55,76,364
+2026-12-29,milan,civica-simonetta,apartment,,M1,M4,238,34,34,238,204,0,126,364
+2026-12-29,milan,civica-simonetta,apartment,,M2,M4,233,34,34,233,199,0,131,364
+2026-12-29,milan,civica-simonetta,apartment,,M1,M5,238,329,238,329,0,91,35,364
+2026-12-29,milan,civica-simonetta,apartment,,M2,M5,233,329,233,329,0,96,35,364
+2026-12-29,milan,civica-simonetta,apartment,,M3,M5,228,329,193,364,35,136,0,364
+2026-12-29,milan,civica-simonetta,apartment,,M4,M5,34,329,34,329,0,295,35,364
+2026-12-29,milan,conservatorio-verdi,room,650,M2,M4,19,38,19,38,0,19,0,38
+2026-12-29,milan,conservatorio-verdi,room,650,M3,M4,27,38,27,38,0,11,0,38
+2026-12-29,milan,conservatorio-verdi,room,750,M1,M4,57,67,57,67,0,10,0,67
+2026-12-29,milan,conservatorio-verdi,room,750,M2,M4,42,67,42,67,0,25,0,67
+2026-12-29,milan,conservatorio-verdi,room,750,M3,M4,49,67,49,67,0,18,0,67
+2026-12-29,milan,conservatorio-verdi,room,750,M1,M5,57,15,15,57,42,0,10,67
+2026-12-29,milan,conservatorio-verdi,room,750,M2,M5,42,15,15,42,27,0,25,67
+2026-12-29,milan,conservatorio-verdi,room,750,M3,M5,49,15,15,49,34,0,18,67
+2026-12-29,milan,conservatorio-verdi,room,750,M4,M5,67,15,15,67,52,0,0,67
+2026-12-29,milan,conservatorio-verdi,room,850,M1,M4,174,190,174,190,0,16,0,190
+2026-12-29,milan,conservatorio-verdi,room,850,M2,M4,130,190,130,190,0,60,0,190
+2026-12-29,milan,conservatorio-verdi,room,850,M3,M4,152,190,152,190,0,38,0,190
+2026-12-29,milan,conservatorio-verdi,room,850,M1,M5,174,41,41,174,133,0,16,190
+2026-12-29,milan,conservatorio-verdi,room,850,M2,M5,130,41,41,130,89,0,60,190
+2026-12-29,milan,conservatorio-verdi,room,850,M3,M5,152,41,41,152,111,0,38,190
+2026-12-29,milan,conservatorio-verdi,room,850,M4,M5,190,41,41,190,149,0,0,190
+2026-12-29,milan,conservatorio-verdi,room,1000,M1,M4,271,299,271,299,0,28,0,299
+2026-12-29,milan,conservatorio-verdi,room,1000,M2,M4,203,299,203,299,0,96,0,299
+2026-12-29,milan,conservatorio-verdi,room,1000,M3,M4,255,299,255,299,0,44,0,299
+2026-12-29,milan,conservatorio-verdi,room,1000,M1,M5,271,53,53,271,218,0,28,299
+2026-12-29,milan,conservatorio-verdi,room,1000,M2,M5,203,53,53,203,150,0,96,299
+2026-12-29,milan,conservatorio-verdi,room,1000,M3,M5,255,53,53,255,202,0,44,299
+2026-12-29,milan,conservatorio-verdi,room,1000,M4,M5,299,53,53,299,246,0,0,299
+2026-12-29,milan,conservatorio-verdi,room,1200,M1,M4,326,359,326,359,0,33,0,359
+2026-12-29,milan,conservatorio-verdi,room,1200,M2,M4,239,359,239,359,0,120,0,359
+2026-12-29,milan,conservatorio-verdi,room,1200,M3,M4,313,359,313,359,0,46,0,359
+2026-12-29,milan,conservatorio-verdi,room,1200,M1,M5,326,57,57,326,269,0,33,359
+2026-12-29,milan,conservatorio-verdi,room,1200,M2,M5,239,57,57,239,182,0,120,359
+2026-12-29,milan,conservatorio-verdi,room,1200,M3,M5,313,57,57,313,256,0,46,359
+2026-12-29,milan,conservatorio-verdi,room,1200,M4,M5,359,57,57,359,302,0,0,359
+2026-12-29,milan,conservatorio-verdi,room,,M1,M4,333,366,333,366,0,33,0,366
+2026-12-29,milan,conservatorio-verdi,room,,M2,M4,244,366,244,366,0,122,0,366
+2026-12-29,milan,conservatorio-verdi,room,,M3,M4,319,366,319,366,0,47,0,366
+2026-12-29,milan,conservatorio-verdi,room,,M1,M5,333,57,57,333,276,0,33,366
+2026-12-29,milan,conservatorio-verdi,room,,M2,M5,244,57,57,244,187,0,122,366
+2026-12-29,milan,conservatorio-verdi,room,,M3,M5,319,57,57,319,262,0,47,366
+2026-12-29,milan,conservatorio-verdi,room,,M4,M5,366,57,57,366,309,0,0,366
+2026-12-29,milan,conservatorio-verdi,studio,1000,M1,M4,11,22,11,22,0,11,0,22
+2026-12-29,milan,conservatorio-verdi,studio,1250,M1,M2,34,23,23,34,11,0,21,55
+2026-12-29,milan,conservatorio-verdi,studio,1250,M1,M4,34,55,34,55,0,21,0,55
+2026-12-29,milan,conservatorio-verdi,studio,1250,M2,M4,23,55,23,55,0,32,0,55
+2026-12-29,milan,conservatorio-verdi,studio,1500,M1,M2,67,46,46,67,21,0,23,90
+2026-12-29,milan,conservatorio-verdi,studio,1500,M1,M4,67,90,67,90,0,23,0,90
+2026-12-29,milan,conservatorio-verdi,studio,1500,M2,M4,46,90,46,90,0,44,0,90
+2026-12-29,milan,conservatorio-verdi,studio,1500,M1,M5,67,12,12,67,55,0,23,90
+2026-12-29,milan,conservatorio-verdi,studio,1500,M2,M5,46,12,12,46,34,0,44,90
+2026-12-29,milan,conservatorio-verdi,studio,1500,M4,M5,90,12,12,90,78,0,0,90
+2026-12-29,milan,conservatorio-verdi,studio,1750,M1,M2,83,59,59,83,24,0,23,106
+2026-12-29,milan,conservatorio-verdi,studio,1750,M1,M4,83,106,83,106,0,23,0,106
+2026-12-29,milan,conservatorio-verdi,studio,1750,M2,M4,59,106,59,106,0,47,0,106
+2026-12-29,milan,conservatorio-verdi,studio,1750,M1,M5,83,16,16,83,67,0,23,106
+2026-12-29,milan,conservatorio-verdi,studio,1750,M2,M5,59,16,16,59,43,0,47,106
+2026-12-29,milan,conservatorio-verdi,studio,1750,M4,M5,106,16,16,106,90,0,0,106
+2026-12-29,milan,conservatorio-verdi,studio,2000,M1,M2,89,64,64,89,25,0,23,112
+2026-12-29,milan,conservatorio-verdi,studio,2000,M1,M4,89,112,89,112,0,23,0,112
+2026-12-29,milan,conservatorio-verdi,studio,2000,M2,M4,64,112,64,112,0,48,0,112
+2026-12-29,milan,conservatorio-verdi,studio,2000,M1,M5,89,18,18,89,71,0,23,112
+2026-12-29,milan,conservatorio-verdi,studio,2000,M2,M5,64,18,18,64,46,0,48,112
+2026-12-29,milan,conservatorio-verdi,studio,2000,M4,M5,112,18,18,112,94,0,0,112
+2026-12-29,milan,conservatorio-verdi,studio,,M1,M2,106,79,79,106,27,0,23,129
+2026-12-29,milan,conservatorio-verdi,studio,,M1,M4,106,129,106,129,0,23,0,129
+2026-12-29,milan,conservatorio-verdi,studio,,M2,M4,79,129,79,129,0,50,0,129
+2026-12-29,milan,conservatorio-verdi,studio,,M1,M5,106,26,26,106,80,0,23,129
+2026-12-29,milan,conservatorio-verdi,studio,,M2,M5,79,26,26,79,53,0,50,129
+2026-12-29,milan,conservatorio-verdi,studio,,M4,M5,129,26,26,129,103,0,0,129
+2026-12-29,milan,conservatorio-verdi,apartment,1500,M1,M2,74,58,58,74,16,0,28,102
+2026-12-29,milan,conservatorio-verdi,apartment,1500,M1,M5,74,10,10,74,64,0,28,102
+2026-12-29,milan,conservatorio-verdi,apartment,1500,M2,M5,58,10,10,58,48,0,44,102
+2026-12-29,milan,conservatorio-verdi,apartment,1500,M3,M5,76,10,10,76,66,0,26,102
+2026-12-29,milan,conservatorio-verdi,apartment,1800,M1,M5,131,24,24,131,107,0,43,174
+2026-12-29,milan,conservatorio-verdi,apartment,1800,M2,M5,100,24,24,100,76,0,74,174
+2026-12-29,milan,conservatorio-verdi,apartment,1800,M3,M5,144,24,24,144,120,0,30,174
+2026-12-29,milan,conservatorio-verdi,apartment,2200,M1,M5,214,46,46,214,168,0,60,274
+2026-12-29,milan,conservatorio-verdi,apartment,2200,M2,M5,161,46,46,161,115,0,113,274
+2026-12-29,milan,conservatorio-verdi,apartment,2200,M3,M5,236,46,46,236,190,0,38,274
+2026-12-29,milan,conservatorio-verdi,apartment,2800,M1,M5,322,72,72,322,250,0,70,392
+2026-12-29,milan,conservatorio-verdi,apartment,2800,M2,M5,246,72,72,246,174,0,146,392
+2026-12-29,milan,conservatorio-verdi,apartment,2800,M3,M5,349,72,72,349,277,0,43,392
+2026-12-29,milan,conservatorio-verdi,apartment,3500,M1,M5,397,97,97,397,300,0,74,471
+2026-12-29,milan,conservatorio-verdi,apartment,3500,M2,M5,309,97,97,309,212,0,162,471
+2026-12-29,milan,conservatorio-verdi,apartment,3500,M3,M5,427,97,97,427,330,0,44,471
+2026-12-29,milan,conservatorio-verdi,apartment,,M1,M5,553,159,159,553,394,0,77,630
+2026-12-29,milan,conservatorio-verdi,apartment,,M2,M5,453,159,159,453,294,0,177,630
+2026-12-29,milan,conservatorio-verdi,apartment,,M3,M5,584,159,159,584,425,0,46,630
+2026-12-29,milan,ied-sciesa,room,850,M1,M3,140,131,108,163,32,23,10,173
+2026-12-29,milan,ied-sciesa,room,850,M1,M4,140,163,140,163,0,23,10,173
+2026-12-29,milan,ied-sciesa,room,850,M2,M4,96,163,96,163,0,67,10,173
+2026-12-29,milan,ied-sciesa,room,850,M3,M4,131,163,121,173,10,42,0,173
+2026-12-29,milan,ied-sciesa,room,850,M1,M5,140,14,14,140,126,0,33,173
+2026-12-29,milan,ied-sciesa,room,850,M2,M5,96,14,14,96,82,0,77,173
+2026-12-29,milan,ied-sciesa,room,850,M3,M5,131,14,14,131,117,0,42,173
+2026-12-29,milan,ied-sciesa,room,850,M4,M5,163,14,14,163,149,0,10,173
+2026-12-29,milan,ied-sciesa,room,1000,M1,M3,212,211,174,249,38,37,12,261
+2026-12-29,milan,ied-sciesa,room,1000,M1,M4,212,249,212,249,0,37,12,261
+2026-12-29,milan,ied-sciesa,room,1000,M2,M4,144,249,144,249,0,105,12,261
+2026-12-29,milan,ied-sciesa,room,1000,M3,M4,211,249,199,261,12,50,0,261
+2026-12-29,milan,ied-sciesa,room,1000,M1,M5,212,20,20,212,192,0,49,261
+2026-12-29,milan,ied-sciesa,room,1000,M2,M5,144,20,20,144,124,0,117,261
+2026-12-29,milan,ied-sciesa,room,1000,M3,M5,211,20,20,211,191,0,50,261
+2026-12-29,milan,ied-sciesa,room,1000,M4,M5,249,20,20,249,229,0,12,261
+2026-12-29,milan,ied-sciesa,room,1200,M1,M3,263,266,223,306,40,43,12,318
+2026-12-29,milan,ied-sciesa,room,1200,M1,M4,263,306,263,306,0,43,12,318
+2026-12-29,milan,ied-sciesa,room,1200,M2,M4,176,306,176,306,0,130,12,318
+2026-12-29,milan,ied-sciesa,room,1200,M3,M4,266,306,254,318,12,52,0,318
+2026-12-29,milan,ied-sciesa,room,1200,M1,M5,263,21,21,263,242,0,55,318
+2026-12-29,milan,ied-sciesa,room,1200,M2,M5,176,21,21,176,155,0,142,318
+2026-12-29,milan,ied-sciesa,room,1200,M3,M5,266,21,21,266,245,0,52,318
+2026-12-29,milan,ied-sciesa,room,1200,M4,M5,306,21,21,306,285,0,12,318
+2026-12-29,milan,ied-sciesa,room,,M1,M3,270,272,229,313,41,43,12,325
+2026-12-29,milan,ied-sciesa,room,,M1,M4,270,313,270,313,0,43,12,325
+2026-12-29,milan,ied-sciesa,room,,M2,M4,181,313,181,313,0,132,12,325
+2026-12-29,milan,ied-sciesa,room,,M3,M4,272,313,260,325,12,53,0,325
+2026-12-29,milan,ied-sciesa,room,,M1,M5,270,21,21,270,249,0,55,325
+2026-12-29,milan,ied-sciesa,room,,M2,M5,181,21,21,181,160,0,144,325
+2026-12-29,milan,ied-sciesa,room,,M3,M5,272,21,21,272,251,0,53,325
+2026-12-29,milan,ied-sciesa,room,,M4,M5,313,21,21,313,292,0,12,325
+2026-12-29,milan,ied-sciesa,studio,1250,M1,M2,29,18,18,29,11,0,26,55
+2026-12-29,milan,ied-sciesa,studio,1500,M1,M2,57,36,36,57,21,0,28,85
+2026-12-29,milan,ied-sciesa,studio,1750,M1,M2,69,45,45,69,24,0,31,100
+2026-12-29,milan,ied-sciesa,studio,2000,M1,M2,72,47,47,72,25,0,32,104
+2026-12-29,milan,ied-sciesa,studio,,M1,M2,84,57,57,84,27,0,32,116
+2026-12-29,milan,ied-sciesa,apartment,1800,M1,M3,109,141,81,169,28,60,13,182
+2026-12-29,milan,ied-sciesa,apartment,1800,M1,M4,109,172,109,172,0,63,10,182
+2026-12-29,milan,ied-sciesa,apartment,1800,M2,M4,81,172,81,172,0,91,10,182
+2026-12-29,milan,ied-sciesa,apartment,1800,M3,M4,141,172,131,182,10,41,0,182
+2026-12-29,milan,ied-sciesa,apartment,2200,M1,M3,176,221,142,255,34,79,17,272
+2026-12-29,milan,ied-sciesa,apartment,2200,M2,M3,127,221,88,260,39,133,12,272
+2026-12-29,milan,ied-sciesa,apartment,2200,M1,M4,176,259,176,259,0,83,13,272
+2026-12-29,milan,ied-sciesa,apartment,2200,M2,M4,127,259,127,259,0,132,13,272
+2026-12-29,milan,ied-sciesa,apartment,2200,M3,M4,221,259,208,272,13,51,0,272
+2026-12-29,milan,ied-sciesa,apartment,2200,M1,M5,176,19,19,176,157,0,96,272
+2026-12-29,milan,ied-sciesa,apartment,2200,M2,M5,127,19,19,127,108,0,145,272
+2026-12-29,milan,ied-sciesa,apartment,2200,M3,M5,221,19,19,221,202,0,51,272
+2026-12-29,milan,ied-sciesa,apartment,2200,M4,M5,259,19,19,259,240,0,13,272
+2026-12-29,milan,ied-sciesa,apartment,2800,M1,M3,262,314,224,352,38,90,19,371
+2026-12-29,milan,ied-sciesa,apartment,2800,M2,M3,190,314,146,358,44,168,13,371
+2026-12-29,milan,ied-sciesa,apartment,2800,M1,M4,262,358,262,358,0,96,13,371
+2026-12-29,milan,ied-sciesa,apartment,2800,M2,M4,190,358,190,358,0,168,13,371
+2026-12-29,milan,ied-sciesa,apartment,2800,M3,M4,314,358,301,371,13,57,0,371
+2026-12-29,milan,ied-sciesa,apartment,2800,M1,M5,262,26,26,262,236,0,109,371
+2026-12-29,milan,ied-sciesa,apartment,2800,M2,M5,190,26,26,190,164,0,181,371
+2026-12-29,milan,ied-sciesa,apartment,2800,M3,M5,314,26,26,314,288,0,57,371
+2026-12-29,milan,ied-sciesa,apartment,2800,M4,M5,358,26,26,358,332,0,13,371
+2026-12-29,milan,ied-sciesa,apartment,3500,M1,M3,310,367,271,406,39,96,19,425
+2026-12-29,milan,ied-sciesa,apartment,3500,M2,M3,226,367,181,412,45,186,13,425
+2026-12-29,milan,ied-sciesa,apartment,3500,M1,M4,310,412,310,412,0,102,13,425
+2026-12-29,milan,ied-sciesa,apartment,3500,M2,M4,226,412,226,412,0,186,13,425
+2026-12-29,milan,ied-sciesa,apartment,3500,M3,M4,367,412,354,425,13,58,0,425
+2026-12-29,milan,ied-sciesa,apartment,3500,M1,M5,310,30,30,310,280,0,115,425
+2026-12-29,milan,ied-sciesa,apartment,3500,M2,M5,226,30,30,226,196,0,199,425
+2026-12-29,milan,ied-sciesa,apartment,3500,M3,M5,367,30,30,367,337,0,58,425
+2026-12-29,milan,ied-sciesa,apartment,3500,M4,M5,412,30,30,412,382,0,13,425
+2026-12-29,milan,ied-sciesa,apartment,,M1,M3,424,483,383,524,41,100,19,543
+2026-12-29,milan,ied-sciesa,apartment,,M2,M3,328,483,281,530,47,202,13,543
+2026-12-29,milan,ied-sciesa,apartment,,M1,M4,424,529,424,529,0,105,14,543
+2026-12-29,milan,ied-sciesa,apartment,,M2,M4,328,529,328,529,0,201,14,543
+2026-12-29,milan,ied-sciesa,apartment,,M3,M4,483,529,469,543,14,60,0,543
+2026-12-29,milan,ied-sciesa,apartment,,M1,M5,424,60,60,424,364,0,119,543
+2026-12-29,milan,ied-sciesa,apartment,,M2,M5,328,60,60,328,268,0,215,543
+2026-12-29,milan,ied-sciesa,apartment,,M3,M5,483,60,60,483,423,0,60,543
+2026-12-29,milan,ied-sciesa,apartment,,M4,M5,529,60,60,529,469,0,14,543
+2026-12-29,milan,marangoni-design,room,650,M1,M2,27,12,12,27,15,0,0,27
+2026-12-29,milan,marangoni-design,room,650,M1,M3,27,27,27,27,0,0,0,27
+2026-12-29,milan,marangoni-design,room,650,M2,M3,12,27,12,27,0,15,0,27
+2026-12-29,milan,marangoni-design,room,650,M1,M4,27,27,27,27,0,0,0,27
+2026-12-29,milan,marangoni-design,room,650,M2,M4,12,27,12,27,0,15,0,27
+2026-12-29,milan,marangoni-design,room,650,M3,M4,27,27,27,27,0,0,0,27
+2026-12-29,milan,marangoni-design,room,750,M1,M2,45,28,28,45,17,0,0,45
+2026-12-29,milan,marangoni-design,room,750,M1,M3,45,45,45,45,0,0,0,45
+2026-12-29,milan,marangoni-design,room,750,M2,M3,28,45,28,45,0,17,0,45
+2026-12-29,milan,marangoni-design,room,750,M1,M5,45,19,19,45,26,0,0,45
+2026-12-29,milan,marangoni-design,room,750,M3,M5,45,19,19,45,26,0,0,45
+2026-12-29,milan,marangoni-design,room,850,M1,M2,139,89,89,139,50,0,0,139
+2026-12-29,milan,marangoni-design,room,850,M1,M3,139,139,139,139,0,0,0,139
+2026-12-29,milan,marangoni-design,room,850,M2,M3,89,139,89,139,0,50,0,139
+2026-12-29,milan,marangoni-design,room,850,M1,M5,139,42,42,139,97,0,0,139
+2026-12-29,milan,marangoni-design,room,850,M2,M5,89,42,42,89,47,0,50,139
+2026-12-29,milan,marangoni-design,room,850,M3,M5,139,42,42,139,97,0,0,139
+2026-12-29,milan,marangoni-design,room,1000,M2,M3,169,246,169,246,0,77,0,246
+2026-12-29,milan,marangoni-design,room,1000,M2,M5,169,62,62,169,107,0,77,246
+2026-12-29,milan,marangoni-design,room,1000,M3,M5,246,62,62,246,184,0,0,246
+2026-12-29,milan,marangoni-design,room,1200,M2,M5,213,69,69,213,144,0,98,311
+2026-12-29,milan,marangoni-design,room,,M2,M5,220,71,71,220,149,0,100,320
+2026-12-29,milan,marangoni-design,studio,1000,M1,M3,11,11,11,11,0,0,0,11
+2026-12-29,milan,marangoni-design,studio,1000,M1,M4,11,11,11,11,0,0,0,11
+2026-12-29,milan,marangoni-design,studio,1000,M3,M4,11,11,11,11,0,0,0,11
+2026-12-29,milan,marangoni-design,studio,1250,M2,M3,23,35,23,35,0,12,0,35
+2026-12-29,milan,marangoni-design,studio,1250,M2,M4,23,35,23,35,0,12,0,35
+2026-12-29,milan,marangoni-design,studio,1250,M3,M4,35,35,35,35,0,0,0,35
+2026-12-29,milan,marangoni-design,studio,1500,M2,M3,55,77,55,77,0,22,0,77
+2026-12-29,milan,marangoni-design,studio,1500,M2,M5,55,16,16,55,39,0,22,77
+2026-12-29,milan,marangoni-design,studio,1500,M3,M5,77,16,16,77,61,0,0,77
+2026-12-29,milan,marangoni-design,studio,1750,M2,M3,73,98,73,98,0,25,0,98
+2026-12-29,milan,marangoni-design,studio,1750,M2,M5,73,21,21,73,52,0,25,98
+2026-12-29,milan,marangoni-design,studio,1750,M3,M5,98,21,21,98,77,0,0,98
+2026-12-29,milan,marangoni-design,studio,2000,M2,M3,112,138,112,138,0,26,0,138
+2026-12-29,milan,marangoni-design,studio,2000,M2,M5,112,26,26,112,86,0,26,138
+2026-12-29,milan,marangoni-design,studio,2000,M3,M5,138,26,26,138,112,0,0,138
+2026-12-29,milan,marangoni-design,studio,,M2,M3,131,159,131,159,0,28,0,159
+2026-12-29,milan,marangoni-design,studio,,M2,M5,131,37,37,131,94,0,28,159
+2026-12-29,milan,marangoni-design,studio,,M3,M5,159,37,37,159,122,0,0,159
+2026-12-29,milan,marangoni-design,apartment,1500,M2,M3,41,59,41,59,0,18,0,59
+2026-12-29,milan,marangoni-design,apartment,1500,M2,M5,41,17,17,41,24,0,18,59
+2026-12-29,milan,marangoni-design,apartment,1500,M3,M5,59,17,17,59,42,0,0,59
+2026-12-29,milan,marangoni-design,apartment,1800,M2,M4,103,126,90,139,13,36,0,139
+2026-12-29,milan,marangoni-design,apartment,1800,M2,M5,103,44,44,103,59,0,36,139
+2026-12-29,milan,marangoni-design,apartment,1800,M4,M5,126,44,31,139,95,13,0,139
+2026-12-29,milan,marangoni-design,apartment,2200,M2,M4,181,220,158,243,23,62,0,243
+2026-12-29,milan,marangoni-design,apartment,2200,M2,M5,181,79,79,181,102,0,62,243
+2026-12-29,milan,marangoni-design,apartment,2200,M4,M5,220,79,56,243,164,23,0,243
+2026-12-29,milan,marangoni-design,apartment,2800,M2,M4,293,345,257,381,36,88,0,381
+2026-12-29,milan,marangoni-design,apartment,2800,M2,M5,293,129,129,293,164,0,88,381
+2026-12-29,milan,marangoni-design,apartment,2800,M4,M5,345,129,93,381,252,36,0,381
+2026-12-29,milan,marangoni-design,apartment,3500,M1,M2,461,370,370,461,91,0,10,471
+2026-12-29,milan,marangoni-design,apartment,3500,M1,M4,461,428,418,471,43,10,0,471
+2026-12-29,milan,marangoni-design,apartment,3500,M2,M4,370,428,327,471,43,101,0,471
+2026-12-29,milan,marangoni-design,apartment,3500,M1,M5,461,165,165,461,296,0,10,471
+2026-12-29,milan,marangoni-design,apartment,3500,M2,M5,370,165,165,370,205,0,101,471
+2026-12-29,milan,marangoni-design,apartment,3500,M4,M5,428,165,122,471,306,43,0,471
+2026-12-29,milan,marangoni-design,apartment,,M1,M2,647,544,544,647,103,0,10,657
+2026-12-29,milan,marangoni-design,apartment,,M1,M4,647,604,594,657,53,10,0,657
+2026-12-29,milan,marangoni-design,apartment,,M2,M4,544,604,491,657,53,113,0,657
+2026-12-29,milan,marangoni-design,apartment,,M1,M5,647,249,249,647,398,0,10,657
+2026-12-29,milan,marangoni-design,apartment,,M2,M5,544,249,249,544,295,0,113,657
+2026-12-29,milan,marangoni-design,apartment,,M4,M5,604,249,196,657,408,53,0,657
+2026-12-29,milan,naba,room,650,M2,M3,87,13,13,87,74,0,0,87
+2026-12-29,milan,naba,room,650,M2,M4,87,33,33,87,54,0,0,87
+2026-12-29,milan,naba,room,750,M1,M4,23,67,23,67,0,44,66,133
+2026-12-29,milan,naba,room,850,M1,M3,61,55,34,82,27,21,134,216
+2026-12-29,milan,naba,room,850,M1,M4,61,146,61,146,0,85,70,216
+2026-12-29,milan,naba,room,1000,M1,M3,119,105,80,144,39,25,164,308
+2026-12-29,milan,naba,room,1000,M1,M4,119,230,119,230,0,111,78,308
+2026-12-29,milan,naba,room,1200,M1,M3,151,135,109,177,42,26,166,343
+2026-12-29,milan,naba,room,1200,M1,M4,151,264,151,264,0,113,79,343
+2026-12-29,milan,naba,room,,M1,M3,157,141,115,183,42,26,168,351
+2026-12-29,milan,naba,room,,M1,M4,157,272,157,272,0,115,79,351
+2026-12-29,milan,naba,studio,1000,M2,M4,23,13,13,23,10,0,0,23
+2026-12-29,milan,naba,studio,1250,M1,M4,22,32,22,32,0,10,14,46
+2026-12-29,milan,naba,studio,1250,M3,M4,18,32,18,32,0,14,14,46
+2026-12-29,milan,naba,studio,1500,M1,M4,42,60,42,60,0,18,18,78
+2026-12-29,milan,naba,studio,1500,M3,M4,43,60,43,60,0,17,18,78
+2026-12-29,milan,naba,studio,1750,M1,M3,52,51,41,62,11,10,29,91
+2026-12-29,milan,naba,studio,1750,M1,M4,52,73,52,73,0,21,18,91
+2026-12-29,milan,naba,studio,1750,M3,M4,51,73,51,73,0,22,18,91
+2026-12-29,milan,naba,studio,2000,M1,M3,58,58,45,71,13,13,29,100
+2026-12-29,milan,naba,studio,2000,M1,M4,58,82,58,82,0,24,18,100
+2026-12-29,milan,naba,studio,2000,M3,M4,58,82,58,82,0,24,18,100
+2026-12-29,milan,naba,studio,,M1,M3,62,63,49,76,13,14,30,106
+2026-12-29,milan,naba,studio,,M1,M4,62,88,62,88,0,26,18,106
+2026-12-29,milan,naba,studio,,M3,M4,63,88,63,88,0,25,18,106
+2026-12-29,milan,naba,apartment,1500,M1,M3,54,55,36,73,18,19,62,135
+2026-12-29,milan,naba,apartment,1500,M1,M4,54,106,54,106,0,52,29,135
+2026-12-29,milan,naba,apartment,1800,M1,M3,97,105,73,129,24,32,82,211
+2026-12-29,milan,naba,apartment,1800,M1,M4,97,176,97,176,0,79,35,211
+2026-12-29,milan,naba,apartment,2200,M1,M3,144,156,110,190,34,46,95,285
+2026-12-29,milan,naba,apartment,2200,M2,M3,273,156,144,285,129,12,0,285
+2026-12-29,milan,naba,apartment,2200,M1,M4,144,246,144,246,0,102,39,285
+2026-12-29,milan,naba,apartment,2800,M1,M3,186,199,147,238,39,52,109,347
+2026-12-29,milan,naba,apartment,2800,M2,M3,333,199,185,347,148,14,0,347
+2026-12-29,milan,naba,apartment,2800,M1,M4,186,306,186,306,0,120,41,347
+2026-12-29,milan,naba,apartment,3500,M1,M3,215,234,172,277,43,62,111,388
+2026-12-29,milan,naba,apartment,3500,M2,M3,370,234,216,388,154,18,0,388
+2026-12-29,milan,naba,apartment,3500,M1,M4,215,345,215,345,0,130,43,388
+2026-12-29,milan,naba,apartment,,M1,M3,255,271,207,319,48,64,114,433
+2026-12-29,milan,naba,apartment,,M2,M3,414,271,252,433,162,19,0,433
+2026-12-29,milan,naba,apartment,,M1,M4,255,390,255,390,0,135,43,433
+2026-12-29,milan,polimi-bovisa,room,650,M1,M3,36,56,0,92,36,56,17,109
+2026-12-29,milan,polimi-bovisa,room,650,M2,M5,17,72,17,72,0,55,37,109
+2026-12-29,milan,polimi-bovisa,room,750,M1,M3,57,74,0,131,57,74,22,153
+2026-12-29,milan,polimi-bovisa,room,750,M2,M5,20,102,20,102,0,82,51,153
+2026-12-29,milan,polimi-bovisa,room,850,M1,M3,67,79,0,146,67,79,23,169
+2026-12-29,milan,polimi-bovisa,room,850,M2,M5,20,114,20,114,0,94,55,169
+2026-12-29,milan,polimi-bovisa,room,1000,M1,M3,69,81,0,150,69,81,23,173
+2026-12-29,milan,polimi-bovisa,room,1000,M2,M5,20,117,20,117,0,97,56,173
+2026-12-29,milan,polimi-bovisa,room,1200,M1,M3,69,83,0,152,69,83,23,175
+2026-12-29,milan,polimi-bovisa,room,1200,M2,M5,21,118,21,118,0,97,57,175
+2026-12-29,milan,polimi-bovisa,room,,M1,M3,70,83,0,153,70,83,23,176
+2026-12-29,milan,polimi-bovisa,room,,M2,M5,21,119,21,119,0,98,57,176
+2026-12-29,milan,polimi-bovisa,apartment,1500,M1,M3,22,45,0,67,22,45,17,84
+2026-12-29,milan,polimi-bovisa,apartment,1500,M2,M5,16,52,16,52,0,36,32,84
+2026-12-29,milan,polimi-bovisa,apartment,1800,M1,M3,28,58,0,86,28,58,21,107
+2026-12-29,milan,polimi-bovisa,apartment,1800,M2,M5,22,71,22,71,0,49,36,107
+2026-12-29,milan,polimi-bovisa,apartment,2200,M1,M3,42,75,0,117,42,75,26,143
+2026-12-29,milan,polimi-bovisa,apartment,2200,M2,M3,32,75,13,94,19,62,49,143
+2026-12-29,milan,polimi-bovisa,apartment,2200,M2,M5,32,97,32,97,0,65,46,143
+2026-12-29,milan,polimi-bovisa,apartment,2800,M1,M3,46,83,0,129,46,83,27,156
+2026-12-29,milan,polimi-bovisa,apartment,2800,M2,M3,35,83,15,103,20,68,53,156
+2026-12-29,milan,polimi-bovisa,apartment,2800,M2,M5,35,104,35,104,0,69,52,156
+2026-12-29,milan,polimi-bovisa,apartment,3500,M1,M3,46,86,0,132,46,86,27,159
+2026-12-29,milan,polimi-bovisa,apartment,3500,M2,M3,36,86,16,106,20,70,53,159
+2026-12-29,milan,polimi-bovisa,apartment,3500,M2,M5,36,105,36,105,0,69,54,159
+2026-12-29,milan,polimi-bovisa,apartment,,M1,M3,48,87,0,135,48,87,31,166
+2026-12-29,milan,polimi-bovisa,apartment,,M2,M3,38,87,17,108,21,70,58,166
+2026-12-29,milan,polimi-bovisa,apartment,,M2,M5,38,112,38,112,0,74,54,166
+2026-12-29,milan,polimi-leonardo,room,650,M3,M5,24,13,13,24,11,0,21,45
+2026-12-29,milan,polimi-leonardo,room,750,M1,M3,143,81,81,143,62,0,11,154
+2026-12-29,milan,polimi-leonardo,room,750,M3,M4,81,69,42,108,39,27,46,154
+2026-12-29,milan,polimi-leonardo,room,750,M1,M5,143,47,47,143,96,0,11,154
+2026-12-29,milan,polimi-leonardo,room,750,M3,M5,81,47,47,81,34,0,73,154
+2026-12-29,milan,polimi-leonardo,room,750,M4,M5,69,47,19,97,50,28,57,154
+2026-12-29,milan,polimi-leonardo,room,850,M1,M3,284,186,186,284,98,0,20,304
+2026-12-29,milan,polimi-leonardo,room,850,M3,M4,186,186,129,243,57,57,61,304
+2026-12-29,milan,polimi-leonardo,room,850,M1,M5,284,104,104,284,180,0,20,304
+2026-12-29,milan,polimi-leonardo,room,850,M3,M5,186,104,104,186,82,0,118,304
+2026-12-29,milan,polimi-leonardo,room,850,M4,M5,186,104,61,229,125,43,75,304
+2026-12-29,milan,polimi-leonardo,room,1000,M1,M3,339,229,229,339,110,0,28,367
+2026-12-29,milan,polimi-leonardo,room,1000,M3,M4,229,239,166,302,63,73,65,367
+2026-12-29,milan,polimi-leonardo,room,1000,M1,M5,339,116,116,339,223,0,28,367
+2026-12-29,milan,polimi-leonardo,room,1000,M3,M5,229,116,116,229,113,0,138,367
+2026-12-29,milan,polimi-leonardo,room,1000,M4,M5,239,116,69,286,170,47,81,367
+2026-12-29,milan,polimi-leonardo,room,1200,M1,M3,345,233,233,345,112,0,30,375
+2026-12-29,milan,polimi-leonardo,room,1200,M2,M4,363,247,235,375,128,12,0,375
+2026-12-29,milan,polimi-leonardo,room,1200,M3,M4,233,247,170,310,63,77,65,375
+2026-12-29,milan,polimi-leonardo,room,1200,M1,M5,345,120,120,345,225,0,30,375
+2026-12-29,milan,polimi-leonardo,room,1200,M2,M5,363,120,120,363,243,0,12,375
+2026-12-29,milan,polimi-leonardo,room,1200,M3,M5,233,120,120,233,113,0,142,375
+2026-12-29,milan,polimi-leonardo,room,1200,M4,M5,247,120,73,294,174,47,81,375
+2026-12-29,milan,polimi-leonardo,room,,M1,M3,346,233,233,346,113,0,30,376
+2026-12-29,milan,polimi-leonardo,room,,M2,M4,363,248,235,376,128,13,0,376
+2026-12-29,milan,polimi-leonardo,room,,M3,M4,233,248,170,311,63,78,65,376
+2026-12-29,milan,polimi-leonardo,room,,M1,M5,346,120,120,346,226,0,30,376
+2026-12-29,milan,polimi-leonardo,room,,M2,M5,363,120,120,363,243,0,13,376
+2026-12-29,milan,polimi-leonardo,room,,M3,M5,233,120,120,233,113,0,143,376
+2026-12-29,milan,polimi-leonardo,room,,M4,M5,248,120,73,295,175,47,81,376
+2026-12-29,milan,polimi-leonardo,studio,1750,M1,M3,50,38,38,50,12,0,11,61
+2026-12-29,milan,polimi-leonardo,studio,1750,M1,M4,50,43,32,61,18,11,0,61
+2026-12-29,milan,polimi-leonardo,studio,1750,M2,M4,51,43,33,61,18,10,0,61
+2026-12-29,milan,polimi-leonardo,studio,1750,M1,M5,50,11,11,50,39,0,11,61
+2026-12-29,milan,polimi-leonardo,studio,1750,M2,M5,51,11,11,51,40,0,10,61
+2026-12-29,milan,polimi-leonardo,studio,1750,M3,M5,38,11,11,38,27,0,23,61
+2026-12-29,milan,polimi-leonardo,studio,2000,M1,M3,51,39,39,51,12,0,11,62
+2026-12-29,milan,polimi-leonardo,studio,2000,M1,M4,51,44,33,62,18,11,0,62
+2026-12-29,milan,polimi-leonardo,studio,2000,M2,M4,52,44,34,62,18,10,0,62
+2026-12-29,milan,polimi-leonardo,studio,2000,M1,M5,51,12,12,51,39,0,11,62
+2026-12-29,milan,polimi-leonardo,studio,2000,M2,M5,52,12,12,52,40,0,10,62
+2026-12-29,milan,polimi-leonardo,studio,2000,M3,M5,39,12,12,39,27,0,23,62
+2026-12-29,milan,polimi-leonardo,studio,,M1,M3,69,57,57,69,12,0,12,81
+2026-12-29,milan,polimi-leonardo,studio,,M2,M4,71,53,43,81,28,10,0,81
+2026-12-29,milan,polimi-leonardo,studio,,M1,M5,69,28,28,69,41,0,12,81
+2026-12-29,milan,polimi-leonardo,studio,,M2,M5,71,28,28,71,43,0,10,81
+2026-12-29,milan,polimi-leonardo,studio,,M3,M5,57,28,28,57,29,0,24,81
+2026-12-29,milan,polimi-leonardo,studio,,M4,M5,53,28,17,64,36,11,17,81
+2026-12-29,milan,polimi-leonardo,apartment,1500,M1,M3,117,64,64,117,53,0,19,136
+2026-12-29,milan,polimi-leonardo,apartment,1500,M2,M4,122,76,62,136,60,14,0,136
+2026-12-29,milan,polimi-leonardo,apartment,1500,M3,M4,64,76,28,112,36,48,24,136
+2026-12-29,milan,polimi-leonardo,apartment,1500,M1,M5,117,16,16,117,101,0,19,136
+2026-12-29,milan,polimi-leonardo,apartment,1500,M2,M5,122,16,16,122,106,0,14,136
+2026-12-29,milan,polimi-leonardo,apartment,1500,M3,M5,64,16,16,64,48,0,72,136
+2026-12-29,milan,polimi-leonardo,apartment,1800,M1,M3,169,107,107,169,62,0,27,196
+2026-12-29,milan,polimi-leonardo,apartment,1800,M2,M4,177,113,94,196,83,19,0,196
+2026-12-29,milan,polimi-leonardo,apartment,1800,M3,M4,107,113,54,166,53,59,30,196
+2026-12-29,milan,polimi-leonardo,apartment,1800,M1,M5,169,34,34,169,135,0,27,196
+2026-12-29,milan,polimi-leonardo,apartment,1800,M2,M5,177,34,34,177,143,0,19,196
+2026-12-29,milan,polimi-leonardo,apartment,1800,M3,M5,107,34,34,107,73,0,89,196
+2026-12-29,milan,polimi-leonardo,apartment,1800,M4,M5,113,34,16,131,97,18,65,196
+2026-12-29,milan,polimi-leonardo,apartment,2200,M1,M2,238,247,227,258,11,20,18,276
+2026-12-29,milan,polimi-leonardo,apartment,2200,M2,M3,247,161,150,258,97,11,18,276
+2026-12-29,milan,polimi-leonardo,apartment,2200,M2,M4,247,179,150,276,97,29,0,276
+2026-12-29,milan,polimi-leonardo,apartment,2200,M3,M4,161,179,99,241,62,80,35,276
+2026-12-29,milan,polimi-leonardo,apartment,2200,M1,M5,238,58,58,238,180,0,38,276
+2026-12-29,milan,polimi-leonardo,apartment,2200,M2,M5,247,58,58,247,189,0,29,276
+2026-12-29,milan,polimi-leonardo,apartment,2200,M3,M5,161,58,58,161,103,0,115,276
+2026-12-29,milan,polimi-leonardo,apartment,2200,M4,M5,179,58,36,201,143,22,75,276
+2026-12-29,milan,polimi-leonardo,apartment,2800,M1,M2,306,310,289,327,17,21,19,346
+2026-12-29,milan,polimi-leonardo,apartment,2800,M2,M3,310,223,206,327,104,17,19,346
+2026-12-29,milan,polimi-leonardo,apartment,2800,M2,M4,310,238,202,346,108,36,0,346
+2026-12-29,milan,polimi-leonardo,apartment,2800,M3,M4,223,238,150,311,73,88,35,346
+2026-12-29,milan,polimi-leonardo,apartment,2800,M1,M5,306,81,81,306,225,0,40,346
+2026-12-29,milan,polimi-leonardo,apartment,2800,M2,M5,310,81,81,310,229,0,36,346
+2026-12-29,milan,polimi-leonardo,apartment,2800,M3,M5,223,81,81,223,142,0,123,346
+2026-12-29,milan,polimi-leonardo,apartment,2800,M4,M5,238,81,50,269,188,31,77,346
+2026-12-29,milan,polimi-leonardo,apartment,3500,M1,M2,350,354,333,371,17,21,20,391
+2026-12-29,milan,polimi-leonardo,apartment,3500,M2,M3,354,265,248,371,106,17,20,391
+2026-12-29,milan,polimi-leonardo,apartment,3500,M2,M4,354,268,231,391,123,37,0,391
+2026-12-29,milan,polimi-leonardo,apartment,3500,M3,M4,265,268,177,356,88,91,35,391
+2026-12-29,milan,polimi-leonardo,apartment,3500,M1,M5,350,105,105,350,245,0,41,391
+2026-12-29,milan,polimi-leonardo,apartment,3500,M2,M5,354,105,105,354,249,0,37,391
+2026-12-29,milan,polimi-leonardo,apartment,3500,M3,M5,265,105,105,265,160,0,126,391
+2026-12-29,milan,polimi-leonardo,apartment,3500,M4,M5,268,105,59,314,209,46,77,391
+2026-12-29,milan,polimi-leonardo,apartment,,M1,M2,372,374,353,393,19,21,21,414
+2026-12-29,milan,polimi-leonardo,apartment,,M2,M3,374,286,266,394,108,20,20,414
+2026-12-29,milan,polimi-leonardo,apartment,,M2,M4,374,289,249,414,125,40,0,414
+2026-12-29,milan,polimi-leonardo,apartment,,M3,M4,286,289,196,379,90,93,35,414
+2026-12-29,milan,polimi-leonardo,apartment,,M1,M5,372,113,113,372,259,0,42,414
+2026-12-29,milan,polimi-leonardo,apartment,,M2,M5,374,113,113,374,261,0,40,414
+2026-12-29,milan,polimi-leonardo,apartment,,M3,M5,286,113,113,286,173,0,128,414
+2026-12-29,milan,polimi-leonardo,apartment,,M4,M5,289,113,65,337,224,48,77,414
+2026-12-29,milan,statale,room,650,M3,M4,24,24,24,24,0,0,0,24
+2026-12-29,milan,statale,room,750,M2,M3,16,35,16,35,0,19,0,35
+2026-12-29,milan,statale,room,750,M2,M4,16,35,16,35,0,19,0,35
+2026-12-29,milan,statale,room,750,M3,M4,35,35,35,35,0,0,0,35
+2026-12-29,milan,statale,room,850,M1,M3,92,107,92,107,0,15,0,107
+2026-12-29,milan,statale,room,850,M2,M3,53,107,53,107,0,54,0,107
+2026-12-29,milan,statale,room,850,M1,M4,92,107,92,107,0,15,0,107
+2026-12-29,milan,statale,room,850,M2,M4,53,107,53,107,0,54,0,107
+2026-12-29,milan,statale,room,850,M3,M4,107,107,107,107,0,0,0,107
+2026-12-29,milan,statale,room,1000,M1,M2,196,134,120,210,76,14,10,220
+2026-12-29,milan,statale,room,1000,M1,M3,196,220,196,220,0,24,0,220
+2026-12-29,milan,statale,room,1000,M2,M3,134,220,134,220,0,86,0,220
+2026-12-29,milan,statale,room,1000,M1,M4,196,220,196,220,0,24,0,220
+2026-12-29,milan,statale,room,1000,M2,M4,134,220,134,220,0,86,0,220
+2026-12-29,milan,statale,room,1000,M3,M4,220,220,220,220,0,0,0,220
+2026-12-29,milan,statale,room,1000,M1,M5,196,10,10,196,186,0,24,220
+2026-12-29,milan,statale,room,1000,M2,M5,134,10,10,134,124,0,86,220
+2026-12-29,milan,statale,room,1000,M3,M5,220,10,10,220,210,0,0,220
+2026-12-29,milan,statale,room,1000,M4,M5,220,10,10,220,210,0,0,220
+2026-12-29,milan,statale,room,1200,M1,M2,258,179,165,272,93,14,16,288
+2026-12-29,milan,statale,room,1200,M1,M3,258,288,258,288,0,30,0,288
+2026-12-29,milan,statale,room,1200,M2,M3,179,288,179,288,0,109,0,288
+2026-12-29,milan,statale,room,1200,M1,M4,258,288,258,288,0,30,0,288
+2026-12-29,milan,statale,room,1200,M2,M4,179,288,179,288,0,109,0,288
+2026-12-29,milan,statale,room,1200,M3,M4,288,288,288,288,0,0,0,288
+2026-12-29,milan,statale,room,1200,M1,M5,258,13,13,258,245,0,30,288
+2026-12-29,milan,statale,room,1200,M2,M5,179,13,13,179,166,0,109,288
+2026-12-29,milan,statale,room,1200,M3,M5,288,13,13,288,275,0,0,288
+2026-12-29,milan,statale,room,1200,M4,M5,288,13,13,288,275,0,0,288
+2026-12-29,milan,statale,room,,M1,M2,264,184,170,278,94,14,16,294
+2026-12-29,milan,statale,room,,M1,M3,264,294,264,294,0,30,0,294
+2026-12-29,milan,statale,room,,M2,M3,184,294,184,294,0,110,0,294
+2026-12-29,milan,statale,room,,M1,M4,264,294,264,294,0,30,0,294
+2026-12-29,milan,statale,room,,M2,M4,184,294,184,294,0,110,0,294
+2026-12-29,milan,statale,room,,M3,M4,294,294,294,294,0,0,0,294
+2026-12-29,milan,statale,room,,M1,M5,264,13,13,264,251,0,30,294
+2026-12-29,milan,statale,room,,M2,M5,184,13,13,184,171,0,110,294
+2026-12-29,milan,statale,room,,M3,M5,294,13,13,294,281,0,0,294
+2026-12-29,milan,statale,room,,M4,M5,294,13,13,294,281,0,0,294
+2026-12-29,milan,statale,studio,1000,M3,M4,11,11,11,11,0,0,0,11
+2026-12-29,milan,statale,studio,1250,M1,M3,31,41,31,41,0,10,0,41
+2026-12-29,milan,statale,studio,1250,M2,M3,21,41,21,41,0,20,0,41
+2026-12-29,milan,statale,studio,1250,M1,M4,31,41,31,41,0,10,0,41
+2026-12-29,milan,statale,studio,1250,M2,M4,21,41,21,41,0,20,0,41
+2026-12-29,milan,statale,studio,1250,M3,M4,41,41,41,41,0,0,0,41
+2026-12-29,milan,statale,studio,1500,M1,M3,71,84,71,84,0,13,0,84
+2026-12-29,milan,statale,studio,1500,M2,M3,52,84,52,84,0,32,0,84
+2026-12-29,milan,statale,studio,1500,M1,M4,71,84,71,84,0,13,0,84
+2026-12-29,milan,statale,studio,1500,M2,M4,52,84,52,84,0,32,0,84
+2026-12-29,milan,statale,studio,1500,M3,M4,84,84,84,84,0,0,0,84
+2026-12-29,milan,statale,studio,1750,M1,M3,91,105,91,105,0,14,0,105
+2026-12-29,milan,statale,studio,1750,M2,M3,69,105,69,105,0,36,0,105
+2026-12-29,milan,statale,studio,1750,M1,M4,91,105,91,105,0,14,0,105
+2026-12-29,milan,statale,studio,1750,M2,M4,69,105,69,105,0,36,0,105
+2026-12-29,milan,statale,studio,1750,M3,M4,105,105,105,105,0,0,0,105
+2026-12-29,milan,statale,studio,2000,M1,M3,128,145,128,145,0,17,0,145
+2026-12-29,milan,statale,studio,2000,M2,M3,108,145,108,145,0,37,0,145
+2026-12-29,milan,statale,studio,2000,M1,M4,128,145,128,145,0,17,0,145
+2026-12-29,milan,statale,studio,2000,M2,M4,108,145,108,145,0,37,0,145
+2026-12-29,milan,statale,studio,2000,M3,M4,145,145,145,145,0,0,0,145
+2026-12-29,milan,statale,studio,,M1,M3,144,161,144,161,0,17,0,161
+2026-12-29,milan,statale,studio,,M2,M3,122,161,122,161,0,39,0,161
+2026-12-29,milan,statale,studio,,M1,M4,144,161,144,161,0,17,0,161
+2026-12-29,milan,statale,studio,,M2,M4,122,161,122,161,0,39,0,161
+2026-12-29,milan,statale,studio,,M3,M4,161,161,161,161,0,0,0,161
+2026-12-29,milan,statale,studio,,M1,M5,144,13,13,144,131,0,17,161
+2026-12-29,milan,statale,studio,,M2,M5,122,13,13,122,109,0,39,161
+2026-12-29,milan,statale,studio,,M3,M5,161,13,13,161,148,0,0,161
+2026-12-29,milan,statale,studio,,M4,M5,161,13,13,161,148,0,0,161
+2026-12-29,milan,statale,apartment,1500,M1,M2,59,55,43,71,16,12,12,83
+2026-12-29,milan,statale,apartment,1500,M1,M3,59,83,59,83,0,24,0,83
+2026-12-29,milan,statale,apartment,1500,M2,M3,55,83,55,83,0,28,0,83
+2026-12-29,milan,statale,apartment,1800,M1,M2,124,113,92,145,32,21,22,167
+2026-12-29,milan,statale,apartment,1800,M1,M5,124,12,12,124,112,0,43,167
+2026-12-29,milan,statale,apartment,1800,M2,M5,113,12,12,113,101,0,54,167
+2026-12-29,milan,statale,apartment,2200,M1,M2,206,179,151,234,55,28,36,270
+2026-12-29,milan,statale,apartment,2200,M1,M5,206,19,19,206,187,0,64,270
+2026-12-29,milan,statale,apartment,2200,M2,M5,179,19,19,179,160,0,91,270
+2026-12-29,milan,statale,apartment,2800,M1,M2,316,267,237,346,79,30,48,394
+2026-12-29,milan,statale,apartment,2800,M1,M5,316,35,35,316,281,0,78,394
+2026-12-29,milan,statale,apartment,2800,M2,M5,267,35,35,267,232,0,127,394
+2026-12-29,milan,statale,apartment,3500,M1,M2,390,333,299,424,91,34,53,477
+2026-12-29,milan,statale,apartment,3500,M1,M5,390,54,54,390,336,0,87,477
+2026-12-29,milan,statale,apartment,3500,M2,M5,333,54,54,333,279,0,144,477
+2026-12-29,milan,statale,apartment,,M1,M2,548,479,445,582,103,34,55,637
+2026-12-29,milan,statale,apartment,,M1,M5,548,108,108,548,440,0,89,637
+2026-12-29,milan,statale,apartment,,M2,M5,479,108,108,479,371,0,158,637
+2026-12-29,paris,beaux-arts-paris,studio,1500,M1,M11,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M1,M14,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M11,M14,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M1,M3,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M11,M3,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M14,M3,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M1,M4,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M11,M4,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M14,M4,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M3,M4,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M1,M7,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M11,M7,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M14,M7,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M3,M7,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M4,M7,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M1,M8,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M11,M8,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M14,M8,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M3,M8,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M4,M8,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M7,M8,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M1,M9,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M11,M9,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M14,M9,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M3,M9,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M4,M9,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M7,M9,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M8,M9,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M1,RER A,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M11,RER A,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M14,RER A,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M3,RER A,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M4,RER A,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M7,RER A,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M8,RER A,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M9,RER A,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M1,RER B,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M11,RER B,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M14,RER B,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M3,RER B,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M4,RER B,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M7,RER B,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M8,RER B,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M9,RER B,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,RER A,RER B,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M1,RER D,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M11,RER D,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M14,RER D,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M3,RER D,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M4,RER D,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M7,RER D,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M8,RER D,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,M9,RER D,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,RER A,RER D,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1500,RER B,RER D,10,10,10,10,0,0,0,10
+2026-12-29,paris,beaux-arts-paris,studio,1750,M2,M4,10,25,10,25,0,15,0,25
+2026-12-29,paris,beaux-arts-paris,studio,1750,M2,RER B,10,25,10,25,0,15,0,25
+2026-12-29,paris,beaux-arts-paris,studio,1750,M4,RER B,25,25,25,25,0,0,0,25
+2026-12-29,paris,beaux-arts-paris,studio,2000,M12,M13,25,11,11,25,14,0,13,38
+2026-12-29,paris,beaux-arts-paris,studio,2000,M12,M4,25,38,25,38,0,13,0,38
+2026-12-29,paris,beaux-arts-paris,studio,2000,M13,M4,11,38,11,38,0,27,0,38
+2026-12-29,paris,beaux-arts-paris,studio,2000,M2,M4,15,38,15,38,0,23,0,38
+2026-12-29,paris,beaux-arts-paris,studio,2000,M2,M6,15,10,0,25,15,10,13,38
+2026-12-29,paris,beaux-arts-paris,studio,2000,M4,M6,38,10,10,38,28,0,0,38
+2026-12-29,paris,beaux-arts-paris,studio,2000,M12,RER B,25,38,25,38,0,13,0,38
+2026-12-29,paris,beaux-arts-paris,studio,2000,M13,RER B,11,38,11,38,0,27,0,38
+2026-12-29,paris,beaux-arts-paris,studio,2000,M2,RER B,15,38,15,38,0,23,0,38
+2026-12-29,paris,beaux-arts-paris,studio,2000,M4,RER B,38,38,38,38,0,0,0,38
+2026-12-29,paris,beaux-arts-paris,studio,2000,M6,RER B,10,38,10,38,0,28,0,38
+2026-12-29,paris,beaux-arts-paris,studio,,M12,M13,45,26,26,45,19,0,21,66
+2026-12-29,paris,beaux-arts-paris,studio,,M2,M3,22,53,22,53,0,31,13,66
+2026-12-29,paris,beaux-arts-paris,studio,,M12,M4,45,66,45,66,0,21,0,66
+2026-12-29,paris,beaux-arts-paris,studio,,M13,M4,26,66,26,66,0,40,0,66
+2026-12-29,paris,beaux-arts-paris,studio,,M2,M4,22,66,22,66,0,44,0,66
+2026-12-29,paris,beaux-arts-paris,studio,,M3,M4,53,66,53,66,0,13,0,66
+2026-12-29,paris,beaux-arts-paris,studio,,M12,M5,45,48,27,66,18,21,0,66
+2026-12-29,paris,beaux-arts-paris,studio,,M4,M5,66,48,48,66,18,0,0,66
+2026-12-29,paris,beaux-arts-paris,studio,,M2,M6,22,20,0,42,22,20,24,66
+2026-12-29,paris,beaux-arts-paris,studio,,M4,M6,66,20,20,66,46,0,0,66
+2026-12-29,paris,beaux-arts-paris,studio,,M2,M9,22,53,22,53,0,31,13,66
+2026-12-29,paris,beaux-arts-paris,studio,,M4,M9,66,53,53,66,13,0,0,66
+2026-12-29,paris,beaux-arts-paris,studio,,M12,RER D,45,56,35,66,10,21,0,66
+2026-12-29,paris,beaux-arts-paris,studio,,M2,RER D,22,56,22,56,0,34,10,66
+2026-12-29,paris,beaux-arts-paris,studio,,M4,RER D,66,56,56,66,10,0,0,66
+2026-12-29,paris,beaux-arts-paris,studio,,M6,RER D,20,56,10,66,10,46,0,66
+2026-12-29,paris,beaux-arts-paris,studio,,M12,RER E,45,17,17,45,28,0,21,66
+2026-12-29,paris,beaux-arts-paris,studio,,M3,RER E,53,17,17,53,36,0,13,66
+2026-12-29,paris,beaux-arts-paris,studio,,M4,RER E,66,17,17,66,49,0,0,66
+2026-12-29,paris,beaux-arts-paris,studio,,M6,RER E,20,17,0,37,20,17,29,66
+2026-12-29,paris,beaux-arts-paris,studio,,M9,RER E,53,17,17,53,36,0,13,66
+2026-12-29,paris,beaux-arts-paris,studio,,RER D,RER E,56,17,17,56,39,0,10,66
+2026-12-29,paris,beaux-arts-paris,apartment,2200,M10,M4,17,17,17,17,0,0,0,17
+2026-12-29,paris,beaux-arts-paris,apartment,2200,M10,M8,17,17,17,17,0,0,0,17
+2026-12-29,paris,beaux-arts-paris,apartment,2200,M4,M8,17,17,17,17,0,0,0,17
+2026-12-29,paris,beaux-arts-paris,apartment,2200,M10,RER B,17,17,17,17,0,0,0,17
+2026-12-29,paris,beaux-arts-paris,apartment,2200,M4,RER B,17,17,17,17,0,0,0,17
+2026-12-29,paris,beaux-arts-paris,apartment,2200,M8,RER B,17,17,17,17,0,0,0,17
+2026-12-29,paris,beaux-arts-paris,apartment,2200,M10,RER C,17,17,17,17,0,0,0,17
+2026-12-29,paris,beaux-arts-paris,apartment,2200,M4,RER C,17,17,17,17,0,0,0,17
+2026-12-29,paris,beaux-arts-paris,apartment,2200,M8,RER C,17,17,17,17,0,0,0,17
+2026-12-29,paris,beaux-arts-paris,apartment,2200,RER B,RER C,17,17,17,17,0,0,0,17
+2026-12-29,paris,beaux-arts-paris,apartment,2800,M12,M13,30,16,16,30,14,0,14,44
+2026-12-29,paris,beaux-arts-paris,apartment,2800,M12,M4,30,44,30,44,0,14,0,44
+2026-12-29,paris,beaux-arts-paris,apartment,2800,M13,M4,16,44,16,44,0,28,0,44
+2026-12-29,paris,beaux-arts-paris,apartment,2800,M2,M4,18,44,18,44,0,26,0,44
+2026-12-29,paris,beaux-arts-paris,apartment,2800,M12,M5,30,33,19,44,11,14,0,44
+2026-12-29,paris,beaux-arts-paris,apartment,2800,M4,M5,44,33,33,44,11,0,0,44
+2026-12-29,paris,beaux-arts-paris,apartment,2800,M12,M6,30,12,12,30,18,0,14,44
+2026-12-29,paris,beaux-arts-paris,apartment,2800,M2,M6,18,12,0,30,18,12,14,44
+2026-12-29,paris,beaux-arts-paris,apartment,2800,M4,M6,44,12,12,44,32,0,0,44
+2026-12-29,paris,beaux-arts-paris,apartment,2800,M12,M9,30,33,19,44,11,14,0,44
+2026-12-29,paris,beaux-arts-paris,apartment,2800,M2,M9,18,33,18,33,0,15,11,44
+2026-12-29,paris,beaux-arts-paris,apartment,2800,M4,M9,44,33,33,44,11,0,0,44
+2026-12-29,paris,beaux-arts-paris,apartment,2800,M12,RER B,30,44,30,44,0,14,0,44
+2026-12-29,paris,beaux-arts-paris,apartment,2800,M13,RER B,16,44,16,44,0,28,0,44
+2026-12-29,paris,beaux-arts-paris,apartment,2800,M2,RER B,18,44,18,44,0,26,0,44
+2026-12-29,paris,beaux-arts-paris,apartment,2800,M4,RER B,44,44,44,44,0,0,0,44
+2026-12-29,paris,beaux-arts-paris,apartment,2800,M5,RER B,33,44,33,44,0,11,0,44
+2026-12-29,paris,beaux-arts-paris,apartment,2800,M6,RER B,12,44,12,44,0,32,0,44
+2026-12-29,paris,beaux-arts-paris,apartment,2800,M9,RER B,33,44,33,44,0,11,0,44
+2026-12-29,paris,beaux-arts-paris,apartment,2800,M12,RER C,30,44,30,44,0,14,0,44
+2026-12-29,paris,beaux-arts-paris,apartment,2800,M13,RER C,16,44,16,44,0,28,0,44
+2026-12-29,paris,beaux-arts-paris,apartment,2800,M2,RER C,18,44,18,44,0,26,0,44
+2026-12-29,paris,beaux-arts-paris,apartment,2800,M4,RER C,44,44,44,44,0,0,0,44
+2026-12-29,paris,beaux-arts-paris,apartment,2800,M5,RER C,33,44,33,44,0,11,0,44
+2026-12-29,paris,beaux-arts-paris,apartment,2800,M6,RER C,12,44,12,44,0,32,0,44
+2026-12-29,paris,beaux-arts-paris,apartment,2800,M9,RER C,33,44,33,44,0,11,0,44
+2026-12-29,paris,beaux-arts-paris,apartment,2800,RER B,RER C,44,44,44,44,0,0,0,44
+2026-12-29,paris,beaux-arts-paris,apartment,2800,M12,RER E,30,13,13,30,17,0,14,44
+2026-12-29,paris,beaux-arts-paris,apartment,2800,M4,RER E,44,13,13,44,31,0,0,44
+2026-12-29,paris,beaux-arts-paris,apartment,2800,M6,RER E,12,13,0,25,12,13,19,44
+2026-12-29,paris,beaux-arts-paris,apartment,2800,M9,RER E,33,13,13,33,20,0,11,44
+2026-12-29,paris,beaux-arts-paris,apartment,2800,RER B,RER E,44,13,13,44,31,0,0,44
+2026-12-29,paris,beaux-arts-paris,apartment,2800,RER C,RER E,44,13,13,44,31,0,0,44
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M10,M12,70,65,51,84,19,14,0,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M12,M13,65,41,41,65,24,0,19,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M10,M2,70,34,20,84,50,14,0,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M13,M2,41,34,14,61,27,20,23,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M10,M3,70,68,54,84,16,14,0,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M12,M3,65,68,49,84,16,19,0,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M2,M3,34,68,34,68,0,34,16,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M10,M4,70,84,70,84,0,14,0,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M12,M4,65,84,65,84,0,19,0,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M13,M4,41,84,41,84,0,43,0,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M2,M4,34,84,34,84,0,50,0,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M3,M4,68,84,68,84,0,16,0,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M12,M5,65,55,36,84,29,19,0,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M13,M5,41,55,12,84,29,43,0,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M4,M5,84,55,55,84,29,0,0,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M10,M6,70,30,30,70,40,0,14,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M2,M6,34,30,0,64,34,30,20,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M3,M6,68,30,14,84,54,16,0,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M4,M6,84,30,30,84,54,0,0,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M12,M7bis,65,13,13,65,52,0,19,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M2,M7bis,34,13,13,34,21,0,50,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M3,M7bis,68,13,13,68,55,0,16,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M4,M7bis,84,13,13,84,71,0,0,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M5,M7bis,55,13,13,55,42,0,29,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M6,M7bis,30,13,0,43,30,13,41,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M10,M9,70,61,47,84,23,14,0,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M12,M9,65,61,42,84,23,19,0,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M2,M9,34,61,34,61,0,27,23,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M4,M9,84,61,61,84,23,0,0,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M7bis,M9,13,61,13,61,0,48,23,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M10,RER A,70,72,58,84,12,14,0,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M12,RER A,65,72,53,84,12,19,0,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M2,RER A,34,72,34,72,0,38,12,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M4,RER A,84,72,72,84,12,0,0,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M6,RER A,30,72,18,84,12,54,0,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M7bis,RER A,13,72,13,72,0,59,12,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M10,RER D,70,71,57,84,13,14,0,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M12,RER D,65,71,52,84,13,19,0,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M2,RER D,34,71,34,71,0,37,13,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M4,RER D,84,71,71,84,13,0,0,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M6,RER D,30,71,17,84,13,54,0,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M7bis,RER D,13,71,13,71,0,58,13,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M10,RER E,70,29,15,84,55,14,0,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M12,RER E,65,29,29,65,36,0,19,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M13,RER E,41,29,18,52,23,11,32,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M3,RER E,68,29,29,68,39,0,16,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M4,RER E,84,29,29,84,55,0,0,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M6,RER E,30,29,0,59,30,29,25,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M7bis,RER E,13,29,13,29,0,16,55,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,M9,RER E,61,29,29,61,32,0,23,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,RER A,RER E,72,29,29,72,43,0,12,84
+2026-12-29,paris,beaux-arts-paris,apartment,3500,RER D,RER E,71,29,29,71,42,0,13,84
+2026-12-29,paris,beaux-arts-paris,apartment,,M1,M10,213,192,169,236,44,23,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M1,M11,213,185,185,213,28,0,23,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M1,M12,213,202,179,236,34,23,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M10,M12,192,202,158,236,34,44,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M11,M12,185,202,151,236,34,51,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M1,M13,213,137,114,236,99,23,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M10,M13,192,137,120,209,72,17,27,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M11,M13,185,137,86,236,99,51,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M12,M13,202,137,137,202,65,0,34,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M1,M14,213,194,194,213,19,0,23,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M10,M14,192,194,150,236,42,44,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M12,M14,202,194,160,236,42,34,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M13,M14,137,194,95,236,42,99,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M1,M2,213,86,86,213,127,0,23,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M10,M2,192,86,42,236,150,44,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M12,M2,202,86,73,215,129,13,21,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M13,M2,137,86,39,184,98,47,52,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M14,M2,194,86,86,194,108,0,42,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M1,M3,213,172,172,213,41,0,23,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M10,M3,192,172,128,236,64,44,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M11,M3,185,172,162,195,23,10,41,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M12,M3,202,172,138,236,64,34,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M14,M3,194,172,172,194,22,0,42,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M2,M3,86,172,86,172,0,86,64,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M12,M5,202,124,90,236,112,34,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M2,M5,86,124,60,150,26,64,86,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M3,M5,172,124,110,186,62,14,50,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M1,M6,213,93,70,236,143,23,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M10,M6,192,93,93,192,99,0,44,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M13,M6,137,93,83,147,54,10,89,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M14,M6,194,93,51,236,143,42,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M2,M6,86,93,0,179,86,93,57,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M3,M6,172,93,29,236,143,64,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M5,M6,124,93,17,200,107,76,36,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M10,M7,192,217,173,236,19,44,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M11,M7,185,217,185,217,0,32,19,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M12,M7,202,217,183,236,19,34,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M13,M7,137,217,118,236,19,99,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M2,M7,86,217,86,217,0,131,19,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M3,M7,172,217,172,217,0,45,19,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M5,M7,124,217,124,217,0,93,19,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M6,M7,93,217,74,236,19,143,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M1,M7bis,213,38,38,213,175,0,23,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M11,M7bis,185,38,38,185,147,0,51,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M12,M7bis,202,38,38,202,164,0,34,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M14,M7bis,194,38,38,194,156,0,42,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M2,M7bis,86,38,38,86,48,0,150,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M3,M7bis,172,38,38,172,134,0,64,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M5,M7bis,124,38,38,124,86,0,112,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M6,M7bis,93,38,0,131,93,38,105,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M7,M7bis,217,38,38,217,179,0,19,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M10,M8,192,221,177,236,15,44,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M12,M8,202,221,187,236,15,34,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M2,M8,86,221,86,221,0,135,15,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M6,M8,93,221,78,236,15,143,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M7,M8,217,221,202,236,15,19,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M7bis,M8,38,221,38,221,0,183,15,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M10,M9,192,165,121,236,71,44,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M11,M9,185,165,144,206,41,21,30,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M12,M9,202,165,131,236,71,34,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M13,M9,137,165,76,226,61,89,10,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M2,M9,86,165,86,165,0,79,71,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M3,M9,172,165,153,184,19,12,52,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M5,M9,124,165,107,182,17,58,54,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M7bis,M9,38,165,38,165,0,127,71,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M8,M9,221,165,165,221,56,0,15,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M1,RER A,213,179,179,213,34,0,23,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M10,RER A,192,179,135,236,57,44,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M12,RER A,202,179,145,236,57,34,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M14,RER A,194,179,179,194,15,0,42,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M2,RER A,86,179,86,179,0,93,57,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M5,RER A,124,179,114,189,10,65,47,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M6,RER A,93,179,36,236,57,143,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M7bis,RER A,38,179,38,179,0,141,57,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M9,RER A,165,179,152,192,13,27,44,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M11,RER B,185,221,185,221,0,36,15,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M12,RER B,202,221,187,236,15,34,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M13,RER B,137,221,122,236,15,99,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M5,RER B,124,221,124,221,0,97,15,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M7bis,RER B,38,221,38,221,0,183,15,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M8,RER B,221,221,206,236,15,15,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M9,RER B,165,221,150,236,15,71,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M1,RER D,213,170,170,213,43,0,23,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M11,RER D,185,170,170,185,15,0,51,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M12,RER D,202,170,136,236,66,34,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M14,RER D,194,170,170,194,24,0,42,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M3,RER D,172,170,160,182,12,10,54,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M5,RER D,124,170,114,180,10,56,56,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M7,RER D,217,170,170,217,47,0,19,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M7bis,RER D,38,170,38,170,0,132,66,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M9,RER D,165,170,143,192,22,27,44,236
+2026-12-29,paris,beaux-arts-paris,apartment,,RER B,RER D,221,170,170,221,51,0,15,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M1,RER E,213,80,80,213,133,0,23,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M10,RER E,192,80,36,236,156,44,0,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M12,RER E,202,80,80,202,122,0,34,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M13,RER E,137,80,46,171,91,34,65,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M14,RER E,194,80,80,194,114,0,42,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M3,RER E,172,80,80,172,92,0,64,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M5,RER E,124,80,52,152,72,28,84,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M6,RER E,93,80,0,173,93,80,63,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M7,RER E,217,80,80,217,137,0,19,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M8,RER E,221,80,80,221,141,0,15,236
+2026-12-29,paris,beaux-arts-paris,apartment,,M9,RER E,165,80,80,165,85,0,71,236
+2026-12-29,paris,beaux-arts-paris,apartment,,RER A,RER E,179,80,80,179,99,0,57,236
+2026-12-29,paris,cnsmd-paris,room,1000,M2,M5,19,19,19,19,0,0,0,19
+2026-12-29,paris,cnsmd-paris,room,1200,M11,M2,34,73,34,73,0,39,0,73
+2026-12-29,paris,cnsmd-paris,room,1200,M12,M2,45,73,45,73,0,28,0,73
+2026-12-29,paris,cnsmd-paris,room,1200,M11,M3,34,21,21,34,13,0,39,73
+2026-12-29,paris,cnsmd-paris,room,1200,M2,M3,73,21,21,73,52,0,0,73
+2026-12-29,paris,cnsmd-paris,room,1200,M2,M3bis,73,29,29,73,44,0,0,73
+2026-12-29,paris,cnsmd-paris,room,1200,M11,M4,34,18,18,34,16,0,39,73
+2026-12-29,paris,cnsmd-paris,room,1200,M2,M4,73,18,18,73,55,0,0,73
+2026-12-29,paris,cnsmd-paris,room,1200,M11,M5,34,73,34,73,0,39,0,73
+2026-12-29,paris,cnsmd-paris,room,1200,M12,M5,45,73,45,73,0,28,0,73
+2026-12-29,paris,cnsmd-paris,room,1200,M2,M5,73,73,73,73,0,0,0,73
+2026-12-29,paris,cnsmd-paris,room,1200,M3,M5,21,73,21,73,0,52,0,73
+2026-12-29,paris,cnsmd-paris,room,1200,M3bis,M5,29,73,29,73,0,44,0,73
+2026-12-29,paris,cnsmd-paris,room,1200,M4,M5,18,73,18,73,0,55,0,73
+2026-12-29,paris,cnsmd-paris,room,1200,M11,M7,34,62,23,73,11,39,0,73
+2026-12-29,paris,cnsmd-paris,room,1200,M12,M7,45,62,45,62,0,17,11,73
+2026-12-29,paris,cnsmd-paris,room,1200,M2,M7,73,62,62,73,11,0,0,73
+2026-12-29,paris,cnsmd-paris,room,1200,M3,M7,21,62,10,73,11,52,0,73
+2026-12-29,paris,cnsmd-paris,room,1200,M3bis,M7,29,62,18,73,11,44,0,73
+2026-12-29,paris,cnsmd-paris,room,1200,M4,M7,18,62,18,62,0,44,11,73
+2026-12-29,paris,cnsmd-paris,room,1200,M5,M7,73,62,62,73,11,0,0,73
+2026-12-29,paris,cnsmd-paris,room,1200,M11,M7bis,34,61,34,61,0,27,12,73
+2026-12-29,paris,cnsmd-paris,room,1200,M12,M7bis,45,61,33,73,12,28,0,73
+2026-12-29,paris,cnsmd-paris,room,1200,M2,M7bis,73,61,61,73,12,0,0,73
+2026-12-29,paris,cnsmd-paris,room,1200,M3,M7bis,21,61,21,61,0,40,12,73
+2026-12-29,paris,cnsmd-paris,room,1200,M3bis,M7bis,29,61,29,61,0,32,12,73
+2026-12-29,paris,cnsmd-paris,room,1200,M4,M7bis,18,61,18,61,0,43,12,73
+2026-12-29,paris,cnsmd-paris,room,1200,M5,M7bis,73,61,61,73,12,0,0,73
+2026-12-29,paris,cnsmd-paris,room,1200,M7,M7bis,62,61,50,73,12,11,0,73
+2026-12-29,paris,cnsmd-paris,room,1200,M11,RER E,34,52,13,73,21,39,0,73
+2026-12-29,paris,cnsmd-paris,room,1200,M2,RER E,73,52,52,73,21,0,0,73
+2026-12-29,paris,cnsmd-paris,room,1200,M3,RER E,21,52,0,73,21,52,0,73
+2026-12-29,paris,cnsmd-paris,room,1200,M5,RER E,73,52,52,73,21,0,0,73
+2026-12-29,paris,cnsmd-paris,room,1200,M7,RER E,62,52,52,62,10,0,11,73
+2026-12-29,paris,cnsmd-paris,room,1200,M7bis,RER E,61,52,40,73,21,12,0,73
+2026-12-29,paris,cnsmd-paris,room,,M11,M2,40,79,40,79,0,39,0,79
+2026-12-29,paris,cnsmd-paris,room,,M12,M2,45,79,45,79,0,34,0,79
+2026-12-29,paris,cnsmd-paris,room,,M11,M3,40,27,27,40,13,0,39,79
+2026-12-29,paris,cnsmd-paris,room,,M2,M3,79,27,27,79,52,0,0,79
+2026-12-29,paris,cnsmd-paris,room,,M2,M3bis,79,35,35,79,44,0,0,79
+2026-12-29,paris,cnsmd-paris,room,,M11,M4,40,24,24,40,16,0,39,79
+2026-12-29,paris,cnsmd-paris,room,,M2,M4,79,24,24,79,55,0,0,79
+2026-12-29,paris,cnsmd-paris,room,,M11,M5,40,79,40,79,0,39,0,79
+2026-12-29,paris,cnsmd-paris,room,,M12,M5,45,79,45,79,0,34,0,79
+2026-12-29,paris,cnsmd-paris,room,,M2,M5,79,79,79,79,0,0,0,79
+2026-12-29,paris,cnsmd-paris,room,,M3,M5,27,79,27,79,0,52,0,79
+2026-12-29,paris,cnsmd-paris,room,,M3bis,M5,35,79,35,79,0,44,0,79
+2026-12-29,paris,cnsmd-paris,room,,M4,M5,24,79,24,79,0,55,0,79
+2026-12-29,paris,cnsmd-paris,room,,M11,M7,40,68,29,79,11,39,0,79
+2026-12-29,paris,cnsmd-paris,room,,M12,M7,45,68,45,68,0,23,11,79
+2026-12-29,paris,cnsmd-paris,room,,M2,M7,79,68,68,79,11,0,0,79
+2026-12-29,paris,cnsmd-paris,room,,M3,M7,27,68,16,79,11,52,0,79
+2026-12-29,paris,cnsmd-paris,room,,M3bis,M7,35,68,24,79,11,44,0,79
+2026-12-29,paris,cnsmd-paris,room,,M4,M7,24,68,24,68,0,44,11,79
+2026-12-29,paris,cnsmd-paris,room,,M5,M7,79,68,68,79,11,0,0,79
+2026-12-29,paris,cnsmd-paris,room,,M11,M7bis,40,67,40,67,0,27,12,79
+2026-12-29,paris,cnsmd-paris,room,,M12,M7bis,45,67,33,79,12,34,0,79
+2026-12-29,paris,cnsmd-paris,room,,M2,M7bis,79,67,67,79,12,0,0,79
+2026-12-29,paris,cnsmd-paris,room,,M3,M7bis,27,67,27,67,0,40,12,79
+2026-12-29,paris,cnsmd-paris,room,,M3bis,M7bis,35,67,35,67,0,32,12,79
+2026-12-29,paris,cnsmd-paris,room,,M4,M7bis,24,67,24,67,0,43,12,79
+2026-12-29,paris,cnsmd-paris,room,,M5,M7bis,79,67,67,79,12,0,0,79
+2026-12-29,paris,cnsmd-paris,room,,M7,M7bis,68,67,56,79,12,11,0,79
+2026-12-29,paris,cnsmd-paris,room,,M11,M8,40,15,15,40,25,0,39,79
+2026-12-29,paris,cnsmd-paris,room,,M12,M8,45,15,0,60,45,15,19,79
+2026-12-29,paris,cnsmd-paris,room,,M2,M8,79,15,15,79,64,0,0,79
+2026-12-29,paris,cnsmd-paris,room,,M3,M8,27,15,15,27,12,0,52,79
+2026-12-29,paris,cnsmd-paris,room,,M3bis,M8,35,15,15,35,20,0,44,79
+2026-12-29,paris,cnsmd-paris,room,,M5,M8,79,15,15,79,64,0,0,79
+2026-12-29,paris,cnsmd-paris,room,,M7,M8,68,15,15,68,53,0,11,79
+2026-12-29,paris,cnsmd-paris,room,,M7bis,M8,67,15,15,67,52,0,12,79
+2026-12-29,paris,cnsmd-paris,room,,M11,M9,40,15,15,40,25,0,39,79
+2026-12-29,paris,cnsmd-paris,room,,M12,M9,45,15,0,60,45,15,19,79
+2026-12-29,paris,cnsmd-paris,room,,M2,M9,79,15,15,79,64,0,0,79
+2026-12-29,paris,cnsmd-paris,room,,M3,M9,27,15,15,27,12,0,52,79
+2026-12-29,paris,cnsmd-paris,room,,M3bis,M9,35,15,15,35,20,0,44,79
+2026-12-29,paris,cnsmd-paris,room,,M5,M9,79,15,15,79,64,0,0,79
+2026-12-29,paris,cnsmd-paris,room,,M7,M9,68,15,15,68,53,0,11,79
+2026-12-29,paris,cnsmd-paris,room,,M7bis,M9,67,15,15,67,52,0,12,79
+2026-12-29,paris,cnsmd-paris,room,,M8,M9,15,15,15,15,0,0,64,79
+2026-12-29,paris,cnsmd-paris,room,,M11,RER E,40,52,13,79,27,39,0,79
+2026-12-29,paris,cnsmd-paris,room,,M2,RER E,79,52,52,79,27,0,0,79
+2026-12-29,paris,cnsmd-paris,room,,M3,RER E,27,52,0,79,27,52,0,79
+2026-12-29,paris,cnsmd-paris,room,,M5,RER E,79,52,52,79,27,0,0,79
+2026-12-29,paris,cnsmd-paris,room,,M7,RER E,68,52,52,68,16,0,11,79
+2026-12-29,paris,cnsmd-paris,room,,M7bis,RER E,67,52,40,79,27,12,0,79
+2026-12-29,paris,cnsmd-paris,room,,M8,RER E,15,52,0,67,15,52,12,79
+2026-12-29,paris,cnsmd-paris,room,,M9,RER E,15,52,0,67,15,52,12,79
+2026-12-29,paris,cnsmd-paris,studio,1750,M2,M5,15,15,15,15,0,0,0,15
+2026-12-29,paris,cnsmd-paris,studio,1750,M2,M7bis,15,15,15,15,0,0,0,15
+2026-12-29,paris,cnsmd-paris,studio,1750,M5,M7bis,15,15,15,15,0,0,0,15
+2026-12-29,paris,cnsmd-paris,studio,2000,M2,M5,16,16,16,16,0,0,0,16
+2026-12-29,paris,cnsmd-paris,studio,2000,M2,M7bis,16,16,16,16,0,0,0,16
+2026-12-29,paris,cnsmd-paris,studio,2000,M5,M7bis,16,16,16,16,0,0,0,16
+2026-12-29,paris,cnsmd-paris,studio,,M2,M5,16,16,16,16,0,0,0,16
+2026-12-29,paris,cnsmd-paris,studio,,M2,M7bis,16,16,16,16,0,0,0,16
+2026-12-29,paris,cnsmd-paris,studio,,M5,M7bis,16,16,16,16,0,0,0,16
+2026-12-29,paris,cnsmd-paris,apartment,2800,M11,M2,10,10,10,10,0,0,0,10
+2026-12-29,paris,cnsmd-paris,apartment,2800,M11,M5,10,10,10,10,0,0,0,10
+2026-12-29,paris,cnsmd-paris,apartment,2800,M2,M5,10,10,10,10,0,0,0,10
+2026-12-29,paris,cnsmd-paris,apartment,2800,M11,M7,10,10,10,10,0,0,0,10
+2026-12-29,paris,cnsmd-paris,apartment,2800,M2,M7,10,10,10,10,0,0,0,10
+2026-12-29,paris,cnsmd-paris,apartment,2800,M5,M7,10,10,10,10,0,0,0,10
+2026-12-29,paris,cnsmd-paris,apartment,2800,M11,M7bis,10,10,10,10,0,0,0,10
+2026-12-29,paris,cnsmd-paris,apartment,2800,M2,M7bis,10,10,10,10,0,0,0,10
+2026-12-29,paris,cnsmd-paris,apartment,2800,M5,M7bis,10,10,10,10,0,0,0,10
+2026-12-29,paris,cnsmd-paris,apartment,2800,M7,M7bis,10,10,10,10,0,0,0,10
+2026-12-29,paris,cnsmd-paris,apartment,3500,M11,M2,12,12,12,12,0,0,0,12
+2026-12-29,paris,cnsmd-paris,apartment,3500,M11,M5,12,12,12,12,0,0,0,12
+2026-12-29,paris,cnsmd-paris,apartment,3500,M2,M5,12,12,12,12,0,0,0,12
+2026-12-29,paris,cnsmd-paris,apartment,3500,M11,M7,12,12,12,12,0,0,0,12
+2026-12-29,paris,cnsmd-paris,apartment,3500,M2,M7,12,12,12,12,0,0,0,12
+2026-12-29,paris,cnsmd-paris,apartment,3500,M5,M7,12,12,12,12,0,0,0,12
+2026-12-29,paris,cnsmd-paris,apartment,3500,M11,M7bis,12,12,12,12,0,0,0,12
+2026-12-29,paris,cnsmd-paris,apartment,3500,M2,M7bis,12,12,12,12,0,0,0,12
+2026-12-29,paris,cnsmd-paris,apartment,3500,M5,M7bis,12,12,12,12,0,0,0,12
+2026-12-29,paris,cnsmd-paris,apartment,3500,M7,M7bis,12,12,12,12,0,0,0,12
+2026-12-29,paris,cnsmd-paris,apartment,,M2,M5,13,13,13,13,0,0,0,13
+2026-12-29,paris,cnsmd-paris,apartment,,M2,M7,13,13,13,13,0,0,0,13
+2026-12-29,paris,cnsmd-paris,apartment,,M5,M7,13,13,13,13,0,0,0,13
+2026-12-29,paris,cnsmd-paris,apartment,,M2,M7bis,13,13,13,13,0,0,0,13
+2026-12-29,paris,cnsmd-paris,apartment,,M5,M7bis,13,13,13,13,0,0,0,13
+2026-12-29,paris,cnsmd-paris,apartment,,M7,M7bis,13,13,13,13,0,0,0,13
+2026-12-29,paris,duperre-paris,room,1200,M11,M2,21,21,21,21,0,0,0,21
+2026-12-29,paris,duperre-paris,room,1200,M11,M3,21,21,21,21,0,0,0,21
+2026-12-29,paris,duperre-paris,room,1200,M2,M3,21,21,21,21,0,0,0,21
+2026-12-29,paris,duperre-paris,room,1200,M11,M5,21,21,21,21,0,0,0,21
+2026-12-29,paris,duperre-paris,room,1200,M2,M5,21,21,21,21,0,0,0,21
+2026-12-29,paris,duperre-paris,room,1200,M3,M5,21,21,21,21,0,0,0,21
+2026-12-29,paris,duperre-paris,room,1200,M11,M7,21,21,21,21,0,0,0,21
+2026-12-29,paris,duperre-paris,room,1200,M2,M7,21,21,21,21,0,0,0,21
+2026-12-29,paris,duperre-paris,room,1200,M3,M7,21,21,21,21,0,0,0,21
+2026-12-29,paris,duperre-paris,room,1200,M5,M7,21,21,21,21,0,0,0,21
+2026-12-29,paris,duperre-paris,room,1200,M11,M8,21,21,21,21,0,0,0,21
+2026-12-29,paris,duperre-paris,room,1200,M2,M8,21,21,21,21,0,0,0,21
+2026-12-29,paris,duperre-paris,room,1200,M3,M8,21,21,21,21,0,0,0,21
+2026-12-29,paris,duperre-paris,room,1200,M5,M8,21,21,21,21,0,0,0,21
+2026-12-29,paris,duperre-paris,room,1200,M7,M8,21,21,21,21,0,0,0,21
+2026-12-29,paris,duperre-paris,room,1200,M11,M9,21,21,21,21,0,0,0,21
+2026-12-29,paris,duperre-paris,room,1200,M2,M9,21,21,21,21,0,0,0,21
+2026-12-29,paris,duperre-paris,room,1200,M3,M9,21,21,21,21,0,0,0,21
+2026-12-29,paris,duperre-paris,room,1200,M5,M9,21,21,21,21,0,0,0,21
+2026-12-29,paris,duperre-paris,room,1200,M7,M9,21,21,21,21,0,0,0,21
+2026-12-29,paris,duperre-paris,room,1200,M8,M9,21,21,21,21,0,0,0,21
+2026-12-29,paris,duperre-paris,room,,M11,M3,30,30,30,30,0,0,0,30
+2026-12-29,paris,duperre-paris,room,,M11,M3bis,30,19,19,30,11,0,0,30
+2026-12-29,paris,duperre-paris,room,,M3,M3bis,30,19,19,30,11,0,0,30
+2026-12-29,paris,duperre-paris,room,,M11,M5,30,30,30,30,0,0,0,30
+2026-12-29,paris,duperre-paris,room,,M3,M5,30,30,30,30,0,0,0,30
+2026-12-29,paris,duperre-paris,room,,M3bis,M5,19,30,19,30,0,11,0,30
+2026-12-29,paris,duperre-paris,room,,M11,M7,30,30,30,30,0,0,0,30
+2026-12-29,paris,duperre-paris,room,,M3,M7,30,30,30,30,0,0,0,30
+2026-12-29,paris,duperre-paris,room,,M3bis,M7,19,30,19,30,0,11,0,30
+2026-12-29,paris,duperre-paris,room,,M5,M7,30,30,30,30,0,0,0,30
+2026-12-29,paris,duperre-paris,room,,M11,M8,30,30,30,30,0,0,0,30
+2026-12-29,paris,duperre-paris,room,,M3,M8,30,30,30,30,0,0,0,30
+2026-12-29,paris,duperre-paris,room,,M3bis,M8,19,30,19,30,0,11,0,30
+2026-12-29,paris,duperre-paris,room,,M5,M8,30,30,30,30,0,0,0,30
+2026-12-29,paris,duperre-paris,room,,M7,M8,30,30,30,30,0,0,0,30
+2026-12-29,paris,duperre-paris,room,,M11,M9,30,30,30,30,0,0,0,30
+2026-12-29,paris,duperre-paris,room,,M3,M9,30,30,30,30,0,0,0,30
+2026-12-29,paris,duperre-paris,room,,M3bis,M9,19,30,19,30,0,11,0,30
+2026-12-29,paris,duperre-paris,room,,M5,M9,30,30,30,30,0,0,0,30
+2026-12-29,paris,duperre-paris,room,,M7,M9,30,30,30,30,0,0,0,30
+2026-12-29,paris,duperre-paris,room,,M8,M9,30,30,30,30,0,0,0,30
+2026-12-29,paris,duperre-paris,room,,M11,RER E,30,10,10,30,20,0,0,30
+2026-12-29,paris,duperre-paris,room,,M3,RER E,30,10,10,30,20,0,0,30
+2026-12-29,paris,duperre-paris,room,,M5,RER E,30,10,10,30,20,0,0,30
+2026-12-29,paris,duperre-paris,room,,M7,RER E,30,10,10,30,20,0,0,30
+2026-12-29,paris,duperre-paris,room,,M8,RER E,30,10,10,30,20,0,0,30
+2026-12-29,paris,duperre-paris,room,,M9,RER E,30,10,10,30,20,0,0,30
+2026-12-29,paris,duperre-paris,studio,1500,M10,M11,12,29,12,29,0,17,0,29
+2026-12-29,paris,duperre-paris,studio,1500,M11,M14,29,18,18,29,11,0,0,29
+2026-12-29,paris,duperre-paris,studio,1500,M10,M3,12,29,12,29,0,17,0,29
+2026-12-29,paris,duperre-paris,studio,1500,M11,M3,29,29,29,29,0,0,0,29
+2026-12-29,paris,duperre-paris,studio,1500,M14,M3,18,29,18,29,0,11,0,29
+2026-12-29,paris,duperre-paris,studio,1500,M10,M5,12,29,12,29,0,17,0,29
+2026-12-29,paris,duperre-paris,studio,1500,M11,M5,29,29,29,29,0,0,0,29
+2026-12-29,paris,duperre-paris,studio,1500,M14,M5,18,29,18,29,0,11,0,29
+2026-12-29,paris,duperre-paris,studio,1500,M3,M5,29,29,29,29,0,0,0,29
+2026-12-29,paris,duperre-paris,studio,1500,M11,M7bis,29,12,12,29,17,0,0,29
+2026-12-29,paris,duperre-paris,studio,1500,M3,M7bis,29,12,12,29,17,0,0,29
+2026-12-29,paris,duperre-paris,studio,1500,M5,M7bis,29,12,12,29,17,0,0,29
+2026-12-29,paris,duperre-paris,studio,1500,M10,M8,12,29,12,29,0,17,0,29
+2026-12-29,paris,duperre-paris,studio,1500,M11,M8,29,29,29,29,0,0,0,29
+2026-12-29,paris,duperre-paris,studio,1500,M14,M8,18,29,18,29,0,11,0,29
+2026-12-29,paris,duperre-paris,studio,1500,M3,M8,29,29,29,29,0,0,0,29
+2026-12-29,paris,duperre-paris,studio,1500,M5,M8,29,29,29,29,0,0,0,29
+2026-12-29,paris,duperre-paris,studio,1500,M7bis,M8,12,29,12,29,0,17,0,29
+2026-12-29,paris,duperre-paris,studio,1500,M10,M9,12,29,12,29,0,17,0,29
+2026-12-29,paris,duperre-paris,studio,1500,M11,M9,29,29,29,29,0,0,0,29
+2026-12-29,paris,duperre-paris,studio,1500,M14,M9,18,29,18,29,0,11,0,29
+2026-12-29,paris,duperre-paris,studio,1500,M3,M9,29,29,29,29,0,0,0,29
+2026-12-29,paris,duperre-paris,studio,1500,M5,M9,29,29,29,29,0,0,0,29
+2026-12-29,paris,duperre-paris,studio,1500,M7bis,M9,12,29,12,29,0,17,0,29
+2026-12-29,paris,duperre-paris,studio,1500,M8,M9,29,29,29,29,0,0,0,29
+2026-12-29,paris,duperre-paris,studio,1500,M11,RER B,29,19,19,29,10,0,0,29
+2026-12-29,paris,duperre-paris,studio,1500,M3,RER B,29,19,19,29,10,0,0,29
+2026-12-29,paris,duperre-paris,studio,1500,M5,RER B,29,19,19,29,10,0,0,29
+2026-12-29,paris,duperre-paris,studio,1500,M8,RER B,29,19,19,29,10,0,0,29
+2026-12-29,paris,duperre-paris,studio,1500,M9,RER B,29,19,19,29,10,0,0,29
+2026-12-29,paris,duperre-paris,studio,1500,M11,RER C,29,12,12,29,17,0,0,29
+2026-12-29,paris,duperre-paris,studio,1500,M3,RER C,29,12,12,29,17,0,0,29
+2026-12-29,paris,duperre-paris,studio,1500,M5,RER C,29,12,12,29,17,0,0,29
+2026-12-29,paris,duperre-paris,studio,1500,M8,RER C,29,12,12,29,17,0,0,29
+2026-12-29,paris,duperre-paris,studio,1500,M9,RER C,29,12,12,29,17,0,0,29
+2026-12-29,paris,duperre-paris,studio,1750,M10,M11,24,51,24,51,0,27,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M11,M12,51,18,18,51,33,0,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M10,M14,24,37,24,37,0,13,14,51
+2026-12-29,paris,duperre-paris,studio,1750,M11,M14,51,37,37,51,14,0,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M11,M2,51,39,39,51,12,0,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M14,M2,37,39,25,51,12,14,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M10,M5,24,51,24,51,0,27,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M11,M5,51,51,51,51,0,0,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M12,M5,18,51,18,51,0,33,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M14,M5,37,51,37,51,0,14,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M2,M5,39,51,39,51,0,12,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M11,M6,51,10,10,51,41,0,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M5,M6,51,10,10,51,41,0,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M11,M7bis,51,20,20,51,31,0,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M2,M7bis,39,20,20,39,19,0,12,51
+2026-12-29,paris,duperre-paris,studio,1750,M5,M7bis,51,20,20,51,31,0,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M10,M8,24,51,24,51,0,27,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M11,M8,51,51,51,51,0,0,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M12,M8,18,51,18,51,0,33,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M14,M8,37,51,37,51,0,14,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M2,M8,39,51,39,51,0,12,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M5,M8,51,51,51,51,0,0,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M6,M8,10,51,10,51,0,41,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M7bis,M8,20,51,20,51,0,31,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M10,RER A,24,41,24,41,0,17,10,51
+2026-12-29,paris,duperre-paris,studio,1750,M11,RER A,51,41,41,51,10,0,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M2,RER A,39,41,29,51,10,12,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M5,RER A,51,41,41,51,10,0,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M6,RER A,10,41,10,41,0,31,10,51
+2026-12-29,paris,duperre-paris,studio,1750,M8,RER A,51,41,41,51,10,0,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M11,RER B,51,36,36,51,15,0,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M12,RER B,18,36,18,36,0,18,15,51
+2026-12-29,paris,duperre-paris,studio,1750,M2,RER B,39,36,24,51,15,12,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M5,RER B,51,36,36,51,15,0,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M8,RER B,51,36,36,51,15,0,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M11,RER C,51,26,26,51,25,0,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M14,RER C,37,26,26,37,11,0,14,51
+2026-12-29,paris,duperre-paris,studio,1750,M2,RER C,39,26,14,51,25,12,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M5,RER C,51,26,26,51,25,0,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M8,RER C,51,26,26,51,25,0,0,51
+2026-12-29,paris,duperre-paris,studio,1750,RER A,RER C,41,26,26,41,15,0,10,51
+2026-12-29,paris,duperre-paris,studio,1750,M11,RER E,51,14,14,51,37,0,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M5,RER E,51,14,14,51,37,0,0,51
+2026-12-29,paris,duperre-paris,studio,1750,M6,RER E,10,14,0,24,10,14,27,51
+2026-12-29,paris,duperre-paris,studio,1750,M8,RER E,51,14,14,51,37,0,0,51
+2026-12-29,paris,duperre-paris,studio,1750,RER B,RER E,36,14,14,36,22,0,15,51
+2026-12-29,paris,duperre-paris,studio,2000,M10,M11,35,66,35,66,0,31,0,66
+2026-12-29,paris,duperre-paris,studio,2000,M10,M12,35,26,13,48,22,13,18,66
+2026-12-29,paris,duperre-paris,studio,2000,M11,M12,66,26,26,66,40,0,0,66
+2026-12-29,paris,duperre-paris,studio,2000,M10,M14,35,51,35,51,0,16,15,66
+2026-12-29,paris,duperre-paris,studio,2000,M11,M14,66,51,51,66,15,0,0,66
+2026-12-29,paris,duperre-paris,studio,2000,M11,M2,66,48,48,66,18,0,0,66
+2026-12-29,paris,duperre-paris,studio,2000,M14,M2,51,48,33,66,18,15,0,66
+2026-12-29,paris,duperre-paris,studio,2000,M11,M6,66,12,12,66,54,0,0,66
+2026-12-29,paris,duperre-paris,studio,2000,M11,M7bis,66,25,25,66,41,0,0,66
+2026-12-29,paris,duperre-paris,studio,2000,M12,M7bis,26,25,13,38,13,12,28,66
+2026-12-29,paris,duperre-paris,studio,2000,M2,M7bis,48,25,25,48,23,0,18,66
+2026-12-29,paris,duperre-paris,studio,2000,M10,M8,35,66,35,66,0,31,0,66
+2026-12-29,paris,duperre-paris,studio,2000,M11,M8,66,66,66,66,0,0,0,66
+2026-12-29,paris,duperre-paris,studio,2000,M12,M8,26,66,26,66,0,40,0,66
+2026-12-29,paris,duperre-paris,studio,2000,M14,M8,51,66,51,66,0,15,0,66
+2026-12-29,paris,duperre-paris,studio,2000,M2,M8,48,66,48,66,0,18,0,66
+2026-12-29,paris,duperre-paris,studio,2000,M6,M8,12,66,12,66,0,54,0,66
+2026-12-29,paris,duperre-paris,studio,2000,M7bis,M8,25,66,25,66,0,41,0,66
+2026-12-29,paris,duperre-paris,studio,2000,M10,RER A,35,55,35,55,0,20,11,66
+2026-12-29,paris,duperre-paris,studio,2000,M11,RER A,66,55,55,66,11,0,0,66
+2026-12-29,paris,duperre-paris,studio,2000,M2,RER A,48,55,37,66,11,18,0,66
+2026-12-29,paris,duperre-paris,studio,2000,M6,RER A,12,55,12,55,0,43,11,66
+2026-12-29,paris,duperre-paris,studio,2000,M8,RER A,66,55,55,66,11,0,0,66
+2026-12-29,paris,duperre-paris,studio,2000,M11,RER B,66,51,51,66,15,0,0,66
+2026-12-29,paris,duperre-paris,studio,2000,M12,RER B,26,51,26,51,0,25,15,66
+2026-12-29,paris,duperre-paris,studio,2000,M2,RER B,48,51,33,66,15,18,0,66
+2026-12-29,paris,duperre-paris,studio,2000,M8,RER B,66,51,51,66,15,0,0,66
+2026-12-29,paris,duperre-paris,studio,2000,M11,RER C,66,39,39,66,27,0,0,66
+2026-12-29,paris,duperre-paris,studio,2000,M14,RER C,51,39,39,51,12,0,15,66
+2026-12-29,paris,duperre-paris,studio,2000,M2,RER C,48,39,21,66,27,18,0,66
+2026-12-29,paris,duperre-paris,studio,2000,M8,RER C,66,39,39,66,27,0,0,66
+2026-12-29,paris,duperre-paris,studio,2000,RER A,RER C,55,39,39,55,16,0,11,66
+2026-12-29,paris,duperre-paris,studio,2000,M11,RER E,66,20,20,66,46,0,0,66
+2026-12-29,paris,duperre-paris,studio,2000,M6,RER E,12,20,0,32,12,20,34,66
+2026-12-29,paris,duperre-paris,studio,2000,M8,RER E,66,20,20,66,46,0,0,66
+2026-12-29,paris,duperre-paris,studio,2000,RER B,RER E,51,20,20,51,31,0,15,66
+2026-12-29,paris,duperre-paris,studio,,M1,M10,78,49,49,78,29,0,11,89
+2026-12-29,paris,duperre-paris,studio,,M1,M11,78,89,78,89,0,11,0,89
+2026-12-29,paris,duperre-paris,studio,,M10,M11,49,89,49,89,0,40,0,89
+2026-12-29,paris,duperre-paris,studio,,M10,M12,49,37,17,69,32,20,20,89
+2026-12-29,paris,duperre-paris,studio,,M11,M12,89,37,37,89,52,0,0,89
+2026-12-29,paris,duperre-paris,studio,,M11,M13,89,12,12,89,77,0,0,89
+2026-12-29,paris,duperre-paris,studio,,M12,M13,37,12,12,37,25,0,52,89
+2026-12-29,paris,duperre-paris,studio,,M10,M14,49,71,49,71,0,22,18,89
+2026-12-29,paris,duperre-paris,studio,,M11,M14,89,71,71,89,18,0,0,89
+2026-12-29,paris,duperre-paris,studio,,M13,M14,12,71,12,71,0,59,18,89
+2026-12-29,paris,duperre-paris,studio,,M1,M2,78,61,50,89,28,11,0,89
+2026-12-29,paris,duperre-paris,studio,,M11,M2,89,61,61,89,28,0,0,89
+2026-12-29,paris,duperre-paris,studio,,M12,M2,37,61,26,72,11,35,17,89
+2026-12-29,paris,duperre-paris,studio,,M14,M2,71,61,43,89,28,18,0,89
+2026-12-29,paris,duperre-paris,studio,,M1,M6,78,13,13,78,65,0,11,89
+2026-12-29,paris,duperre-paris,studio,,M11,M6,89,13,13,89,76,0,0,89
+2026-12-29,paris,duperre-paris,studio,,M13,M6,12,13,0,25,12,13,64,89
+2026-12-29,paris,duperre-paris,studio,,M1,M7bis,78,33,22,89,56,11,0,89
+2026-12-29,paris,duperre-paris,studio,,M11,M7bis,89,33,33,89,56,0,0,89
+2026-12-29,paris,duperre-paris,studio,,M12,M7bis,37,33,19,51,18,14,38,89
+2026-12-29,paris,duperre-paris,studio,,M2,M7bis,61,33,33,61,28,0,28,89
+2026-12-29,paris,duperre-paris,studio,,M1,M8,78,89,78,89,0,11,0,89
+2026-12-29,paris,duperre-paris,studio,,M10,M8,49,89,49,89,0,40,0,89
+2026-12-29,paris,duperre-paris,studio,,M11,M8,89,89,89,89,0,0,0,89
+2026-12-29,paris,duperre-paris,studio,,M12,M8,37,89,37,89,0,52,0,89
+2026-12-29,paris,duperre-paris,studio,,M13,M8,12,89,12,89,0,77,0,89
+2026-12-29,paris,duperre-paris,studio,,M14,M8,71,89,71,89,0,18,0,89
+2026-12-29,paris,duperre-paris,studio,,M2,M8,61,89,61,89,0,28,0,89
+2026-12-29,paris,duperre-paris,studio,,M6,M8,13,89,13,89,0,76,0,89
+2026-12-29,paris,duperre-paris,studio,,M7bis,M8,33,89,33,89,0,56,0,89
+2026-12-29,paris,duperre-paris,studio,,M10,RER A,49,77,49,77,0,28,12,89
+2026-12-29,paris,duperre-paris,studio,,M11,RER A,89,77,77,89,12,0,0,89
+2026-12-29,paris,duperre-paris,studio,,M13,RER A,12,77,12,77,0,65,12,89
+2026-12-29,paris,duperre-paris,studio,,M2,RER A,61,77,49,89,12,28,0,89
+2026-12-29,paris,duperre-paris,studio,,M6,RER A,13,77,13,77,0,64,12,89
+2026-12-29,paris,duperre-paris,studio,,M8,RER A,89,77,77,89,12,0,0,89
+2026-12-29,paris,duperre-paris,studio,,M11,RER B,89,73,73,89,16,0,0,89
+2026-12-29,paris,duperre-paris,studio,,M12,RER B,37,73,37,73,0,36,16,89
+2026-12-29,paris,duperre-paris,studio,,M13,RER B,12,73,12,73,0,61,16,89
+2026-12-29,paris,duperre-paris,studio,,M2,RER B,61,73,45,89,16,28,0,89
+2026-12-29,paris,duperre-paris,studio,,M8,RER B,89,73,73,89,16,0,0,89
+2026-12-29,paris,duperre-paris,studio,,M1,RER C,78,57,57,78,21,0,11,89
+2026-12-29,paris,duperre-paris,studio,,M11,RER C,89,57,57,89,32,0,0,89
+2026-12-29,paris,duperre-paris,studio,,M12,RER C,37,57,26,68,11,31,21,89
+2026-12-29,paris,duperre-paris,studio,,M14,RER C,71,57,57,71,14,0,18,89
+2026-12-29,paris,duperre-paris,studio,,M2,RER C,61,57,29,89,32,28,0,89
+2026-12-29,paris,duperre-paris,studio,,M8,RER C,89,57,57,89,32,0,0,89
+2026-12-29,paris,duperre-paris,studio,,RER A,RER C,77,57,57,77,20,0,12,89
+2026-12-29,paris,duperre-paris,studio,,M11,RER E,89,31,31,89,58,0,0,89
+2026-12-29,paris,duperre-paris,studio,,M13,RER E,12,31,12,31,0,19,58,89
+2026-12-29,paris,duperre-paris,studio,,M6,RER E,13,31,0,44,13,31,45,89
+2026-12-29,paris,duperre-paris,studio,,M8,RER E,89,31,31,89,58,0,0,89
+2026-12-29,paris,duperre-paris,studio,,RER B,RER E,73,31,31,73,42,0,16,89
+2026-12-29,paris,duperre-paris,studio,,RER C,RER E,57,31,15,73,42,16,16,89
+2026-12-29,paris,duperre-paris,apartment,1800,M11,M3,13,13,13,13,0,0,0,13
+2026-12-29,paris,duperre-paris,apartment,1800,M11,M5,13,13,13,13,0,0,0,13
+2026-12-29,paris,duperre-paris,apartment,1800,M3,M5,13,13,13,13,0,0,0,13
+2026-12-29,paris,duperre-paris,apartment,1800,M11,M8,13,13,13,13,0,0,0,13
+2026-12-29,paris,duperre-paris,apartment,1800,M3,M8,13,13,13,13,0,0,0,13
+2026-12-29,paris,duperre-paris,apartment,1800,M5,M8,13,13,13,13,0,0,0,13
+2026-12-29,paris,duperre-paris,apartment,1800,M11,M9,13,13,13,13,0,0,0,13
+2026-12-29,paris,duperre-paris,apartment,1800,M3,M9,13,13,13,13,0,0,0,13
+2026-12-29,paris,duperre-paris,apartment,1800,M5,M9,13,13,13,13,0,0,0,13
+2026-12-29,paris,duperre-paris,apartment,1800,M8,M9,13,13,13,13,0,0,0,13
+2026-12-29,paris,duperre-paris,apartment,2200,M11,M3,22,22,22,22,0,0,0,22
+2026-12-29,paris,duperre-paris,apartment,2200,M11,M5,22,22,22,22,0,0,0,22
+2026-12-29,paris,duperre-paris,apartment,2200,M3,M5,22,22,22,22,0,0,0,22
+2026-12-29,paris,duperre-paris,apartment,2200,M11,M8,22,22,22,22,0,0,0,22
+2026-12-29,paris,duperre-paris,apartment,2200,M3,M8,22,22,22,22,0,0,0,22
+2026-12-29,paris,duperre-paris,apartment,2200,M5,M8,22,22,22,22,0,0,0,22
+2026-12-29,paris,duperre-paris,apartment,2200,M11,M9,22,22,22,22,0,0,0,22
+2026-12-29,paris,duperre-paris,apartment,2200,M3,M9,22,22,22,22,0,0,0,22
+2026-12-29,paris,duperre-paris,apartment,2200,M5,M9,22,22,22,22,0,0,0,22
+2026-12-29,paris,duperre-paris,apartment,2200,M8,M9,22,22,22,22,0,0,0,22
+2026-12-29,paris,duperre-paris,apartment,2800,M1,M10,54,37,37,54,17,0,12,66
+2026-12-29,paris,duperre-paris,apartment,2800,M1,M11,54,66,54,66,0,12,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M10,M11,37,66,37,66,0,29,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M10,M12,37,26,11,52,26,15,14,66
+2026-12-29,paris,duperre-paris,apartment,2800,M11,M12,66,26,26,66,40,0,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M10,M14,37,49,37,49,0,12,17,66
+2026-12-29,paris,duperre-paris,apartment,2800,M11,M14,66,49,49,66,17,0,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M1,M2,54,51,39,66,15,12,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M10,M2,37,51,22,66,15,29,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M11,M2,66,51,51,66,15,0,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M14,M2,49,51,34,66,15,17,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M1,M3,54,66,54,66,0,12,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M10,M3,37,66,37,66,0,29,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M11,M3,66,66,66,66,0,0,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M12,M3,26,66,26,66,0,40,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M14,M3,49,66,49,66,0,17,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M2,M3,51,66,51,66,0,15,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M1,M7bis,54,27,15,66,39,12,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M11,M7bis,66,27,27,66,39,0,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M12,M7bis,26,27,15,38,11,12,28,66
+2026-12-29,paris,duperre-paris,apartment,2800,M14,M7bis,49,27,10,66,39,17,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M2,M7bis,51,27,27,51,24,0,15,66
+2026-12-29,paris,duperre-paris,apartment,2800,M3,M7bis,66,27,27,66,39,0,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M1,M8,54,66,54,66,0,12,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M10,M8,37,66,37,66,0,29,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M11,M8,66,66,66,66,0,0,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M12,M8,26,66,26,66,0,40,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M14,M8,49,66,49,66,0,17,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M2,M8,51,66,51,66,0,15,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M3,M8,66,66,66,66,0,0,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M7bis,M8,27,66,27,66,0,39,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M1,M9,54,66,54,66,0,12,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M10,M9,37,66,37,66,0,29,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M11,M9,66,66,66,66,0,0,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M12,M9,26,66,26,66,0,40,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M14,M9,49,66,49,66,0,17,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M2,M9,51,66,51,66,0,15,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M3,M9,66,66,66,66,0,0,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M7bis,M9,27,66,27,66,0,39,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M8,M9,66,66,66,66,0,0,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M10,RER A,37,55,37,55,0,18,11,66
+2026-12-29,paris,duperre-paris,apartment,2800,M11,RER A,66,55,55,66,11,0,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M2,RER A,51,55,40,66,11,15,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M3,RER A,66,55,55,66,11,0,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M7bis,RER A,27,55,16,66,11,39,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M8,RER A,66,55,55,66,11,0,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M9,RER A,66,55,55,66,11,0,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M11,RER B,66,55,55,66,11,0,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M12,RER B,26,55,26,55,0,29,11,66
+2026-12-29,paris,duperre-paris,apartment,2800,M2,RER B,51,55,40,66,11,15,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M3,RER B,66,55,55,66,11,0,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M8,RER B,66,55,55,66,11,0,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M9,RER B,66,55,55,66,11,0,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M1,RER C,54,40,40,54,14,0,12,66
+2026-12-29,paris,duperre-paris,apartment,2800,M11,RER C,66,40,40,66,26,0,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M12,RER C,26,40,16,50,10,24,16,66
+2026-12-29,paris,duperre-paris,apartment,2800,M2,RER C,51,40,25,66,26,15,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M3,RER C,66,40,40,66,26,0,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M8,RER C,66,40,40,66,26,0,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M9,RER C,66,40,40,66,26,0,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,RER A,RER C,55,40,40,55,15,0,11,66
+2026-12-29,paris,duperre-paris,apartment,2800,M11,RER E,66,26,26,66,40,0,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M3,RER E,66,26,26,66,40,0,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M8,RER E,66,26,26,66,40,0,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,M9,RER E,66,26,26,66,40,0,0,66
+2026-12-29,paris,duperre-paris,apartment,2800,RER C,RER E,40,26,11,55,29,15,11,66
+2026-12-29,paris,duperre-paris,apartment,3500,M1,M10,88,51,51,88,37,0,14,102
+2026-12-29,paris,duperre-paris,apartment,3500,M1,M11,88,102,88,102,0,14,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M10,M11,51,102,51,102,0,51,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M10,M12,51,47,16,82,35,31,20,102
+2026-12-29,paris,duperre-paris,apartment,3500,M11,M12,102,47,47,102,55,0,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M11,M13,102,17,17,102,85,0,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M12,M13,47,17,17,47,30,0,55,102
+2026-12-29,paris,duperre-paris,apartment,3500,M10,M14,51,81,51,81,0,30,21,102
+2026-12-29,paris,duperre-paris,apartment,3500,M11,M14,102,81,81,102,21,0,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M13,M14,17,81,17,81,0,64,21,102
+2026-12-29,paris,duperre-paris,apartment,3500,M1,M2,88,79,65,102,23,14,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M10,M2,51,79,28,102,23,51,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M11,M2,102,79,79,102,23,0,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M12,M2,47,79,37,89,10,42,13,102
+2026-12-29,paris,duperre-paris,apartment,3500,M14,M2,81,79,58,102,23,21,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M1,M3,88,102,88,102,0,14,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M10,M3,51,102,51,102,0,51,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M11,M3,102,102,102,102,0,0,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M12,M3,47,102,47,102,0,55,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M13,M3,17,102,17,102,0,85,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M14,M3,81,102,81,102,0,21,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M2,M3,79,102,79,102,0,23,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M1,M7bis,88,47,33,102,55,14,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M11,M7bis,102,47,47,102,55,0,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M12,M7bis,47,47,31,63,16,16,39,102
+2026-12-29,paris,duperre-paris,apartment,3500,M14,M7bis,81,47,26,102,55,21,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M2,M7bis,79,47,47,79,32,0,23,102
+2026-12-29,paris,duperre-paris,apartment,3500,M3,M7bis,102,47,47,102,55,0,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M1,M8,88,102,88,102,0,14,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M10,M8,51,102,51,102,0,51,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M11,M8,102,102,102,102,0,0,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M12,M8,47,102,47,102,0,55,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M13,M8,17,102,17,102,0,85,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M14,M8,81,102,81,102,0,21,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M2,M8,79,102,79,102,0,23,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M3,M8,102,102,102,102,0,0,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M7bis,M8,47,102,47,102,0,55,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M1,M9,88,102,88,102,0,14,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M10,M9,51,102,51,102,0,51,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M11,M9,102,102,102,102,0,0,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M12,M9,47,102,47,102,0,55,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M13,M9,17,102,17,102,0,85,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M14,M9,81,102,81,102,0,21,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M2,M9,79,102,79,102,0,23,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M3,M9,102,102,102,102,0,0,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M7bis,M9,47,102,47,102,0,55,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M8,M9,102,102,102,102,0,0,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M10,RER A,51,90,51,90,0,39,12,102
+2026-12-29,paris,duperre-paris,apartment,3500,M11,RER A,102,90,90,102,12,0,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M13,RER A,17,90,17,90,0,73,12,102
+2026-12-29,paris,duperre-paris,apartment,3500,M2,RER A,79,90,67,102,12,23,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M3,RER A,102,90,90,102,12,0,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M7bis,RER A,47,90,35,102,12,55,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M8,RER A,102,90,90,102,12,0,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M9,RER A,102,90,90,102,12,0,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M11,RER B,102,88,88,102,14,0,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M12,RER B,47,88,47,88,0,41,14,102
+2026-12-29,paris,duperre-paris,apartment,3500,M13,RER B,17,88,17,88,0,71,14,102
+2026-12-29,paris,duperre-paris,apartment,3500,M2,RER B,79,88,65,102,14,23,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M3,RER B,102,88,88,102,14,0,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M8,RER B,102,88,88,102,14,0,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M9,RER B,102,88,88,102,14,0,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M1,RER C,88,61,61,88,27,0,14,102
+2026-12-29,paris,duperre-paris,apartment,3500,M11,RER C,102,61,61,102,41,0,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M12,RER C,47,61,28,80,19,33,22,102
+2026-12-29,paris,duperre-paris,apartment,3500,M14,RER C,81,61,61,81,20,0,21,102
+2026-12-29,paris,duperre-paris,apartment,3500,M2,RER C,79,61,38,102,41,23,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M3,RER C,102,61,61,102,41,0,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M8,RER C,102,61,61,102,41,0,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M9,RER C,102,61,61,102,41,0,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,RER A,RER C,90,61,61,90,29,0,12,102
+2026-12-29,paris,duperre-paris,apartment,3500,M11,RER E,102,47,47,102,55,0,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M13,RER E,17,47,17,47,0,30,55,102
+2026-12-29,paris,duperre-paris,apartment,3500,M3,RER E,102,47,47,102,55,0,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M8,RER E,102,47,47,102,55,0,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,M9,RER E,102,47,47,102,55,0,0,102
+2026-12-29,paris,duperre-paris,apartment,3500,RER C,RER E,61,47,22,86,39,25,16,102
+2026-12-29,paris,duperre-paris,apartment,,M1,M10,194,112,112,194,82,0,16,210
+2026-12-29,paris,duperre-paris,apartment,,M1,M11,194,210,194,210,0,16,0,210
+2026-12-29,paris,duperre-paris,apartment,,M10,M11,112,210,112,210,0,98,0,210
+2026-12-29,paris,duperre-paris,apartment,,M10,M12,112,117,45,184,67,72,26,210
+2026-12-29,paris,duperre-paris,apartment,,M11,M12,210,117,117,210,93,0,0,210
+2026-12-29,paris,duperre-paris,apartment,,M10,M13,112,36,13,135,99,23,75,210
+2026-12-29,paris,duperre-paris,apartment,,M11,M13,210,36,36,210,174,0,0,210
+2026-12-29,paris,duperre-paris,apartment,,M12,M13,117,36,36,117,81,0,93,210
+2026-12-29,paris,duperre-paris,apartment,,M10,M14,112,186,112,186,0,74,24,210
+2026-12-29,paris,duperre-paris,apartment,,M11,M14,210,186,186,210,24,0,0,210
+2026-12-29,paris,duperre-paris,apartment,,M13,M14,36,186,36,186,0,150,24,210
+2026-12-29,paris,duperre-paris,apartment,,M1,M2,194,151,135,210,59,16,0,210
+2026-12-29,paris,duperre-paris,apartment,,M10,M2,112,151,53,210,59,98,0,210
+2026-12-29,paris,duperre-paris,apartment,,M11,M2,210,151,151,210,59,0,0,210
+2026-12-29,paris,duperre-paris,apartment,,M12,M2,117,151,85,183,32,66,27,210
+2026-12-29,paris,duperre-paris,apartment,,M14,M2,186,151,127,210,59,24,0,210
+2026-12-29,paris,duperre-paris,apartment,,M1,M6,194,19,19,194,175,0,16,210
+2026-12-29,paris,duperre-paris,apartment,,M11,M6,210,19,19,210,191,0,0,210
+2026-12-29,paris,duperre-paris,apartment,,M13,M6,36,19,0,55,36,19,155,210
+2026-12-29,paris,duperre-paris,apartment,,M14,M6,186,19,19,186,167,0,24,210
+2026-12-29,paris,duperre-paris,apartment,,M1,M7bis,194,93,77,210,117,16,0,210
+2026-12-29,paris,duperre-paris,apartment,,M11,M7bis,210,93,93,210,117,0,0,210
+2026-12-29,paris,duperre-paris,apartment,,M12,M7bis,117,93,74,136,43,19,74,210
+2026-12-29,paris,duperre-paris,apartment,,M13,M7bis,36,93,19,110,17,74,100,210
+2026-12-29,paris,duperre-paris,apartment,,M14,M7bis,186,93,69,210,117,24,0,210
+2026-12-29,paris,duperre-paris,apartment,,M2,M7bis,151,93,93,151,58,0,59,210
+2026-12-29,paris,duperre-paris,apartment,,M6,M7bis,19,93,0,112,19,93,98,210
+2026-12-29,paris,duperre-paris,apartment,,M10,RER A,112,195,112,195,0,83,15,210
+2026-12-29,paris,duperre-paris,apartment,,M11,RER A,210,195,195,210,15,0,0,210
+2026-12-29,paris,duperre-paris,apartment,,M13,RER A,36,195,36,195,0,159,15,210
+2026-12-29,paris,duperre-paris,apartment,,M2,RER A,151,195,136,210,15,59,0,210
+2026-12-29,paris,duperre-paris,apartment,,M6,RER A,19,195,19,195,0,176,15,210
+2026-12-29,paris,duperre-paris,apartment,,M7bis,RER A,93,195,78,210,15,117,0,210
+2026-12-29,paris,duperre-paris,apartment,,M11,RER B,210,192,192,210,18,0,0,210
+2026-12-29,paris,duperre-paris,apartment,,M12,RER B,117,192,117,192,0,75,18,210
+2026-12-29,paris,duperre-paris,apartment,,M13,RER B,36,192,36,192,0,156,18,210
+2026-12-29,paris,duperre-paris,apartment,,M2,RER B,151,192,133,210,18,59,0,210
+2026-12-29,paris,duperre-paris,apartment,,M1,RER C,194,141,141,194,53,0,16,210
+2026-12-29,paris,duperre-paris,apartment,,M11,RER C,210,141,141,210,69,0,0,210
+2026-12-29,paris,duperre-paris,apartment,,M12,RER C,117,141,78,180,39,63,30,210
+2026-12-29,paris,duperre-paris,apartment,,M13,RER C,36,141,18,159,18,123,51,210
+2026-12-29,paris,duperre-paris,apartment,,M14,RER C,186,141,141,186,45,0,24,210
+2026-12-29,paris,duperre-paris,apartment,,M2,RER C,151,141,82,210,69,59,0,210
+2026-12-29,paris,duperre-paris,apartment,,M7bis,RER C,93,141,36,198,57,105,12,210
+2026-12-29,paris,duperre-paris,apartment,,RER A,RER C,195,141,141,195,54,0,15,210
+2026-12-29,paris,duperre-paris,apartment,,M10,RER E,112,99,18,193,94,81,17,210
+2026-12-29,paris,duperre-paris,apartment,,M11,RER E,210,99,99,210,111,0,0,210
+2026-12-29,paris,duperre-paris,apartment,,M14,RER E,186,99,85,200,101,14,10,210
+2026-12-29,paris,duperre-paris,apartment,,M6,RER E,19,99,0,118,19,99,92,210
+2026-12-29,paris,duperre-paris,apartment,,M7bis,RER E,93,99,82,110,11,17,100,210
+2026-12-29,paris,duperre-paris,apartment,,RER C,RER E,141,99,52,188,89,47,22,210
+2026-12-29,paris,louvre-rohan,studio,1500,M1,M11,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M1,M14,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M11,M14,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M1,M3,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M11,M3,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M14,M3,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M1,M4,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M11,M4,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M14,M4,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M3,M4,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M1,M7,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M11,M7,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M14,M7,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M3,M7,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M4,M7,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M1,M8,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M11,M8,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M14,M8,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M3,M8,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M4,M8,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M7,M8,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M1,M9,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M11,M9,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M14,M9,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M3,M9,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M4,M9,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M7,M9,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M8,M9,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M1,RER A,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M11,RER A,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M14,RER A,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M3,RER A,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M4,RER A,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M7,RER A,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M8,RER A,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M9,RER A,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M1,RER B,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M11,RER B,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M14,RER B,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M3,RER B,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M4,RER B,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M7,RER B,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M8,RER B,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M9,RER B,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,RER A,RER B,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M1,RER D,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M11,RER D,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M14,RER D,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M3,RER D,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M4,RER D,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M7,RER D,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M8,RER D,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,M9,RER D,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,RER A,RER D,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1500,RER B,RER D,12,12,12,12,0,0,0,12
+2026-12-29,paris,louvre-rohan,studio,1750,M1,M10,29,18,18,29,11,0,0,29
+2026-12-29,paris,louvre-rohan,studio,1750,M1,M14,29,29,29,29,0,0,0,29
+2026-12-29,paris,louvre-rohan,studio,1750,M10,M14,18,29,18,29,0,11,0,29
+2026-12-29,paris,louvre-rohan,studio,1750,M1,M2,29,17,17,29,12,0,0,29
+2026-12-29,paris,louvre-rohan,studio,1750,M14,M2,29,17,17,29,12,0,0,29
+2026-12-29,paris,louvre-rohan,studio,1750,M1,M3,29,29,29,29,0,0,0,29
+2026-12-29,paris,louvre-rohan,studio,1750,M10,M3,18,29,18,29,0,11,0,29
+2026-12-29,paris,louvre-rohan,studio,1750,M14,M3,29,29,29,29,0,0,0,29
+2026-12-29,paris,louvre-rohan,studio,1750,M2,M3,17,29,17,29,0,12,0,29
+2026-12-29,paris,louvre-rohan,studio,1750,M1,M7,29,29,29,29,0,0,0,29
+2026-12-29,paris,louvre-rohan,studio,1750,M10,M7,18,29,18,29,0,11,0,29
+2026-12-29,paris,louvre-rohan,studio,1750,M14,M7,29,29,29,29,0,0,0,29
+2026-12-29,paris,louvre-rohan,studio,1750,M2,M7,17,29,17,29,0,12,0,29
+2026-12-29,paris,louvre-rohan,studio,1750,M3,M7,29,29,29,29,0,0,0,29
+2026-12-29,paris,louvre-rohan,studio,1750,M1,M8,29,29,29,29,0,0,0,29
+2026-12-29,paris,louvre-rohan,studio,1750,M10,M8,18,29,18,29,0,11,0,29
+2026-12-29,paris,louvre-rohan,studio,1750,M14,M8,29,29,29,29,0,0,0,29
+2026-12-29,paris,louvre-rohan,studio,1750,M2,M8,17,29,17,29,0,12,0,29
+2026-12-29,paris,louvre-rohan,studio,1750,M3,M8,29,29,29,29,0,0,0,29
+2026-12-29,paris,louvre-rohan,studio,1750,M7,M8,29,29,29,29,0,0,0,29
+2026-12-29,paris,louvre-rohan,studio,1750,M1,RER A,29,29,29,29,0,0,0,29
+2026-12-29,paris,louvre-rohan,studio,1750,M10,RER A,18,29,18,29,0,11,0,29
+2026-12-29,paris,louvre-rohan,studio,1750,M14,RER A,29,29,29,29,0,0,0,29
+2026-12-29,paris,louvre-rohan,studio,1750,M2,RER A,17,29,17,29,0,12,0,29
+2026-12-29,paris,louvre-rohan,studio,1750,M3,RER A,29,29,29,29,0,0,0,29
+2026-12-29,paris,louvre-rohan,studio,1750,M7,RER A,29,29,29,29,0,0,0,29
+2026-12-29,paris,louvre-rohan,studio,1750,M8,RER A,29,29,29,29,0,0,0,29
+2026-12-29,paris,louvre-rohan,studio,1750,M1,RER E,29,12,12,29,17,0,0,29
+2026-12-29,paris,louvre-rohan,studio,1750,M14,RER E,29,12,12,29,17,0,0,29
+2026-12-29,paris,louvre-rohan,studio,1750,M3,RER E,29,12,12,29,17,0,0,29
+2026-12-29,paris,louvre-rohan,studio,1750,M7,RER E,29,12,12,29,17,0,0,29
+2026-12-29,paris,louvre-rohan,studio,1750,M8,RER E,29,12,12,29,17,0,0,29
+2026-12-29,paris,louvre-rohan,studio,1750,RER A,RER E,29,12,12,29,17,0,0,29
+2026-12-29,paris,louvre-rohan,studio,2000,M12,M13,31,14,14,31,17,0,13,44
+2026-12-29,paris,louvre-rohan,studio,2000,M10,M7,30,44,30,44,0,14,0,44
+2026-12-29,paris,louvre-rohan,studio,2000,M12,M7,31,44,31,44,0,13,0,44
+2026-12-29,paris,louvre-rohan,studio,2000,M13,M7,14,44,14,44,0,30,0,44
+2026-12-29,paris,louvre-rohan,studio,2000,M2,M7,25,44,25,44,0,19,0,44
+2026-12-29,paris,louvre-rohan,studio,2000,M2,M7bis,25,10,10,25,15,0,19,44
+2026-12-29,paris,louvre-rohan,studio,2000,M7,M7bis,44,10,10,44,34,0,0,44
+2026-12-29,paris,louvre-rohan,studio,2000,M10,M8,30,44,30,44,0,14,0,44
+2026-12-29,paris,louvre-rohan,studio,2000,M12,M8,31,44,31,44,0,13,0,44
+2026-12-29,paris,louvre-rohan,studio,2000,M13,M8,14,44,14,44,0,30,0,44
+2026-12-29,paris,louvre-rohan,studio,2000,M2,M8,25,44,25,44,0,19,0,44
+2026-12-29,paris,louvre-rohan,studio,2000,M7,M8,44,44,44,44,0,0,0,44
+2026-12-29,paris,louvre-rohan,studio,2000,M7bis,M8,10,44,10,44,0,34,0,44
+2026-12-29,paris,louvre-rohan,studio,2000,M7,RER E,44,18,18,44,26,0,0,44
+2026-12-29,paris,louvre-rohan,studio,2000,M8,RER E,44,18,18,44,26,0,0,44
+2026-12-29,paris,louvre-rohan,studio,,M11,M12,61,52,40,73,21,12,0,73
+2026-12-29,paris,louvre-rohan,studio,,M10,M13,51,31,19,63,32,12,10,73
+2026-12-29,paris,louvre-rohan,studio,,M11,M13,61,31,19,73,42,12,0,73
+2026-12-29,paris,louvre-rohan,studio,,M12,M13,52,31,31,52,21,0,21,73
+2026-12-29,paris,louvre-rohan,studio,,M13,M2,31,35,16,50,15,19,23,73
+2026-12-29,paris,louvre-rohan,studio,,M12,M5,52,53,32,73,20,21,0,73
+2026-12-29,paris,louvre-rohan,studio,,M13,M5,31,53,11,73,20,42,0,73
+2026-12-29,paris,louvre-rohan,studio,,M12,M6,52,17,17,52,35,0,21,73
+2026-12-29,paris,louvre-rohan,studio,,M2,M7bis,35,16,16,35,19,0,38,73
+2026-12-29,paris,louvre-rohan,studio,,M5,M7bis,53,16,16,53,37,0,20,73
+2026-12-29,paris,louvre-rohan,studio,,M6,M7bis,17,16,0,33,17,16,40,73
+2026-12-29,paris,louvre-rohan,studio,,M10,M8,51,73,51,73,0,22,0,73
+2026-12-29,paris,louvre-rohan,studio,,M11,M8,61,73,61,73,0,12,0,73
+2026-12-29,paris,louvre-rohan,studio,,M12,M8,52,73,52,73,0,21,0,73
+2026-12-29,paris,louvre-rohan,studio,,M13,M8,31,73,31,73,0,42,0,73
+2026-12-29,paris,louvre-rohan,studio,,M2,M8,35,73,35,73,0,38,0,73
+2026-12-29,paris,louvre-rohan,studio,,M5,M8,53,73,53,73,0,20,0,73
+2026-12-29,paris,louvre-rohan,studio,,M6,M8,17,73,17,73,0,56,0,73
+2026-12-29,paris,louvre-rohan,studio,,M7bis,M8,16,73,16,73,0,57,0,73
+2026-12-29,paris,louvre-rohan,studio,,M13,RER E,31,30,19,42,12,11,31,73
+2026-12-29,paris,louvre-rohan,studio,,M7bis,RER E,16,30,16,30,0,14,43,73
+2026-12-29,paris,louvre-rohan,studio,,M8,RER E,73,30,30,73,43,0,0,73
+2026-12-29,paris,louvre-rohan,apartment,2200,M13,M14,10,20,10,20,0,10,0,20
+2026-12-29,paris,louvre-rohan,apartment,2200,M13,M7,10,20,10,20,0,10,0,20
+2026-12-29,paris,louvre-rohan,apartment,2200,M14,M7,20,20,20,20,0,0,0,20
+2026-12-29,paris,louvre-rohan,apartment,2200,M13,M8,10,20,10,20,0,10,0,20
+2026-12-29,paris,louvre-rohan,apartment,2200,M14,M8,20,20,20,20,0,0,0,20
+2026-12-29,paris,louvre-rohan,apartment,2200,M7,M8,20,20,20,20,0,0,0,20
+2026-12-29,paris,louvre-rohan,apartment,2200,M13,RER A,10,20,10,20,0,10,0,20
+2026-12-29,paris,louvre-rohan,apartment,2200,M14,RER A,20,20,20,20,0,0,0,20
+2026-12-29,paris,louvre-rohan,apartment,2200,M7,RER A,20,20,20,20,0,0,0,20
+2026-12-29,paris,louvre-rohan,apartment,2200,M8,RER A,20,20,20,20,0,0,0,20
+2026-12-29,paris,louvre-rohan,apartment,2800,M10,M12,35,35,21,49,14,14,0,49
+2026-12-29,paris,louvre-rohan,apartment,2800,M12,M13,35,23,23,35,12,0,14,49
+2026-12-29,paris,louvre-rohan,apartment,2800,M10,M2,35,28,14,49,21,14,0,49
+2026-12-29,paris,louvre-rohan,apartment,2800,M12,M5,35,35,21,49,14,14,0,49
+2026-12-29,paris,louvre-rohan,apartment,2800,M12,M7bis,35,10,10,35,25,0,14,49
+2026-12-29,paris,louvre-rohan,apartment,2800,M2,M7bis,28,10,10,28,18,0,21,49
+2026-12-29,paris,louvre-rohan,apartment,2800,M5,M7bis,35,10,10,35,25,0,14,49
+2026-12-29,paris,louvre-rohan,apartment,2800,M10,M8,35,49,35,49,0,14,0,49
+2026-12-29,paris,louvre-rohan,apartment,2800,M12,M8,35,49,35,49,0,14,0,49
+2026-12-29,paris,louvre-rohan,apartment,2800,M13,M8,23,49,23,49,0,26,0,49
+2026-12-29,paris,louvre-rohan,apartment,2800,M2,M8,28,49,28,49,0,21,0,49
+2026-12-29,paris,louvre-rohan,apartment,2800,M5,M8,35,49,35,49,0,14,0,49
+2026-12-29,paris,louvre-rohan,apartment,2800,M7bis,M8,10,49,10,49,0,39,0,49
+2026-12-29,paris,louvre-rohan,apartment,2800,M12,RER E,35,23,23,35,12,0,14,49
+2026-12-29,paris,louvre-rohan,apartment,2800,M7bis,RER E,10,23,10,23,0,13,26,49
+2026-12-29,paris,louvre-rohan,apartment,2800,M8,RER E,49,23,23,49,26,0,0,49
+2026-12-29,paris,louvre-rohan,apartment,3500,M11,M12,79,73,60,92,19,13,0,92
+2026-12-29,paris,louvre-rohan,apartment,3500,M10,M13,58,49,29,78,29,20,14,92
+2026-12-29,paris,louvre-rohan,apartment,3500,M11,M13,79,49,36,92,43,13,0,92
+2026-12-29,paris,louvre-rohan,apartment,3500,M12,M13,73,49,49,73,24,0,19,92
+2026-12-29,paris,louvre-rohan,apartment,3500,M10,M2,58,54,20,92,38,34,0,92
+2026-12-29,paris,louvre-rohan,apartment,3500,M13,M2,49,54,29,74,20,25,18,92
+2026-12-29,paris,louvre-rohan,apartment,3500,M12,M5,73,62,43,92,30,19,0,92
+2026-12-29,paris,louvre-rohan,apartment,3500,M13,M5,49,62,19,92,30,43,0,92
+2026-12-29,paris,louvre-rohan,apartment,3500,M2,M5,54,62,41,75,13,21,17,92
+2026-12-29,paris,louvre-rohan,apartment,3500,M12,M6,73,21,21,73,52,0,19,92
+2026-12-29,paris,louvre-rohan,apartment,3500,M13,M7bis,49,25,10,64,39,15,28,92
+2026-12-29,paris,louvre-rohan,apartment,3500,M2,M7bis,54,25,25,54,29,0,38,92
+2026-12-29,paris,louvre-rohan,apartment,3500,M5,M7bis,62,25,25,62,37,0,30,92
+2026-12-29,paris,louvre-rohan,apartment,3500,M6,M7bis,21,25,0,46,21,25,46,92
+2026-12-29,paris,louvre-rohan,apartment,3500,M10,M9,58,79,45,92,13,34,0,92
+2026-12-29,paris,louvre-rohan,apartment,3500,M12,M9,73,79,60,92,13,19,0,92
+2026-12-29,paris,louvre-rohan,apartment,3500,M2,M9,54,79,54,79,0,25,13,92
+2026-12-29,paris,louvre-rohan,apartment,3500,M7bis,M9,25,79,25,79,0,54,13,92
+2026-12-29,paris,louvre-rohan,apartment,3500,M10,RER C,58,77,58,77,0,19,15,92
+2026-12-29,paris,louvre-rohan,apartment,3500,M12,RER C,73,77,58,92,15,19,0,92
+2026-12-29,paris,louvre-rohan,apartment,3500,M2,RER C,54,77,39,92,15,38,0,92
+2026-12-29,paris,louvre-rohan,apartment,3500,M6,RER C,21,77,21,77,0,56,15,92
+2026-12-29,paris,louvre-rohan,apartment,3500,M9,RER C,79,77,64,92,15,13,0,92
+2026-12-29,paris,louvre-rohan,apartment,3500,M12,RER D,73,82,63,92,10,19,0,92
+2026-12-29,paris,louvre-rohan,apartment,3500,M13,RER D,49,82,39,92,10,43,0,92
+2026-12-29,paris,louvre-rohan,apartment,3500,M5,RER D,62,82,62,82,0,20,10,92
+2026-12-29,paris,louvre-rohan,apartment,3500,M7bis,RER D,25,82,25,82,0,57,10,92
+2026-12-29,paris,louvre-rohan,apartment,3500,M10,RER E,58,49,15,92,43,34,0,92
+2026-12-29,paris,louvre-rohan,apartment,3500,M13,RER E,49,49,33,65,16,16,27,92
+2026-12-29,paris,louvre-rohan,apartment,3500,M5,RER E,62,49,35,76,27,14,16,92
+2026-12-29,paris,louvre-rohan,apartment,3500,M7bis,RER E,25,49,25,49,0,24,43,92
+2026-12-29,paris,louvre-rohan,apartment,3500,M9,RER E,79,49,49,79,30,0,13,92
+2026-12-29,paris,louvre-rohan,apartment,3500,RER C,RER E,77,49,34,92,43,15,0,92
+2026-12-29,paris,louvre-rohan,apartment,,M1,M11,257,203,203,257,54,0,13,270
+2026-12-29,paris,louvre-rohan,apartment,,M10,M11,170,203,138,235,32,65,35,270
+2026-12-29,paris,louvre-rohan,apartment,,M1,M12,257,231,218,270,39,13,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M11,M12,203,231,164,270,39,67,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M1,M13,257,159,146,270,111,13,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M10,M13,170,159,100,229,70,59,41,270
+2026-12-29,paris,louvre-rohan,apartment,,M11,M13,203,159,92,270,111,67,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M12,M13,231,159,159,231,72,0,39,270
+2026-12-29,paris,louvre-rohan,apartment,,M10,M14,170,247,147,270,23,100,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M12,M14,231,247,208,270,23,39,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M13,M14,159,247,136,270,23,111,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M10,M2,170,146,46,270,124,100,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M11,M2,203,146,111,238,92,35,32,270
+2026-12-29,paris,louvre-rohan,apartment,,M12,M2,231,146,127,250,104,19,20,270
+2026-12-29,paris,louvre-rohan,apartment,,M13,M2,159,146,81,224,78,65,46,270
+2026-12-29,paris,louvre-rohan,apartment,,M14,M2,247,146,146,247,101,0,23,270
+2026-12-29,paris,louvre-rohan,apartment,,M10,M3,170,231,131,270,39,100,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M11,M3,203,231,192,242,11,39,28,270
+2026-12-29,paris,louvre-rohan,apartment,,M12,M3,231,231,192,270,39,39,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M14,M3,247,231,231,247,16,0,23,270
+2026-12-29,paris,louvre-rohan,apartment,,M2,M3,146,231,146,231,0,85,39,270
+2026-12-29,paris,louvre-rohan,apartment,,M1,M4,257,253,240,270,17,13,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M10,M4,170,253,170,253,0,83,17,270
+2026-12-29,paris,louvre-rohan,apartment,,M11,M4,203,253,203,253,0,50,17,270
+2026-12-29,paris,louvre-rohan,apartment,,M12,M4,231,253,214,270,17,39,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M13,M4,159,253,142,270,17,111,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M14,M4,247,253,230,270,17,23,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M2,M4,146,253,129,270,17,124,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M3,M4,231,253,214,270,17,39,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M10,M5,170,154,78,246,92,76,24,270
+2026-12-29,paris,louvre-rohan,apartment,,M11,M5,203,154,141,216,62,13,54,270
+2026-12-29,paris,louvre-rohan,apartment,,M12,M5,231,154,115,270,116,39,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M14,M5,247,154,154,247,93,0,23,270
+2026-12-29,paris,louvre-rohan,apartment,,M2,M5,146,154,104,196,42,50,74,270
+2026-12-29,paris,louvre-rohan,apartment,,M4,M5,253,154,154,253,99,0,17,270
+2026-12-29,paris,louvre-rohan,apartment,,M10,M6,170,79,67,182,103,12,88,270
+2026-12-29,paris,louvre-rohan,apartment,,M11,M6,203,79,36,246,167,43,24,270
+2026-12-29,paris,louvre-rohan,apartment,,M12,M6,231,79,79,231,152,0,39,270
+2026-12-29,paris,louvre-rohan,apartment,,M14,M6,247,79,56,270,191,23,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M2,M6,146,79,12,213,134,67,57,270
+2026-12-29,paris,louvre-rohan,apartment,,M3,M6,231,79,40,270,191,39,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M11,M7,203,260,203,260,0,57,10,270
+2026-12-29,paris,louvre-rohan,apartment,,M12,M7,231,260,221,270,10,39,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M13,M7,159,260,149,270,10,111,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M5,M7,154,260,154,260,0,106,10,270
+2026-12-29,paris,louvre-rohan,apartment,,M6,M7,79,260,69,270,10,191,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M13,M7bis,159,68,21,206,138,47,64,270
+2026-12-29,paris,louvre-rohan,apartment,,M14,M7bis,247,68,68,247,179,0,23,270
+2026-12-29,paris,louvre-rohan,apartment,,M2,M7bis,146,68,68,146,78,0,124,270
+2026-12-29,paris,louvre-rohan,apartment,,M3,M7bis,231,68,68,231,163,0,39,270
+2026-12-29,paris,louvre-rohan,apartment,,M4,M7bis,253,68,68,253,185,0,17,270
+2026-12-29,paris,louvre-rohan,apartment,,M5,M7bis,154,68,68,154,86,0,116,270
+2026-12-29,paris,louvre-rohan,apartment,,M6,M7bis,79,68,0,147,79,68,123,270
+2026-12-29,paris,louvre-rohan,apartment,,M7,M7bis,260,68,68,260,192,0,10,270
+2026-12-29,paris,louvre-rohan,apartment,,M10,M9,170,220,120,270,50,100,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M11,M9,203,220,173,250,30,47,20,270
+2026-12-29,paris,louvre-rohan,apartment,,M12,M9,231,220,181,270,50,39,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M2,M9,146,220,146,220,0,74,50,270
+2026-12-29,paris,louvre-rohan,apartment,,M4,M9,253,220,203,270,50,17,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M7bis,M9,68,220,68,220,0,152,50,270
+2026-12-29,paris,louvre-rohan,apartment,,M10,RER A,170,235,135,270,35,100,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M12,RER A,231,235,196,270,35,39,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M13,RER A,159,235,124,270,35,111,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M14,RER A,247,235,235,247,12,0,23,270
+2026-12-29,paris,louvre-rohan,apartment,,M2,RER A,146,235,146,235,0,89,35,270
+2026-12-29,paris,louvre-rohan,apartment,,M4,RER A,253,235,218,270,35,17,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M5,RER A,154,235,154,235,0,81,35,270
+2026-12-29,paris,louvre-rohan,apartment,,M6,RER A,79,235,44,270,35,191,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M7bis,RER A,68,235,68,235,0,167,35,270
+2026-12-29,paris,louvre-rohan,apartment,,M9,RER A,220,235,210,245,10,25,25,270
+2026-12-29,paris,louvre-rohan,apartment,,M1,RER B,257,241,228,270,29,13,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M11,RER B,203,241,203,241,0,38,29,270
+2026-12-29,paris,louvre-rohan,apartment,,M12,RER B,231,241,202,270,29,39,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M13,RER B,159,241,130,270,29,111,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M4,RER B,253,241,241,253,12,0,17,270
+2026-12-29,paris,louvre-rohan,apartment,,M6,RER B,79,241,61,259,18,180,11,270
+2026-12-29,paris,louvre-rohan,apartment,,M7bis,RER B,68,241,68,241,0,173,29,270
+2026-12-29,paris,louvre-rohan,apartment,,M9,RER B,220,241,191,270,29,50,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M10,RER C,170,226,170,226,0,56,44,270
+2026-12-29,paris,louvre-rohan,apartment,,M11,RER C,203,226,174,255,29,52,15,270
+2026-12-29,paris,louvre-rohan,apartment,,M13,RER C,159,226,127,258,32,99,12,270
+2026-12-29,paris,louvre-rohan,apartment,,M14,RER C,247,226,203,270,44,23,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M2,RER C,146,226,102,270,44,124,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M3,RER C,231,226,187,270,44,39,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M6,RER C,79,226,79,226,0,147,44,270
+2026-12-29,paris,louvre-rohan,apartment,,M7,RER C,260,226,216,270,44,10,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M7bis,RER C,68,226,36,258,32,190,12,270
+2026-12-29,paris,louvre-rohan,apartment,,M9,RER C,220,226,176,270,44,50,0,270
+2026-12-29,paris,louvre-rohan,apartment,,RER A,RER C,235,226,191,270,44,35,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M10,RER D,170,209,132,247,38,77,23,270
+2026-12-29,paris,louvre-rohan,apartment,,M12,RER D,231,209,170,270,61,39,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M13,RER D,159,209,98,270,61,111,0,270
+2026-12-29,paris,louvre-rohan,apartment,,M14,RER D,247,209,209,247,38,0,23,270
+2026-12-29,paris,louvre-rohan,apartment,,M2,RER D,146,209,123,232,23,86,38,270
+2026-12-29,paris,louvre-rohan,apartment,,M4,RER D,253,209,209,253,44,0,17,270
+2026-12-29,paris,louvre-rohan,apartment,,M6,RER D,79,209,30,258,49,179,12,270
+2026-12-29,paris,louvre-rohan,apartment,,M7,RER D,260,209,209,260,51,0,10,270
+2026-12-29,paris,louvre-rohan,apartment,,M7bis,RER D,68,209,68,209,0,141,61,270
+2026-12-29,paris,louvre-rohan,apartment,,M9,RER D,220,209,184,245,36,25,25,270
+2026-12-29,paris,louvre-rohan,apartment,,RER A,RER D,235,209,209,235,26,0,35,270
+2026-12-29,paris,louvre-rohan,apartment,,RER B,RER D,241,209,209,241,32,0,29,270
+2026-12-29,paris,louvre-rohan,apartment,,M11,RER E,203,135,100,238,103,35,32,270
+2026-12-29,paris,louvre-rohan,apartment,,M13,RER E,159,135,87,207,72,48,63,270
+2026-12-29,paris,louvre-rohan,apartment,,M14,RER E,247,135,135,247,112,0,23,270
+2026-12-29,paris,louvre-rohan,apartment,,M3,RER E,231,135,135,231,96,0,39,270
+2026-12-29,paris,louvre-rohan,apartment,,M5,RER E,154,135,92,197,62,43,73,270
+2026-12-29,paris,louvre-rohan,apartment,,M6,RER E,79,135,11,203,68,124,67,270
+2026-12-29,paris,louvre-rohan,apartment,,M7,RER E,260,135,135,260,125,0,10,270
+2026-12-29,paris,louvre-rohan,apartment,,M9,RER E,220,135,135,220,85,0,50,270
+2026-12-29,paris,louvre-rohan,apartment,,RER A,RER E,235,135,135,235,100,0,35,270
+2026-12-29,paris,louvre-rohan,apartment,,RER C,RER E,226,135,91,270,135,44,0,270
+2026-12-29,paris,louvre-rohan,apartment,,RER D,RER E,209,135,112,232,97,23,38,270
+2026-12-29,paris,sciences-po-paris,studio,1750,M10,M4,17,17,17,17,0,0,0,17
+2026-12-29,paris,sciences-po-paris,studio,1750,M10,RER C,17,17,17,17,0,0,0,17
+2026-12-29,paris,sciences-po-paris,studio,1750,M4,RER C,17,17,17,17,0,0,0,17
+2026-12-29,paris,sciences-po-paris,studio,2000,M10,M13,26,13,13,26,13,0,0,26
+2026-12-29,paris,sciences-po-paris,studio,2000,M10,M4,26,26,26,26,0,0,0,26
+2026-12-29,paris,sciences-po-paris,studio,2000,M13,M4,13,26,13,26,0,13,0,26
+2026-12-29,paris,sciences-po-paris,studio,2000,M10,M5,26,15,15,26,11,0,0,26
+2026-12-29,paris,sciences-po-paris,studio,2000,M4,M5,26,15,15,26,11,0,0,26
+2026-12-29,paris,sciences-po-paris,studio,2000,M10,M6,26,12,12,26,14,0,0,26
+2026-12-29,paris,sciences-po-paris,studio,2000,M4,M6,26,12,12,26,14,0,0,26
+2026-12-29,paris,sciences-po-paris,studio,2000,M10,RER C,26,26,26,26,0,0,0,26
+2026-12-29,paris,sciences-po-paris,studio,2000,M13,RER C,13,26,13,26,0,13,0,26
+2026-12-29,paris,sciences-po-paris,studio,2000,M4,RER C,26,26,26,26,0,0,0,26
+2026-12-29,paris,sciences-po-paris,studio,2000,M5,RER C,15,26,15,26,0,11,0,26
+2026-12-29,paris,sciences-po-paris,studio,2000,M6,RER C,12,26,12,26,0,14,0,26
+2026-12-29,paris,sciences-po-paris,studio,,M10,M11,46,31,31,46,15,0,0,46
+2026-12-29,paris,sciences-po-paris,studio,,M10,M13,46,29,29,46,17,0,0,46
+2026-12-29,paris,sciences-po-paris,studio,,M11,M13,31,29,14,46,17,15,0,46
+2026-12-29,paris,sciences-po-paris,studio,,M10,M14,46,31,31,46,15,0,0,46
+2026-12-29,paris,sciences-po-paris,studio,,M10,M3,46,28,28,46,18,0,0,46
+2026-12-29,paris,sciences-po-paris,studio,,M10,M5,46,22,22,46,24,0,0,46
+2026-12-29,paris,sciences-po-paris,studio,,M10,M6,46,25,25,46,21,0,0,46
+2026-12-29,paris,sciences-po-paris,studio,,M14,M6,31,25,10,46,21,15,0,46
+2026-12-29,paris,sciences-po-paris,studio,,M10,M7,46,35,35,46,11,0,0,46
+2026-12-29,paris,sciences-po-paris,studio,,M13,M7,29,35,18,46,11,17,0,46
+2026-12-29,paris,sciences-po-paris,studio,,M5,M7,22,35,22,35,0,13,11,46
+2026-12-29,paris,sciences-po-paris,studio,,M6,M7,25,35,14,46,11,21,0,46
+2026-12-29,paris,sciences-po-paris,studio,,M10,M9,46,33,33,46,13,0,0,46
+2026-12-29,paris,sciences-po-paris,studio,,M10,RER A,46,33,33,46,13,0,0,46
+2026-12-29,paris,sciences-po-paris,studio,,M6,RER A,25,33,12,46,13,21,0,46
+2026-12-29,paris,sciences-po-paris,studio,,M10,RER C,46,46,46,46,0,0,0,46
+2026-12-29,paris,sciences-po-paris,studio,,M11,RER C,31,46,31,46,0,15,0,46
+2026-12-29,paris,sciences-po-paris,studio,,M13,RER C,29,46,29,46,0,17,0,46
+2026-12-29,paris,sciences-po-paris,studio,,M14,RER C,31,46,31,46,0,15,0,46
+2026-12-29,paris,sciences-po-paris,studio,,M3,RER C,28,46,28,46,0,18,0,46
+2026-12-29,paris,sciences-po-paris,studio,,M5,RER C,22,46,22,46,0,24,0,46
+2026-12-29,paris,sciences-po-paris,studio,,M6,RER C,25,46,25,46,0,21,0,46
+2026-12-29,paris,sciences-po-paris,studio,,M7,RER C,35,46,35,46,0,11,0,46
+2026-12-29,paris,sciences-po-paris,studio,,M9,RER C,33,46,33,46,0,13,0,46
+2026-12-29,paris,sciences-po-paris,studio,,RER A,RER C,33,46,33,46,0,13,0,46
+2026-12-29,paris,sciences-po-paris,studio,,M10,RER D,46,30,30,46,16,0,0,46
+2026-12-29,paris,sciences-po-paris,studio,,RER C,RER D,46,30,30,46,16,0,0,46
+2026-12-29,paris,sciences-po-paris,apartment,2200,M10,M12,10,10,10,10,0,0,0,10
+2026-12-29,paris,sciences-po-paris,apartment,2200,M10,M4,10,10,10,10,0,0,0,10
+2026-12-29,paris,sciences-po-paris,apartment,2200,M12,M4,10,10,10,10,0,0,0,10
+2026-12-29,paris,sciences-po-paris,apartment,2200,M10,M8,10,10,10,10,0,0,0,10
+2026-12-29,paris,sciences-po-paris,apartment,2200,M12,M8,10,10,10,10,0,0,0,10
+2026-12-29,paris,sciences-po-paris,apartment,2200,M4,M8,10,10,10,10,0,0,0,10
+2026-12-29,paris,sciences-po-paris,apartment,2200,M10,RER B,10,10,10,10,0,0,0,10
+2026-12-29,paris,sciences-po-paris,apartment,2200,M12,RER B,10,10,10,10,0,0,0,10
+2026-12-29,paris,sciences-po-paris,apartment,2200,M4,RER B,10,10,10,10,0,0,0,10
+2026-12-29,paris,sciences-po-paris,apartment,2200,M8,RER B,10,10,10,10,0,0,0,10
+2026-12-29,paris,sciences-po-paris,apartment,2200,M10,RER C,10,10,10,10,0,0,0,10
+2026-12-29,paris,sciences-po-paris,apartment,2200,M12,RER C,10,10,10,10,0,0,0,10
+2026-12-29,paris,sciences-po-paris,apartment,2200,M4,RER C,10,10,10,10,0,0,0,10
+2026-12-29,paris,sciences-po-paris,apartment,2200,M8,RER C,10,10,10,10,0,0,0,10
+2026-12-29,paris,sciences-po-paris,apartment,2200,RER B,RER C,10,10,10,10,0,0,0,10
+2026-12-29,paris,sciences-po-paris,apartment,2800,M10,M13,29,19,19,29,10,0,0,29
+2026-12-29,paris,sciences-po-paris,apartment,2800,M10,M3,29,18,18,29,11,0,0,29
+2026-12-29,paris,sciences-po-paris,apartment,2800,M10,M5,29,14,14,29,15,0,0,29
+2026-12-29,paris,sciences-po-paris,apartment,2800,M10,M6,29,16,16,29,13,0,0,29
+2026-12-29,paris,sciences-po-paris,apartment,2800,M10,M9,29,17,17,29,12,0,0,29
+2026-12-29,paris,sciences-po-paris,apartment,2800,M10,RER D,29,18,18,29,11,0,0,29
+2026-12-29,paris,sciences-po-paris,apartment,3500,M11,M13,44,42,28,58,16,14,0,58
+2026-12-29,paris,sciences-po-paris,apartment,3500,M13,M14,42,43,27,58,15,16,0,58
+2026-12-29,paris,sciences-po-paris,apartment,3500,M11,M5,44,23,23,44,21,0,14,58
+2026-12-29,paris,sciences-po-paris,apartment,3500,M11,M6,44,35,21,58,23,14,0,58
+2026-12-29,paris,sciences-po-paris,apartment,3500,M14,M6,43,35,20,58,23,15,0,58
+2026-12-29,paris,sciences-po-paris,apartment,3500,M3,M6,36,35,13,58,23,22,0,58
+2026-12-29,paris,sciences-po-paris,apartment,3500,M13,M7,42,45,29,58,13,16,0,58
+2026-12-29,paris,sciences-po-paris,apartment,3500,M5,M7,23,45,23,45,0,22,13,58
+2026-12-29,paris,sciences-po-paris,apartment,3500,M6,M7,35,45,22,58,13,23,0,58
+2026-12-29,paris,sciences-po-paris,apartment,3500,M6,M9,35,34,11,58,24,23,0,58
+2026-12-29,paris,sciences-po-paris,apartment,3500,M6,RER A,35,42,19,58,16,23,0,58
+2026-12-29,paris,sciences-po-paris,apartment,3500,M6,RER D,35,39,16,58,19,23,0,58
+2026-12-29,paris,sciences-po-paris,apartment,3500,M11,RER E,44,13,13,44,31,0,14,58
+2026-12-29,paris,sciences-po-paris,apartment,3500,M13,RER E,42,13,13,42,29,0,16,58
+2026-12-29,paris,sciences-po-paris,apartment,3500,M14,RER E,43,13,13,43,30,0,15,58
+2026-12-29,paris,sciences-po-paris,apartment,3500,M3,RER E,36,13,13,36,23,0,22,58
+2026-12-29,paris,sciences-po-paris,apartment,3500,M6,RER E,35,13,0,48,35,13,10,58
+2026-12-29,paris,sciences-po-paris,apartment,3500,M7,RER E,45,13,13,45,32,0,13,58
+2026-12-29,paris,sciences-po-paris,apartment,3500,M9,RER E,34,13,13,34,21,0,24,58
+2026-12-29,paris,sciences-po-paris,apartment,3500,RER A,RER E,42,13,13,42,29,0,16,58
+2026-12-29,paris,sciences-po-paris,apartment,3500,RER D,RER E,39,13,13,39,26,0,19,58
+2026-12-29,paris,sciences-po-paris,apartment,,M1,M11,149,118,118,149,31,0,25,174
+2026-12-29,paris,sciences-po-paris,apartment,,M1,M12,149,164,139,174,10,25,0,174
+2026-12-29,paris,sciences-po-paris,apartment,,M11,M12,118,164,108,174,10,56,0,174
+2026-12-29,paris,sciences-po-paris,apartment,,M1,M13,149,135,110,174,39,25,0,174
+2026-12-29,paris,sciences-po-paris,apartment,,M11,M13,118,135,79,174,39,56,0,174
+2026-12-29,paris,sciences-po-paris,apartment,,M12,M13,164,135,135,164,29,0,10,174
+2026-12-29,paris,sciences-po-paris,apartment,,M1,M14,149,122,122,149,27,0,25,174
+2026-12-29,paris,sciences-po-paris,apartment,,M12,M14,164,122,112,174,52,10,0,174
+2026-12-29,paris,sciences-po-paris,apartment,,M13,M14,135,122,83,174,52,39,0,174
+2026-12-29,paris,sciences-po-paris,apartment,,M1,M2,149,28,28,149,121,0,25,174
+2026-12-29,paris,sciences-po-paris,apartment,,M12,M2,164,28,28,164,136,0,10,174
+2026-12-29,paris,sciences-po-paris,apartment,,M13,M2,135,28,28,135,107,0,39,174
+2026-12-29,paris,sciences-po-paris,apartment,,M1,M3,149,101,101,149,48,0,25,174
+2026-12-29,paris,sciences-po-paris,apartment,,M12,M3,164,101,91,174,73,10,0,174
+2026-12-29,paris,sciences-po-paris,apartment,,M14,M3,122,101,101,122,21,0,52,174
+2026-12-29,paris,sciences-po-paris,apartment,,M12,M5,164,57,47,174,117,10,0,174
+2026-12-29,paris,sciences-po-paris,apartment,,M3,M5,101,57,44,114,57,13,60,174
+2026-12-29,paris,sciences-po-paris,apartment,,M1,M6,149,101,76,174,73,25,0,174
+2026-12-29,paris,sciences-po-paris,apartment,,M12,M6,164,101,101,164,63,0,10,174
+2026-12-29,paris,sciences-po-paris,apartment,,M14,M6,122,101,49,174,73,52,0,174
+2026-12-29,paris,sciences-po-paris,apartment,,M3,M6,101,101,28,174,73,73,0,174
+2026-12-29,paris,sciences-po-paris,apartment,,M5,M6,57,101,15,143,42,86,31,174
+2026-12-29,paris,sciences-po-paris,apartment,,M1,M7,149,145,133,161,16,12,13,174
+2026-12-29,paris,sciences-po-paris,apartment,,M11,M7,118,145,118,145,0,27,29,174
+2026-12-29,paris,sciences-po-paris,apartment,,M12,M7,164,145,135,174,29,10,0,174
+2026-12-29,paris,sciences-po-paris,apartment,,M13,M7,135,145,106,174,29,39,0,174
+2026-12-29,paris,sciences-po-paris,apartment,,M3,M7,101,145,101,145,0,44,29,174
+2026-12-29,paris,sciences-po-paris,apartment,,M5,M7,57,145,57,145,0,88,29,174
+2026-12-29,paris,sciences-po-paris,apartment,,M6,M7,101,145,72,174,29,73,0,174
+2026-12-29,paris,sciences-po-paris,apartment,,M12,M8,164,158,148,174,16,10,0,174
+2026-12-29,paris,sciences-po-paris,apartment,,M2,M8,28,158,28,158,0,130,16,174
+2026-12-29,paris,sciences-po-paris,apartment,,M6,M8,101,158,85,174,16,73,0,174
+2026-12-29,paris,sciences-po-paris,apartment,,M11,M9,118,101,77,142,41,24,32,174
+2026-12-29,paris,sciences-po-paris,apartment,,M12,M9,164,101,91,174,73,10,0,174
+2026-12-29,paris,sciences-po-paris,apartment,,M13,M9,135,101,72,164,63,29,10,174
+2026-12-29,paris,sciences-po-paris,apartment,,M14,M9,122,101,88,135,34,13,39,174
+2026-12-29,paris,sciences-po-paris,apartment,,M2,M9,28,101,28,101,0,73,73,174
+2026-12-29,paris,sciences-po-paris,apartment,,M3,M9,101,101,82,120,19,19,54,174
+2026-12-29,paris,sciences-po-paris,apartment,,M5,M9,57,101,40,118,17,61,56,174
+2026-12-29,paris,sciences-po-paris,apartment,,M7,M9,145,101,86,160,59,15,14,174
+2026-12-29,paris,sciences-po-paris,apartment,,M8,M9,158,101,101,158,57,0,16,174
+2026-12-29,paris,sciences-po-paris,apartment,,M1,RER A,149,110,110,149,39,0,25,174
+2026-12-29,paris,sciences-po-paris,apartment,,M12,RER A,164,110,100,174,64,10,0,174
+2026-12-29,paris,sciences-po-paris,apartment,,M2,RER A,28,110,28,110,0,82,64,174
+2026-12-29,paris,sciences-po-paris,apartment,,M5,RER A,57,110,47,120,10,63,54,174
+2026-12-29,paris,sciences-po-paris,apartment,,M6,RER A,101,110,37,174,64,73,0,174
+2026-12-29,paris,sciences-po-paris,apartment,,M9,RER A,101,110,83,128,18,27,46,174
+2026-12-29,paris,sciences-po-paris,apartment,,M11,RER B,118,155,118,155,0,37,19,174
+2026-12-29,paris,sciences-po-paris,apartment,,M12,RER B,164,155,145,174,19,10,0,174
+2026-12-29,paris,sciences-po-paris,apartment,,M13,RER B,135,155,116,174,19,39,0,174
+2026-12-29,paris,sciences-po-paris,apartment,,M5,RER B,57,155,57,155,0,98,19,174
+2026-12-29,paris,sciences-po-paris,apartment,,M8,RER B,158,155,139,174,19,16,0,174
+2026-12-29,paris,sciences-po-paris,apartment,,M1,RER D,149,103,103,149,46,0,25,174
+2026-12-29,paris,sciences-po-paris,apartment,,M11,RER D,118,103,103,118,15,0,56,174
+2026-12-29,paris,sciences-po-paris,apartment,,M12,RER D,164,103,93,174,71,10,0,174
+2026-12-29,paris,sciences-po-paris,apartment,,M14,RER D,122,103,103,122,19,0,52,174
+2026-12-29,paris,sciences-po-paris,apartment,,M5,RER D,57,103,47,113,10,56,61,174
+2026-12-29,paris,sciences-po-paris,apartment,,M7,RER D,145,103,103,145,42,0,29,174
+2026-12-29,paris,sciences-po-paris,apartment,,M9,RER D,101,103,76,128,25,27,46,174
+2026-12-29,paris,sciences-po-paris,apartment,,RER B,RER D,155,103,103,155,52,0,19,174
+2026-12-29,paris,sciences-po-paris,apartment,,M1,RER E,149,35,35,149,114,0,25,174
+2026-12-29,paris,sciences-po-paris,apartment,,M12,RER E,164,35,35,164,129,0,10,174
+2026-12-29,paris,sciences-po-paris,apartment,,M14,RER E,122,35,35,122,87,0,52,174
+2026-12-29,paris,sciences-po-paris,apartment,,M3,RER E,101,35,35,101,66,0,73,174
+2026-12-29,paris,sciences-po-paris,apartment,,M5,RER E,57,35,12,80,45,23,94,174
+2026-12-29,paris,sciences-po-paris,apartment,,M6,RER E,101,35,0,136,101,35,38,174
+2026-12-29,paris,sciences-po-paris,apartment,,M7,RER E,145,35,35,145,110,0,29,174
+2026-12-29,paris,sciences-po-paris,apartment,,M8,RER E,158,35,35,158,123,0,16,174
+2026-12-29,paris,sciences-po-paris,apartment,,M9,RER E,101,35,35,101,66,0,73,174
+2026-12-29,paris,sciences-po-paris,apartment,,RER A,RER E,110,35,35,110,75,0,64,174
+2026-12-29,paris,sorbonne-jussieu,studio,1500,M1,M10,14,14,14,14,0,0,0,14
+2026-12-29,paris,sorbonne-jussieu,studio,1500,M1,M14,14,14,14,14,0,0,0,14
+2026-12-29,paris,sorbonne-jussieu,studio,1500,M10,M14,14,14,14,14,0,0,0,14
+2026-12-29,paris,sorbonne-jussieu,studio,1500,M1,M7,14,14,14,14,0,0,0,14
+2026-12-29,paris,sorbonne-jussieu,studio,1500,M10,M7,14,14,14,14,0,0,0,14
+2026-12-29,paris,sorbonne-jussieu,studio,1500,M14,M7,14,14,14,14,0,0,0,14
+2026-12-29,paris,sorbonne-jussieu,studio,1750,M10,M11,36,24,24,36,12,0,0,36
+2026-12-29,paris,sorbonne-jussieu,studio,1750,M10,M12,36,18,18,36,18,0,0,36
+2026-12-29,paris,sorbonne-jussieu,studio,1750,M10,M13,36,11,11,36,25,0,0,36
+2026-12-29,paris,sorbonne-jussieu,studio,1750,M10,M2,36,13,13,36,23,0,0,36
+2026-12-29,paris,sorbonne-jussieu,studio,1750,M13,M2,11,13,0,24,11,13,12,36
+2026-12-29,paris,sorbonne-jussieu,studio,1750,M10,M3,36,24,24,36,12,0,0,36
+2026-12-29,paris,sorbonne-jussieu,studio,1750,M2,M3,13,24,13,24,0,11,12,36
+2026-12-29,paris,sorbonne-jussieu,studio,1750,M10,M6,36,20,20,36,16,0,0,36
+2026-12-29,paris,sorbonne-jussieu,studio,1750,M10,M7,36,36,36,36,0,0,0,36
+2026-12-29,paris,sorbonne-jussieu,studio,1750,M11,M7,24,36,24,36,0,12,0,36
+2026-12-29,paris,sorbonne-jussieu,studio,1750,M12,M7,18,36,18,36,0,18,0,36
+2026-12-29,paris,sorbonne-jussieu,studio,1750,M13,M7,11,36,11,36,0,25,0,36
+2026-12-29,paris,sorbonne-jussieu,studio,1750,M2,M7,13,36,13,36,0,23,0,36
+2026-12-29,paris,sorbonne-jussieu,studio,1750,M3,M7,24,36,24,36,0,12,0,36
+2026-12-29,paris,sorbonne-jussieu,studio,1750,M6,M7,20,36,20,36,0,16,0,36
+2026-12-29,paris,sorbonne-jussieu,studio,1750,M10,M8,36,25,25,36,11,0,0,36
+2026-12-29,paris,sorbonne-jussieu,studio,1750,M2,M8,13,25,13,25,0,12,11,36
+2026-12-29,paris,sorbonne-jussieu,studio,1750,M7,M8,36,25,25,36,11,0,0,36
+2026-12-29,paris,sorbonne-jussieu,studio,1750,M10,M9,36,23,23,36,13,0,0,36
+2026-12-29,paris,sorbonne-jussieu,studio,1750,M2,M9,13,23,13,23,0,10,13,36
+2026-12-29,paris,sorbonne-jussieu,studio,1750,M7,M9,36,23,23,36,13,0,0,36
+2026-12-29,paris,sorbonne-jussieu,studio,1750,M10,RER A,36,26,26,36,10,0,0,36
+2026-12-29,paris,sorbonne-jussieu,studio,1750,M2,RER A,13,26,13,26,0,13,10,36
+2026-12-29,paris,sorbonne-jussieu,studio,1750,M6,RER A,20,26,10,36,10,16,0,36
+2026-12-29,paris,sorbonne-jussieu,studio,1750,M7,RER A,36,26,26,36,10,0,0,36
+2026-12-29,paris,sorbonne-jussieu,studio,1750,M10,RER D,36,26,26,36,10,0,0,36
+2026-12-29,paris,sorbonne-jussieu,studio,1750,M2,RER D,13,26,13,26,0,13,10,36
+2026-12-29,paris,sorbonne-jussieu,studio,1750,M6,RER D,20,26,10,36,10,16,0,36
+2026-12-29,paris,sorbonne-jussieu,studio,1750,M7,RER D,36,26,26,36,10,0,0,36
+2026-12-29,paris,sorbonne-jussieu,studio,1750,RER A,RER D,26,26,26,26,0,0,10,36
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M1,M10,37,53,37,53,0,16,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M10,M11,53,33,33,53,20,0,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M1,M12,37,28,12,53,25,16,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M10,M12,53,28,28,53,25,0,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M10,M13,53,19,19,53,34,0,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M1,M14,37,37,37,37,0,0,16,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M10,M14,53,37,37,53,16,0,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M12,M14,28,37,12,53,16,25,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M1,M2,37,17,17,37,20,0,16,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M10,M2,53,17,17,53,36,0,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M13,M2,19,17,0,36,19,17,17,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M14,M2,37,17,17,37,20,0,16,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M10,M3,53,33,33,53,20,0,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M1,M6,37,31,15,53,22,16,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M10,M6,53,31,31,53,22,0,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M11,M6,33,31,11,53,22,20,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M13,M6,19,31,19,31,0,12,22,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M14,M6,37,31,15,53,22,16,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M3,M6,33,31,11,53,22,20,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M1,M7,37,53,37,53,0,16,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M10,M7,53,53,53,53,0,0,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M11,M7,33,53,33,53,0,20,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M12,M7,28,53,28,53,0,25,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M13,M7,19,53,19,53,0,34,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M14,M7,37,53,37,53,0,16,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M2,M7,17,53,17,53,0,36,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M3,M7,33,53,33,53,0,20,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M6,M7,31,53,31,53,0,22,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M10,M8,53,35,35,53,18,0,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M2,M8,17,35,17,35,0,18,18,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M6,M8,31,35,13,53,18,22,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M7,M8,53,35,35,53,18,0,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M10,M9,53,31,31,53,22,0,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M2,M9,17,31,17,31,0,14,22,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M7,M9,53,31,31,53,22,0,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M10,RER A,53,36,36,53,17,0,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M12,RER A,28,36,11,53,17,25,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M2,RER A,17,36,17,36,0,19,17,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M6,RER A,31,36,14,53,17,22,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M7,RER A,53,36,36,53,17,0,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M10,RER D,53,36,36,53,17,0,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M12,RER D,28,36,11,53,17,25,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M2,RER D,17,36,17,36,0,19,17,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M6,RER D,31,36,14,53,17,22,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,M7,RER D,53,36,36,53,17,0,0,53
+2026-12-29,paris,sorbonne-jussieu,studio,2000,RER A,RER D,36,36,36,36,0,0,17,53
+2026-12-29,paris,sorbonne-jussieu,studio,,M1,M10,53,69,53,69,0,16,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M10,M11,69,49,49,69,20,0,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M1,M12,53,34,18,69,35,16,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M10,M12,69,34,34,69,35,0,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M10,M13,69,23,23,69,46,0,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M12,M13,34,23,23,34,11,0,35,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M10,M14,69,52,52,69,17,0,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M12,M14,34,52,17,69,17,35,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M1,M2,53,20,20,53,33,0,16,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M10,M2,69,20,20,69,49,0,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M13,M2,23,20,0,43,23,20,26,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M14,M2,52,20,20,52,32,0,17,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M10,M3,69,45,45,69,24,0,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M1,M6,53,38,22,69,31,16,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M10,M6,69,38,38,69,31,0,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M11,M6,49,38,18,69,31,20,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M13,M6,23,38,23,38,0,15,31,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M14,M6,52,38,21,69,31,17,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M3,M6,45,38,14,69,31,24,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M1,M7,53,69,53,69,0,16,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M10,M7,69,69,69,69,0,0,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M11,M7,49,69,49,69,0,20,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M12,M7,34,69,34,69,0,35,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M13,M7,23,69,23,69,0,46,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M14,M7,52,69,52,69,0,17,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M2,M7,20,69,20,69,0,49,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M3,M7,45,69,45,69,0,24,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M6,M7,38,69,38,69,0,31,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M10,M8,69,48,48,69,21,0,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M2,M8,20,48,20,48,0,28,21,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M6,M8,38,48,17,69,21,31,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M7,M8,69,48,48,69,21,0,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M1,M9,53,42,42,53,11,0,16,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M10,M9,69,42,42,69,27,0,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M14,M9,52,42,42,52,10,0,17,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M2,M9,20,42,20,42,0,22,27,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M7,M9,69,42,42,69,27,0,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M10,RER A,69,49,49,69,20,0,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M12,RER A,34,49,14,69,20,35,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M2,RER A,20,49,20,49,0,29,20,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M6,RER A,38,49,18,69,20,31,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M7,RER A,69,49,49,69,20,0,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M10,RER D,69,49,49,69,20,0,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M12,RER D,34,49,14,69,20,35,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M2,RER D,20,49,20,49,0,29,20,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M6,RER D,38,49,18,69,20,31,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,M7,RER D,69,49,49,69,20,0,0,69
+2026-12-29,paris,sorbonne-jussieu,studio,,RER A,RER D,49,49,49,49,0,0,20,69
+2026-12-29,paris,sorbonne-jussieu,apartment,2200,M10,M14,18,18,18,18,0,0,0,18
+2026-12-29,paris,sorbonne-jussieu,apartment,2200,M10,M7,18,18,18,18,0,0,0,18
+2026-12-29,paris,sorbonne-jussieu,apartment,2200,M14,M7,18,18,18,18,0,0,0,18
+2026-12-29,paris,sorbonne-jussieu,apartment,2800,M10,M12,40,13,13,40,27,0,0,40
+2026-12-29,paris,sorbonne-jussieu,apartment,2800,M10,M2,40,17,17,40,23,0,0,40
+2026-12-29,paris,sorbonne-jussieu,apartment,2800,M10,M6,40,16,16,40,24,0,0,40
+2026-12-29,paris,sorbonne-jussieu,apartment,2800,M10,M7,40,40,40,40,0,0,0,40
+2026-12-29,paris,sorbonne-jussieu,apartment,2800,M12,M7,13,40,13,40,0,27,0,40
+2026-12-29,paris,sorbonne-jussieu,apartment,2800,M2,M7,17,40,17,40,0,23,0,40
+2026-12-29,paris,sorbonne-jussieu,apartment,2800,M6,M7,16,40,16,40,0,24,0,40
+2026-12-29,paris,sorbonne-jussieu,apartment,2800,M10,M9,40,28,28,40,12,0,0,40
+2026-12-29,paris,sorbonne-jussieu,apartment,2800,M2,M9,17,28,17,28,0,11,12,40
+2026-12-29,paris,sorbonne-jussieu,apartment,2800,M7,M9,40,28,28,40,12,0,0,40
+2026-12-29,paris,sorbonne-jussieu,apartment,3500,M10,M12,60,24,24,60,36,0,0,60
+2026-12-29,paris,sorbonne-jussieu,apartment,3500,M10,M13,60,13,13,60,47,0,0,60
+2026-12-29,paris,sorbonne-jussieu,apartment,3500,M12,M13,24,13,13,24,11,0,36,60
+2026-12-29,paris,sorbonne-jussieu,apartment,3500,M10,M2,60,21,21,60,39,0,0,60
+2026-12-29,paris,sorbonne-jussieu,apartment,3500,M13,M2,13,21,0,34,13,21,26,60
+2026-12-29,paris,sorbonne-jussieu,apartment,3500,M10,M3,60,47,47,60,13,0,0,60
+2026-12-29,paris,sorbonne-jussieu,apartment,3500,M2,M3,21,47,21,47,0,26,13,60
+2026-12-29,paris,sorbonne-jussieu,apartment,3500,M10,M6,60,29,29,60,31,0,0,60
+2026-12-29,paris,sorbonne-jussieu,apartment,3500,M3,M6,47,29,16,60,31,13,0,60
+2026-12-29,paris,sorbonne-jussieu,apartment,3500,M10,M7,60,60,60,60,0,0,0,60
+2026-12-29,paris,sorbonne-jussieu,apartment,3500,M12,M7,24,60,24,60,0,36,0,60
+2026-12-29,paris,sorbonne-jussieu,apartment,3500,M13,M7,13,60,13,60,0,47,0,60
+2026-12-29,paris,sorbonne-jussieu,apartment,3500,M2,M7,21,60,21,60,0,39,0,60
+2026-12-29,paris,sorbonne-jussieu,apartment,3500,M3,M7,47,60,47,60,0,13,0,60
+2026-12-29,paris,sorbonne-jussieu,apartment,3500,M6,M7,29,60,29,60,0,31,0,60
+2026-12-29,paris,sorbonne-jussieu,apartment,3500,M10,M9,60,39,39,60,21,0,0,60
+2026-12-29,paris,sorbonne-jussieu,apartment,3500,M2,M9,21,39,21,39,0,18,21,60
+2026-12-29,paris,sorbonne-jussieu,apartment,3500,M7,M9,60,39,39,60,21,0,0,60
+2026-12-29,paris,sorbonne-jussieu,apartment,,M10,M11,132,117,117,132,15,0,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M10,M12,132,60,60,132,72,0,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M10,M13,132,32,32,132,100,0,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M12,M13,60,32,32,60,28,0,72,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M10,M14,132,122,122,132,10,0,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M12,M14,60,122,50,132,10,72,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M13,M14,32,122,22,132,10,100,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M10,M2,132,41,41,132,91,0,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M13,M2,32,41,0,73,32,41,59,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M14,M2,122,41,41,122,81,0,10,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M10,M3,132,97,97,132,35,0,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M13,M3,32,97,16,113,16,81,19,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M14,M3,122,97,97,122,25,0,10,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M10,M4,132,121,121,132,11,0,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M12,M4,60,121,60,121,0,61,11,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M13,M4,32,121,32,121,0,89,11,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M14,M4,122,121,111,132,11,10,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M10,M5,132,109,109,132,23,0,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M12,M5,60,109,37,132,23,72,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M2,M5,41,109,41,109,0,68,23,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M4,M5,121,109,98,132,23,11,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M10,M6,132,65,65,132,67,0,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M11,M6,117,65,50,132,67,15,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M12,M6,60,65,42,83,18,23,49,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M14,M6,122,65,55,132,67,10,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M2,M6,41,65,13,93,28,52,39,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M3,M6,97,65,30,132,67,35,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M4,M6,121,65,54,132,67,11,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M10,M7,132,132,132,132,0,0,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M11,M7,117,132,117,132,0,15,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M12,M7,60,132,60,132,0,72,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M13,M7,32,132,32,132,0,100,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M14,M7,122,132,122,132,0,10,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M2,M7,41,132,41,132,0,91,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M3,M7,97,132,97,132,0,35,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M4,M7,121,132,121,132,0,11,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M5,M7,109,132,109,132,0,23,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M6,M7,65,132,65,132,0,67,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M10,M8,132,111,111,132,21,0,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M2,M8,41,111,41,111,0,70,21,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M6,M8,65,111,44,132,21,67,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M7,M8,132,111,111,132,21,0,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M10,M9,132,87,87,132,45,0,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M14,M9,122,87,87,122,35,0,10,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M2,M9,41,87,41,87,0,46,45,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M7,M9,132,87,87,132,45,0,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M8,M9,111,87,87,111,24,0,21,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M10,RER A,132,114,114,132,18,0,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M2,RER A,41,114,41,114,0,73,18,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M3,RER A,97,114,97,114,0,17,18,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M6,RER A,65,114,47,132,18,67,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M7,RER A,132,114,114,132,18,0,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M9,RER A,87,114,87,114,0,27,18,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M10,RER B,132,120,120,132,12,0,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M12,RER B,60,120,60,120,0,60,12,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M13,RER B,32,120,32,120,0,88,12,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M14,RER B,122,120,110,132,12,10,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M2,RER B,41,120,29,132,12,91,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M5,RER B,109,120,97,132,12,23,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M7,RER B,132,120,120,132,12,0,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M8,RER B,111,120,99,132,12,21,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M9,RER B,87,120,75,132,12,45,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,RER A,RER B,114,120,102,132,12,18,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M10,RER D,132,114,114,132,18,0,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M2,RER D,41,114,41,114,0,73,18,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M3,RER D,97,114,97,114,0,17,18,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M6,RER D,65,114,47,132,18,67,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M7,RER D,132,114,114,132,18,0,0,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,M9,RER D,87,114,87,114,0,27,18,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,RER A,RER D,114,114,114,114,0,0,18,132
+2026-12-29,paris,sorbonne-jussieu,apartment,,RER B,RER D,120,114,102,132,18,12,0,132

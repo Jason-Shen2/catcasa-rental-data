@@ -1,0 +1,85 @@
+{
+  "title": "Quartos para estudantes em Milão e Paris por campus e linha de metro",
+  "description": "Perto de Milano-Bicocca, a M1 reúne 70 anúncios de quartos até 850 € por mês. A M5 acrescenta 24. Compare as pesquisas de 19 polos universitários.",
+  "heading": "Quantos anúncios ganha ao juntar outra linha?",
+  "deck": "O mesmo quarto pode aparecer em duas pesquisas. Escolha o campus, o tipo de alojamento e a renda máxima para ver o que muda com uma segunda linha.",
+  "fields": [
+    "Cidade",
+    "Campus",
+    "Alojamento",
+    "Renda mensal máxima",
+    "Primeira linha"
+  ],
+  "types": [
+    "Milão",
+    "Paris",
+    "Quarto privado",
+    "Estúdio",
+    "Apartamento com quarto separado"
+  ],
+  "pieces": [
+    "Só {a}",
+    "Ambas as linhas",
+    "Só {b}",
+    "Nenhuma das duas"
+  ],
+  "results": [
+    "Segunda linha",
+    "Sem limite",
+    "Anúncios adicionais com {b}",
+    "Pelo menos uma linha",
+    "Total na zona do campus"
+  ],
+  "actions": [
+    "Trocar a ordem",
+    "Copiar ligação",
+    "Ligação copiada",
+    "Imprimir",
+    "Copie a ligação abaixo"
+  ],
+  "ranking": [
+    "Outras linhas a juntar a {a}",
+    "Testar",
+    "Adicionais",
+    "Total sem repetições"
+  ],
+  "go": [
+    "Ver os anúncios das duas pesquisas",
+    "Filtrar por {a}",
+    "Retirar o filtro de linha",
+    "Confirmar a morada",
+    "Rendas na zona"
+  ],
+  "read": [
+    "Exemplos por campus",
+    "Como ler os dados",
+    "Descarregar as tabelas",
+    "Método",
+    "Perguntas para a visita"
+  ],
+  "explain": "A pesquisa por {a} dá {first} anúncios e a pesquisa por {b} dá {second}. Há {both} em comum. Contando cada anúncio uma vez, ficam {either}.",
+  "filters": "A lista inclui combinações com dados suficientes. Confirme as opções seguintes quando mudar um filtro. O mapa em inglês mantém o campus, o alojamento e o limite de renda. A oferta pode mudar.",
+  "sample": "19 polos · 26 filtros de linha · 29 de dezembro de 2026",
+  "why": "Verifique o percurso até à sala, os trajetos a pé e o regresso depois da última aula. O filtro de linha não garante uma ligação direta nem um tempo de viagem.",
+  "method": "A CatCasa contou anúncios públicos de arrendamento de longa duração em euros num raio de 2 km em linha reta a partir do ponto de referência de cada campus. Cada identificador conta uma vez por pesquisa. Um imóvel pode ter vários anúncios. Excluem-se os preços «a partir de». O limite inclui o valor escolhido e aplica-se à renda mensal anunciada.",
+  "standard": "Conta a linha de uma estação associada ao anúncio. Basta corresponder a uma das duas. Cada uma das quatro partes tem zero ou pelo menos dez anúncios. Uma opção em falta indica que os dados são insuficientes para publicar essa comparação.",
+  "check": "Confirme no horário em que edifício tem aulas. Consulte a morada da instituição e os mapas da rede de transportes.",
+  "story": "Perto da Universidade de Milano-Bicocca há 94 anúncios de quartos até 850 € mensais. A M1 cobre 70 e a M5 cobre 82. Como 58 aparecem nas duas pesquisas, juntar a M5 à M1 acrescenta 24. Na ordem inversa, ganha 12.",
+  "question": "Se as aulas forem em edifícios diferentes, peça o percurso a partir da saída da estação até à entrada de cada um.",
+  "more": [
+    "Arrendar perto do campus",
+    "Como ler o mapa",
+    "Procurar na CatCasa",
+    "Renda mensal anunciada",
+    "Os 19 polos",
+    "Exemplo",
+    "Comparar o custo total",
+    "Comparação de rendas",
+    "Partilhar o cálculo",
+    "Cidade e campus",
+    "Juntar",
+    "Pesquisa em duas linhas",
+    "Pergunta ao senhorio"
+  ],
+  "hint": "Retire o filtro de linha para consultar também os restantes anúncios perto do campus."
+}

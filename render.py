@@ -821,4 +821,8 @@ if __name__ == "__main__":
     from rent_deposit.attach import attach
     deposits.build()
     attach()
-    print(f"Wrote {len(PAGES) + len(deposits.PROFILES)} HTML pages and sitemap.xml.")
+    from campus_lines.build import publish as publish_lines
+    from campus_lines.attach import attach as attach_lines
+    comparison_pages = publish_lines()
+    attach_lines()
+    print(f"Wrote {len(PAGES) + len(deposits.PROFILES) + len(comparison_pages)} HTML pages and sitemap.xml.")

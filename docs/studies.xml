@@ -5,7 +5,79 @@
 <link href="https://jason-shen2.github.io/catcasa-rental-data/studies.xml" rel="self" type="application/atom+xml"/>
 <link href="https://jason-shen2.github.io/catcasa-rental-data/" rel="alternate" type="text/html"/>
 <author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
-<updated>2026-12-29T08:30:41Z</updated>
+<updated>2026-12-29T08:39:42Z</updated>
+<entry xml:lang="en">
+<id>https://jason-shen2.github.io/catcasa-rental-data/campus-lines/</id>
+<title>Student rentals in Milan and Paris by campus and metro line</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/campus-lines/"/>
+<updated>2026-12-29T08:39:42Z</updated>
+<published>2026-12-29T08:39:42Z</published>
+<summary>Near Bocconi, 158 room ads matched M2 at up to €850 a month. Adding M4 brought in 50 more. Compare overlapping searches around 19 campuses in Milan and Paris.</summary>
+</entry>
+<entry xml:lang="it">
+<id>https://jason-shen2.github.io/catcasa-rental-data/campus-lines/it/</id>
+<title>Affitti a Milano e Parigi per campus e linea della metro</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/campus-lines/it/"/>
+<updated>2026-12-29T08:39:42Z</updated>
+<published>2026-12-29T08:39:42Z</published>
+<summary>Al Politecnico di Milano Leonardo, con un tetto di 850 € al mese, M3 e M4 danno 186 annunci ciascuna. Insieme sono 243. Confronta 19 sedi universitarie.</summary>
+</entry>
+<entry xml:lang="fr">
+<id>https://jason-shen2.github.io/catcasa-rental-data/campus-lines/fr/</id>
+<title>Location étudiante à Paris et Milan par campus et ligne de métro</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/campus-lines/fr/"/>
+<updated>2026-12-29T08:39:42Z</updated>
+<published>2026-12-29T08:39:42Z</published>
+<summary>Près de Duperré, 39 annonces de studio à 1 750 € par mois maximum correspondent à la ligne 2. La ligne 14 en ajoute 12. Comparez 19 sites à Paris et Milan.</summary>
+</entry>
+<entry xml:lang="zh-Hans">
+<id>https://jason-shen2.github.io/catcasa-rental-data/campus-lines/zh/</id>
+<title>米兰和巴黎校区租房，地铁多选一条线能多找到几条挂牌？</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/campus-lines/zh/"/>
+<updated>2026-12-29T08:39:42Z</updated>
+<published>2026-12-29T08:39:42Z</published>
+<summary>马兰戈尼设计校区周边，月租不超过 €850 的单间有 139 条匹配 M3。加选 M5 后一条也没增加。对比米兰、巴黎 19 个校区不同线路的重复挂牌。</summary>
+</entry>
+<entry xml:lang="es">
+<id>https://jason-shen2.github.io/catcasa-rental-data/campus-lines/es/</id>
+<title>Alquiler para estudiantes en Milán y París por campus y metro</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/campus-lines/es/"/>
+<updated>2026-12-29T08:39:42Z</updated>
+<published>2026-12-29T08:39:42Z</published>
+<summary>Cerca de NABA, con un tope de 850 € al mes, la M3 da 55 anuncios de habitación. Al añadir la M1 aparecen otros 27. Compara búsquedas de 19 campus.</summary>
+</entry>
+<entry xml:lang="de">
+<id>https://jason-shen2.github.io/catcasa-rental-data/campus-lines/de/</id>
+<title>Studentenwohnungen in Paris und Mailand nach Campus und Bahnlinie</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/campus-lines/de/"/>
+<updated>2026-12-29T08:39:42Z</updated>
+<published>2026-12-29T08:39:42Z</published>
+<summary>Am Campus Jussieu in Paris liefert die M6 bei Studios bis 1.750 € pro Monat 20 Anzeigen. Die RER A ergänzt 16 weitere. Vergleiche 19 Standorte.</summary>
+</entry>
+<entry xml:lang="pt-PT">
+<id>https://jason-shen2.github.io/catcasa-rental-data/campus-lines/pt/</id>
+<title>Quartos para estudantes em Milão e Paris por campus e linha de metro</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/campus-lines/pt/"/>
+<updated>2026-12-29T08:39:42Z</updated>
+<published>2026-12-29T08:39:42Z</published>
+<summary>Perto de Milano-Bicocca, a M1 reúne 70 anúncios de quartos até 850 € por mês. A M5 acrescenta 24. Compare as pesquisas de 19 polos universitários.</summary>
+</entry>
+<entry xml:lang="ja">
+<id>https://jason-shen2.github.io/catcasa-rental-data/campus-lines/ja/</id>
+<title>ミラノ・パリの学生向け賃貸をキャンパスと地下鉄路線で比較</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/campus-lines/ja/"/>
+<updated>2026-12-29T08:39:42Z</updated>
+<published>2026-12-29T08:39:42Z</published>
+<summary>ミラノのブレラ美術学院周辺で月850ユーロ以下の個室を探すと、M4は79件。M5を加えると27件増えます。19のキャンパスで重複を除いて比較できます。</summary>
+</entry>
+<entry xml:lang="nl">
+<id>https://jason-shen2.github.io/catcasa-rental-data/campus-lines/nl/</id>
+<title>Studentenkamers in Parijs en Milaan per campus en metrolijn</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/campus-lines/nl/"/>
+<updated>2026-12-29T08:39:42Z</updated>
+<published>2026-12-29T08:39:42Z</published>
+<summary>Bij het Conservatoire de Paris leveren M3 en RER E voor kamers tot € 1.200 per maand samen 73 verschillende advertenties op. Vergelijk 19 locaties.</summary>
+</entry>
 <entry xml:lang="en">
 <id>https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/</id>
 <title>Milan rent and deposits | 78 European areas | CatCasa</title>

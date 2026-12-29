@@ -1,0 +1,85 @@
+{
+  "title": "Affitti a Milano e Parigi per campus e linea della metro",
+  "description": "Al Politecnico di Milano Leonardo, con un tetto di 850 € al mese, M3 e M4 danno 186 annunci ciascuna. Insieme sono 243. Confronta 19 sedi universitarie.",
+  "heading": "Quanti annunci trovi in più con una seconda linea?",
+  "deck": "Una stanza può comparire in due ricerche. Scegli la sede e il canone mensile massimo per capire quanto si amplia la scelta aggiungendo una linea.",
+  "fields": [
+    "Città",
+    "Sede",
+    "Alloggio",
+    "Canone massimo al mese",
+    "Prima linea"
+  ],
+  "types": [
+    "Milano",
+    "Parigi",
+    "Camera privata",
+    "Monolocale",
+    "Appartamento con camere separate"
+  ],
+  "pieces": [
+    "Solo {a}",
+    "Entrambe",
+    "Solo {b}",
+    "Nessuna delle due"
+  ],
+  "results": [
+    "Seconda linea",
+    "Senza limite",
+    "Annunci in più con {b}",
+    "Almeno una delle due",
+    "Totale intorno alla sede"
+  ],
+  "actions": [
+    "Inverti le linee",
+    "Copia il confronto",
+    "Link copiato",
+    "Stampa",
+    "Copia il link qui sotto"
+  ],
+  "ranking": [
+    "Altre linee da aggiungere a {a}",
+    "Prova",
+    "In più",
+    "Totale distinto"
+  ],
+  "go": [
+    "Cerca su una delle due linee",
+    "Filtra per {a}",
+    "Togli il filtro sulle linee",
+    "Verifica la sede",
+    "Affitti in zona"
+  ],
+  "read": [
+    "Esempi per sede",
+    "Come leggere i risultati",
+    "Scarica le tabelle",
+    "Nota sul campione",
+    "Cosa chiedere alla visita"
+  ],
+  "explain": "Con {a} trovi {first} annunci, con {b} ne trovi {second}. Sono {both} quelli in comune. Contando ogni annuncio una volta, ne restano {either}.",
+  "filters": "Sono disponibili i confronti con dati sufficienti. Se cambi un filtro, controlla le scelte successive. La mappa mantiene sede, alloggio e budget. Gli annunci possono cambiare.",
+  "sample": "19 sedi · 26 filtri di linea · 29 dicembre 2026",
+  "why": "Prova il tragitto fino all’aula, compresi i tratti a piedi e il ritorno dopo l’ultima lezione. La corrispondenza con una linea non indica il tempo di viaggio né garantisce un collegamento diretto.",
+  "method": "CatCasa ha contato gli annunci pubblici di affitto a lungo termine in euro entro 2 km in linea d’aria dal punto di riferimento di ogni sede. Ogni codice annuncio conta una volta per ricerca. Più codici possono riferirsi alla stessa casa. I prezzi «a partire da» sono esclusi. La soglia include il canone indicato e non stima le spese.",
+  "standard": "Il filtro usa le linee delle fermate associate all’annuncio. Con due linee basta che ne corrisponda una. Ognuna delle quattro parti del confronto contiene zero o almeno dieci annunci. Una combinazione assente indica che i dati non bastano per pubblicarla.",
+  "check": "Controlla la sede sull’orario delle lezioni. Qui trovi le indicazioni della scuola e le mappe del gestore dei trasporti.",
+  "story": "Vicino al campus Leonardo del Politecnico, con un massimo di 850 € al mese per una stanza, M3 e M4 restituiscono 186 annunci a testa. Ben 129 sono in comune. Passare da una linea all’altra cambia l’elenco anche se il totale resta uguale. Se le selezioni entrambe, gli annunci distinti diventano 243.",
+  "question": "Dopo un laboratorio serale, l’ingresso più vicino potrebbe essere chiuso. Chiedi da quale porta si esce e calcola il ritorno da lì.",
+  "more": [
+    "Affitti vicino alle lezioni",
+    "Come leggere la mappa",
+    "Cerca su CatCasa",
+    "Canone mensile richiesto",
+    "Tutte le 19 sedi",
+    "Esempio",
+    "Confronta i costi totali",
+    "Confronto affitti",
+    "Condividi il confronto",
+    "Città e sede",
+    "Aggiungi",
+    "Ricerca su due linee",
+    "Chiedi al proprietario"
+  ],
+  "hint": "Togli il filtro sulle linee per vedere anche gli annunci rimasti fuori dalla ricerca."
+}

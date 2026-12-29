@@ -1,0 +1,85 @@
+{
+  "title": "Studentenkamers in Parijs en Milaan per campus en metrolijn",
+  "description": "Bij het Conservatoire de Paris leveren M3 en RER E voor kamers tot € 1.200 per maand samen 73 verschillende advertenties op. Vergelijk 19 locaties.",
+  "heading": "Hoeveel extra advertenties vind je met een tweede lijn?",
+  "deck": "Een kamer kan in twee zoekopdrachten opduiken. Kies je campus, woonvorm en maximale huur. Bekijk hoeveel advertenties een tweede lijn toevoegt aan het totaal.",
+  "fields": [
+    "Stad",
+    "Campus",
+    "Woonvorm",
+    "Maximale maandhuur",
+    "Eerste lijn"
+  ],
+  "types": [
+    "Milaan",
+    "Parijs",
+    "Eigen kamer",
+    "Studio",
+    "Appartement met aparte slaapkamer"
+  ],
+  "pieces": [
+    "Alleen {a}",
+    "Beide lijnen",
+    "Alleen {b}",
+    "Geen van beide"
+  ],
+  "results": [
+    "Tweede lijn",
+    "Geen maximum",
+    "Extra advertenties met {b}",
+    "Minstens één lijn",
+    "Totaal rond de campus"
+  ],
+  "actions": [
+    "Lijnen omwisselen",
+    "Link kopiëren",
+    "Link gekopieerd",
+    "Afdrukken",
+    "Kopieer de link hieronder"
+  ],
+  "ranking": [
+    "Andere lijnen naast {a}",
+    "Kiezen",
+    "Extra",
+    "Totaal na ontdubbeling"
+  ],
+  "go": [
+    "Bekijk de gecombineerde zoekresultaten",
+    "Filter op {a}",
+    "Verwijder het lijnfilter",
+    "Controleer het adres",
+    "Huurprijzen in de buurt"
+  ],
+  "read": [
+    "Voorbeelden per campus",
+    "Uitleg bij de cijfers",
+    "Tabellen downloaden",
+    "Werkwijze",
+    "Vragen bij de bezichtiging"
+  ],
+  "explain": "Bij {a} vind je {first} advertenties en bij {b} vind je er {second}. Er staan er {both} in beide lijsten. Na ontdubbeling blijven er {either} over.",
+  "filters": "Je ziet alleen combinaties met genoeg gegevens. Controleer de overige keuzes als je een filter wijzigt. De Engelstalige kaart neemt je campus, woonvorm en budget over. Het actuele aanbod kan afwijken.",
+  "sample": "19 locaties · 26 lijnfilters · 29 december 2026",
+  "why": "Controleer de route tot aan je leslokaal, de stukken die je loopt en de terugreis na een avondles. Uit het lijnfilter kun je geen reistijd of rechtstreekse verbinding afleiden.",
+  "method": "CatCasa telde openbare advertenties voor langetermijnhuur in euro’s binnen een straal van 2 km hemelsbreed rond elk zoekpunt. Elk advertentienummer telt eenmaal per zoekopdracht. Eén woning kan meerdere advertenties hebben. Vanafprijzen zijn uitgesloten. Het maximum geldt voor de vermelde maandhuur en telt zelf mee.",
+  "standard": "Een lijn telt mee als deze bij een aan de advertentie gekoppeld station hoort. Een van beide lijnen is voldoende. Elk van de vier delen bevat nul of minstens tien advertenties. Ontbreekt een optie, dan kunnen we die vergelijking niet tonen.",
+  "check": "Controleer op je rooster in welk gebouw je les hebt. Hier staan de gegevens van de opleiding en de netwerkkaarten.",
+  "story": "Bij het Conservatoire de Paris geeft M3 voor kamers tot € 1.200 per maand 21 resultaten en RER E geeft er 52. Bij deze selectie zit er geen overlap tussen de twee lijsten. Wie met M3 begint, krijgt er 52 advertenties bij.",
+  "question": "Als je na een repetitie met een instrument naar huis gaat, vraag dan welke ingang ’s avonds open is en of je via een lift naar binnen kunt.",
+  "more": [
+    "Huren bij de campus",
+    "De kaart lezen",
+    "Zoeken op CatCasa",
+    "Gevraagde maandhuur",
+    "Alle 19 locaties",
+    "Rekenvoorbeeld",
+    "Totale kosten vergelijken",
+    "Huur vergelijken",
+    "Vergelijking delen",
+    "Stad en campus",
+    "Toevoegen",
+    "Zoeken op twee lijnen",
+    "Vraag aan de verhuurder"
+  ],
+  "hint": "Haal het lijnfilter weg om de overige advertenties rond je campus te zien."
+}

@@ -4,6 +4,14 @@
 
 CatCasa publishes first-party rental research, aggregate tables and offline checks. The core monthly rent tables cover 17 December 2026 UTC. The studies below use separate snapshots from 17–28 December. Report the date, home type and sample for each result. Listings can change and these samples cannot establish citywide rents.
 
+## Which second line adds more rentals near campus?
+
+[English](https://jason-shen2.github.io/catcasa-rental-data/campus-lines/) · [Italiano](https://jason-shen2.github.io/catcasa-rental-data/campus-lines/it/) · [Français](https://jason-shen2.github.io/catcasa-rental-data/campus-lines/fr/) · [中文](https://jason-shen2.github.io/catcasa-rental-data/campus-lines/zh/) · [Español](https://jason-shen2.github.io/catcasa-rental-data/campus-lines/es/) · [Deutsch](https://jason-shen2.github.io/catcasa-rental-data/campus-lines/de/) · [Português](https://jason-shen2.github.io/catcasa-rental-data/campus-lines/pt/) · [日本語](https://jason-shen2.github.io/catcasa-rental-data/campus-lines/ja/) · [Nederlands](https://jason-shen2.github.io/catcasa-rental-data/campus-lines/nl/)
+
+At €850 a month or less around Politecnico di Milano Leonardo, M3 and M4 each matched 186 private room ads. Combining the two lists produced 243 distinct IDs because 129 appeared in both. The 29 December 2026 comparison covers 19 campus searches in Milan and Paris. It counts ads, with no estimate of travel time or current availability.
+
+[2,332 combinations](campus_lines/pairs.csv) · [Method and examples](campus_lines/README.md) · [School addresses](campus_lines/campuses.json)
+
 ## Is two months’ rent enough for the first payment?
 
 [English](https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/) · [Italiano](https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/it/) · [Español](https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/es/) · [Português](https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/pt/) · [Français](https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/fr/) · [Deutsch](https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/de/) · [Nederlands](https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/nl/) · [简体中文](https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/zh/) · [日本語](https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/ja/)

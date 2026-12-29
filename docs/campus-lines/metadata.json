@@ -1,0 +1,97 @@
+{
+  "name": "Campus rentals in Paris and Milan by line filter",
+  "publisher": "CatCasa",
+  "landingPage": "https://jason-shen2.github.io/catcasa-rental-data/campus-lines/",
+  "observed_utc": "2026-12-29T08:37:47Z",
+  "confirmed_utc": "2026-12-29T08:39:40Z",
+  "sources": {
+    "catalogue": "https://catcasa.io/",
+    "same_day_comparison": "https://catcasa.io/rent-atlas-data/2026-12-29/milan-paris-areas.meta.json"
+  },
+  "locale_pages": {
+    "en": "https://jason-shen2.github.io/catcasa-rental-data/campus-lines/",
+    "it": "https://jason-shen2.github.io/catcasa-rental-data/campus-lines/it/",
+    "fr": "https://jason-shen2.github.io/catcasa-rental-data/campus-lines/fr/",
+    "zh-Hans": "https://jason-shen2.github.io/catcasa-rental-data/campus-lines/zh/",
+    "es": "https://jason-shen2.github.io/catcasa-rental-data/campus-lines/es/",
+    "de": "https://jason-shen2.github.io/catcasa-rental-data/campus-lines/de/",
+    "pt-PT": "https://jason-shen2.github.io/catcasa-rental-data/campus-lines/pt/",
+    "ja": "https://jason-shen2.github.io/catcasa-rental-data/campus-lines/ja/",
+    "nl": "https://jason-shen2.github.io/catcasa-rental-data/campus-lines/nl/"
+  },
+  "coverage": {
+    "cities": [
+      "milan",
+      "paris"
+    ],
+    "campuses": 19,
+    "line_filters_across_cities": 26,
+    "groups": 281,
+    "groups_with_pairs": 241,
+    "distinct_ads_within_any_study_area": {
+      "milan": 3492,
+      "paris": 654
+    }
+  },
+  "unit": "Distinct public listing ID per filter selection. A property may have multiple ads. Selections overlap.",
+  "limits": [
+    "Use the CatCasa 2 km campus search point and public rail line tags. The data do not measure the actual walk, changes, time to class or eligibility for housing.",
+    "Monthly asking rent in EUR for long-term listings. Exclude starting prices. A blank maximum covers all rents, otherwise include the threshold.",
+    "A single-line count needs ten matching IDs and either zero or at least ten other IDs. In a two-line result, each disjoint part is zero or at least ten.",
+    "Missing cells cannot be read as zero. A and B are ordered lexically for storage. Reverse them to measure the increase in the other direction.",
+    "School links are reference addresses. A building, entrance or room on the timetable may differ. The Marangoni Design search uses Via Pietro Verri 4."
+  ],
+  "variables": {
+    "observed_utc": "UTC day of the fixed sample",
+    "city": "City search key",
+    "campus": "Search key in campuses.json",
+    "home_type": {
+      "room": "Private room",
+      "studio": "Studio",
+      "apartment": "Flat with one or more separate bedrooms"
+    },
+    "max_eur": "Inclusive monthly rent ceiling, blank for all amounts",
+    "campus_ads": "Total in the corresponding campus, home type and budget group before filtering by line",
+    "line": "Single CatCasa route code in this city",
+    "ads": "Number of ads for this line",
+    "line_a": "First code",
+    "line_b": "Second code",
+    "a_ads": "Matches A, including both",
+    "b_ads": "Matches B, including both",
+    "both": "A and B",
+    "either": "A or B, counting overlap only once",
+    "a_only": "Matched by A but not B",
+    "b_only": "Extra ads from B when A is already selected",
+    "neither": "Matched by neither, within the base campus group"
+  },
+  "data": [
+    {
+      "file": "campuses.json",
+      "url": "https://jason-shen2.github.io/catcasa-rental-data/campus-lines/campuses.json",
+      "records": 19,
+      "bytes": 4750,
+      "sha256": "ef5ffca75c639709c3f1ae9e8efe53053c18a5abea5cce07120c56f98ee3241b"
+    },
+    {
+      "file": "samples.csv",
+      "url": "https://jason-shen2.github.io/catcasa-rental-data/campus-lines/samples.csv",
+      "records": 281,
+      "bytes": 12677,
+      "sha256": "5639b478cfbe77eaf67aff3221ca4a80fbffe569ab01646946e5dd6b8c7b2552"
+    },
+    {
+      "file": "routes.csv",
+      "url": "https://jason-shen2.github.io/catcasa-rental-data/campus-lines/routes.csv",
+      "records": 1237,
+      "bytes": 60518,
+      "sha256": "7e99d3a07201ded9da11d1724d7819dadfe88aacf6236fe5972f0c80c550f38f"
+    },
+    {
+      "file": "pairs.csv",
+      "url": "https://jason-shen2.github.io/catcasa-rental-data/campus-lines/pairs.csv",
+      "records": 2332,
+      "bytes": 174665,
+      "sha256": "27f96892b9906f62c1ee51e5f75e67a35df8909d0e7a86da5f4c1ebcb064247c"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "title": "Student rentals in Milan and Paris by campus and metro line",
+  "description": "Near Bocconi, 158 room ads matched M2 at up to €850 a month. Adding M4 brought in 50 more. Compare overlapping searches around 19 campuses in Milan and Paris.",
+  "heading": "How many more rentals does a second line find?",
+  "deck": "A room can show up on two lines. Pick a campus and a rent limit to see how many ads a second line adds to your search.",
+  "fields": [
+    "City",
+    "Campus",
+    "Home type",
+    "Monthly limit",
+    "First line"
+  ],
+  "types": [
+    "Milan",
+    "Paris",
+    "Private room",
+    "Studio",
+    "Flat with separate bedroom(s)"
+  ],
+  "pieces": [
+    "{a} only",
+    "Both lines",
+    "{b} only",
+    "Neither line"
+  ],
+  "results": [
+    "Second line",
+    "No limit",
+    "Extra ads from {b}",
+    "Ads on either line",
+    "All campus ads"
+  ],
+  "actions": [
+    "Swap the lines",
+    "Copy this comparison",
+    "Link copied",
+    "Print",
+    "Copy the link below"
+  ],
+  "ranking": [
+    "Other lines to add to {a}",
+    "Try",
+    "Extra ads",
+    "On either line"
+  ],
+  "go": [
+    "See ads on either line",
+    "Filter by {a}",
+    "Remove the line filter",
+    "Check the campus address",
+    "Area rents"
+  ],
+  "read": [
+    "More examples",
+    "How to read this",
+    "Download data",
+    "Study notes",
+    "Questions for a viewing"
+  ],
+  "explain": "{a} matched {first} ads and {b} matched {second}. The same {both} appeared in both searches. Count each ad once and you get {either}.",
+  "filters": "Choose from combinations with enough data. Changing a filter may reset the next choices. Live listings can change. The map keeps your campus, home type and rent limit.",
+  "sample": "19 campuses · 26 line filters · 29 December 2026",
+  "why": "Check the trip to your actual classroom, including the walk to the station and the last return. A line match says nothing about direct service or travel time.",
+  "method": "CatCasa counted public, long-term rental ads priced in euros within a straight-line radius of 2 km from each search point. Each ad ID counts once per search. Two ads might describe the same home. Starting prices are excluded. The limit includes the exact amount and covers advertised monthly rent only.",
+  "standard": "A line matches a station associated with the ad in CatCasa. Selecting two lines means either one. The four parts of each comparison are zero or at least ten ads each. A missing choice means the table cannot report it. It does not rule out housing.",
+  "check": "Check the entrance on your timetable. These are the school’s directions and the transport operator’s network maps.",
+  "story": "For an €850 room near Bocconi, the M2 and M4 searches share 90 ads. If you start with M2, adding M4 brings in 50. Reverse the order and the gain is 68. Both routes through the search end at the same 208 ads.",
+  "question": "If you have a late seminar, ask for the nearest entrance that stays open in the evening. Then check the return route from that entrance.",
+  "more": [
+    "Rent near campus",
+    "Read the map",
+    "Search in CatCasa",
+    "Monthly asking rent",
+    "All 19 search points",
+    "Fixed example",
+    "Compare total costs",
+    "Rent comparison",
+    "Share the comparison",
+    "City and campus",
+    "Add",
+    "Two-line search",
+    "Tell the owner"
+  ],
+  "hint": "Without a line filter, check whether you missed any ads near the campus."
+}
