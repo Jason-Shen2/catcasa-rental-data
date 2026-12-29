@@ -17,6 +17,10 @@
     <updated>2026-12-29T12:55:00Z</updated>
     <published>2026-12-29T12:55:00Z</published>
     <summary>16 Hochschulkalender aus acht Ländern. Berechne die Nächte bis zur letzten Prüfung, vergleiche zwei Angebote und frage in der Landessprache nach einer Verlängerung.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Semestertermine" />
   </entry>
   <entry xml:lang="de">
@@ -26,6 +30,10 @@
     <updated>2026-12-29T11:40:00Z</updated>
     <published>2026-12-29T11:40:00Z</published>
     <summary>Vergleichen Sie monatliche Angebotsmieten in 194 Suchgebieten in acht Ländern. Kopieren Sie die Zahlen mit Quelle oder laden Sie die 25 Tabellen herunter.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Mietdaten" />
   </entry>
   <entry xml:lang="de">
@@ -35,6 +43,10 @@
     <updated>2026-12-29T08:39:42Z</updated>
     <published>2026-12-29T08:39:42Z</published>
     <summary>Am Campus Jussieu in Paris liefert die M6 bei Studios bis 1.750 € pro Monat 20 Anzeigen. Die RER A ergänzt 16 weitere. Vergleiche 19 Standorte.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Nahverkehr" />
   </entry>
   <entry xml:lang="de">
@@ -44,6 +56,10 @@
     <updated>2026-12-28T16:10:00Z</updated>
     <published>2026-12-28T16:10:00Z</published>
     <summary>366 Berliner Zimmer lagen bei höchstens 700 € Monatsmiete. Mit der gesamten Kaution blieben 37 unter oder genau bei 1.400 €. Der Zeitpunkt zählt.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Budgetplanung" />
   </entry>
   <entry xml:lang="de">
@@ -53,6 +69,10 @@
     <updated>2026-12-28T13:31:00Z</updated>
     <published>2026-12-28T13:31:00Z</published>
     <summary>Fünf Monatsmieten für ein WG-Zimmer zu je 660 € ergeben 3.300 €. Bei der Hauptvergabe der Universität Wien decken 115 geförderte Tage zu 520 € im Monat rechnerisch 1.993,33 €. Für die Miete fehlen noch 1.306,67 €.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Budgetplanung" />
   </entry>
   <entry xml:lang="de">
@@ -62,6 +82,10 @@
     <updated>2026-12-28T07:42:00Z</updated>
     <published>2026-12-28T07:42:00Z</published>
     <summary>2025 entfielen in Italien 84,7 % der Beherbergungsbetriebe auf die Kategorie „Alloggi in affitto“. Ihr Anteil an den Betten lag bei 42,6 %. Für Familien kommt es darauf an, welche Betten zur selben Wohnung gehören.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Mietdaten" />
   </entry>
   <entry xml:lang="de">
@@ -71,6 +95,10 @@
     <updated>2026-12-28T06:54:00Z</updated>
     <published>2026-12-28T06:54:00Z</published>
     <summary>Beim Median der Inserate kosten fünf Monatsmieten für ein Münchner Studio rund 7’492 Franken. Sechs in Wien kosten rund 7’364 Franken. Vergleiche die Laufzeiten deiner Angebote.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Budgetplanung" />
   </entry>
   <entry xml:lang="de">
@@ -80,6 +108,10 @@
     <updated>2026-12-27T17:00:00Z</updated>
     <published>2026-12-27T17:00:00Z</published>
     <summary>Am Campus Saint-Louis Bruxelles endet die Wohnzeit für Austauschstudierende im zweiten Semester am 25. Juni 2027 um 16 Uhr. Die Prüfungszeit reicht bis zum 26. Juni. Wenn die letzte Prüfung auf diesen Samstag fällt und die Abreise danach geplant ist, bleibt die Nacht von Freitag auf Samstag zu klären.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Semestertermine" />
   </entry>
   <entry xml:lang="de">
@@ -89,6 +121,10 @@
     <updated>2026-12-26T18:27:00Z</updated>
     <published>2026-12-26T18:27:00Z</published>
     <summary>Ein Kassenplan mit zwei fiktiven Zimmerangeboten, Arbeitsblatt und Lösung für eine Unterrichtsstunde ab Klasse 9.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Budgetplanung" />
   </entry>
   <entry xml:lang="de">
@@ -97,6 +133,10 @@
     <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/berlin-warmmiete.html" />
     <updated>2026-12-17T18:52:41Z</updated>
     <published>2026-12-17T18:52:41Z</published>
-    <summary>Von sechs Berliner Studioangeboten im öffentlichen Katalog von CatCasa lagen zwei bei höchstens 1.200 Euro. Wer 100 Euro für zusätzliche Kosten reserviert und deshalb bei 1.100 Euro sucht, findet in derselben Stichprobe nur ein Angebot. Stand 17. Dezember 2026. Die Daten stammen aus langfristigen Spacest-Angeboten bei CatCasa. Die Tabelle verwendet die veröffentlichten Preise ohne Anpassung der enthaltenen Leistungen. Die 100 Euro Reserve sind ein Rechenbeispiel.</summary>
+    <summary>Am 17. Dezember 2026 kosteten zwei von sechs Berliner Studios auf Spacest laut Anzeige höchstens 1.200 Euro. Bei 1.100 Euro blieb eines übrig. CatCasa hat die enthaltenen Leistungen nicht vereinheitlicht. Die Reserve von 100 Euro für Zusatzkosten ist ein Rechenbeispiel.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
   </entry>
 </feed>

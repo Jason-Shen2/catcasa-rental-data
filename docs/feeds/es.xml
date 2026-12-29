@@ -17,6 +17,10 @@
     <updated>2026-12-29T12:55:00Z</updated>
     <published>2026-12-29T12:55:00Z</published>
     <summary>Consulta 16 calendarios de ocho países. Calcula las noches hasta el último examen, compara dos presupuestos y pide una prórroga en el idioma local.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Calendarios académicos" />
   </entry>
   <entry xml:lang="es">
@@ -26,6 +30,10 @@
     <updated>2026-12-29T11:40:00Z</updated>
     <published>2026-12-29T11:40:00Z</published>
     <summary>Consulta precios mensuales anunciados en 194 zonas de búsqueda de ocho países. Copia los datos con su fuente o descarga las 25 tablas.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Datos de alquiler" />
   </entry>
   <entry xml:lang="es">
@@ -35,6 +43,10 @@
     <updated>2026-12-29T08:39:42Z</updated>
     <published>2026-12-29T08:39:42Z</published>
     <summary>Cerca de NABA, con un tope de 850 € al mes, la M3 da 55 anuncios de habitación. Al añadir la M1 aparecen otros 27. Compara búsquedas de 19 campus.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Transporte público" />
   </entry>
   <entry xml:lang="es">
@@ -44,6 +56,10 @@
     <updated>2026-12-28T16:10:00Z</updated>
     <published>2026-12-28T16:10:00Z</published>
     <summary>En Madrid, 1.717 anuncios de habitación no superaban 700 € de alquiler. Al sumar el depósito completo, 1.496 cabían en 1.400 €. Consulta 101 grupos.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Presupuesto" />
   </entry>
   <entry xml:lang="es">
@@ -53,6 +69,10 @@
     <updated>2026-12-28T13:31:00Z</updated>
     <published>2026-12-28T13:31:00Z</published>
     <summary>Cinco mensualidades de 520 € suman 2.600 €. Con cuatro meses de ayuda ordinaria de 350 €, el límite previsto en la convocatoria de la UPV/EHU para un cuatrimestre, quedarían 1.200 € de alquiler por cubrir.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Presupuesto" />
   </entry>
   <entry xml:lang="es">
@@ -62,6 +82,10 @@
     <updated>2026-12-28T07:42:00Z</updated>
     <published>2026-12-28T07:42:00Z</published>
     <summary>En 2025 el alquiler vacacional representaba el 84,7 % de los establecimientos de alojamiento de Italia y el 42,6 % de las plazas. Si viajas en familia, confirma cuántas de esas plazas están en el mismo apartamento.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Datos de alquiler" />
   </entry>
   <entry xml:lang="es">
@@ -71,6 +95,10 @@
     <updated>2026-12-28T06:54:00Z</updated>
     <published>2026-12-28T06:54:00Z</published>
     <summary>Con las medianas anunciadas, siete mensualidades en Valencia suman unos 70,896 pesos mexicanos y cinco en Madrid, 74,094. Ajusta la duración de cada contrato.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Presupuesto" />
   </entry>
   <entry xml:lang="es">
@@ -79,7 +107,11 @@
     <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/valencia-habitaciones.html" />
     <updated>2026-12-17T19:26:00Z</updated>
     <published>2026-12-17T19:26:00Z</published>
-    <summary>Con un tope de 500 € al mes entraban cinco de ocho anuncios de habitación de Valencia. Subir el límite a 550 € no añadía ninguno. A 600 € aparecía uno más. En Madrid, ninguno de los once anuncios de la muestra entraba siquiera en esos 600 €. Las cifras corresponden a anuncios de larga duración de Spacest en el catálogo público de CatCasa el 17 de diciembre de 2026. Los límites incluyen las cantidades iguales al tope. Las muestras son pequeñas y no miden la oferta total de la ciudad.</summary>
+    <summary>El 17 de diciembre de 2026, cinco de ocho anuncios de habitación de Spacest en Valencia no superaban los 500 € al mes. Con 550 € no se añadía ninguno y con 600 € entraba uno más. En Madrid, los once superaban los 600 €. Son muestras pequeñas de CatCasa y no reflejan toda la oferta.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
   </entry>
   <entry xml:lang="es">
     <id>https://jason-shen2.github.io/catcasa-rental-data/madrid-roma.html</id>
@@ -87,6 +119,10 @@
     <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/madrid-roma.html" />
     <updated>2026-12-17T18:52:41Z</updated>
     <published>2026-12-17T18:52:41Z</published>
-    <summary>Con un límite de 750 € de alquiler al mes entran 6 de 11 anuncios de habitación en Madrid y 22 de 41 en Roma. Al bajar el tope a 675 €, quedan 2 en Madrid y 16 en Roma. Muestra de anuncios de larga estancia de CatCasa, con datos de Spacest del 17 de diciembre de 2026. Un anuncio puede incluir gastos distintos. El recuento no garantiza disponibilidad ni representa toda la oferta de cada ciudad.</summary>
+    <summary>Con 750 € al mes entraban 6 de 11 anuncios de habitación en Madrid y 22 de 41 en Roma. Con 675 €, quedaban 2 y 16. CatCasa comparó anuncios de Spacest del 17 de diciembre de 2026. Los gastos incluidos varían y la muestra no mide la disponibilidad de cada ciudad.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
   </entry>
 </feed>

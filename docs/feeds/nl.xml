@@ -17,6 +17,10 @@
     <updated>2026-12-29T12:55:00Z</updated>
     <published>2026-12-29T12:55:00Z</published>
     <summary>Bekijk 16 academische kalenders in acht landen. Bereken de extra nachten, vergelijk twee prijzen en vraag in de plaatselijke taal of je langer kunt blijven.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Academische kalenders" />
   </entry>
   <entry xml:lang="nl">
@@ -26,6 +30,10 @@
     <updated>2026-12-29T11:40:00Z</updated>
     <published>2026-12-29T11:40:00Z</published>
     <summary>Bekijk de gevraagde maandhuur in 194 zoekgebieden in acht landen. Kopieer de cijfers met bron of download de 25 tabellen.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Huurprijzen" />
   </entry>
   <entry xml:lang="nl">
@@ -35,6 +43,10 @@
     <updated>2026-12-29T08:39:42Z</updated>
     <published>2026-12-29T08:39:42Z</published>
     <summary>Bij het Conservatoire de Paris leveren M3 en RER E voor kamers tot € 1.200 per maand samen 73 verschillende advertenties op. Vergelijk 19 locaties.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Openbaar vervoer" />
   </entry>
   <entry xml:lang="nl">
@@ -44,6 +56,10 @@
     <updated>2026-12-28T16:10:00Z</updated>
     <published>2026-12-28T16:10:00Z</published>
     <summary>In Valencia vielen 802 kameradvertenties binnen € 500 huur. Inclusief de volledige borg bleven er 735 binnen € 1.000. Vergelijk 101 groepen in zeven landen.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Budgetteren" />
   </entry>
   <entry xml:lang="nl">
@@ -53,6 +69,10 @@
     <updated>2026-12-28T13:31:00Z</updated>
     <published>2026-12-28T13:31:00Z</published>
     <summary>Voor een kamer van € 735 per maand betaal je in vijf maanden € 3.675. Met de gewone Utrechtse limiet van 112 beursdagen voor Italië kom je uit op € 1.456 basisbeurs. Voor de huur blijft € 2.219 over.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Budgetteren" />
   </entry>
   <entry xml:lang="nl">
@@ -62,6 +82,10 @@
     <updated>2026-12-28T07:42:00Z</updated>
     <published>2026-12-28T07:42:00Z</published>
     <summary>In 2025 viel 84,7% van de Italiaanse logiesaccommodaties onder vakantieverhuur. Het ging om 42,6% van alle bedden. Wie met het gezin reist, wil vooral weten hoeveel van die bedden in één woning staan.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Huurprijzen" />
   </entry>
   <entry xml:lang="nl">
@@ -71,6 +95,10 @@
     <updated>2026-12-28T06:54:00Z</updated>
     <published>2026-12-28T06:54:00Z</published>
     <summary>De mediane vraaghuur maal vijf komt in Elsene uit op € 5.000 en in Brussel op € 5.115. Vergelijk twee looptijden en reken de huur om per studieweek.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Budgetteren" />
   </entry>
 </feed>

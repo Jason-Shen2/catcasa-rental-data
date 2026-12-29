@@ -4,7 +4,7 @@ from html.parser import HTMLParser
 import json
 from xml.etree import ElementTree as ET
 from library.model import DOCS, SITE, EDITIONS, canonical, path, language
-from .atom import articles, feed, filename, NS, LANG, XML, HOLD, chooser, title
+from .atom import articles, feed, filename, NS, LANG, XML, HOLD, chooser, title, abstracts
 
 class Reader(HTMLParser):
     def __init__(self, file):
@@ -36,6 +36,7 @@ def verify():
     assert chooser() in root.read_text(encoding='utf-8')
     assert Reader(root).links == [filename(tag) for tag in EDITIONS]
     assert {x.name for x in (DOCS/'feeds').glob('*.xml')} == {k+'.xml' for k in EDITIONS}
+    notes = abstracts()
     sizes = {}
     for tag, parts in articles().items():
         data = (DOCS/filename(tag)).read_bytes()
@@ -56,7 +57,17 @@ def verify():
             lang = item.attrib[LANG]
             assert lang == language(tag) or (tag == 'pt' and lang == 'pt')
             assert item.find('{*}link').attrib == {'rel':'alternate','type':'text/html','href':link}
-            for name in ('title','summary','published','updated'):
+            assert item.findtext('{*}author/{*}name') == 'CatCasa'
+            assert item.findtext('{*}author/{*}uri') == 'https://catcasa.io/'
+            note = notes.get(link.removeprefix(SITE))
+            summary = item.findtext('{*}summary')
+            assert len(summary) <= 380
+            if note is not None:
+                assert summary == note['summary'] and note['language'] == tag
+                assert len(summary) < len(rows[link].findtext('{*}summary'))
+            else:
+                assert summary == rows[link].findtext('{*}summary')
+            for name in ('title','published','updated'):
                 value = item.findtext('{*}'+name)
                 assert value and value == rows[link].findtext('{*}'+name)
             dates.append(item.findtext('{*}updated'))
@@ -69,7 +80,7 @@ def verify():
             assert reader.links == [url]
             assert reader.canonicals == [SITE+section+'/'+path(tag)]
     assert Counter(expected) == checked
-    return dict(languageFeeds=sizes, linkedPages=2*len(EDITIONS), articles=len(checked))
+    return dict(shortAbstracts=len(notes), languageFeeds=sizes, linkedPages=2*len(EDITIONS), articles=len(checked))
 
 if __name__ == '__main__':
     print(json.dumps(verify(), indent=2))

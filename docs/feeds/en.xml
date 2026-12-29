@@ -17,6 +17,10 @@
     <updated>2026-12-29T12:55:00Z</updated>
     <published>2026-12-29T12:55:00Z</published>
     <summary>Check 16 university calendars in eight countries. Compare your lease end with your last exam, price the extra nights and ask for an extension in the local language.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Academic calendars" />
   </entry>
   <entry xml:lang="en">
@@ -26,6 +30,10 @@
     <updated>2026-12-29T11:40:00Z</updated>
     <published>2026-12-29T11:40:00Z</published>
     <summary>Check monthly asking rents for 194 search areas in eight countries. Copy a figure with its source or explore 25 downloadable tables.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Rental data" />
   </entry>
   <entry xml:lang="en">
@@ -35,6 +43,10 @@
     <updated>2026-12-29T08:39:42Z</updated>
     <published>2026-12-29T08:39:42Z</published>
     <summary>Near Bocconi, 158 room ads matched M2 at up to €850 a month. Adding M4 brought in 50 more. Compare overlapping searches around 19 campuses in Milan and Paris.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Public transport" />
   </entry>
   <entry xml:lang="en">
@@ -44,6 +56,10 @@
     <updated>2026-12-29T08:30:41Z</updated>
     <published>2026-12-18T21:01:00Z</published>
     <summary>M2 found 16 room ads. A second search within 2 km of Bocconi found nine, seven of them already on M2. That adds two IDs and brings the combined list to 18. CatCasa compared 13 campuses with five metro lines in a 17 December 2026 snapshot of 56 Milan room ads.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
   </entry>
   <entry xml:lang="en">
     <id>https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/</id>
@@ -52,6 +68,10 @@
     <updated>2026-12-28T16:10:00Z</updated>
     <published>2026-12-28T16:10:00Z</published>
     <summary>Of 1,940 Milan room ads with usable figures, 1,357 met an €800 rent cap. With the full deposit, 685 also fit €1,600. Explore 101 groups in seven countries.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Budgeting" />
   </entry>
   <entry xml:lang="en">
@@ -61,6 +81,10 @@
     <updated>2026-12-28T13:31:00Z</updated>
     <published>2026-12-28T13:31:00Z</published>
     <summary>For a KU Leuven student in Berlin, five monthly room payments of €682.50 come to €3,412.50. Five funded months at €419 leave €1,317.50 in rent to cover.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Budgeting" />
   </entry>
   <entry xml:lang="en">
@@ -70,6 +94,10 @@
     <updated>2026-12-28T07:42:00Z</updated>
     <published>2026-12-28T07:42:00Z</published>
     <summary>In 2025, holiday dwellings accounted for 84.7% of Italy’s accommodation establishments and 42.6% of its bed places. A place listed as one establishment can contain several rooms. For a family, the useful question is who can sleep in the same unit.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Rental data" />
   </entry>
   <entry xml:lang="en">
@@ -79,6 +107,10 @@
     <updated>2026-12-28T06:54:00Z</updated>
     <published>2026-12-28T06:54:00Z</published>
     <summary>At the sampled room medians, five payments in Milan come to $3,930.41. Six in Madrid come to $4,459.82. Compare rent in 30 currencies using the same number of study weeks.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Budgeting" />
   </entry>
   <entry xml:lang="en">
@@ -88,6 +120,10 @@
     <updated>2026-12-27T17:00:00Z</updated>
     <published>2026-12-27T17:00:00Z</published>
     <summary>At Saint-Louis Bruxelles the spring exchange room ends at 16:00 on 25 June 2027. The exam period runs through 26 June. If your last exam is that Saturday and you leave afterwards, check where you will sleep on Friday night.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Academic calendars" />
   </entry>
   <entry xml:lang="en">
@@ -97,6 +133,10 @@
     <updated>2026-12-27T16:28:00Z</updated>
     <published>2026-12-27T16:28:00Z</published>
     <summary>With starting rent up to ¥80,000 and a station walk of 10 minutes or less, 15 ads matched the Yurakucho Line and 14 matched the Fukutoshin Line. Thirteen appeared in both searches. Adding Fukutoshin to Yurakucho gave just one more ad.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Public transport" />
   </entry>
   <entry xml:lang="en">
@@ -106,6 +146,10 @@
     <updated>2026-12-26T20:26:00Z</updated>
     <published>2026-12-26T20:26:00Z</published>
     <summary>Compare two search areas and calculate a monthly rent limit after bills. At €700, 115 of 154 area filters reached the median room rent.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Budgeting" />
   </entry>
   <entry xml:lang="en">
@@ -115,6 +159,10 @@
     <updated>2026-12-26T15:07:00Z</updated>
     <published>2026-12-26T15:07:00Z</published>
     <summary>The lower room median was in Porto, the lower studio median in Lisbon. Compare long-term ads by type and check two offers with bills over a common stay. The sample covers CatCasa listings on 26 December 2026.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Budgeting" />
   </entry>
   <entry xml:lang="en">
@@ -124,6 +172,10 @@
     <updated>2026-12-18T20:36:00Z</updated>
     <published>2026-12-18T20:36:00Z</published>
     <summary>Compare move-in cash, total rent and expenses, and commuting time for two rooms. In this five-month example, room B saves €125 and 40 hours but needs €655 more in the first month. CatCasa uses fictional offers and assumes the deposit is refunded in full.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
   </entry>
   <entry xml:lang="en">
     <id>https://jason-shen2.github.io/catcasa-rental-data/bocconi-room-walking-time.html</id>
@@ -132,6 +184,10 @@
     <updated>2026-12-18T18:26:13Z</updated>
     <published>2026-12-18T18:26:13Z</published>
     <summary>Five Milan room ads at €800 or less put Sarfatti 25 within a 25-minute walk each way. Only three of the five also met that limit for Roentgen 1. The room code on your timetable changes the shortlist. CatCasa counted 56 Spacest room ads in Milan on 18 December 2026. Times are pedestrian estimates to street addresses.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
   </entry>
   <entry xml:lang="en">
     <id>https://jason-shen2.github.io/catcasa-rental-data/milan-campus-coverage.html</id>
@@ -139,7 +195,11 @@
     <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/milan-campus-coverage.html" />
     <updated>2026-12-17T20:40:20Z</updated>
     <published>2026-12-17T20:40:20Z</published>
-    <summary>CatCasa found 27 room ads in Milan at €650 a month or less. Searching all 13 campus areas would have returned just 13 distinct ad IDs. The other 14 lay outside those searches. A student with a strict €650 limit has a reason to try the citywide filter early. CatCasa counted public long-term Spacest room ads on 17 December 2026 UTC, using a 2 km straight-line radius at each campus. A match is one ID in one area. City and area sets count each ad ID once within that set. Different ads can describe one home. Current availability and total charges are unknown.</summary>
+    <summary>Of 27 long-term Spacest room ads in Milan at €650 a month or less on 17 December 2026, 14 fell outside all 13 campus searches. Each search used a 2 km radius. CatCasa counted distinct ad IDs. Two ads can describe the same room. Check current availability and extra charges.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
   </entry>
   <entry xml:lang="en">
     <id>https://jason-shen2.github.io/catcasa-rental-data/milan-line-coverage.html</id>
@@ -147,7 +207,11 @@
     <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/milan-line-coverage.html" />
     <updated>2026-12-17T20:07:40Z</updated>
     <published>2026-12-17T19:26:00Z</published>
-    <summary>M1 and M3 together reached 44 of the 56 distinct room ads in CatCasa’s Milan sample. M3 and M5 came second with 42. The busiest individual filters do not tell a renter how much two lists overlap. All prices combined. CatCasa counted public long-term room ads supplied by Spacest on 17 December 2026. A match means an ad appeared in a nearby-station filter. Counts concern IDs and give no indication of service frequency or vacancies.</summary>
+    <summary>In CatCasa’s 17 December 2026 sample of 56 Spacest room ads across Milan, M1 and M3 together matched 44 distinct ad IDs. M3 and M5 matched 42. The station filters included all prices. They say nothing about train frequency or current vacancies.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
   </entry>
   <entry xml:lang="en">
     <id>https://jason-shen2.github.io/catcasa-rental-data/porto-studio.html</id>
@@ -156,6 +220,10 @@
     <updated>2026-12-17T18:52:41Z</updated>
     <published>2026-12-17T18:52:41Z</published>
     <summary>CatCasa’s Porto studio sample has a median asking rent of €910. With a hard €900 ceiling, five of its ten studio ads still qualify. A median above a budget does not rule out the category. Long-stay Spacest ads listed in CatCasa’s Porto catalogue on 17 December 2026. The data contain ten studio ads. Lease terms, exclusive use and final charges must be checked separately.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
   </entry>
   <entry xml:lang="en">
     <id>https://jason-shen2.github.io/catcasa-rental-data/italy-flatmates.html</id>
@@ -163,7 +231,11 @@
     <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/italy-flatmates.html" />
     <updated>2026-12-17T18:52:41Z</updated>
     <published>2026-12-17T18:52:41Z</published>
-    <summary>Two equal contributions of €750 give a combined rent ceiling of €1,500. CatCasa found 13 of 17 apartment ads at or below that amount in Turin, 14 of 23 in Bologna and 11 of 24 in Florence. The next filter is whether two people can actually use the space. The figures describe Spacest apartment ads in CatCasa’s public long-stay catalogue on 17 December 2026. The contributions and bills are examples. The rows contain no information about approval for flatmates or bedroom count.</summary>
+    <summary>On 17 December 2026, two €750 rent budgets together put 13 of 17 Spacest apartment ads in Turin, 14 of 23 in Bologna and 11 of 24 in Florence within reach. The €1,500 ceiling is an example. CatCasa’s totals alone cannot tell you how many bedrooms there are or whether the owner allows flatmates.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
   </entry>
   <entry xml:lang="en">
     <id>https://jason-shen2.github.io/catcasa-rental-data/milan-metro-overlap.html</id>
@@ -171,6 +243,10 @@
     <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/milan-metro-overlap.html" />
     <updated>2026-12-17T18:52:41Z</updated>
     <published>2026-12-17T18:52:41Z</published>
-    <summary>At a €600 rent ceiling, 13 room ads matched Milan’s M1 and 10 matched M5. Seven IDs appeared in both searches. The combined shortlist had 16 distinct IDs, so checking M5 after M1 added three. CatCasa counted long-term room ads supplied by Spacest on 17 December 2026. An ID identifies an advert. Different adverts can cover the same physical room. A nearby station match gives no guarantee about walking time.</summary>
+    <summary>At €600 or less per month, 13 Milan room ads matched M1 and 10 matched M5 in CatCasa’s Spacest sample on 17 December 2026. Seven overlapped, leaving 16 ad IDs. Multiple ads may describe one room. A station match does not establish walking time.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
   </entry>
 </feed>

@@ -3,7 +3,10 @@ from copy import deepcopy
 from datetime import datetime
 from html import escape
 from xml.etree import ElementTree as ET
+import hashlib
+import json
 import re
+from pathlib import Path
 
 from library.model import DOCS, SITE, EDITIONS, canonical, language
 
@@ -53,8 +56,25 @@ def slots(entry):
         raise ValueError('Article date or address mismatch')
     return TO_TAG[entry.attrib[LANG]], part, stamp
 
+def shorten(part, tag, original, items):
+    note = items.get(part)
+    if not note:
+        if len(original) > 380:
+            raise ValueError('Add a short abstract for '+part)
+        return original
+    if note['language'] != tag or note['source'] != hashlib.sha256(original.encode()).hexdigest():
+        raise ValueError('Review the source and abstract of '+part)
+    summary = note['summary']
+    if not 30 <= len(summary) <= 340:
+        raise ValueError('Check the abstract length of '+part)
+    return summary
+
+def abstracts():
+    return json.loads(Path(__file__).with_name('abstracts.json').read_bytes())
+
 def articles():
     source = ET.parse(DOCS/'studies.xml').getroot()
+    notes = abstracts()
     seen = set()
     sets = {k:[] for k in EDITIONS}
     for entry in source.findall(ATOM+'entry'):
@@ -72,10 +92,16 @@ def articles():
                 'noindex' in body.lower() or '<html lang="'+entry.attrib[LANG]+'"' not in body):
             raise ValueError('Check the language and indexing status of '+part)
         copy = deepcopy(entry)
+        abstract = copy.find(ATOM+'summary')
+        abstract.text = shorten(part, tag, abstract.text, notes)
+        # Some readers show a byline only when present on the individual item.
+        copy.append(deepcopy(source.find(ATOM+'author')))
         category = KINDS.get(part.split('/')[0])
         if category:
             ET.SubElement(copy, ATOM+'category', term=TERMS[tag][category])
         sets[tag].append((updated,copy))
+    if not set(notes) <= seen - HOLD:
+        raise ValueError('Abstract without a matching public article')
     return sets
 
 def filename(tag):

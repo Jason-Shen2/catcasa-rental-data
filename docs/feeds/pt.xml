@@ -17,6 +17,10 @@
     <updated>2026-12-29T12:55:00Z</updated>
     <published>2026-12-29T12:55:00Z</published>
     <summary>Consulta 16 calendários em oito países. Calcula as noites até ao último exame, compara dois preços e pede para prolongar a estadia na língua local.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Calendários académicos" />
   </entry>
   <entry xml:lang="pt-PT">
@@ -26,6 +30,10 @@
     <updated>2026-12-29T11:40:00Z</updated>
     <published>2026-12-29T11:40:00Z</published>
     <summary>Consulte as rendas mensais anunciadas em 194 zonas de pesquisa de oito países. Copie os valores com a fonte ou descarregue as 25 tabelas.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Dados sobre rendas" />
   </entry>
   <entry xml:lang="pt-PT">
@@ -35,6 +43,10 @@
     <updated>2026-12-29T08:39:42Z</updated>
     <published>2026-12-29T08:39:42Z</published>
     <summary>Perto de Milano-Bicocca, a M1 reúne 70 anúncios de quartos até 850 € por mês. A M5 acrescenta 24. Compare as pesquisas de 19 polos universitários.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Transportes públicos" />
   </entry>
   <entry xml:lang="pt-PT">
@@ -44,6 +56,10 @@
     <updated>2026-12-28T16:10:00Z</updated>
     <published>2026-12-28T16:10:00Z</published>
     <summary>No Porto, 98 anúncios de quartos não ultrapassavam os 500 € por mês. Somando a caução total, 85 ficavam até 1 000 €. Compare 101 grupos.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Orçamento" />
   </entry>
   <entry xml:lang="pt-PT">
@@ -53,6 +69,10 @@
     <updated>2026-12-28T13:31:00Z</updated>
     <published>2026-12-28T13:31:00Z</published>
     <summary>Com uma renda de 475 € por mês, cinco pagamentos somam 2 375 €. Numa simulação de 90 dias financiados a 450 € por mês, a bolsa soma 1 350 €. Ficam 1 025 € de renda por cobrir.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Orçamento" />
   </entry>
   <entry xml:lang="pt-PT">
@@ -62,6 +82,10 @@
     <updated>2026-12-28T07:42:00Z</updated>
     <published>2026-12-28T07:42:00Z</published>
     <summary>Em 2025, os alojamentos para arrendamento representavam 84,7% dos estabelecimentos turísticos em Itália e 42,6% das camas. Se viajar em família, confirme quantas pessoas podem ficar no mesmo apartamento.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Dados sobre rendas" />
   </entry>
   <entry xml:lang="pt-PT">
@@ -71,6 +95,10 @@
     <updated>2026-12-28T06:54:00Z</updated>
     <published>2026-12-28T06:54:00Z</published>
     <summary>Pelas medianas anunciadas, cinco rendas de um quarto em Lisboa somam cerca de R$ 17.219. Seis rendas no Porto somam R$ 18.125. Experimente os prazos dos dois contratos.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
     <category term="Orçamento" />
   </entry>
   <entry xml:lang="pt">
@@ -79,6 +107,10 @@
     <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/porto-lisboa.html" />
     <updated>2026-12-17T18:52:41Z</updated>
     <published>2026-12-17T18:52:41Z</published>
-    <summary>No levantamento da CatCasa, 11 de 12 anúncios de quarto no Porto e 13 de 20 em Lisboa tinham uma renda anunciada até 600 €. A maior proporção aparece no Porto, mas a lista de Lisboa ainda tem mais dois anúncios dentro desse limite. A CatCasa contou anúncios da Spacest para arrendamentos de longa duração no seu catálogo público, a 17 de dezembro de 2026. A amostra é pequena e não representa a oferta total das duas cidades.</summary>
+    <summary>A 17 de dezembro de 2026, 11 de 12 anúncios de quarto no Porto e 13 de 20 em Lisboa pediam até 600 € por mês. A percentagem era maior no Porto, mas havia mais dois anúncios em Lisboa nesse orçamento. A pequena amostra da Spacest analisada pela CatCasa não representa a oferta total.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
   </entry>
 </feed>
