@@ -844,5 +844,7 @@ if __name__ == "__main__":
     from research_index.build import attach as attach_directory
     publish_feeds()
     attach_directory()
+    from revisions.sitemap import apply as apply_reviewed_dates
+    apply_reviewed_dates()
     total = len(PAGES) + len(deposits.PROFILES) + len(comparison_pages) + len(library_pages) + len(date_pages) + len(length_pages)
     print(f"Wrote {total} HTML pages and sitemap.xml.")

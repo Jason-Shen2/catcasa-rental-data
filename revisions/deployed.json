@@ -1,0 +1,787 @@
+{
+  "": {
+    "date": "2026-12-30",
+    "revision": "2c895598561cfc3e0c2c387d2f6c8c121cd793b3",
+    "sha256": "de395b2041a7ae6d18af3d5d077ba35b8204230897565cc2490ca667ea312bd1"
+  },
+  "berlin-warmmiete.html": {
+    "date": "2026-12-19",
+    "revision": "5bdda9a1c20b5c44fd66f4afe8de23a96f8dcc4e",
+    "sha256": "9955336fd302cee06a5edc5b80c9233a723e49efc8808170faa5be4867a7442e"
+  },
+  "bicocca-linee.html": {
+    "date": "2026-12-19",
+    "revision": "5bdda9a1c20b5c44fd66f4afe8de23a96f8dcc4e",
+    "sha256": "96afb4c8e9c1d9e65d2c007071e2b8bdf14bc8eb0889feba6da16cc4017798d6"
+  },
+  "bicocca-stanza-u1-u16.html": {
+    "date": "2026-12-19",
+    "revision": "9ce322fd57b506aafae4e72c6c989c960a65eebd",
+    "sha256": "8c47bc5460731c2fe3385fb2ebedcd517a9bb6a655ee725e0950f4a8078a0639"
+  },
+  "bocconi-budget.html": {
+    "date": "2026-12-19",
+    "revision": "5bdda9a1c20b5c44fd66f4afe8de23a96f8dcc4e",
+    "sha256": "e9076dcb06687a2e748769a40d10bd0d3c87860e212fe0deb8291079d9dd9463"
+  },
+  "bocconi-naba.html": {
+    "date": "2026-12-19",
+    "revision": "5bdda9a1c20b5c44fd66f4afe8de23a96f8dcc4e",
+    "sha256": "b9e5ef9db6c53fee403e34ae7434fda2272097d2df9b510515f7c2adba9510d8"
+  },
+  "bocconi-room-walking-time.html": {
+    "date": "2026-12-19",
+    "revision": "9ce322fd57b506aafae4e72c6c989c960a65eebd",
+    "sha256": "b46a482d2de752fc22a0de42304bef6172a3d136001e3bf92d803adb56c10723"
+  },
+  "bovisa-villa-simonetta.html": {
+    "date": "2026-12-19",
+    "revision": "5bdda9a1c20b5c44fd66f4afe8de23a96f8dcc4e",
+    "sha256": "dd44c2957453ae5772ba0a6c8b67ab3694a15b66e0b7b5636b51bc38fccc0778"
+  },
+  "campus-lines/": {
+    "date": "2026-12-29",
+    "revision": "f3e14830982e41e9fa616ca0c092c8ffc96e56fa",
+    "sha256": "36a850ef27bd1768f08527443a33370267148b7cf51db67edb5fa0a541dedc8b"
+  },
+  "campus-lines/de/": {
+    "date": "2026-12-29",
+    "revision": "f3e14830982e41e9fa616ca0c092c8ffc96e56fa",
+    "sha256": "7b4803dbfedd26e55041cca841693022cb2bb07a48ca001ddcea703c3e45ca62"
+  },
+  "campus-lines/es/": {
+    "date": "2026-12-29",
+    "revision": "f3e14830982e41e9fa616ca0c092c8ffc96e56fa",
+    "sha256": "cf6efe17dc1a566885e13868eafb7e6b9b2a613348d2e5786d1b2cd3530536d2"
+  },
+  "campus-lines/fr/": {
+    "date": "2026-12-29",
+    "revision": "f3e14830982e41e9fa616ca0c092c8ffc96e56fa",
+    "sha256": "e93a4ceef455974dd40f94bb5cc4c518374bfeac2a26b192324d410e6c2ea7ba"
+  },
+  "campus-lines/it/": {
+    "date": "2026-12-29",
+    "revision": "f3e14830982e41e9fa616ca0c092c8ffc96e56fa",
+    "sha256": "dd073873d0cd92d5bebdccc44225476087f487a02ea26a966a345ee3f440b04e"
+  },
+  "campus-lines/ja/": {
+    "date": "2026-12-29",
+    "revision": "f3e14830982e41e9fa616ca0c092c8ffc96e56fa",
+    "sha256": "bd7d048e1a2a5a401f3fd350a5920bdc50a9f9f998673c6028822b25e928bbd4"
+  },
+  "campus-lines/nl/": {
+    "date": "2026-12-29",
+    "revision": "f3e14830982e41e9fa616ca0c092c8ffc96e56fa",
+    "sha256": "60de4c802f25eac864edacba8f1dcbef625db022907f33694fc3fc36f5299b3a"
+  },
+  "campus-lines/pt/": {
+    "date": "2026-12-29",
+    "revision": "f3e14830982e41e9fa616ca0c092c8ffc96e56fa",
+    "sha256": "b8c477d40bc24a72bff7407084af8233efda1b60b207400bff7015a4a596c293"
+  },
+  "campus-lines/zh/": {
+    "date": "2026-12-29",
+    "revision": "f3e14830982e41e9fa616ca0c092c8ffc96e56fa",
+    "sha256": "c0db41973b9577fecda26221ceba3de0bd14c21fc90fde11dcf74bb46b266746"
+  },
+  "city-weights.html": {
+    "date": "2026-12-19",
+    "revision": "5bdda9a1c20b5c44fd66f4afe8de23a96f8dcc4e",
+    "sha256": "2dd5533bb2517e798c4067cc8e861d30b2a946c55994e2d87efd0d94df17cb13"
+  },
+  "erasmus-rent/": {
+    "date": "2026-12-30",
+    "revision": "b6442475588eae1b57c2d143d2b574df0fd0a457",
+    "sha256": "86ad064671181c1138b8e30ac89557ba2a251cac58841132dcb255b33cc33352"
+  },
+  "erasmus-rent/de/": {
+    "date": "2026-12-30",
+    "revision": "b6442475588eae1b57c2d143d2b574df0fd0a457",
+    "sha256": "2f364564a479b5c6e972d93748dbb4955c284722a5e03d7e2757d61f077e782c"
+  },
+  "erasmus-rent/es/": {
+    "date": "2026-12-30",
+    "revision": "b6442475588eae1b57c2d143d2b574df0fd0a457",
+    "sha256": "2e6539bd6ee1c54ebe55fdf6765445b3dd98c59aa3f8a5c2513c8dcb01c66654"
+  },
+  "erasmus-rent/fr/": {
+    "date": "2026-12-30",
+    "revision": "b6442475588eae1b57c2d143d2b574df0fd0a457",
+    "sha256": "11ed91fc81c1641e73635d8c221170a051025c0962d2a3b5165b2def56415d6b"
+  },
+  "erasmus-rent/it/": {
+    "date": "2026-12-30",
+    "revision": "b6442475588eae1b57c2d143d2b574df0fd0a457",
+    "sha256": "9801b8be4043c3ec600f456bd4d3f95adfa011af330809f8df7be7b20f231323"
+  },
+  "erasmus-rent/nl/": {
+    "date": "2026-12-30",
+    "revision": "b6442475588eae1b57c2d143d2b574df0fd0a457",
+    "sha256": "5d4470edc4cb533b9b4b2aecb1c324c5b05d3b5c7e28754b2f8f684c3cd4d145"
+  },
+  "erasmus-rent/pt/": {
+    "date": "2026-12-30",
+    "revision": "b6442475588eae1b57c2d143d2b574df0fd0a457",
+    "sha256": "3c9658baafb4ea4665552e7f9e14ce25afeb2922bedc8f4a461953db38c50fc7"
+  },
+  "erasmus-rent/zh/": {
+    "date": "2026-12-30",
+    "revision": "b6442475588eae1b57c2d143d2b574df0fd0a457",
+    "sha256": "c9dac9ddcd9e3339a52bbd1ace4498ca3a61aac26112b27a97bea78f6499e271"
+  },
+  "exam-rent/": {
+    "date": "2026-12-30",
+    "revision": "2f3efabd60066862079a7aff07559747bdde3cd2",
+    "sha256": "8db0784e5fd3f2740cbfcf912624d5b682ab6d0958bf961b1ce9b9d554f6c1ff"
+  },
+  "exam-rent/de/": {
+    "date": "2026-12-30",
+    "revision": "2f3efabd60066862079a7aff07559747bdde3cd2",
+    "sha256": "a23b770b5bf2316e7fb73f85c8f70ef9f4af363f7b100eb60abeb03ae6ada31c"
+  },
+  "exam-rent/es/": {
+    "date": "2026-12-30",
+    "revision": "2f3efabd60066862079a7aff07559747bdde3cd2",
+    "sha256": "5b42debad853a50bfa6c8749cb9e1c641c133bb4853cff72406bd537b4b502aa"
+  },
+  "exam-rent/fr/": {
+    "date": "2026-12-30",
+    "revision": "2f3efabd60066862079a7aff07559747bdde3cd2",
+    "sha256": "9ec2cf034da3e2f7f2b6d8c16ab9e9b1ad33e0cf5897b60ebb671c2c6424b329"
+  },
+  "exam-rent/id/": {
+    "date": "2026-12-30",
+    "revision": "2f3efabd60066862079a7aff07559747bdde3cd2",
+    "sha256": "606a10c21bc5f50d1c7d2e357d4768f00829642d5d6df0308120b25b75161f98"
+  },
+  "exam-rent/it/": {
+    "date": "2026-12-30",
+    "revision": "2f3efabd60066862079a7aff07559747bdde3cd2",
+    "sha256": "d8c5d5732390161ddaf689ce3d71aba480970dea972f6c2a39053a6c590a24b8"
+  },
+  "exam-rent/ja/": {
+    "date": "2026-12-30",
+    "revision": "2f3efabd60066862079a7aff07559747bdde3cd2",
+    "sha256": "a813031beda97b67f69fd9a2779f2647f7bf0a2d84e4ee6c6223168b532a3a84"
+  },
+  "exam-rent/ko/": {
+    "date": "2026-12-30",
+    "revision": "2f3efabd60066862079a7aff07559747bdde3cd2",
+    "sha256": "3dc4d38b4a097ef0f3f6b113e1085a5bd054cba3ce57290ae5c3015ab2428ac6"
+  },
+  "exam-rent/nl/": {
+    "date": "2026-12-30",
+    "revision": "2f3efabd60066862079a7aff07559747bdde3cd2",
+    "sha256": "3a17e7f415887f9907306d2a7efec3d675b4f600dd57de75b1464971ad13ff8f"
+  },
+  "exam-rent/pt/": {
+    "date": "2026-12-30",
+    "revision": "2f3efabd60066862079a7aff07559747bdde3cd2",
+    "sha256": "2ddae4f01fd273c842b3253c36aaf5760ad682e7f06bdb0f11d575a9839ddb6c"
+  },
+  "exam-rent/zh-hant/": {
+    "date": "2026-12-30",
+    "revision": "2f3efabd60066862079a7aff07559747bdde3cd2",
+    "sha256": "3ab58a87032319bb7b4fffd52f9eb052b3d7c160d790d9db8054b9001759474c"
+  },
+  "exam-rent/zh/": {
+    "date": "2026-12-30",
+    "revision": "2f3efabd60066862079a7aff07559747bdde3cd2",
+    "sha256": "8bab0a1774dd460af42d1a91f4fc2d2428926872b5e71b5cfe3ea8b3acc16a5a"
+  },
+  "explore.html": {
+    "date": "2026-12-29",
+    "revision": "efa1eb8739cfe71a1e88788ddca1ce1b7a13434f",
+    "sha256": "5706b342bb44eee04c1d27929a80ee251efb83cff49def1a09b5eb2d6fdc5ecd"
+  },
+  "florence-padua-rome.html": {
+    "date": "2026-12-19",
+    "revision": "5bdda9a1c20b5c44fd66f4afe8de23a96f8dcc4e",
+    "sha256": "faa2d5b7e3c9279a4499993a2e91f4e74486ecb39055689bdc55368f2a36777e"
+  },
+  "gaeta/": {
+    "date": "2026-12-18",
+    "revision": "ccc721a970552ac9903c11b6c5762421f0f64d8c",
+    "sha256": "41fab05a5e929bf240952ef2086eef21068ceff238543f2ef55245f6b119f2d6"
+  },
+  "gaeta/en.html": {
+    "date": "2026-12-18",
+    "revision": "ccc721a970552ac9903c11b6c5762421f0f64d8c",
+    "sha256": "ae4f869ce75d3dbb8bff844fdcc2e4ca61ca09ae940428c289da287f647b5836"
+  },
+  "gaeta/zh.html": {
+    "date": "2026-12-18",
+    "revision": "ccc721a970552ac9903c11b6c5762421f0f64d8c",
+    "sha256": "c3b85a862348557d239d2ab60dca2918877f107e2927b2a79d1c1dc798afd3c3"
+  },
+  "italy-flatmates.html": {
+    "date": "2026-12-19",
+    "revision": "5bdda9a1c20b5c44fd66f4afe8de23a96f8dcc4e",
+    "sha256": "77b5321fb0bb80d4bf4363b8d74a903506e542227283db769b8b6b717d3f3e40"
+  },
+  "italy-stays/": {
+    "date": "2026-12-28",
+    "revision": "3b4196ef6d6a9b408183dcdbbe005b58da7d038d",
+    "sha256": "fce2d311547956800dbae78ef745555dd71476a41b90fe9f2a94b6b400482410"
+  },
+  "italy-stays/de/": {
+    "date": "2026-12-28",
+    "revision": "3b4196ef6d6a9b408183dcdbbe005b58da7d038d",
+    "sha256": "5417b0c6c8b72ad0e63ebc91976e591720200527fbd99aa408924105ebcf459e"
+  },
+  "italy-stays/en/": {
+    "date": "2026-12-28",
+    "revision": "3b4196ef6d6a9b408183dcdbbe005b58da7d038d",
+    "sha256": "949f84fb13ba8d64a419da14b5d8921ef840c32a6b2ecefb5083a111e752dd4a"
+  },
+  "italy-stays/es/": {
+    "date": "2026-12-28",
+    "revision": "3b4196ef6d6a9b408183dcdbbe005b58da7d038d",
+    "sha256": "997d6fc703f8db3687ea4347a45226c618b42785aba9b81d7056577e93a8a480"
+  },
+  "italy-stays/fr/": {
+    "date": "2026-12-28",
+    "revision": "3b4196ef6d6a9b408183dcdbbe005b58da7d038d",
+    "sha256": "40782b12fcc7aafb1020ff783880cc26f449ad51c239b2c92e2d4bb4d61e072d"
+  },
+  "italy-stays/ja/": {
+    "date": "2026-12-28",
+    "revision": "3b4196ef6d6a9b408183dcdbbe005b58da7d038d",
+    "sha256": "202bed6ae68e3b25ea4774f5aa5ddb7225cf15e977bdb5d4e13425132d7c6b9f"
+  },
+  "italy-stays/nl/": {
+    "date": "2026-12-28",
+    "revision": "3b4196ef6d6a9b408183dcdbbe005b58da7d038d",
+    "sha256": "d84cd63745f365be20b2fa75788c1105ec9a807f5e205505e21091e6d864577f"
+  },
+  "italy-stays/pt/": {
+    "date": "2026-12-28",
+    "revision": "3b4196ef6d6a9b408183dcdbbe005b58da7d038d",
+    "sha256": "bf4ca1f46268f13f2b15eff7eab59a70179b7880075822f4739d8203e2b6af91"
+  },
+  "italy-stays/zh/": {
+    "date": "2026-12-28",
+    "revision": "3b4196ef6d6a9b408183dcdbbe005b58da7d038d",
+    "sha256": "bd09ec9824f9e385c53a7bf77b8d85b7f57a99a164507bfba6d7206faceaba2f"
+  },
+  "lisboa/": {
+    "date": "2026-12-19",
+    "revision": "5bdda9a1c20b5c44fd66f4afe8de23a96f8dcc4e",
+    "sha256": "1e2acc6060d40899f96424026a59a16d239d9e3215325049489b4fab2097f733"
+  },
+  "lisboa/en.html": {
+    "date": "2026-12-19",
+    "revision": "5bdda9a1c20b5c44fd66f4afe8de23a96f8dcc4e",
+    "sha256": "f41374416192ec47fc9a77771f660f6d73053ecfd0359268fefef641e2a59f63"
+  },
+  "lisboa/it.html": {
+    "date": "2026-12-19",
+    "revision": "5bdda9a1c20b5c44fd66f4afe8de23a96f8dcc4e",
+    "sha256": "c0f7be942a0704e3dde2b516d3e45250a2c7f5510f70f01127f8c2b2876c91e3"
+  },
+  "lisboa/zh.html": {
+    "date": "2026-12-19",
+    "revision": "5bdda9a1c20b5c44fd66f4afe8de23a96f8dcc4e",
+    "sha256": "8e916e67ad2c224fdb173c54a7dc6e86d439e2d823dbbcc452b7eccd6f5f0d09"
+  },
+  "madrid-roma.html": {
+    "date": "2026-12-19",
+    "revision": "5bdda9a1c20b5c44fd66f4afe8de23a96f8dcc4e",
+    "sha256": "018a9c07b670fe65cdf1dd7f7ec53379e6068ad4440cc4c07721cbe5627fff16"
+  },
+  "methods.html": {
+    "date": "2026-12-29",
+    "revision": "bec693ef492bd007d9ff4b9bd044bd535838db10",
+    "sha256": "a6304484964b1a524682a09ff5476cb818c25efc2b615085afa6860bcb9abca1"
+  },
+  "metro/": {
+    "date": "2026-12-30",
+    "revision": "c8580172fa219e39f9cfd64f18bb1b6681408fdc",
+    "sha256": "1e43002edf56ba267cef91b83122fc77cda2f0fad01e4dd94d10b87fd447774e"
+  },
+  "metro/it.html": {
+    "date": "2026-12-30",
+    "revision": "c8580172fa219e39f9cfd64f18bb1b6681408fdc",
+    "sha256": "780040c54bba9d29952339e53406e4f3f1e7bda28d4e1bb8029733ea233c918b"
+  },
+  "metro/zh.html": {
+    "date": "2026-12-30",
+    "revision": "c8580172fa219e39f9cfd64f18bb1b6681408fdc",
+    "sha256": "7c91bdf6ab3a63ee26195024bd5f50ac01a84b3a1fdb1684f6424981c0053d30"
+  },
+  "mietvergleich/": {
+    "date": "2026-12-26",
+    "revision": "2347bf6bc8d2546b86fa49c98ea2fc1ccbf384e7",
+    "sha256": "9153bbe58ae3b85690367a6d0e3c1c053b156350e57dacbfc5e13c07cf99324b"
+  },
+  "milan-campus-after-metro.html": {
+    "date": "2026-12-29",
+    "revision": "efa1eb8739cfe71a1e88788ddca1ce1b7a13434f",
+    "sha256": "4529aa00fbb62389eeec83fdf6e2692e37f561560435a4540626f3cd0ec83339"
+  },
+  "milan-campus-budgets.html": {
+    "date": "2026-12-29",
+    "revision": "efa1eb8739cfe71a1e88788ddca1ce1b7a13434f",
+    "sha256": "20bec6e43af116798f5cb1ac1d8d4ec7f4be9861fb8c5e4c20feb471c6f4c9d7"
+  },
+  "milan-campus-coverage.html": {
+    "date": "2026-12-19",
+    "revision": "5bdda9a1c20b5c44fd66f4afe8de23a96f8dcc4e",
+    "sha256": "aac29c02221f3bf2e27ee87f742cfab1d62ce22d17045534ff3d8eda9bc94228"
+  },
+  "milan-campus-map.html": {
+    "date": "2026-12-29",
+    "revision": "f3e14830982e41e9fa616ca0c092c8ffc96e56fa",
+    "sha256": "fc9c9a92372cb77ad4ae5527f797bc9209be730bc146bcadf56b22ee5db4e401"
+  },
+  "milan-design-rooms.html": {
+    "date": "2026-12-29",
+    "revision": "f3e14830982e41e9fa616ca0c092c8ffc96e56fa",
+    "sha256": "70d5554a147ffc190da55adc7d7440d41d559fb4f282f7e889ec2d4218c265ff"
+  },
+  "milan-line-coverage.html": {
+    "date": "2026-12-19",
+    "revision": "5bdda9a1c20b5c44fd66f4afe8de23a96f8dcc4e",
+    "sha256": "36963f93011d5e01d93ce4c5fe8fef414042ccef5bb51ea8a82c2734f628d4c0"
+  },
+  "milan-metro-overlap.html": {
+    "date": "2026-12-19",
+    "revision": "5bdda9a1c20b5c44fd66f4afe8de23a96f8dcc4e",
+    "sha256": "e2e9107f94d4cd66c048a72e7f51bf9757c83fbd30205f5c2fe786b4b4264e08"
+  },
+  "milan-naba-ied-sciesa.html": {
+    "date": "2026-12-29",
+    "revision": "efa1eb8739cfe71a1e88788ddca1ce1b7a13434f",
+    "sha256": "967320688571d4178e17eba16e0191573964d9fcbcc7bb787296d8217ef4a2ab"
+  },
+  "milan-room-comparison-calculator.html": {
+    "date": "2026-12-19",
+    "revision": "9ce322fd57b506aafae4e72c6c989c960a65eebd",
+    "sha256": "60f477a0c54b6dc92acfe73b2ffadda5779ae6788006b553c9f5f130dc5115d8"
+  },
+  "milan-trois-ecoles.html": {
+    "date": "2026-12-29",
+    "revision": "f3e14830982e41e9fa616ca0c092c8ffc96e56fa",
+    "sha256": "0eab5d3b0223f9305fe31caec2561dc3061cf7bbe9c9b395247c44c9fcb3d5ac"
+  },
+  "minimum-stay/": {
+    "date": "2026-12-30",
+    "revision": "10ed3fd19c938ec9d4bd94c7d309e12462260615",
+    "sha256": "d8123526aca92fbd9e812c859cdf6d81bc1e09f668c79ba326f279867637c401"
+  },
+  "minimum-stay/de/": {
+    "date": "2026-12-30",
+    "revision": "10ed3fd19c938ec9d4bd94c7d309e12462260615",
+    "sha256": "3db703313490df72612d8d9a4aebf6da812a744b8c58bbfa84f47cbf3cd9cc17"
+  },
+  "minimum-stay/es/": {
+    "date": "2026-12-30",
+    "revision": "10ed3fd19c938ec9d4bd94c7d309e12462260615",
+    "sha256": "a431034d92f69d4dcc09b9f1448d9d37571f32d43fa676a0d6fbff3d2092e85b"
+  },
+  "minimum-stay/fr/": {
+    "date": "2026-12-30",
+    "revision": "10ed3fd19c938ec9d4bd94c7d309e12462260615",
+    "sha256": "c5b793aed28bf172269a158ce1d1dc7b84139bda2aa3cc7813e7f283a72ad8bf"
+  },
+  "minimum-stay/id/": {
+    "date": "2026-12-30",
+    "revision": "10ed3fd19c938ec9d4bd94c7d309e12462260615",
+    "sha256": "1581c2bc9ec89d94eea2c3c0eb1483b71a6b215147630371cca07dd4346b86bf"
+  },
+  "minimum-stay/it/": {
+    "date": "2026-12-30",
+    "revision": "10ed3fd19c938ec9d4bd94c7d309e12462260615",
+    "sha256": "176de4a76cdb84b67919c93aa325bff8fe6ee6724d89b710e6fda131ac75c3ba"
+  },
+  "minimum-stay/ja/": {
+    "date": "2026-12-30",
+    "revision": "10ed3fd19c938ec9d4bd94c7d309e12462260615",
+    "sha256": "bd288014ce94ec9a1b53035c04badacf436917581ae4b10336a356cf8681ff00"
+  },
+  "minimum-stay/ko/": {
+    "date": "2026-12-30",
+    "revision": "10ed3fd19c938ec9d4bd94c7d309e12462260615",
+    "sha256": "2d9cbd4a24c0477143d6be35c9ce9e453e5069fb8cf2a9203a7ebd96dd199cd8"
+  },
+  "minimum-stay/nl/": {
+    "date": "2026-12-30",
+    "revision": "10ed3fd19c938ec9d4bd94c7d309e12462260615",
+    "sha256": "37250c1fcd4eea984884847fc19b300a1f62206cc0a79d5fc07bf89eb94a0934"
+  },
+  "minimum-stay/pt/": {
+    "date": "2026-12-30",
+    "revision": "10ed3fd19c938ec9d4bd94c7d309e12462260615",
+    "sha256": "0f465f54cd29d381948e9ac30f3c233321cdcaff53214e6c8e57ac2d31afcb2a"
+  },
+  "minimum-stay/zh-hant/": {
+    "date": "2026-12-30",
+    "revision": "10ed3fd19c938ec9d4bd94c7d309e12462260615",
+    "sha256": "2ec47a895d40108bd00e6e9f7af9833945159690ee05d4646b12430150eada00"
+  },
+  "minimum-stay/zh/": {
+    "date": "2026-12-30",
+    "revision": "10ed3fd19c938ec9d4bd94c7d309e12462260615",
+    "sha256": "bd4a862093b9182141326d98358b42bb8b54fe81450c6f9aaabc34aa2701cb58"
+  },
+  "montesilvano-pescara-ultima-v1.html": {
+    "date": "2026-12-19",
+    "revision": "9ce322fd57b506aafae4e72c6c989c960a65eebd",
+    "sha256": "f5617240777d2e4e0a6eb039ca5945ce5880bcebc2c8580cef01b03ab243e826"
+  },
+  "notti/": {
+    "date": "2026-12-19",
+    "revision": "e2991741bffc8befa7b6efb58fc04ae069a8166b",
+    "sha256": "c587e8def4c85ba9ee355d4e20b76e249d481fb8c7720d4bbc2c1592093faee2"
+  },
+  "notti/en.html": {
+    "date": "2026-12-19",
+    "revision": "e2991741bffc8befa7b6efb58fc04ae069a8166b",
+    "sha256": "c42366a5fee5264162de73a47cd22ac822f4af3a92cc3cab713a76a0e5122a44"
+  },
+  "ostuni-appartamenti-famiglie.html": {
+    "date": "2026-12-19",
+    "revision": "9ce322fd57b506aafae4e72c6c989c960a65eebd",
+    "sha256": "feed203691b159127d5c217911644f791296d73ff3ecd1691d5fd850ac1e949c"
+  },
+  "ostuni-villanova-autobus-famiglie.html": {
+    "date": "2026-12-19",
+    "revision": "5bdda9a1c20b5c44fd66f4afe8de23a96f8dcc4e",
+    "sha256": "c074e87a3216b669b1f7dde9b299130d4714520e4ec2aa3b4cd0254f24f2cf7b"
+  },
+  "paris-petit-echantillon.html": {
+    "date": "2026-12-19",
+    "revision": "9ce322fd57b506aafae4e72c6c989c960a65eebd",
+    "sha256": "605e155599d767fb97bd810329e687f555cfab0eee512deb8d3f48926eaa8ba1"
+  },
+  "paris-studio-cinq-mois.html": {
+    "date": "2026-12-19",
+    "revision": "9ce322fd57b506aafae4e72c6c989c960a65eebd",
+    "sha256": "055603d29a9621a45ff060d45433e4f121c307df5179eafa0511dcc1cea4b1a8"
+  },
+  "polimi-bovisa-leonardo.html": {
+    "date": "2026-12-19",
+    "revision": "5bdda9a1c20b5c44fd66f4afe8de23a96f8dcc4e",
+    "sha256": "cb5a58742e1958bbf3c2bfc259d4125eedf6d645c233794fd0a987a5dfa8303e"
+  },
+  "polimi-walk/": {
+    "date": "2026-12-19",
+    "revision": "9ce322fd57b506aafae4e72c6c989c960a65eebd",
+    "sha256": "8519e461cf949cac107681150515a494cd7207b97ed56e0d58a340340f18e03d"
+  },
+  "polimi-walk/it.html": {
+    "date": "2026-12-19",
+    "revision": "9ce322fd57b506aafae4e72c6c989c960a65eebd",
+    "sha256": "62372ae8f48248a718c12bf08b71ef56e5a9fb566c0a857d9e53ee83e9d50c0c"
+  },
+  "polimi-walk/zh.html": {
+    "date": "2026-12-19",
+    "revision": "9ce322fd57b506aafae4e72c6c989c960a65eebd",
+    "sha256": "57c58f8b7fd43b955a767ba23d5f13a8cad33295271522f99797f19cc2f6aae8"
+  },
+  "porto-lisboa.html": {
+    "date": "2026-12-19",
+    "revision": "5bdda9a1c20b5c44fd66f4afe8de23a96f8dcc4e",
+    "sha256": "225d9bc69914ef563a329892ef5111c6e59b3abb9928be2c60b42e25421becf0"
+  },
+  "porto-studio.html": {
+    "date": "2026-12-19",
+    "revision": "5bdda9a1c20b5c44fd66f4afe8de23a96f8dcc4e",
+    "sha256": "23bddd71d0019e90d34a31b8ddfef0faaf3a275da46266a2e4af59f36f089e35"
+  },
+  "rent-decisions/": {
+    "date": "2026-12-19",
+    "revision": "d72d073502b1a1d06a39d8e71c7e5fe0d69c4595",
+    "sha256": "049aab481784213ed5da0f07949360cd2af48f35505367ff61ff5a7575dd92ba"
+  },
+  "rent-decisions/it.html": {
+    "date": "2026-12-19",
+    "revision": "d72d073502b1a1d06a39d8e71c7e5fe0d69c4595",
+    "sha256": "b8343f561f3a3b8b97f470310ebd1b4d8d33c449416ee5caf2ea7d5289edb438"
+  },
+  "rent-decisions/ja.html": {
+    "date": "2026-12-19",
+    "revision": "d72d073502b1a1d06a39d8e71c7e5fe0d69c4595",
+    "sha256": "b74c77988f12118d497967010d1b483189e1cfc4237baed7529cd8e638b662c6"
+  },
+  "rent-decisions/pt.html": {
+    "date": "2026-12-19",
+    "revision": "d72d073502b1a1d06a39d8e71c7e5fe0d69c4595",
+    "sha256": "bb5c5be9fe7b29ecd18b8a82ac7faa726d3fd10ee1e4e250c173be178e39d8ca"
+  },
+  "rent-decisions/zh.html": {
+    "date": "2026-12-19",
+    "revision": "d72d073502b1a1d06a39d8e71c7e5fe0d69c4595",
+    "sha256": "32fd7ddf631c3e0b3059d5834e4c21e923082e3b996acb9b17956890ce8195c7"
+  },
+  "rent-deposit/": {
+    "date": "2026-12-28",
+    "revision": "db85efedf4db6c208a170294cf0554dbb545bead",
+    "sha256": "5b54724eeea7ab450fcdd461360688672b53dd319c8a10fd41e98577f5fa86e9"
+  },
+  "rent-deposit/de/": {
+    "date": "2026-12-30",
+    "revision": "b6442475588eae1b57c2d143d2b574df0fd0a457",
+    "sha256": "fe18efa1617693072f313a0e016644251139e294ce4f364a36f6bf989f168904"
+  },
+  "rent-deposit/es/": {
+    "date": "2026-12-28",
+    "revision": "db85efedf4db6c208a170294cf0554dbb545bead",
+    "sha256": "b3a6d43059bc84f0a8ba1054aefacd2aff1b4261a7300bd222f4be6f5881681e"
+  },
+  "rent-deposit/fr/": {
+    "date": "2026-12-28",
+    "revision": "db85efedf4db6c208a170294cf0554dbb545bead",
+    "sha256": "8ddd50096c032c5bbcf438026da4e1a0515aa1cb49762d17aa88683c46a7c3f9"
+  },
+  "rent-deposit/it/": {
+    "date": "2026-12-28",
+    "revision": "db85efedf4db6c208a170294cf0554dbb545bead",
+    "sha256": "38b25bd6eab2c88841c60c28a9740102830f77cd2546103eb3435f67da33db29"
+  },
+  "rent-deposit/ja/": {
+    "date": "2026-12-28",
+    "revision": "db85efedf4db6c208a170294cf0554dbb545bead",
+    "sha256": "bdf75c95d40a39aeb1b0377d409ccf0d2929ab3dfba445c656ad03dbc03b42c5"
+  },
+  "rent-deposit/nl/": {
+    "date": "2026-12-28",
+    "revision": "db85efedf4db6c208a170294cf0554dbb545bead",
+    "sha256": "2e55d3970f20049704b62c6da61c8cb5cdb75d991bd076b90dbda29b785bac40"
+  },
+  "rent-deposit/pt/": {
+    "date": "2026-12-28",
+    "revision": "db85efedf4db6c208a170294cf0554dbb545bead",
+    "sha256": "d6fd4d7addea2147227700f7abb500cddb3e317610f2b0360d9a6ea4c6f28158"
+  },
+  "rent-deposit/zh/": {
+    "date": "2026-12-28",
+    "revision": "db85efedf4db6c208a170294cf0554dbb545bead",
+    "sha256": "472c91f97edaa52d8752a961bf23642c6cb46733e717804f279c4ed5beea536c"
+  },
+  "rent-fit/": {
+    "date": "2026-12-30",
+    "revision": "b6442475588eae1b57c2d143d2b574df0fd0a457",
+    "sha256": "cb19b7dcab4669a880a6c5a0d9cde89f75b6b08a8f0b7a5882768dc9a3de5647"
+  },
+  "rent-fit/zh/": {
+    "date": "2026-12-30",
+    "revision": "b6442475588eae1b57c2d143d2b574df0fd0a457",
+    "sha256": "af8ee52415171705072d1218d873e4801ff392c4ce28125d1322afae978062fb"
+  },
+  "rent-library/": {
+    "date": "2026-12-29",
+    "revision": "691b2a0f3a19c8f1a8cd9c7c8178cc60a645b2e8",
+    "sha256": "0c5ae5d21fd1c7140844ef93b97c24db463ce02587a2e791b33ee5bfa3eeeed1"
+  },
+  "rent-library/de/": {
+    "date": "2026-12-29",
+    "revision": "691b2a0f3a19c8f1a8cd9c7c8178cc60a645b2e8",
+    "sha256": "d1116844aee670e3f7d53af65ea7de10d9cc550e7730f5409580db41c15463eb"
+  },
+  "rent-library/es/": {
+    "date": "2026-12-29",
+    "revision": "691b2a0f3a19c8f1a8cd9c7c8178cc60a645b2e8",
+    "sha256": "425a46bc8e3e9314572aac03f89de155199f6a4641cb77918938a555a098d0a4"
+  },
+  "rent-library/fr/": {
+    "date": "2026-12-29",
+    "revision": "691b2a0f3a19c8f1a8cd9c7c8178cc60a645b2e8",
+    "sha256": "1ff4540331e2b7bd61e8eaadaad6ac2f58b0396b178026744b2e4323b4cf54fd"
+  },
+  "rent-library/id/": {
+    "date": "2026-12-29",
+    "revision": "691b2a0f3a19c8f1a8cd9c7c8178cc60a645b2e8",
+    "sha256": "16275d65978e188007f768a29b03b54e335361212c76b7df69388838ea67e721"
+  },
+  "rent-library/it/": {
+    "date": "2026-12-29",
+    "revision": "691b2a0f3a19c8f1a8cd9c7c8178cc60a645b2e8",
+    "sha256": "b3b5ebbdfbd6dd228b5d0f39519f9d3982a3dd2155c96f0370cb2e1d9098f657"
+  },
+  "rent-library/ja/": {
+    "date": "2026-12-29",
+    "revision": "691b2a0f3a19c8f1a8cd9c7c8178cc60a645b2e8",
+    "sha256": "bb8fe1df769b18a64a2ddc63d12da2ad73d4e9450d3641e6c9fdf88553f50c92"
+  },
+  "rent-library/ko/": {
+    "date": "2026-12-29",
+    "revision": "691b2a0f3a19c8f1a8cd9c7c8178cc60a645b2e8",
+    "sha256": "248d0bb65286b4fe7a8fc3d754360b6cc46d41e293df1f351f3c88ccc4803fa6"
+  },
+  "rent-library/nl/": {
+    "date": "2026-12-29",
+    "revision": "691b2a0f3a19c8f1a8cd9c7c8178cc60a645b2e8",
+    "sha256": "a3eea2b22a4998edf990dfca4361b8d5d4993a1e699dcfd7ae05c16a416e9073"
+  },
+  "rent-library/pt/": {
+    "date": "2026-12-29",
+    "revision": "691b2a0f3a19c8f1a8cd9c7c8178cc60a645b2e8",
+    "sha256": "8e060a00e33209b053a9d77c13fc90e7ff81b00f74d0f5a7a593317d484428b6"
+  },
+  "rent-library/zh-hant/": {
+    "date": "2026-12-29",
+    "revision": "691b2a0f3a19c8f1a8cd9c7c8178cc60a645b2e8",
+    "sha256": "1da9a4ffbaeae423d781503d0e03981c5621f6380bfd47f7164de06f94c01959"
+  },
+  "rent-library/zh/": {
+    "date": "2026-12-29",
+    "revision": "691b2a0f3a19c8f1a8cd9c7c8178cc60a645b2e8",
+    "sha256": "509276d39fda6c1bdc0ae7203cb122dd75f5419926c930b968c5c9445cc99297"
+  },
+  "semester-gaps/": {
+    "date": "2026-12-27",
+    "revision": "e7f1ccafde17c267a361e2365b775651c357d5d5",
+    "sha256": "9d34410aebe29b570c23920181db2a69504f713ea28d9e8d86885ad99bacfdfd"
+  },
+  "semester-gaps/de/": {
+    "date": "2026-12-27",
+    "revision": "e7f1ccafde17c267a361e2365b775651c357d5d5",
+    "sha256": "b84ea57ced31e210326601960a5ddeb6cd6ceb75a8802990f56eef582f9829da"
+  },
+  "semester-gaps/fr/": {
+    "date": "2026-12-27",
+    "revision": "e7f1ccafde17c267a361e2365b775651c357d5d5",
+    "sha256": "8ce52cc1d9405a901f6684af2f005a37a74d9b911c612402da3e00a58e1b2a4a"
+  },
+  "semester-gaps/zh/": {
+    "date": "2026-12-27",
+    "revision": "e7f1ccafde17c267a361e2365b775651c357d5d5",
+    "sha256": "049b19c6f239edbef6f98550861720f9075e895a8e44289b42eb3731850b690b"
+  },
+  "studio-or-room/": {
+    "date": "2026-12-30",
+    "revision": "b6442475588eae1b57c2d143d2b574df0fd0a457",
+    "sha256": "587b9d6751b686c8f445fb94552397bf8ee355292a416f4049a7d28edd44cb4f"
+  },
+  "term-budget/": {
+    "date": "2026-12-30",
+    "revision": "b6442475588eae1b57c2d143d2b574df0fd0a457",
+    "sha256": "b5224d274f219b5cfb3ff88c1154b1182eea72d968edb61867ae3a40f7753b39"
+  },
+  "term-budget/de/": {
+    "date": "2026-12-30",
+    "revision": "b6442475588eae1b57c2d143d2b574df0fd0a457",
+    "sha256": "5851e80c4ce5d7d59593721635d98c92d1286c0dd11dd1172ca2e7e5fd2fa4cb"
+  },
+  "term-budget/es/": {
+    "date": "2026-12-30",
+    "revision": "b6442475588eae1b57c2d143d2b574df0fd0a457",
+    "sha256": "dc3d291e94544ae57fc5569d62999ac72aba7b528d665330e80b2df49347dbf2"
+  },
+  "term-budget/fr/": {
+    "date": "2026-12-30",
+    "revision": "b6442475588eae1b57c2d143d2b574df0fd0a457",
+    "sha256": "c6ce670c53ded307dcb1aef2df23b926cc3368b842fbd82856d452672d15d327"
+  },
+  "term-budget/id/": {
+    "date": "2026-12-30",
+    "revision": "b6442475588eae1b57c2d143d2b574df0fd0a457",
+    "sha256": "954119166104cbbf8ee5b4c6e58067c32beccf67fc38c6a2171cd71f54d8e17d"
+  },
+  "term-budget/it/": {
+    "date": "2026-12-30",
+    "revision": "b6442475588eae1b57c2d143d2b574df0fd0a457",
+    "sha256": "853393fcec2231897a59798c2be82a7a1359e8d8fe0e15a02966aed5df2d782c"
+  },
+  "term-budget/ja/": {
+    "date": "2026-12-30",
+    "revision": "b6442475588eae1b57c2d143d2b574df0fd0a457",
+    "sha256": "a99a1e0bcbe3e367a02791d84df30ffc244861b17b5f58b24cfd6a3e2a9d3c9c"
+  },
+  "term-budget/ko/": {
+    "date": "2026-12-30",
+    "revision": "b6442475588eae1b57c2d143d2b574df0fd0a457",
+    "sha256": "1e0f50403ef3d51c3c44841a677ff4c9a7ba11d37981dd4b34d5f7da2ce5bd74"
+  },
+  "term-budget/nl/": {
+    "date": "2026-12-30",
+    "revision": "b6442475588eae1b57c2d143d2b574df0fd0a457",
+    "sha256": "95c0d67a4d2e7cd775da283782b1369734f4648a65f35e4bf83bbbe89e9fe7d5"
+  },
+  "term-budget/pt/": {
+    "date": "2026-12-30",
+    "revision": "b6442475588eae1b57c2d143d2b574df0fd0a457",
+    "sha256": "34ee8fbb9389932ab6ac6f1183faccea3cfeed75932c4124b771ae2af26ab029"
+  },
+  "term-budget/zh-hant/": {
+    "date": "2026-12-30",
+    "revision": "b6442475588eae1b57c2d143d2b574df0fd0a457",
+    "sha256": "40a8191f3fe583267ad78f01d9c1f10c4b949ad341271f089d77b995d6cf4ce4"
+  },
+  "term-budget/zh/": {
+    "date": "2026-12-30",
+    "revision": "b6442475588eae1b57c2d143d2b574df0fd0a457",
+    "sha256": "169e6f7adc845219cac20abc2329b825fc21b68b657e4123c301797ee9b6f3bd"
+  },
+  "tokyo-lines/": {
+    "date": "2026-12-27",
+    "revision": "f0cea97d8fc18a6de33469932ec2e4842566c1d4",
+    "sha256": "a6a5e82405ad4ba95a284902522ea4c9a460a402cf6e4f5c7a37dbd79001785a"
+  },
+  "tokyo-lines/ja/": {
+    "date": "2026-12-27",
+    "revision": "f0cea97d8fc18a6de33469932ec2e4842566c1d4",
+    "sha256": "0a21c411c6889da35401ecb77524bc753780175f334cde52f61057d1d9faa829"
+  },
+  "tokyo-lines/zh/": {
+    "date": "2026-12-27",
+    "revision": "f0cea97d8fc18a6de33469932ec2e4842566c1d4",
+    "sha256": "5ff1996da57230e4d9a17becbe9cbda5eee190b04db6e4203333e6bc3e7e9821"
+  },
+  "tokyo-room-budget.html": {
+    "date": "2026-12-19",
+    "revision": "5bdda9a1c20b5c44fd66f4afe8de23a96f8dcc4e",
+    "sha256": "c11789d3b201357f699b02b27545c5725d842585d5a811053c371b2f05e76b9a"
+  },
+  "tokyo-stay/": {
+    "date": "2026-12-19",
+    "revision": "5bdda9a1c20b5c44fd66f4afe8de23a96f8dcc4e",
+    "sha256": "8bfcff599b88e5396b356bd52c67ea2b706370a9511349a4de13b403a9e77c2d"
+  },
+  "tokyo-stay/it.html": {
+    "date": "2026-12-19",
+    "revision": "5bdda9a1c20b5c44fd66f4afe8de23a96f8dcc4e",
+    "sha256": "b76359a6785d392071f87f308057179c1fd9b005465e5931710746898e11d1af"
+  },
+  "tokyo-stay/ja.html": {
+    "date": "2026-12-19",
+    "revision": "5bdda9a1c20b5c44fd66f4afe8de23a96f8dcc4e",
+    "sha256": "778d05911723c20b274de7735df017b4532bf43ffee44cb921e08371ffaad220"
+  },
+  "tokyo-stay/zh.html": {
+    "date": "2026-12-19",
+    "revision": "5bdda9a1c20b5c44fd66f4afe8de23a96f8dcc4e",
+    "sha256": "1d58fbe7bf8324344da059a14748599d00e9bd057a87457f8147b839ba553c3f"
+  },
+  "tokyo/": {
+    "date": "2026-12-19",
+    "revision": "9ce322fd57b506aafae4e72c6c989c960a65eebd",
+    "sha256": "259bdc3d6f305cec5da2cc0bd30889a609720dde64fd033ce33c621a2fad5cef"
+  },
+  "tokyo/ja.html": {
+    "date": "2026-12-19",
+    "revision": "9ce322fd57b506aafae4e72c6c989c960a65eebd",
+    "sha256": "ac5fd555f4af93fa42b4cc0f937f82f0179713342aac19b50381a28eb983766f"
+  },
+  "tokyo/zh.html": {
+    "date": "2026-12-19",
+    "revision": "9ce322fd57b506aafae4e72c6c989c960a65eebd",
+    "sha256": "1f55735651095390f16f039deda6be0b56d4a5e67069a5c7f725c427ddcd277a"
+  },
+  "valencia-habitaciones.html": {
+    "date": "2026-12-19",
+    "revision": "5bdda9a1c20b5c44fd66f4afe8de23a96f8dcc4e",
+    "sha256": "9204228e4c9de3a6e69867213ea18caf22bda87affb77a1b3396862a574405a3"
+  },
+  "vimodrone-milano-m2.html": {
+    "date": "2026-12-19",
+    "revision": "9ce322fd57b506aafae4e72c6c989c960a65eebd",
+    "sha256": "75c31747466c0ba3c5507124904ce9a1d524c1a047f14d9364639f4c89e5532a"
+  },
+  "workbook.html": {
+    "date": "2026-12-19",
+    "revision": "9ce322fd57b506aafae4e72c6c989c960a65eebd",
+    "sha256": "7ec56beb838da8f950b15f2e1ec1d054fa8d1b29e09d7a8b8251e805725fba9c"
+  }
+}
