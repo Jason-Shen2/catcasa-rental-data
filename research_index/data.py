@@ -82,6 +82,13 @@ def targets(places):
     for r in atlas():
         if r['listing_type'] in PRIORITY:
             categories[r['area_id']].add(r['listing_type'])
+    minimum = defaultdict(set)
+    for row in csvfile('minimum-stay/minimum-stay-2026-12-30.csv'):
+        if row['monthly_cap_eur']=='all':
+            minimum[row['area_id']].add(row['listing_type'])
+    assert len(minimum)==90 and sum(map(len,minimum.values()))==119
+    for k,units in minimum.items():
+        areas[k]['minimum']=typ(units)
     for k,units in categories.items():
         u = typ(units)
         other = 'milan' if k!='milan' else 'madrid'
@@ -115,7 +122,7 @@ def targets(places):
     return areas
 
 def covers(areas):
-    fields = {'rent-library':'u', 'term-budget':'u', 'exam-rent':'exam',
+    fields = {'minimum-stay':'minimum','rent-library':'u', 'term-budget':'u', 'exam-rent':'exam',
               'italy-stays':'istat','rent-deposit':'deposit', 'studio-or-room':'both',
               'campus-lines':'lines', 'semester-gaps':'gap', 'tokyo-lines':'rail',
               'rent-fit':'grant','erasmus-rent':'grant'}

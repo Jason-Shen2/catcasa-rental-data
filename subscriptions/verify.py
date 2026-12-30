@@ -74,13 +74,13 @@ def verify():
         assert dates == sorted(dates,reverse=True)
         assert dates[0] == doc.findtext('{*}updated')
         sizes[tag] = len(dates)
-        for section in ('exam-rent','rent-library'):
+        for section in ('exam-rent','rent-library','minimum-stay'):
             reader = Reader(DOCS/section/path(tag)/'index.html')
             assert reader.feeds == [url,SITE+'studies.xml']
             assert reader.links == [url]
             assert reader.canonicals == [SITE+section+'/'+path(tag)]
     assert Counter(expected) == checked
-    return dict(shortAbstracts=len(notes), languageFeeds=sizes, linkedPages=2*len(EDITIONS), articles=len(checked))
+    return dict(shortAbstracts=len(notes), languageFeeds=sizes, linkedPages=3*len(EDITIONS), articles=len(checked))
 
 if __name__ == '__main__':
     print(json.dumps(verify(), indent=2))

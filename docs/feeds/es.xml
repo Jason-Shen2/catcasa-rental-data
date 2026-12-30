@@ -8,8 +8,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-29T12:55:00Z</updated>
+  <updated>2026-12-30T06:15:00Z</updated>
   <category term="Vivienda" />
+  <entry xml:lang="es">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/es/</id>
+    <title>Estancia mínima en alquileres para estudiantes en Europa | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/es/" />
+    <updated>2026-12-30T06:15:00Z</updated>
+    <published>2026-12-30T06:15:00Z</published>
+    <summary>En València, 802 anuncios de habitación pedían hasta 500 € al mes. En 472 de ellos la estancia mínima no superaba los tres meses. Compara 90 zonas de siete países.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Presupuesto" />
+  </entry>
   <entry xml:lang="es">
     <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/es/</id>
     <title>Alquiler y exámenes, ¿cuántas noches más necesitas?</title>

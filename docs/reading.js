@@ -64,6 +64,7 @@
   // Search vocabulary only. The labels and links keep the source study's scope.
   const keywords = {
     "rent-deposit": "fianza deposito deposit kaution caução borg waarborgsom dépôt de garantie 敷金 押金 保証金 初期費用 租房入住费用 入住資金",
+    "minimum-stay": "minimum lease period duration Mietdauer durata minima aluguer estancia mínima bail séjour minimumduur Mindestmietdauer 最低租期 最短租期 最低契約期間 최소 임대 기간 masa sewa minimum",
     "exam-rent": "exam exams examenes Prüfungszeit sessione esami 期末考试 期末考試 試験 退寮",
     "semester-gaps": "move out checkout logement étudiant Übergang 高校宿舍 大学宿舍 宿舍退房 宿舍退租",
     "rent-library": "rent prices median percentiles alquileres preço da renda loyers Miete Mietpreise affitti 統計 统计 賃貸相場 租金中位数",
@@ -99,6 +100,7 @@
     switch (codeOf(href)) {
       case 'rent-library': return href+'#rent='+[r.c,key,r.u].join('/')
       case 'rent-deposit': return href+'#area='+key+'&unit='+r.deposit
+      case 'minimum-stay': return href+'#compare/'+key+'.'+r.minimum
       case 'exam-rent': return href+'#'+r.exam
       case 'semester-gaps': return href+'#'+r.gap
       case 'rent-fit': return href+'#'+r.u+'-'+key

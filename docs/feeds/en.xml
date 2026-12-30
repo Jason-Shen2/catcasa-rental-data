@@ -8,8 +8,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-29T12:55:00Z</updated>
+  <updated>2026-12-30T06:15:00Z</updated>
   <category term="Housing" />
+  <entry xml:lang="en">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/</id>
+    <title>Minimum rental periods for students in Europe | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/" />
+    <updated>2026-12-30T06:15:00Z</updated>
+    <published>2026-12-30T06:15:00Z</published>
+    <summary>In Bologna, 341 room ads asked €800 a month or less. Only 168 stated a minimum stay of five months or less. Compare 90 search areas in seven countries.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Budgeting" />
+  </entry>
   <entry xml:lang="en">
     <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/</id>
     <title>How many extra nights do you need for exams? Rental calculator</title>

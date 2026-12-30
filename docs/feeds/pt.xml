@@ -8,8 +8,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-29T12:55:00Z</updated>
+  <updated>2026-12-30T06:15:00Z</updated>
   <category term="Habitação" />
+  <entry xml:lang="pt-PT">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/pt/</id>
+    <title>Duração mínima do arrendamento para estudantes na Europa | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/pt/" />
+    <updated>2026-12-30T06:15:00Z</updated>
+    <published>2026-12-30T06:15:00Z</published>
+    <summary>No Porto, 99 anúncios de quartos tinham uma renda mensal até 500 €. Em 87, a estadia mínima era de três meses ou menos. Compare 90 zonas de sete países.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Orçamento" />
+  </entry>
   <entry xml:lang="pt-PT">
     <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/pt/</id>
     <title>Renda e exames, de quantas noites extra precisas?</title>

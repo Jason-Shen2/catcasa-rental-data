@@ -8,8 +8,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-29T12:55:00Z</updated>
+  <updated>2026-12-30T06:15:00Z</updated>
   <category term="住房" />
+  <entry xml:lang="zh-Hans">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/zh/</id>
+    <title>欧洲留学租房最低租期查询，比较 90 个地区 | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/zh/" />
+    <updated>2026-12-30T06:15:00Z</updated>
+    <published>2026-12-30T06:15:00Z</published>
+    <summary>米兰有 1,354 条单间挂牌的月租不超过 800 欧元，其中 1,117 条的最低租期不超过五个月。可比较欧洲七国 90 个地区的挂牌。</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="租房预算" />
+  </entry>
   <entry xml:lang="zh-Hans">
     <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/zh/</id>
     <title>大学考试前租约到期怎么办？续租晚数和费用计算器</title>

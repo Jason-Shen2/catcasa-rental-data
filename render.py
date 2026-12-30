@@ -833,9 +833,13 @@ if __name__ == "__main__":
     from exam_dates.attach import attach as attach_dates
     date_pages = publish_dates()
     attach_dates()
+    from minimum_stay.build import publish as publish_lengths
+    from minimum_stay.attach import attach as attach_lengths
+    length_pages = publish_lengths()
+    attach_lengths()
     from subscriptions.atom import publish as publish_feeds
     from research_index.build import attach as attach_directory
     publish_feeds()
     attach_directory()
-    total = len(PAGES) + len(deposits.PROFILES) + len(comparison_pages) + len(library_pages) + len(date_pages)
+    total = len(PAGES) + len(deposits.PROFILES) + len(comparison_pages) + len(library_pages) + len(date_pages) + len(length_pages)
     print(f"Wrote {total} HTML pages and sitemap.xml.")

@@ -6,6 +6,7 @@ Select a place and open an example. For instance, choose Madrid, then open the d
 
 The collection spans 201 search areas in eight countries. The rent table has 194 areas, the deposit study has 78, and the exam tool has 16 academic calendars. Some locations have only a few resources. Each home type and area keeps its own sample key.
 
+* A [minimum stay comparison](../minimum_stay/README.md) covers 90 European search areas. A city link opens with five months and no rent ceiling. It compares the same housing category in another area. A shared calculator link retains both areas and your selected limits.
 * A semester comparison opens with five rent payments per side, 18 weeks and a reference currency for that edition. The second example is Milan or Madrid. Edit either side to match your plans.
 * Grant examples use one published sending institution. If its destination is domestic, a Utrecht example is used instead. Always check your own institution, grant, paid days and eligibility.
 * The 2025 accommodation comparison matches an Italian municipality by its official code. Three non-municipal search areas have no automatic match.

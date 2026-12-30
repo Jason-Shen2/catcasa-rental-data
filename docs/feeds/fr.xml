@@ -8,8 +8,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-29T12:55:00Z</updated>
+  <updated>2026-12-30T06:15:00Z</updated>
   <category term="Logement" />
+  <entry xml:lang="fr">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/fr/</id>
+    <title>Durée minimale de location pour les étudiants en Europe | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/fr/" />
+    <updated>2026-12-30T06:15:00Z</updated>
+    <published>2026-12-30T06:15:00Z</published>
+    <summary>À Lille, 234 annonces de chambre affichaient un loyer de 600 € ou moins par mois. Pour 211, la durée minimale ne dépassait pas cinq mois. Comparez 90 zones dans sept pays.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Budget" />
+  </entry>
   <entry xml:lang="fr">
     <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/fr/</id>
     <title>Fin du bail et examens, combien de nuits faut-il prévoir en plus ?</title>

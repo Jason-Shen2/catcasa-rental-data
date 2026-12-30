@@ -8,8 +8,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-29T12:55:00Z</updated>
+  <updated>2026-12-30T06:15:00Z</updated>
   <category term="Wonen" />
+  <entry xml:lang="nl">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/nl/</id>
+    <title>Minimale huurtermijn voor studenten in Europa | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/nl/" />
+    <updated>2026-12-30T06:15:00Z</updated>
+    <published>2026-12-30T06:15:00Z</published>
+    <summary>In Brussel kostten 16 geadverteerde studio’s maximaal € 1.600 per maand. Alle 16 vroegen een huurtermijn van minstens negen maanden. Vergelijk 90 gebieden in zeven landen.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Budgetteren" />
+  </entry>
   <entry xml:lang="nl">
     <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/nl/</id>
     <title>Hoeveel nachten moet je bijboeken voor je tentamens?</title>

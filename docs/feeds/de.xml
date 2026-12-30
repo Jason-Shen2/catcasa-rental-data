@@ -8,8 +8,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-29T12:55:00Z</updated>
+  <updated>2026-12-30T06:15:00Z</updated>
   <category term="Wohnen" />
+  <entry xml:lang="de">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/de/</id>
+    <title>Mindestmietdauer für Studierende in Europa | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/de/" />
+    <updated>2026-12-30T06:15:00Z</updated>
+    <published>2026-12-30T06:15:00Z</published>
+    <summary>180 Berliner Studioanzeigen lagen bei höchstens 1.400 € im Monat. Bei 109 betrug die Mindestmietdauer höchstens fünf Monate. Vergleiche 90 Gebiete in sieben Ländern.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Budgetplanung" />
+  </entry>
   <entry xml:lang="de">
     <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/de/</id>
     <title>Mietende vor den Prüfungen? Zusätzliche Nächte berechnen</title>

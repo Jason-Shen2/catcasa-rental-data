@@ -30,11 +30,11 @@ const meta=JSON.parse(el('meta').textContent)
 const links=new Set(),examples=new Map()
 const stats={areas:option('city').length-1,languages:option('lang').length-1,rows:rows.length}
 const canonical=u=>new URL(u,site).href.split(/[?#]/)[0]
-assert.deepEqual(stats,{areas:201,languages:12,rows:63})
+assert.deepEqual(stats,{areas:201,languages:12,rows:64})
 assert.equal(el('filters').hidden,true)
-assert.equal(show().length,63)
+assert.equal(show().length,64)
 assert.equal(all(el('list'),'li[data-kind=film] [data-code]').length,24)
-assert.equal(all(el('list'),'li[data-kind=tool] [data-code]').length,82)
+assert.equal(all(el('list'),'li[data-kind=tool] [data-code]').length,94)
 for(const n of rows){
   const urls=all(n,'[data-code]')
   assert.ok(urls.length>0)
@@ -101,6 +101,7 @@ for(const tag of languages){
             assert.equal(q.get('unit'),r.u)
             assert.equal(q.get('fx'),meta.fx[code])
             break
+          case 'minimum-stay':assert.equal(u.hash,'#compare/'+area+'.'+r.minimum);break
           case 'exam-rent': assert.equal(u.hash.slice(1),r.exam);break
           case 'rent-deposit':assert.equal(q.get('area'),area);assert.equal(q.get('unit'),r.deposit);break
           case 'italy-stays':assert.equal(q.get('a'),r.istat);assert.notEqual(q.get('b'),r.istat);break
@@ -161,7 +162,7 @@ assert.equal(show().length,0)
 assert.equal(el('share').hidden,true)
 assert.doesNotMatch(w.location.href+el('url').value,/private|unknown/)
 el('clear').click()
-assert.equal(show().length,63)
+assert.equal(show().length,64)
 assert.equal(w.document.activeElement,el('city'))
 w.close()
 for(const [file,id] of [['milan-campus-after-metro.html',''],['ostuni-affitto-annuale.html','annual']]){
@@ -198,6 +199,7 @@ if(!process.argv.includes('--directory-only')) {
         check('area',area);check('unit',params.get('unit'))
         if(kind==='erasmus-rent')check('from',params.get('from'))
      }
+     if (kind==='minimum-stay')check('first',url.hash.split('/')[1])
      if (kind==='exam-rent'||kind==='semester-gaps')check('school',url.hash.slice(1))
      if (kind==='campus-lines')check('sel-campus',url.hash.split('/')[0].slice(1))
      if (kind==='studio-or-room')check('area',area)
@@ -207,7 +209,7 @@ if(!process.argv.includes('--directory-only')) {
    } finally {doc.close()}
  }
  stats.activated=verified
- if(!process.argv.includes('--fast'))assert.equal(verified,81)
+ if(!process.argv.includes('--fast'))assert.equal(verified,93)
 }
 assert.deepEqual(errors,[])
 console.log(JSON.stringify(stats,null,2))

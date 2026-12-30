@@ -8,8 +8,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-29T12:55:00Z</updated>
+  <updated>2026-12-30T06:15:00Z</updated>
   <category term="住まい" />
+  <entry xml:lang="ja">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/ja/</id>
+    <title>ヨーロッパ留学の部屋探しと最低契約期間 | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/ja/" />
+    <updated>2026-12-30T06:15:00Z</updated>
+    <published>2026-12-30T06:15:00Z</published>
+    <summary>ローマで月額700ユーロ以下の個室は掲載283件。そのうち最低契約期間が5か月以内のものは252件でした。ヨーロッパ7か国の90地域を比較できます。</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="家計管理" />
+  </entry>
   <entry xml:lang="ja">
     <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/ja/</id>
     <title>退去日が試験より早いとき、あと何泊必要？学生向け宿泊費計算</title>

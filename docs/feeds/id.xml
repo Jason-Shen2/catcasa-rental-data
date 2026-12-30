@@ -8,8 +8,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-29T12:55:00Z</updated>
+  <updated>2026-12-30T06:15:00Z</updated>
   <category term="Hunian" />
+  <entry xml:lang="id">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/id/</id>
+    <title>Masa sewa minimum untuk mahasiswa di Eropa | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/id/" />
+    <updated>2026-12-30T06:15:00Z</updated>
+    <published>2026-12-30T06:15:00Z</published>
+    <summary>Di Madrid, 801 iklan kamar mencantumkan sewa hingga €600 per bulan. Sebanyak 661 menetapkan masa sewa minimum paling lama lima bulan. Bandingkan 90 wilayah di tujuh negara.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Anggaran" />
+  </entry>
   <entry xml:lang="id">
     <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/id/</id>
     <title>Sewa berakhir sebelum ujian? Hitung tambahan malam dan biaya</title>

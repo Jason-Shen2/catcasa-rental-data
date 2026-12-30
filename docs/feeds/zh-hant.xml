@@ -8,8 +8,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-29T12:55:00Z</updated>
+  <updated>2026-12-30T06:15:00Z</updated>
   <category term="住宅" />
+  <entry xml:lang="zh-Hant">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/zh-hant/</id>
+    <title>歐洲留學租屋最低租期比較，涵蓋 90 個地區 | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/zh-hant/" />
+    <updated>2026-12-30T06:15:00Z</updated>
+    <published>2026-12-30T06:15:00Z</published>
+    <summary>馬德里有 1,726 則單人房廣告的月租不超過 700 歐元，其中 1,190 則的最低租期不超過三個月。可比較歐洲七國 90 個地區的刊登資料。</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="租屋預算" />
+  </entry>
   <entry xml:lang="zh-Hant">
     <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/zh-hant/</id>
     <title>大學考試前租約到期怎麼辦？續租晚數與費用試算</title>

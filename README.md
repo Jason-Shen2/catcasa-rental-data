@@ -12,6 +12,12 @@ CatCasa publishes rental research, aggregate tables and offline checks. The core
 
 Choose a city and a language to open its rent table, deposits, university dates or transport comparisons where available. Sample dates and coverage vary by study. You can also follow a worked example in a [short rental video](https://catcasa.io/en/rent-atlas#rent-videos).
 
+## How many rooms fit a five-month stay?
+
+[Compare minimum stays](https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/) · [租期与月租一起比较](https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/zh/) · [CSV](docs/minimum-stay/minimum-stay-2026-12-30.csv) · [Method and scope](minimum_stay/README.md)
+
+On 30 December 2026, 341 room ads in Bologna asked up to €800 per month. Of those, 168 listed a minimum stay of five months or less and 322 a minimum of six months or less. Compare 90 search areas across seven countries using 29,988 Spacest ads on CatCasa. Provider updates were partial. Confirm dates, charges and availability separately.
+
 ## Will your lease last through exams?
 
 [Calculate extra nights](https://jason-shen2.github.io/catcasa-rental-data/exam-rent/) · [按考试日期算续租晚数](https://jason-shen2.github.io/catcasa-rental-data/exam-rent/zh/) · [Calendar CSV](docs/exam-rent/calendar.csv) · [Method and scope](exam_dates/README.md)

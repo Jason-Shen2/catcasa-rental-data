@@ -8,8 +8,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-29T12:55:00Z</updated>
+  <updated>2026-12-30T06:15:00Z</updated>
   <category term="주거" />
+  <entry xml:lang="ko">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/ko/</id>
+    <title>유럽 유학생을 위한 최소 임대 기간 비교 | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/ko/" />
+    <updated>2026-12-30T06:15:00Z</updated>
+    <published>2026-12-30T06:15:00Z</published>
+    <summary>발렌시아에서 월세가 600유로 이하인 개인실 광고는 1,050건이었습니다. 이 중 최소 임대 기간이 3개월 이하인 광고는 645건이었습니다. 유럽 7개국 90개 지역을 비교해 보세요.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="예산 관리" />
+  </entry>
   <entry xml:lang="ko">
     <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/ko/</id>
     <title>계약 만료일이 시험보다 빠르다면? 추가 숙박비 계산기</title>
