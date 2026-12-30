@@ -575,49 +575,49 @@
     "sha256": "32fd7ddf631c3e0b3059d5834e4c21e923082e3b996acb9b17956890ce8195c7"
   },
   "rent-deposit/": {
-    "date": "2026-12-28",
-    "revision": "db85efedf4db6c208a170294cf0554dbb545bead",
-    "sha256": "5b54724eeea7ab450fcdd461360688672b53dd319c8a10fd41e98577f5fa86e9"
+    "date": "2026-12-30",
+    "revision": "dd932bc3a29b09db537e71d514fd3311648dcf5c",
+    "sha256": "72e1e28df00bc68182db49c28a02b42e6f25e58ec800e80d25b40a8fb604da9e"
   },
   "rent-deposit/de/": {
     "date": "2026-12-30",
-    "revision": "b6442475588eae1b57c2d143d2b574df0fd0a457",
-    "sha256": "fe18efa1617693072f313a0e016644251139e294ce4f364a36f6bf989f168904"
+    "revision": "dd932bc3a29b09db537e71d514fd3311648dcf5c",
+    "sha256": "6a927200714636d4b0788801ebfa2caaad6954ddc3c8ff25e743d08e235435ff"
   },
   "rent-deposit/es/": {
-    "date": "2026-12-28",
-    "revision": "db85efedf4db6c208a170294cf0554dbb545bead",
-    "sha256": "b3a6d43059bc84f0a8ba1054aefacd2aff1b4261a7300bd222f4be6f5881681e"
+    "date": "2026-12-30",
+    "revision": "dd932bc3a29b09db537e71d514fd3311648dcf5c",
+    "sha256": "53e59a308b5327e205844c21ff6a1cc08d44888932cff317e20781b0d4b29539"
   },
   "rent-deposit/fr/": {
-    "date": "2026-12-28",
-    "revision": "db85efedf4db6c208a170294cf0554dbb545bead",
-    "sha256": "8ddd50096c032c5bbcf438026da4e1a0515aa1cb49762d17aa88683c46a7c3f9"
+    "date": "2026-12-30",
+    "revision": "dd932bc3a29b09db537e71d514fd3311648dcf5c",
+    "sha256": "e226baf476c89043c7087eaeaf501daec93d6188032e7d519e6cb6325d837fe4"
   },
   "rent-deposit/it/": {
-    "date": "2026-12-28",
-    "revision": "db85efedf4db6c208a170294cf0554dbb545bead",
-    "sha256": "38b25bd6eab2c88841c60c28a9740102830f77cd2546103eb3435f67da33db29"
+    "date": "2026-12-30",
+    "revision": "dd932bc3a29b09db537e71d514fd3311648dcf5c",
+    "sha256": "9dab1d50615e964379c307e7fe37587b93a09102ccbd8b0becfd2bfdb9312a0f"
   },
   "rent-deposit/ja/": {
-    "date": "2026-12-28",
-    "revision": "db85efedf4db6c208a170294cf0554dbb545bead",
-    "sha256": "bdf75c95d40a39aeb1b0377d409ccf0d2929ab3dfba445c656ad03dbc03b42c5"
+    "date": "2026-12-30",
+    "revision": "dd932bc3a29b09db537e71d514fd3311648dcf5c",
+    "sha256": "e1b5e13a9b02f47749f5438bc8526fca752cc0fecfa63a469a868e757372de17"
   },
   "rent-deposit/nl/": {
-    "date": "2026-12-28",
-    "revision": "db85efedf4db6c208a170294cf0554dbb545bead",
-    "sha256": "2e55d3970f20049704b62c6da61c8cb5cdb75d991bd076b90dbda29b785bac40"
+    "date": "2026-12-30",
+    "revision": "dd932bc3a29b09db537e71d514fd3311648dcf5c",
+    "sha256": "752a95b9f2e7c838a45255893178357a82a2f955209483dfe227e19fadc3e81a"
   },
   "rent-deposit/pt/": {
-    "date": "2026-12-28",
-    "revision": "db85efedf4db6c208a170294cf0554dbb545bead",
-    "sha256": "d6fd4d7addea2147227700f7abb500cddb3e317610f2b0360d9a6ea4c6f28158"
+    "date": "2026-12-30",
+    "revision": "dd932bc3a29b09db537e71d514fd3311648dcf5c",
+    "sha256": "ea55ca1cbcb9a18e302442a1c1c4e4f2fd9dc12441e56ace6ce029f5f819c6f3"
   },
   "rent-deposit/zh/": {
-    "date": "2026-12-28",
-    "revision": "db85efedf4db6c208a170294cf0554dbb545bead",
-    "sha256": "472c91f97edaa52d8752a961bf23642c6cb46733e717804f279c4ed5beea536c"
+    "date": "2026-12-30",
+    "revision": "dd932bc3a29b09db537e71d514fd3311648dcf5c",
+    "sha256": "9a14640f1903edb539d46c9a42c24698129cdb8d15a2be3f539bb58ed26f252e"
   },
   "rent-fit/": {
     "date": "2026-12-30",
