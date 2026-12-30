@@ -1,8 +1,8 @@
 {
   "": {
     "date": "2026-12-30",
-    "revision": "2c895598561cfc3e0c2c387d2f6c8c121cd793b3",
-    "sha256": "de395b2041a7ae6d18af3d5d077ba35b8204230897565cc2490ca667ea312bd1"
+    "revision": "60348261b8ae7217efdfb58fe9bda4a0d12d6e0a",
+    "sha256": "337e67868761613d511837bd766fa4d9d034e8e8f7f1d94462578bec4e6d936c"
   },
   "berlin-warmmiete.html": {
     "date": "2026-12-19",
@@ -193,6 +193,66 @@
     "date": "2026-12-29",
     "revision": "efa1eb8739cfe71a1e88788ddca1ce1b7a13434f",
     "sha256": "5706b342bb44eee04c1d27929a80ee251efb83cff49def1a09b5eb2d6fdc5ecd"
+  },
+  "first-pay/": {
+    "date": "2026-12-30",
+    "revision": "60348261b8ae7217efdfb58fe9bda4a0d12d6e0a",
+    "sha256": "9ce348b7ebd062065b3a64eb46a5099c55adcf7b187f1ad4b9ee66a6feb3e74e"
+  },
+  "first-pay/de/": {
+    "date": "2026-12-30",
+    "revision": "60348261b8ae7217efdfb58fe9bda4a0d12d6e0a",
+    "sha256": "eaf89a769e1e06aba70f7be6ac2ccf0f7640a4a81c59e3a1f8ef0ff2d90e2d06"
+  },
+  "first-pay/es/": {
+    "date": "2026-12-30",
+    "revision": "60348261b8ae7217efdfb58fe9bda4a0d12d6e0a",
+    "sha256": "da5f1ea31a2438c54f7f2f2bc26957d40b1b89509af45a1734bf6c6612afb875"
+  },
+  "first-pay/fr/": {
+    "date": "2026-12-30",
+    "revision": "60348261b8ae7217efdfb58fe9bda4a0d12d6e0a",
+    "sha256": "b1fd1fc950bd8513c695ba88b2bd4e917e4c7be0d8d488f3c5a81f5df70fecf9"
+  },
+  "first-pay/id/": {
+    "date": "2026-12-30",
+    "revision": "60348261b8ae7217efdfb58fe9bda4a0d12d6e0a",
+    "sha256": "b805323b081d0e402ec404dcee1d5547ebcbc63e3b46a01b1f06992178e8a7c9"
+  },
+  "first-pay/it/": {
+    "date": "2026-12-30",
+    "revision": "60348261b8ae7217efdfb58fe9bda4a0d12d6e0a",
+    "sha256": "6bf4244def3bda3066ec49454cdf4e7675203be96d25d53b97a5b1c9b8a40aa4"
+  },
+  "first-pay/ja/": {
+    "date": "2026-12-30",
+    "revision": "60348261b8ae7217efdfb58fe9bda4a0d12d6e0a",
+    "sha256": "b63d11bf75547490d222e29e19f0ab7dbf5602029382690cddae88ac9879ef4b"
+  },
+  "first-pay/ko/": {
+    "date": "2026-12-30",
+    "revision": "60348261b8ae7217efdfb58fe9bda4a0d12d6e0a",
+    "sha256": "273fc0d807e979656e171518227896f02a5ac075f4389b9a3d07fbd460effbfc"
+  },
+  "first-pay/nl/": {
+    "date": "2026-12-30",
+    "revision": "60348261b8ae7217efdfb58fe9bda4a0d12d6e0a",
+    "sha256": "7375814b4fca5fd8f78daf60520af331b866c307eacf9a35a8dfa0ad2630dd11"
+  },
+  "first-pay/pt/": {
+    "date": "2026-12-30",
+    "revision": "60348261b8ae7217efdfb58fe9bda4a0d12d6e0a",
+    "sha256": "9bd33c77876a7b68d21c7ee95b30777ed6d05844030cd924b8fe7ac02aa83d74"
+  },
+  "first-pay/zh-hant/": {
+    "date": "2026-12-30",
+    "revision": "60348261b8ae7217efdfb58fe9bda4a0d12d6e0a",
+    "sha256": "5bab6d2497ed158459f1245a22158216b898cad4932430f32ef0ab3721b62c84"
+  },
+  "first-pay/zh/": {
+    "date": "2026-12-30",
+    "revision": "60348261b8ae7217efdfb58fe9bda4a0d12d6e0a",
+    "sha256": "d7864a8ec1403cb885d62187b4e4b3f792f89d01f3eb6aa4d4539aab9f68fe46"
   },
   "florence-padua-rome.html": {
     "date": "2026-12-19",
