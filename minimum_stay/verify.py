@@ -5,7 +5,7 @@ from html.parser import HTMLParser
 from collections import Counter
 from .build import page
 from .model import (SITE,BASE,CSV,DOCS,OUT,URL,FILE,HERE,HASH,MARKETS,EDITIONS,LIMITS,
-                     language,message,start,canonical,path,load,areas,figures,direct)
+                     language,message,start,canonical,path,load,areas,figures,direct,examples,target_lang)
 # First column is within the budget. Last two columns are revised totals after
 # one additional month or the next rent limit. These figures are used in the prose.
 EXAMPLES={
@@ -22,6 +22,7 @@ class Scan(HTMLParser):
         self.canonical=[]
         self.alts={}
         self.tools=[]
+        self.examples=[]
         self.links=[]
         self.feed(raw)
         self.close()
@@ -32,6 +33,7 @@ class Scan(HTMLParser):
         if 'id'in attr:self.ids.append(attr['id'])
         if name=='a':
             self.links.append(attr['href'])
+            if attr.get('class')=='examples-link':self.examples.append((attr['href'],attr['hreflang']))
             if attr.get('class')=='map':self.tools.append(attr['href'])
         if name=='link':
             if attr['rel']=='canonical':self.canonical.append(attr['href'])
@@ -113,6 +115,7 @@ def verify():
         assert r['typ']==entries[b]['typ']
         f=figures(r['v'],limit,m)
         assert (f['within'],f['passed'],f['passed']+f['extra_month'],f['passed']+f['next_limit'])==EXAMPLES[tag]
+        assert scan.examples==[(examples(tag,entries[k]['city'],entries[k]['typ'],limit,m),language(target_lang(tag,entries[k]['city'])))for k in (a,b)]
         assert scan.tools==[direct(tag,entries[k]['city'],entries[k]['typ'],limit)for k in (a,b)]
         for k,v in entries.items():
             assert k!=v['peer']and entries[v['peer']]['typ']==v['typ']

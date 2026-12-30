@@ -69,7 +69,21 @@
     change('.extra',later ? m+1 : '',later ? current[m+1]-accepted : null)
     change('.next',more ? caps[limits[index+1]] : '',more ? r.v[index+1][m]-accepted : null)
     get('.options').hidden = !(later || more)
-    get('.map').href = mapTarget(r,limits[index])
+    const map = mapTarget(r,limits[index])
+    get('.map').href = map
+    // Older cached pages only have the map action.
+    const examples=get('.examples-link')
+    if (examples && store.local && store.outputs) {
+      const destLang = store.local.includes(r.city) ? store.edition : mapLang
+      const target = new URL(map)
+      target.pathname = '/'+destLang+'/'+r.city
+      target.searchParams.delete('lang')
+      target.searchParams.set('rentMonths',String(m))
+      target.hash = 'rent-budget'
+      examples.href = target.href
+      examples.hreflang = store.outputs[destLang][0]
+      get('.examples-link span').textContent = store.outputs[destLang][1]
+    }
     const [tag,lang,name] = ask.get(r.c)
     put('.ask span',name)
     get('blockquote').lang = lang

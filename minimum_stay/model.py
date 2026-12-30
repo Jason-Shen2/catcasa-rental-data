@@ -41,6 +41,25 @@ def direct(tag,city,typ,cap):
     params['lang']=EDITIONS[tag][-1]
     return HOST+dest+'?'+urlencode(params)
 def url_lang(tag):return EDITIONS[tag][-1]
+# The linked calculation is available in the core languages and selected local editions.
+# The map has a different set of languages and cannot apply a minimum lease.
+LOCAL={
+    'de':{'munich','berlin','vienna','frankfurt-am-main','dusseldorf','hamburg','paris'},
+    'es':{'madrid','barcelona','valencia','bilbao','seville'},
+    'pt':{'lisbon','porto'}
+}
+def target_lang(tag,city):
+    return tag if city in LOCAL.get(tag,()) else url_lang(tag)
+def examples(tag,city,typ,cap,months):
+    if typ not in ('room','studio','apartment') or cap not in LIMITS or type(months)is not int or not 1<=months<=12:
+        raise ValueError('Invalid comparison')
+    if make_key(city,typ)not in load():raise ValueError('Unknown area or housing category')
+    params={'term':'long'}
+    if cap!='all':params['max']=cap
+    params['types']='one-bedroom,multi-bedroom'if typ=='apartment'else typ
+    params['rentMonths']=months
+    return f'{HOST}/{target_lang(tag,city)}/{city}?{urlencode(params)}#rent-budget'
+
 def cap_label(tag,cap):
     return amount(tag,cap,'EUR')if cap!='all'else message(tag)['all']
 @lru_cache(None)

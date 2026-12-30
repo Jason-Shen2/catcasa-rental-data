@@ -56,7 +56,14 @@ This repository contains aggregates only. The table was independently checked by
 
 A directory link supplies just the first area and home type. It opens a five-month comparison with no price ceiling. The second area uses the same category, preferring the same country and then the largest eligible group by ad count. For example, [Lecco](https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/it/#compare/lecco.room) has 55 room ads whose minimum is six months. A zero count for five months does not mean that Lecco has no rentals.
 
-The share button includes both groups, duration and rent ceiling in the URL fragment. It never requests a name, address, income or move-in date. The optional map link goes to CatCasa and passes the selected area, long-term setting, housing category and, when chosen, the rent ceiling. Review the minimum stay on the current listings. The map may include other sources. Check [the directory](https://catcasa.io/cities) and [Spacest](https://spacest.com/) for current conditions.
+## Keeping the lease length when opening listings
+
+[Try four months in Valencia and Madrid](https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/es/#compare/valencia.room/madrid.room/4/800). The two cards show counts from the dated sample. Each card also offers two ways to continue the search.
+
+- **Examples for this stay** opens a [city calculation](https://catcasa.io/es/valencia?term=long&max=800&types=room&rentMonths=4#rent-budget) using the exact area, rental category, one to twelve months and optional rent ceiling. The examples use the current public catalogue. They can include providers outside the study. A longer minimum is flagged without a total. Where a minimum is missing, check with the provider before relying on an estimate.
+- **Rental map** carries the area, category and price ceiling. The map cannot check the lease length. It may show a different set of listings.
+
+The output language appears beside each link. The shared URL contains both groups, the number of months and the rent ceiling in its fragment. Only the selected group's search settings go into its link. No move-in date, name, address or income is requested. Check actual dates, charges and availability with the provider.
 
 Run `python3 -B render.py` and `python3 -B -m minimum_stay.verify` from the repository root. With jsdom available, run `node minimum_stay/test.cjs` for interactive checks. The 12 static share charts are included. To redraw them from the same data on macOS with Swift, run `python3 -B -m minimum_stay.cards`.
 

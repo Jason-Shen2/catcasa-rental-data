@@ -27,7 +27,7 @@ const limits=[...table.get(keys[0]).values.keys()]
 const reports=['en','zh','zh-hant','fr','it','es','de','pt','ja','nl','ko','id']
 const marker=process.argv.includes('--fast')
 const tests=marker ? ['en','zh','nl'] : reports
-const stats={languages:tests.length,firstHTML:0,pairs:0,totals:0,bars:0,empty:0,validNoMatch:0,maps:0,shared:0,rejected:0}
+const stats={languages:tests.length,firstHTML:0,pairs:0,totals:0,bars:0,empty:0,validNoMatch:0,maps:0,examples:0,localExamples:0,shared:0,rejected:0}
 const errors=[]
 const num=node=>{
   const s=node.textContent.replace(/[,\. +\u00a0\u202f]/g,'')
@@ -110,6 +110,22 @@ async function check(tag,index) {
         if(cap!=='all')params.max=cap
         assert.deepEqual(Object.fromEntries(href.searchParams),params)
         assert.equal([...href.searchParams].length,Object.keys(params).length)
+        const example=q('a.examples-link')
+        const link=new URL(example.href)
+        const native={de:['munich','berlin','vienna','frankfurt-am-main','dusseldorf','hamburg','paris'],
+          es:['madrid','barcelona','valencia','bilbao','seville'],pt:['lisbon','porto']}
+        const edition=native[tag]?.includes(item.id)?tag:params.lang
+        assert.equal(link.origin,'https://catcasa.io')
+        assert.equal(link.pathname,'/'+edition+'/'+item.id)
+        assert.equal(link.hash,'#rent-budget')
+        assert.equal(example.hreflang,({pt:'pt-PT',zh:'zh-Hans'})[edition]||edition)
+        assert.equal(example.querySelector('span').textContent,({de:'Deutsch',es:'Español',pt:'Português',en:'English',zh:'简体中文',fr:'Français',it:'Italiano'})[edition])
+        const targetParams={term:'long',types:params.types,rentMonths:String(month)}
+        if(cap!=='all')targetParams.max=cap
+        assert.deepEqual(Object.fromEntries(link.searchParams),targetParams)
+        assert.equal([...link.searchParams].length,Object.keys(targetParams).length)
+        stats.examples++
+        if(edition===tag && native[tag])stats.localExamples++
         const translated=({DE:'de',AT:'de',IT:'it',FR:'fr',BE:'fr',PT:'pt-PT',ES:'es'})[item.cc]
         assert.equal(q('blockquote').lang,translated)
         assert.equal(q('blockquote').textContent,input.questions[translated.split('-')[0]])
@@ -199,5 +215,7 @@ async function check(tag,index) {
 ;(async()=>{
  for(const [i,tag] of tests.entries())await check(tag,i)
  assert.deepEqual(errors,[])
+ assert.equal(stats.examples,stats.maps)
+ if(!marker)assert(stats.localExamples>=20)
  console.log(JSON.stringify(stats,null,2))
 })().catch(error=>{console.error(error);process.exitCode=1})

@@ -6,7 +6,7 @@ from library.build import icon
 from subscriptions.atom import footer as feed_link,metadata as feed_metadata
 from .model import (BASE, HERE, SITE, HOST, SAMPLE, OUT, FILE, HASH, URL, CSV, MARKETS, EDITIONS,
                     LIMITS, ASK, TAG, canonical, start, message, load, cap_label, areas, direct,
-                    url_lang, path, language, library_text, figures, format_num)
+                    LOCAL, target_lang, examples, url_lang, path, language, library_text, figures, format_num)
 
 def inline(obj):
     return json.dumps(obj,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')
@@ -84,6 +84,8 @@ def panel(t,loc,groups,key,cap,m,id,scale):
     active=TAG[r['c']]
     focus=EDITIONS[active][1]
     jump=e(direct(tag,r['city'],r['typ'],cap))
+    route=e(examples(tag,r['city'],r['typ'],cap,m))
+    visible_lang=target_lang(tag,r['city'])
     hit=next((cap_label(tag,x) for i,x in enumerate(LIMITS)if r['v'][i][m]),t['noHit'])
     month=next((str(i)for i,v in enumerate(f['full'],1)if v),t['noHit'])
     visible=''if not f['passed']else ' hidden'
@@ -98,7 +100,8 @@ def panel(t,loc,groups,key,cap,m,id,scale):
 <p>{e(t['firstCap'])} <b class="first-cap">{e(hit)}</b></p>
 <p>{e(t['firstMonth'])} <b class="first-month">{e(month)}</b></p></aside>
 {steps(t,cap,m,f)}
-<div class="actions"><a class="map" hreflang="{language(url_lang(tag))}" href="{jump}">{e(t['view'])} · {language_name} {icon('exit')}</a>
+<div class="actions"><a class="examples-link" hreflang="{language(visible_lang)}" href="{route}"><bdi>{e(t['examplesLink'])} · <span>{e(EDITIONS[visible_lang][1])}</span></bdi> {icon('exit')}</a>
+<a class="map" hreflang="{language(url_lang(tag))}" href="{jump}">{e(t['view'])} · {language_name} {icon('exit')}</a>
 <details class="ask"><summary>{e(t['ask'])} · <span>{focus}</span></summary>
 <blockquote lang="{language(active)}">{e(ASK[active])}</blockquote>
 <button type="button" class="copy-ask" hidden>{icon('copy')} {e(t['copyask'])}</button></details></div>
@@ -140,6 +143,7 @@ def page(tag):
     ops={k:loc[k]for k in ('copied','manual','countries')}
     data=dict(rows=groups,limits=list(map(str,LIMITS)),initial=list(map(str,start(tag))),caps=t['caps'],questions=ASK,
               ask=[(c,TAG[c],language(TAG[c]),EDITIONS[TAG[c]][1])for c in MARKETS],
+              edition=tag,local=sorted(LOCAL.get(tag,())),outputs={k:[language(k),v[1]]for k,v in EDITIONS.items()},
               mapLang=url_lang(tag),locale=lang,noHit=t["noHit"],**ops)
     data['caption']={k:t[k]for k in ['within','passed','cap','months']}
     ssr_label=t['cap']+' · '+t['caps'][str(cap)]+'   /   '+t['months']+' · '+str(m)
@@ -182,9 +186,9 @@ def page(tag):
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{tr('title')}"><meta name="twitter:description" content="{tr('desc')}">
 <meta name="twitter:image" content="{site}minimum.png"><meta name="twitter:image:alt" content="{label}">
-<link href="{assets}minimum.css" rel="stylesheet">
+<link href="{assets}minimum.css?v=period-2" rel="stylesheet">
 <script type="application/ld+json">{inline(metadata(tag,t,loc))}</script>
-<script src="{assets}minimum.js" defer></script>
+<script src="{assets}minimum.js?v=period-2" defer></script>
 </head>
 <body>
 <header>
