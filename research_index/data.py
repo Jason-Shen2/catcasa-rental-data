@@ -1,0 +1,178 @@
+"""Join the public research tables by exact search key. No requests during a build."""
+import csv
+import json
+import re
+from collections import defaultdict
+from pathlib import Path
+
+from exam_dates.model import CASES
+from library.model import DOCS, EDITIONS, SITE, area_label, atlas, language
+from library.build import text
+from subscriptions.atom import ATOM, articles
+
+HERE = Path(__file__).parent
+EXTRA = {
+    'gaeta': ('IT', 'Gaeta'), 'alghero': ('IT', 'Alghero'),
+    'montesilvano': ('IT', 'Montesilvano'), 'ostuni': ('IT', 'Ostuni'),
+    'vimodrone': ('IT', 'Vimodrone'), 'mannheim': ('DE', 'Mannheim'),
+    'fukuoka': ('JP', 'Fukuoka'),
+}
+EXONYMS = {
+    'zh': {'gaeta':'加埃塔','alghero':'阿尔盖罗','montesilvano':'蒙特西尔瓦诺',
+           'ostuni':'奥斯图尼','vimodrone':'维莫德罗内','mannheim':'曼海姆','fukuoka':'福冈'},
+    'zh-hant': {'gaeta':'加埃塔','alghero':'阿爾蓋羅','montesilvano':'蒙特西爾瓦諾',
+                'ostuni':'奧斯圖尼','vimodrone':'維莫德羅內','mannheim':'曼海姆','fukuoka':'福岡'},
+    'ja': {'mannheim':'マンハイム','fukuoka':'福岡'}, 'ko': {'fukuoka':'후쿠오카','mannheim':'만하임'}
+}
+# Only paths that have a landing page in the corresponding language.
+LOCAL = {
+    'de': 'berlin dusseldorf frankfurt-am-main hamburg munich paris vienna'.split(),
+    'es': 'barcelona bilbao madrid seville valencia'.split(),
+    'pt': ['lisbon','porto'], 'ja':['tokyo','fukuoka'],
+}
+ISO_TO_KEY = {language(k): k for k in EDITIONS}
+PRIORITY = ('room', 'studio', 'apartment')
+TOWNS = {
+    'florence':'Firenze', 'genoa':'Genova', 'naples':'Napoli', 'padua':'Padova',
+    'reggio-emilia':"Reggio nell'Emilia", 'rome':'Roma', 'turin':'Torino', 'venice':'Venezia'
+}
+SKIP = {'litorale-nord', 'marina-di-caronia', 'vallevo'}
+CAPS = {'milan': 'bocconi/room/850/M2/M4', 'paris': 'cnsmd-paris/room/1200/M11/M2'}
+GROUPS = {'rent-deposit':'deposit', 'campus-lines':'campus', 'tokyo-lines':'rail',
+          'studio-or-room':'studio', 'erasmus-rent':'grants'}
+
+def csvfile(path):
+    with (DOCS/path).open(encoding='utf-8',newline='') as source:
+        return list(csv.DictReader(source))
+
+def names():
+    rows = {}
+    for r in atlas():
+        k = r['area_id']
+        assert re.fullmatch('[a-z0-9-]+', k)
+        titles = {tag:area_label(tag,r) for tag in EDITIONS}
+        entry = dict(country=r['country_code'], original=r['area_label'], **titles)
+        assert rows.setdefault(k,entry) == entry
+    for k,(c,v) in EXTRA.items():
+        assert k not in rows
+        rows[k] = dict(country=c,original=v,**{tag:EXONYMS.get(tag,{}).get(k,v) for tag in EDITIONS})
+    for tag in EDITIONS:
+        assert len({(r['country'],r[tag].casefold()) for r in rows.values()})==len(rows)
+    return dict(sorted(rows.items(),key=lambda x:(x[1]['country'],x[1]['en'].casefold())))
+
+def istat(places):
+    rows = defaultdict(list)
+    for r in csvfile('italy-stays/istat-2025.csv'):
+        rows[r['municipality_2025'].casefold()].append(r['istat_code'])
+    codes = {}
+    for k,v in places.items():
+        if v['country']!='IT' or k in SKIP:
+            continue
+        title = TOWNS.get(k,v['original'])
+        found = rows[title.casefold()]
+        if len(found)!=1:
+            raise ValueError('Check the Italian municipality '+k)
+        codes[k] = found[0]
+    return codes
+
+def targets(places):
+    areas = {k:dict(c=v['country']) for k,v in places.items()}
+    typ = lambda s:min(s,key=PRIORITY.index)
+    categories = defaultdict(set)
+    for r in atlas():
+        if r['listing_type'] in PRIORITY:
+            categories[r['area_id']].add(r['listing_type'])
+    for k,units in categories.items():
+        u = typ(units)
+        other = 'milan' if k!='milan' else 'madrid'
+        assert u in categories[other]
+        areas[k].update(u=u,b=other)
+    for r in CASES:
+        areas[r['city_filter']]['exam'] = r['id']
+    for k,v in istat(places).items():
+        areas[k]['istat'] = v
+    for r in csvfile('rent-deposit/pairs.csv'):
+        data = areas[r['area_id']]
+        data['deposit'] = typ([data.get('deposit',r['type']),r['type']])
+    for row in csvfile('studio-or-room/studio-room.csv'):
+        areas[row['area_id']]['both'] = True
+    for k,v in CAPS.items():
+        areas[k]['lines'] = v
+    areas['munich']['gap'] = 'munich-lmu'
+    areas['bruxelles']['gap'] = 'brussels-june'
+    areas['tokyo']['rail'] = True
+    # The sending institution is an example. Never link to a domestic Erasmus+ trip.
+    valid = {(r['area_id'],r['type'],r['profile']) for r in csvfile('erasmus-rent/comparisons.csv')}
+    for k,r in areas.items():
+        if 'u' not in r or r['c']=='JP':
+            continue
+        assert (k,r['u'],'utrecht') in valid
+        r['grant'] = True
+    for k,r in areas.items():
+        # English and Italian exist everywhere. Gaeta has two languages.
+        r['versions']=['en','it']+([] if k=='gaeta' else ['fr','zh'])
+        r['versions'].extend(l for l,keys in LOCAL.items() if k in keys)
+    return areas
+
+def covers(areas):
+    fields = {'rent-library':'u', 'term-budget':'u', 'exam-rent':'exam',
+              'italy-stays':'istat','rent-deposit':'deposit', 'studio-or-room':'both',
+              'campus-lines':'lines', 'semester-gaps':'gap', 'tokyo-lines':'rail',
+              'rent-fit':'grant','erasmus-rent':'grant'}
+    by_topic = {key:[k for k,r in areas.items() if field in r] for key,field in fields.items()}
+    by_topic['mietvergleich']=[]
+    return by_topic
+
+def locale(tag):
+    return json.loads((HERE/'ui.json').read_text())[tag]
+
+def editions():
+    tools = defaultdict(dict)
+    studies = {tag:text(tag)['studies'] for tag in EDITIONS}
+    for tag,items in articles().items():
+        for _,entry in items:
+            path = entry.find(ATOM+'link').attrib['href'].removeprefix(SITE)
+            if '/' not in path:
+                continue
+            key = path.split('/')[0]
+            assert tag not in tools[key] and (DOCS/path/'index.html').is_file()
+            if key in GROUPS:
+                title, summary = studies[tag][GROUPS[key]]
+            elif key=='term-budget':
+                title, summary = locale(tag)['term']
+            else:
+                title = entry.findtext(ATOM+'title').removesuffix(' | CatCasa')
+                summary = (locale(tag)['gaps'] if key=='semester-gaps' else entry.findtext(ATOM+'summary'))
+            tools[key][tag] = (path,title,summary)
+    return tools
+
+def videos():
+    films = defaultdict(dict)
+    for row in json.loads((HERE/'films.json').read_text()):
+        _,tag,folder,key = row['path'].split('/')
+        assert folder=='rent-videos' and row['language'].split('-')[0]==tag
+        assert tag not in films[key] and tag in EDITIONS
+        title = re.sub(r' (?:\||·) CatCasa$', '', row['title'])
+        films[key][tag] = ('https://catcasa.io'+row['path'],title,row['summary'])
+    return films
+
+def interactions(places,areas):
+    labels = json.loads((HERE/'ui.json').read_text())
+    countries = {tag:text(tag)['countries'] for tag in EDITIONS}
+    for tag in EDITIONS:
+        numbers = {f for f in ('{studies}','{tools}','{films}','{areas}') if f in labels[tag]['words'][2]}
+        assert len(numbers)==4 and len(labels[tag]['words'])==13
+    titles={}
+    for k,row in places.items():
+        titles[k] = {tag:row[tag] for tag in EDITIONS if tag=='en' or row[tag]!=row['en']}
+        if row['original'] not in titles[k].values():
+            titles[k]['native']=row['original']
+    fx = {ISO_TO_KEY[r['lang']]:r['display_currency'] for r in csvfile('term-budget/comparisons.csv')}
+    grant = {ISO_TO_KEY[r['language']]:r['profile'] for r in csvfile('erasmus-rent/examples.csv')}
+    eligible = defaultdict(set)
+    for row in csvfile('erasmus-rent/comparisons.csv'):
+        eligible[row['destination']].add(row['profile'])
+    return dict(areas=areas,names=titles,countries=countries,
+                ui={tag:{k:v for k,v in t.items() if k not in ('term','gaps')} for tag,t in labels.items()},
+                iso={tag:language(tag) for tag in EDITIONS},fx=fx,fromProfile=grant,
+                eligible={c:sorted(v) for c,v in eligible.items()})

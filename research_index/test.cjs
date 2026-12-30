@@ -1,0 +1,213 @@
+// Offline tests. Run with a current jsdom installed outside the published directory.
+const {JSDOM,VirtualConsole}=require('jsdom')
+const {readFileSync,existsSync}=require('node:fs')
+const {join,resolve}=require('node:path')
+const assert=require('node:assert/strict')
+const site='https://jason-shen2.github.io/catcasa-rental-data/'
+const docs=resolve(__dirname,'../docs')
+const text=f=>readFileSync(f,'utf8')
+const html=text(join(docs,'index.html'))
+const errors=[]
+function dom(src,url){
+  const channel=new VirtualConsole()
+  channel.on('jsdomError',error=>errors.push(error.message))
+  const w=new JSDOM(src,{url,runScripts:'outside-only',pretendToBeVisual:true,virtualConsole:channel}).window
+  w.HTMLElement.prototype.scrollIntoView=function(){w.last=this}
+  w.scrollTo=()=>{}
+  w.matchMedia=()=>({matches:false,addEventListener(){}})
+  w.requestAnimationFrame=f=>{f();return 0}
+  return w
+}
+const w=dom(html,site)
+const el=id=>w.document.getElementById('rd-'+id)
+const rows=[...el('list').children]
+const show=()=>rows.filter(n=>!n.hidden)
+const all=(n,q)=>Array.from(n.querySelectorAll(q))
+const option=key=>all(w.document,'#rd-'+key+' option').map(x=>x.value)
+const key=n=>n.dataset.topic
+const matches=(n,prop,s)=>!s || n.dataset[prop].split(' ').includes(s)
+const meta=JSON.parse(el('meta').textContent)
+const links=new Set(),examples=new Map()
+const stats={areas:option('city').length-1,languages:option('lang').length-1,rows:rows.length}
+const canonical=u=>new URL(u,site).href.split(/[?#]/)[0]
+assert.deepEqual(stats,{areas:201,languages:12,rows:63})
+assert.equal(el('filters').hidden,true)
+assert.equal(show().length,63)
+assert.equal(all(el('list'),'li[data-kind=film] [data-code]').length,24)
+assert.equal(all(el('list'),'li[data-kind=tool] [data-code]').length,82)
+for(const n of rows){
+  const urls=all(n,'[data-code]')
+  assert.ok(urls.length>0)
+  for (const x of urls) {
+    const target=canonical(x.href)
+    if (!target.startsWith(site)) {
+      assert.match(target,/^https:\/\/catcasa\.io\/[a-z]{2}\/rent-videos\/[a-z]+$/)
+      continue
+    }
+    const path=target.slice(site.length)
+    assert.ok(existsSync(join(docs,path,path.endsWith('/')?'index.html':'')),path)
+  }
+}
+w.eval(text(join(docs,'reading.js')))
+const active=(id,value,event='change')=>{
+  el(id).value=value
+  el(id).dispatchEvent(new w.Event(event))
+}
+const restore=hash=>{
+  w.history.replaceState(null,'',hash)
+  w.dispatchEvent(new w.HashChangeEvent('hashchange'))
+}
+let empty=0,combos=0,chosen=0,variants=0
+let languages=option('lang')
+if(process.argv.includes('--fast'))languages=['','zh-hant']
+const quick=process.argv.includes('--fast')?['','milan','madrid','fukuoka','alghero','gaeta','bruxelles','paris','berlin','tokyo','porto','barcelona','munich','sao-joao-da-madeira','barcellona']:option('city')
+for(const tag of languages){
+  active('lang',tag)
+  for(const area of quick){
+    active('city',area)
+    combos++
+    assert.deepEqual(show().map(n=>rows.indexOf(n)),
+        rows.map((n,i)=>matches(n,'cities',area)&&matches(n,'langs',tag)?i:-1).filter(i=>i>=0))
+    assert.equal(el('empty').hidden,show().length>0)
+    assert.equal(el('context').hidden,!area)
+    if(!show().length)empty++
+    if(!area)continue
+    const r=meta.areas[area]
+    const raw=tag||'en'
+    const version=r.versions.includes(raw)?raw:raw==='zh-hant'&&r.versions.includes('zh')?'zh':'en'
+    assert.equal(el('guide').href,'https://catcasa.io/'+version+'/'+area)
+    assert.equal(el('guide').hreflang,meta.iso[version])
+    assert.ok(el('target').textContent)
+    assert.equal(el('url').value,site+'#studies/'+area+'/'+(tag||'all'))
+    links.add(el('guide').href)
+    for(const n of show()){
+      const editions=all(n,'[data-code]')
+      const head=n.querySelector('h3 a')
+      const active=tag?editions.find(a=>a.dataset.code===tag):editions[0]
+      if(tag||key(n))assert.equal(head.href,active.href)
+      chosen++
+      if(!key(n))continue
+      for(const a of (tag ? [active] : editions)){
+        const href=a.href,code=a.dataset.code
+        assert.doesNotMatch(href,/undefined|null|NaN/)
+        variants++
+        const u=new URL(href)
+        const q=new URLSearchParams(u.hash.slice(1))
+        switch(key(n)){
+          case 'rent-library': assert.equal(q.get('rent'),[r.c,area,r.u].join('/'));break
+          case 'term-budget':
+            assert.equal(q.get('a'),area)
+            assert.notEqual(q.get('b'),area)
+            assert.equal(q.get('unit'),r.u)
+            assert.equal(q.get('fx'),meta.fx[code])
+            break
+          case 'exam-rent': assert.equal(u.hash.slice(1),r.exam);break
+          case 'rent-deposit':assert.equal(q.get('area'),area);assert.equal(q.get('unit'),r.deposit);break
+          case 'italy-stays':assert.equal(q.get('a'),r.istat);assert.notEqual(q.get('b'),r.istat);break
+          case 'rent-fit':assert.equal(u.hash,'#'+r.u+'-'+area);break
+          case 'erasmus-rent':
+            assert.equal(q.get('area'),area)
+            assert.ok(meta.eligible[r.c].includes(q.get('from')))
+            break
+          case 'studio-or-room':assert.equal(u.searchParams.get('area'),area);break
+          case 'campus-lines':assert.equal(u.hash.slice(1),r.lines);break
+          case 'semester-gaps':assert.equal(u.hash.slice(1),r.gap);break
+        }
+        if(!key(n).startsWith('video-')){
+          const group=key(n)+'/'+code
+          const current=examples.get(group)
+          if(!current || (current.area==='milan' && area!=='milan') ||
+               ['porto','gaeta','bruxelles','barcelona'].includes(area))
+            examples.set(group,{area,href,kind:key(n)})
+        }
+      }
+    }
+  }
+}
+stats.empty=empty;stats.combos=combos;stats.selected=chosen;stats.scenarios=variants;stats.routes=links.size
+if(!process.argv.includes('--fast'))assert.equal(links.size,818)
+for(const [hash,area,tag] of [['#studies/sao-joao-da-madeira/zh-hant','sao-joao-da-madeira','zh-hant'],
+ ['#studies/bruxelles/fr','bruxelles','fr'],['#studies/all/ja','','ja'],
+ ['#studies/tokyo/all','tokyo',''],['#studies/constructor/toString','',''],
+ ['#studies/constructor/constructor','',''],['#studies/%3Cother/zh','','']]){
+ restore(hash)
+ assert.equal(el('city').value,area)
+ assert.equal(el('lang').value,tag)
+}
+for(const [term,area] of [['米兰','milan'],['FUKUOKA','fukuoka'],['東京','tokyo'],['Wien','vienna'],
+    ['Brussels','bruxelles'],['São João da Madeira','sao-joao-da-madeira'],['Barcellona','barcellona'],
+    ['Barcelona','barcelona'],['만하임','mannheim']]){
+ active('keywords',term,'input')
+ assert.ok(show().length,term)
+ assert.equal(el('context').hidden,false,term)
+ assert.ok(el('guide').href.endsWith('/'+area),term)
+ assert.equal(el('share').hidden,true)
+ assert.equal(w.location.href,site+'#studies')
+}
+for (const [phrase,k,topic] of [['Milan deposit','milan','rent-deposit'],['fianza madrid','madrid','rent-deposit'],
+  ['米兰押金','milan','rent-deposit'],['東京家賃','tokyo','term-budget'],['Kaution Berlin','berlin','rent-deposit']]){
+  active('keywords',phrase,'input')
+  assert.ok(el('guide').href.endsWith('/'+k),phrase)
+  const row=show().find(r=>key(r)===topic)
+  assert.ok(row,phrase)
+  assert.ok(row.querySelector('h3 a').href.includes('='+k),phrase)
+}
+active('keywords','Milan Madrid','input')
+assert.equal(el('context').hidden,true)
+active('keywords','Bocconi','input')
+assert.ok(show().length>0)
+active('keywords','<unknown>@invalid.example/?private=yes','input')
+assert.equal(show().length,0)
+assert.equal(el('share').hidden,true)
+assert.doesNotMatch(w.location.href+el('url').value,/private|unknown/)
+el('clear').click()
+assert.equal(show().length,63)
+assert.equal(w.document.activeElement,el('city'))
+w.close()
+for(const [file,id] of [['milan-campus-after-metro.html',''],['ostuni-affitto-annuale.html','annual']]){
+  for (const lang of ['en','it','zh']) {
+    const page=dom(text(join(docs,file)),site+file+'#'+lang)
+    for (const script of all(page.document,'script[src]')){
+      const url=canonical(script.src)
+      assert.ok(url.startsWith(site))
+      page.eval(text(join(docs,url.slice(site.length))))
+    }
+    const root=id ? page.document.getElementById(id) : page.document.documentElement
+    assert.equal(root.lang.split('-')[0],lang)
+    page.close()
+  }
+}
+stats.languageFragments=6
+if(!process.argv.includes('--directory-only')) {
+ let verified=0
+ for(const {kind,href,area} of examples.values()){
+   const base=canonical(href).slice(site.length),dir=join(docs,base)
+   const doc=dom(text(join(dir,'index.html')),href)
+   const get=id=>doc.document.getElementById(id)
+   const url=new URL(href),params=new URLSearchParams(url.hash.slice(1))
+   try{
+     for(const script of all(doc.document,'script[src]')){
+       const local=canonical(script.src)
+       assert.ok(local.startsWith(site))
+       doc.eval(text(join(docs,local.slice(site.length))))
+     }
+     const check=(id,value)=>assert.equal(get(id).value,value,href+' · '+id)
+     if (kind==='term-budget')for(const id of ['a','b','fx','unit','ma','mb','w'])check(id,params.get(id))
+     if (kind==='rent-library')check('area-select',area)
+     if (kind==='rent-deposit'||kind==='erasmus-rent'){
+        check('area',area);check('unit',params.get('unit'))
+        if(kind==='erasmus-rent')check('from',params.get('from'))
+     }
+     if (kind==='exam-rent'||kind==='semester-gaps')check('school',url.hash.slice(1))
+     if (kind==='campus-lines')check('sel-campus',url.hash.split('/')[0].slice(1))
+     if (kind==='studio-or-room')check('area',area)
+     if (kind==='italy-stays')assert.ok(get('place-a').textContent.includes(params.get('a')),href)
+     if (kind==='rent-fit')assert.equal(doc.last?.id,url.hash.slice(1))
+     verified++
+   } finally {doc.close()}
+ }
+ stats.activated=verified
+ if(!process.argv.includes('--fast'))assert.equal(verified,81)
+}
+assert.deepEqual(errors,[])
+console.log(JSON.stringify(stats,null,2))

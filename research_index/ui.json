@@ -1,0 +1,330 @@
+{
+  "en": {
+    "words": [
+      "Studies, tools and videos",
+      "Subscribe via Atom",
+      "Browse {studies} studies, {tools} tools and {films} videos across {areas} areas. Choose an area to open a local example.",
+      "City or area",
+      "All areas",
+      "Language",
+      "All languages",
+      "Search this collection",
+      "Clear filters",
+      "Share this selection",
+      "No matches. Clear the search text or try another language.",
+      "{n} of {t} resources",
+      "Bocconi, rent, deposit…"
+    ],
+    "term": [
+      "Compare rent over a semester",
+      "Choose two areas, a home type and a currency. Change the number of rent payments to match each lease."
+    ],
+    "guide": "Rental guide for {area}",
+    "version": "View in {lang}",
+    "all": "All languages for this area",
+    "film": "Video",
+    "tool": "Tool",
+    "caveat": "Open a local example. The prices come from dated samples. Confirm current availability with the provider.",
+    "gaps": "Check four housing calendars in Brussels and Munich. Compare your arrival and departure with the nights covered by your agreement."
+  },
+  "zh": {
+    "words": [
+      "租房研究、工具与视频",
+      "订阅 Atom",
+      "按地区查看 {studies} 篇研究、{tools} 个工具和 {films} 个视频。共覆盖 {areas} 个地区，选好地点即可查看当地案例。",
+      "城市或地区",
+      "全部地区",
+      "语言",
+      "全部语言",
+      "搜索资料",
+      "清除筛选",
+      "分享当前筛选",
+      "没有匹配的资料。试试清空关键词或切换语言。",
+      "共 {t} 项，符合条件的有 {n} 项",
+      "博科尼、单间、押金…"
+    ],
+    "term": [
+      "比较两个地区的一学期租金",
+      "选择两个地区、房型和币种，按两份租约各自的计租月数计算总额。"
+    ],
+    "guide": "查看{area}租房指南",
+    "version": "页面语言为{lang}",
+    "all": "查看该地区的全部语言版本",
+    "film": "视频",
+    "tool": "工具",
+    "caveat": "租金取自注明日期的挂牌样本。当前空房和报价请向发布方确认。",
+    "gaps": "查看布鲁塞尔和慕尼黑的四个住宿案例，逐晚核对实际行程与租约，算出要提前订房或延住几晚。"
+  },
+  "zh-hant": {
+    "words": [
+      "租屋研究、工具與影片",
+      "訂閱 Atom",
+      "依地區瀏覽 {studies} 篇研究、{tools} 個工具和 {films} 部影片。共涵蓋 {areas} 個地區，選擇地點即可開啟當地範例。",
+      "城市或地區",
+      "全部地區",
+      "語言",
+      "所有語言",
+      "搜尋資料",
+      "清除篩選",
+      "分享篩選結果",
+      "找不到資料。請清除關鍵字或切換語言。",
+      "共 {t} 項，符合條件的有 {n} 項",
+      "米蘭、套房、押金…"
+    ],
+    "term": [
+      "比較兩地一學期的租金",
+      "選擇兩個地區、房型與幣別，再依兩份租約分別設定計租月數。"
+    ],
+    "guide": "查看{area}租屋指南",
+    "version": "頁面語言為{lang}",
+    "all": "查看這個地區的所有語言版本",
+    "film": "影片",
+    "tool": "工具",
+    "caveat": "租金取自標示日期的刊登樣本。請向刊登者確認目前的空房和報價。"
+  },
+  "de": {
+    "words": [
+      "Studien, Rechner und Videos",
+      "Atom-Feed abonnieren",
+      "Entdecke {studies} Studien, {tools} Hilfsmittel und {films} Videos zu {areas} Orten. Wähle einen Ort für ein passendes Beispiel.",
+      "Stadt oder Gebiet",
+      "Alle Orte",
+      "Sprache",
+      "Alle Sprachen",
+      "Sammlung durchsuchen",
+      "Filter löschen",
+      "Auswahl teilen",
+      "Keine Treffer. Lösche den Suchbegriff oder wähle eine andere Sprache.",
+      "{n} von {t} Beiträgen",
+      "Bocconi, Miete, Kaution …"
+    ],
+    "term": [
+      "Miete für ein Semester vergleichen",
+      "Wähle zwei Orte, eine Wohnform und eine Währung. Passe die Anzahl der Monatsmieten für jeden Vertrag an."
+    ],
+    "guide": "Mietratgeber für {area}",
+    "version": "Sprache der Seite ist {lang}",
+    "all": "Alle Sprachen für diesen Ort",
+    "film": "Video",
+    "tool": "Werkzeug",
+    "caveat": "Die Mieten stammen aus datierten Inseratsstichproben. Prüfe Verfügbarkeit und Preise beim Anbieter.",
+    "gaps": "Prüfe vier Beispiele für Brüssel und München. Vergleiche deine Reisedaten mit den Nächten, die dein Mietvertrag abdeckt."
+  },
+  "it": {
+    "words": [
+      "Studi, strumenti e video",
+      "Abbonati al feed Atom",
+      "Esplora {studies} studi, {tools} strumenti e {films} video su {areas} zone. Scegli una zona per aprire un esempio locale.",
+      "Città o zona",
+      "Tutte le zone",
+      "Lingua",
+      "Tutte le lingue",
+      "Cerca nella raccolta",
+      "Azzera i filtri",
+      "Condividi la selezione",
+      "Nessun risultato. Cancella la ricerca o scegli un’altra lingua.",
+      "{n} risorse su {t}",
+      "Bocconi, stanza, deposito…"
+    ],
+    "term": [
+      "Confronta l’affitto per un semestre",
+      "Scegli due zone, il tipo di alloggio e la valuta. Imposta il numero di mensilità per ciascun contratto."
+    ],
+    "guide": "Guida all’affitto a {area}",
+    "version": "Lingua della pagina · {lang}",
+    "all": "Tutte le lingue per questa zona",
+    "film": "Video",
+    "tool": "Strumento",
+    "caveat": "Gli affitti provengono da campioni di annunci con data di rilevazione. Verifica prezzi e disponibilità con chi ha pubblicato l’annuncio."
+  },
+  "fr": {
+    "words": [
+      "Études, outils et vidéos",
+      "S’abonner au flux Atom",
+      "Consultez {studies} études, {tools} outils et {films} vidéos sur {areas} secteurs. Choisissez un secteur pour ouvrir un exemple local.",
+      "Ville ou secteur",
+      "Tous les secteurs",
+      "Langue",
+      "Toutes les langues",
+      "Rechercher dans la collection",
+      "Effacer les filtres",
+      "Partager la sélection",
+      "Aucun résultat. Effacez la recherche ou changez de langue.",
+      "{n} ressources sur {t}",
+      "Bocconi, loyer, dépôt…"
+    ],
+    "term": [
+      "Comparer les loyers sur un semestre",
+      "Choisissez deux secteurs, un type de logement et une devise. Réglez le nombre de loyers à payer pour chaque bail."
+    ],
+    "guide": "Guide de location à {area}",
+    "version": "Langue de la page · {lang}",
+    "all": "Toutes les langues pour ce secteur",
+    "film": "Vidéo",
+    "tool": "Outil",
+    "caveat": "Les loyers proviennent d’échantillons d’annonces datés. Vérifiez le tarif et la disponibilité auprès de l’annonceur.",
+    "gaps": "Consultez quatre exemples de logement à Bruxelles et à Munich. Comparez vos dates de voyage aux nuits couvertes par le contrat."
+  },
+  "es": {
+    "words": [
+      "Estudios, herramientas y vídeos",
+      "Suscríbete al canal Atom",
+      "Explora {studies} estudios, {tools} herramientas y {films} vídeos de {areas} zonas. Elige una zona para abrir un ejemplo local.",
+      "Ciudad o zona",
+      "Todas las zonas",
+      "Idioma",
+      "Todos los idiomas",
+      "Buscar en la colección",
+      "Borrar filtros",
+      "Compartir esta selección",
+      "No hay resultados. Borra la búsqueda o cambia de idioma.",
+      "{n} de {t} recursos",
+      "Bocconi, alquiler, fianza…"
+    ],
+    "term": [
+      "Comparar el alquiler de un semestre",
+      "Elige dos zonas, un tipo de vivienda y una moneda. Ajusta el número de mensualidades según cada contrato."
+    ],
+    "guide": "Guía de alquiler en {area}",
+    "version": "Idioma de la página · {lang}",
+    "all": "Todos los idiomas para esta zona",
+    "film": "Vídeo",
+    "tool": "Herramienta",
+    "caveat": "Las rentas proceden de muestras de anuncios con fecha. Confirma el precio y la disponibilidad con el anunciante."
+  },
+  "pt": {
+    "words": [
+      "Estudos, ferramentas e vídeos",
+      "Subscrever o feed Atom",
+      "Explore {studies} estudos, {tools} ferramentas e {films} vídeos sobre {areas} zonas. Escolha uma zona para abrir um exemplo local.",
+      "Cidade ou zona",
+      "Todas as zonas",
+      "Idioma",
+      "Todos os idiomas",
+      "Pesquisar na coleção",
+      "Limpar filtros",
+      "Partilhar a seleção",
+      "Sem resultados. Limpe a pesquisa ou mude de idioma.",
+      "{n} de {t} recursos",
+      "Bocconi, renda, caução…"
+    ],
+    "term": [
+      "Comparar rendas durante um semestre",
+      "Escolha duas zonas, um tipo de alojamento e uma moeda. Ajuste o número de rendas mensais a pagar em cada contrato."
+    ],
+    "guide": "Guia de arrendamento em {area}",
+    "version": "Idioma da página · {lang}",
+    "all": "Todos os idiomas para esta zona",
+    "film": "Vídeo",
+    "tool": "Ferramenta",
+    "caveat": "As rendas vêm de amostras de anúncios com data. Confirme o preço e a disponibilidade com o anunciante."
+  },
+  "ja": {
+    "words": [
+      "調査・ツール・動画",
+      "Atom フィードを購読",
+      "{areas} 地域を対象に、調査 {studies} 件、ツール {tools} 件、動画 {films} 本を掲載しています。地域を選ぶと、その地域の例を確認できます。",
+      "都市・地域",
+      "すべての地域",
+      "言語",
+      "すべての言語",
+      "資料を検索",
+      "条件をクリア",
+      "検索条件を共有",
+      "該当する資料がありません。検索語を消すか言語を変更してください。",
+      "全 {t} 件中 {n} 件",
+      "ミラノ、家賃、敷金など"
+    ],
+    "term": [
+      "2 つの地域で学期中の家賃を比較",
+      "地域、住居タイプ、通貨を選び、契約ごとに家賃の支払い月数を設定します。"
+    ],
+    "guide": "{area}の賃貸ガイド",
+    "version": "ページの言語は{lang}です",
+    "all": "この地域のすべての言語を表示",
+    "film": "動画",
+    "tool": "ツール",
+    "caveat": "家賃は各調査日時点の募集例です。現在の料金や空室は掲載元にご確認ください。"
+  },
+  "nl": {
+    "words": [
+      "Onderzoeken, hulpmiddelen en video's",
+      "Abonneren via Atom",
+      "Bekijk {studies} onderzoeken, {tools} hulpmiddelen en {films} video's voor {areas} gebieden. Kies een gebied voor een lokaal voorbeeld.",
+      "Stad of gebied",
+      "Alle gebieden",
+      "Taal",
+      "Alle talen",
+      "Zoeken in de collectie",
+      "Filters wissen",
+      "Selectie delen",
+      "Geen resultaten. Wis de zoekterm of kies een andere taal.",
+      "{n} van {t} resultaten",
+      "Bocconi, huur, borg…"
+    ],
+    "term": [
+      "Huur voor een semester vergelijken",
+      "Kies twee gebieden, een woningtype en een valuta. Stel per contract het aantal huurmaanden in."
+    ],
+    "guide": "Huurgids voor {area}",
+    "version": "Taal van deze pagina · {lang}",
+    "all": "Alle talen voor dit gebied",
+    "film": "Video",
+    "tool": "Hulpmiddel",
+    "caveat": "De huurprijzen komen uit steekproeven op de vermelde data. Vraag de aanbieder naar de actuele prijs en beschikbaarheid."
+  },
+  "ko": {
+    "words": [
+      "연구, 도구와 동영상",
+      "Atom 피드 구독",
+      "{areas}개 지역의 연구 {studies}편, 도구 {tools}개, 동영상 {films}편을 둘러보세요. 지역을 선택하면 해당 지역의 사례를 볼 수 있습니다.",
+      "도시 또는 지역",
+      "전체 지역",
+      "언어",
+      "모든 언어",
+      "자료 검색",
+      "필터 초기화",
+      "선택한 조건 공유",
+      "검색 결과가 없습니다. 검색어를 지우거나 언어를 변경해 보세요.",
+      "전체 {t}개 중 {n}개",
+      "밀라노, 월세, 보증금 등"
+    ],
+    "term": [
+      "두 지역의 한 학기 월세 비교",
+      "지역 두 곳과 주거 유형, 통화를 선택하세요. 계약별로 월세를 내는 개월 수를 정할 수 있습니다."
+    ],
+    "guide": "{area} 임대 가이드",
+    "version": "페이지 언어 · {lang}",
+    "all": "이 지역의 모든 언어 보기",
+    "film": "동영상",
+    "tool": "도구",
+    "caveat": "월세는 각 조사일에 게시된 매물 표본을 기준으로 합니다. 현재 금액과 입주 가능 여부는 매물 등록자에게 확인하세요."
+  },
+  "id": {
+    "words": [
+      "Kajian, alat dan video",
+      "Berlangganan lewat Atom",
+      "Jelajahi {studies} kajian, {tools} alat dan {films} video dari {areas} wilayah. Pilih wilayah untuk membuka contoh setempat.",
+      "Kota atau wilayah",
+      "Semua wilayah",
+      "Bahasa",
+      "Semua bahasa",
+      "Cari dalam koleksi",
+      "Hapus filter",
+      "Bagikan pilihan",
+      "Tidak ada hasil. Hapus kata pencarian atau ganti bahasa.",
+      "{n} dari {t} sumber",
+      "Bocconi, sewa, deposit…"
+    ],
+    "term": [
+      "Bandingkan sewa selama satu semester",
+      "Pilih dua wilayah, jenis hunian dan mata uang. Atur jumlah bulan pembayaran sewa sesuai tiap kontrak."
+    ],
+    "guide": "Panduan sewa di {area}",
+    "version": "Bahasa halaman · {lang}",
+    "all": "Semua bahasa untuk wilayah ini",
+    "film": "Video",
+    "tool": "Alat",
+    "caveat": "Harga sewa berasal dari sampel iklan pada tanggal yang tercantum. Konfirmasikan harga terbaru dan ketersediaan dengan pemasang iklan."
+  }
+}

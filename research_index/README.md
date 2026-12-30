@@ -1,0 +1,15 @@
+# Find rental research for a city
+
+[Browse the collection](https://jason-shen2.github.io/catcasa-rental-data/#studies) · [Milan in Chinese](https://jason-shen2.github.io/catcasa-rental-data/#studies/milan/zh) · [Madrid in Spanish](https://jason-shen2.github.io/catcasa-rental-data/#studies/madrid/es) · [Tokyo in Japanese](https://jason-shen2.github.io/catcasa-rental-data/#studies/tokyo/ja) · [Brussels in French](https://jason-shen2.github.io/catcasa-rental-data/#studies/bruxelles/fr)
+
+Select a place and open an example. For instance, choose Madrid, then open the deposit tool to see the initial payment in a sample of matching ads. Switch the type of home in the tool if you are comparing a different offer. The date, unit, sample, limits and source accompany each study. Check the lease and ask the provider for current prices and availability.
+
+The collection spans 201 search areas in eight countries. The rent table has 194 areas, the deposit study has 78, and the exam tool has 16 academic calendars. Some locations have only a few resources. Each home type and area keeps its own sample key.
+
+* A semester comparison opens with five rent payments per side, 18 weeks and a reference currency for that edition. The second example is Milan or Madrid. Edit either side to match your plans.
+* Grant examples use one published sending institution. If its destination is domestic, a Utrecht example is used instead. Always check your own institution, grant, paid days and eligibility.
+* The 2025 accommodation comparison matches an Italian municipality by its official code. Three non-municipal search areas have no automatic match.
+* The video links point to CatCasa. Each guide names the destination language. A country, city or article has only the translations listed for that resource.
+* Only the selected area and language appear in the share link. The free-text search runs on this page. No search text is sent to a server. All resource links remain available with scripting off.
+
+Run `python3 -B render.py` at the repository root. The final build steps regenerate language feeds before the directory joins their localized summaries with the research tables and saved video descriptions. No network requests are needed for this directory step. With Node and jsdom available, run `node research_index/test.cjs` to check filters, previous language links and destination scripts. The test loads local documents and uses no website session.

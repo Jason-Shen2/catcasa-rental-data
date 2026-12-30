@@ -6,6 +6,12 @@ CatCasa publishes rental research, aggregate tables and offline checks. The core
 
 [Read in your feed reader](subscriptions/README.md) · [English Atom feed](https://jason-shen2.github.io/catcasa-rental-data/feeds/en.xml) · [简体中文订阅](https://jason-shen2.github.io/catcasa-rental-data/feeds/zh.xml)
 
+## Find studies and videos by city
+
+[Browse 201 areas](https://jason-shen2.github.io/catcasa-rental-data/#studies) · [Choose an example](research_index/README.md)
+
+Choose a city and a language to open its rent table, deposits, university dates or transport comparisons where available. Sample dates and coverage vary by study. You can also follow a worked example in a [short rental video](https://catcasa.io/en/rent-atlas#rent-videos).
+
 ## Will your lease last through exams?
 
 [Calculate extra nights](https://jason-shen2.github.io/catcasa-rental-data/exam-rent/) · [按考试日期算续租晚数](https://jason-shen2.github.io/catcasa-rental-data/exam-rent/zh/) · [Calendar CSV](docs/exam-rent/calendar.csv) · [Method and scope](exam_dates/README.md)

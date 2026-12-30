@@ -1,117 +1,206 @@
-/* Leave the entire list usable without scripts. A shared fragment only contains
-   the selected city and language. Free text stays in the search box. */
-(function () {
-  "use strict";
-  const el = id => document.getElementById("rd-" + id);
-  const city = el("city"), language = el("lang"), query = el("keywords");
-  const clean = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[- /·、，,]+/g," ").trim();
-  const labels = {"en":["Studies and tools","Subscribe via Atom","Explore {studies} studies and {tools} calculators, maps and worksheets. Choose a city or language to narrow the list. Each language link opens that edition.","City","All cities","Language","All languages","Search this collection","Clear filters","Link to this selection","No matches. Try another term or change the city or language.","{n} of {t} resources","Bocconi, Jussieu, deposit…"],
-    "zh":["研究与工具","订阅 Atom","这里有 {studies} 篇研究和 {tools} 个工具。按城市或语言筛选，点击语言名称即可直达对应版本。","城市","全部城市","语言","全部语言","搜索研究与工具","清除筛选","显示分享链接","没有符合条件的条目。可以换个词，或更改城市和语言。","已显示 {n} 项，共 {t} 项","博科尼、押金、地铁…"],
-    "it":["Studi e strumenti","Iscriviti via Atom","Consulta {studies} studi e {tools} strumenti tra mappe, fogli di lavoro e calcolatori. Filtra per città o lingua e apri la versione che preferisci.","Città","Tutte le città","Lingua","Tutte le lingue","Cerca tra le risorse","Azzera filtri","Link alla selezione","Nessun risultato. Cambia parola, città o lingua.","{n} risorse su {t}","Bocconi, Jussieu, anticipo…"],
-    "fr":["Études et outils","S’abonner via Atom","Parcourez {studies} études et {tools} outils. Filtrez par ville ou par langue pour ouvrir la version de votre choix.","Ville","Toutes les villes","Langue","Toutes les langues","Rechercher","Effacer les filtres","Lien vers la sélection","Aucun résultat. Essayez un autre mot, une autre ville ou une autre langue.","{n} ressources sur {t}","Milan, Paris, Jussieu…"],
-    "pt":["Estudos e ferramentas","Subscrever via Atom","Consulta {studies} estudos e {tools} ferramentas. Filtra por cidade ou idioma para abrir a versão que preferires.","Cidade","Todas as cidades","Idioma","Todos os idiomas","Pesquisar na coleção","Limpar filtros","Ligação para a seleção","Sem resultados. Tenta outra palavra, cidade ou idioma.","{n} de {t} recursos","Porto, Lisboa, renda…"],
-    "es":["Estudios y herramientas","Suscribirse vía Atom","Consulta {studies} estudios y {tools} herramientas. Filtra por ciudad o idioma para abrir la versión que prefieras.","Ciudad","Todas las ciudades","Idioma","Todos los idiomas","Buscar en la colección","Borrar filtros","Enlace a esta selección","Sin resultados. Prueba con otra palabra, ciudad o idioma.","{n} de {t} recursos","Valencia, Madrid, alquiler…"],
-    "de":["Studien und Werkzeuge","Atom-Feed abonnieren","Die Sammlung umfasst {studies} Studien und {tools} Werkzeuge. Wähle eine Stadt und eine Sprache aus.","Stadt","Alle Städte","Sprache","Alle Sprachen","Sammlung durchsuchen","Filter löschen","Link zur Auswahl","Keine Treffer. Ändere den Suchbegriff, die Stadt oder die Sprache.","{n} von {t} Einträgen","Berlin, Studio, Warmmiete…"],
-    "ja":["調査とツール","Atom で購読","{studies} 件の調査と {tools} 件のツールを掲載しています。都市や言語を選ぶと、該当する資料を絞り込めます。","都市","すべての都市","言語","すべての言語","資料を検索","絞り込みを解除","この一覧へのリンク","該当する資料がありません。語句、都市または言語を変更してください。","全 {t} 件中 {n} 件を表示","東京、個室、家賃…"]};
-  const names = {"zh":["柏林","博洛尼亚","佛罗伦萨","加埃塔","里斯本","马德里","米兰","蒙特西尔瓦诺","奥斯图尼","帕多瓦","巴黎","佩斯卡拉","波尔图","罗马","东京","都灵","瓦伦西亚","维莫德罗内","阿尔盖罗"],
-    "ja":["ベルリン","ボローニャ","フィレンツェ","ガエータ","リスボン","マドリード","ミラノ","モンテジルヴァーノ","オストゥーニ","パドヴァ","パリ","ペスカーラ","ポルト","ローマ","東京","トリノ","バレンシア","ヴィモドローネ","アルゲーロ"],
-    "it":["Berlino","Bologna","Firenze","Gaeta","Lisbona","Madrid","Milano","Montesilvano","Ostuni","Padova","Parigi","Pescara","Porto","Roma","Tokyo","Torino","Valencia","Vimodrone","Alghero"],
-    "fr":["Berlin","Bologne","Florence","Gaète","Lisbonne","Madrid","Milan","Montesilvano","Ostuni","Padoue","Paris","Pescara","Porto","Rome","Tokyo","Turin","Valence","Vimodrone","Alghero"],
-    "pt":["Berlim","Bolonha","Florença","Gaeta","Lisboa","Madrid","Milão","Montesilvano","Ostuni","Pádua","Paris","Pescara","Porto","Roma","Tóquio","Turim","Valência","Vimodrone","Alghero"],
-    "es":["Berlín","Bolonia","Florencia","Gaeta","Lisboa","Madrid","Milán","Montesilvano","Ostuni","Padua","París","Pescara","Oporto","Roma","Tokio","Turín","Valencia","Vimodrone","Alghero"],
-    "de":["Berlin","Bologna","Florenz","Gaeta","Lissabon","Madrid","Mailand","Montesilvano","Ostuni","Padua","Paris","Pescara","Porto","Rom","Tokio","Turin","Valencia","Vimodrone","Alghero"]};
-  const placeCodes = [...city.options].slice(1).map(o=>o.value);
-  names.en = [...city.options].slice(1).map(o=>o.textContent);
-  const aliases = Object.fromEntries(placeCodes.map((key,i)=>[key,Object.values(names).map(a=>a[i]).join(" ")]));
-  let shown;
-  function localize(key) {
-    const w=labels[key||"en"];
-    if (shown!==w) {
-      shown=w;
-      document.getElementById("studies").lang=key||"en";
-      const tags = [".rd-label h2", ".rd-label a", ".rd>p", "#rd-city-label", "#rd-city option", "#rd-lang-label", "#rd-lang option", "#rd-search-label", "#rd-clear","#rd-link","#rd-empty"];
-      tags.forEach((t,i)=>{ document.querySelector(t).textContent=w[i].replace("{studies}",el("list").dataset.studies).replace("{tools}",el("list").dataset.tools); });
-      names[key||"en"].forEach((value,i)=>{city.options[i+1].textContent=value;});
-      query.placeholder=w[12];
+/* Links work without scripts. Only the area and language can enter a share URL. */
+(() => {
+  'use strict'
+  const el = id => document.getElementById('rd-'+id)
+  if (!el('meta')) return
+  const {areas,names,countries,ui,iso,fx,fromProfile,eligible} = JSON.parse(el('meta').textContent)
+  const city = el('city'), language = el('lang'), query = el('keywords')
+  const tidy = value => value.normalize('NFD').replace(/[\u0300-\u036f]/g,'')
+    .toLowerCase().replace(/ß/g,'ss').replace(/['’.()_,\/·、，\s-]+/g,' ').trim()
+  const display = (key,tag) => names[key][tag] || names[key].en
+  const codeOf = href => href.split('/')[0]
+  const langName = Object.fromEntries(Array.from(language.options,x=>[x.value,x.textContent]))
+  const places = Object.keys(areas)
+  const aliases = new Map()
+  const tokens = {}
+  for (const key of places) {
+    const forms = new Set([key,...Object.values(names[key])].map(tidy))
+    tokens[key] = [...forms].join(' ')
+    for (const form of forms) {
+      if (!aliases.has(form)) aliases.set(form,new Set())
+      aliases.get(form).add(key)
     }
-    return w[11];
   }
-  const rows = Array.from(el("list").children, node => {
-    const title = node.querySelector("h3"), description = node.querySelector("p");
-    const head = title.querySelector("a");
-    const choices = Array.from(node.querySelectorAll("[data-code]"));
-    const editions = Object.fromEntries(choices.map(a => [a.dataset.code, {
-      place:a.dataset.place, lang:a.lang, href:a.getAttribute("href"), title:a.dataset.title, description:a.dataset.summary
-    }]));
-    const main = {place:node.querySelector('small span').textContent, lang:title.lang, href:head.getAttribute("href"), title:head.textContent, description:description.textContent};
-    const cities = node.dataset.cities.split(" ");
-    const full = clean([node.innerText, node.dataset.cities, head.getAttribute("href"),
-      ...cities.map(c=>aliases[c]), ...choices.flatMap(a=>[a.dataset.place, a.dataset.title, a.dataset.summary])].join(" "));
-    return {node,title,description,head,cities,editions,main,full};
-  });
-  // Keep places and languages available, including combinations with no match.
-  function apply() {
-    const place = city.value, code = language.value;
-    const terms = clean(query.value).split(/\s+/).filter(Boolean);
-    let count = 0;
-    for (const item of rows) {
-      const target = code ? item.editions[code] : item.main;
-      const visible = !!target && (!place || item.cities.includes(place)) &&
-        terms.every(t => item.full.includes(t));
-      item.node.hidden = !visible;
-      if (!visible) continue;
-      count++;
-      item.title.lang = item.description.lang = target.lang;
-      let href = target.href;
-      if (href.startsWith("rent-decisions/")) {
-        const which = {alghero:"alghero",lisbon:"lisboa",tokyo:"tokyo"}[place] || "bills";
-        const focus = link => place ? link.split("#")[0] + "#" + which : link;
-        href = focus(href);
-        item.node.querySelectorAll("a[data-code]").forEach(a=>{
-          a.setAttribute("href",focus(item.editions[a.dataset.code].href));
-        });
+  // Only infer one unambiguous area. A phrase like "Milan Madrid" must leave
+  // both options open. Never turn a partial place or free text into a URL.
+  const matchesLocation = [...aliases].sort((a,b)=>b[0].length-a[0].length)
+  function inferred(phrase) {
+    if (!phrase) return ['',phrase]
+    const exact=aliases.get(phrase)
+    if (exact) return [exact.size===1 ? exact.values().next().value : '',phrase]
+    let chosen='', rest=' '+phrase+' '
+    for (const [form,keys] of matchesLocation) {
+      const match=' '+form+' '
+      const prefix=/^[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]+$/.test(form)
+        && form.length>=2 && rest.startsWith(' '+form)
+      if (!prefix && !rest.includes(match)) continue
+      const k=keys.values().next().value
+      if (keys.size!==1 || (chosen && chosen!==k)) return ['',phrase]
+      chosen=k
+      rest=prefix ? ' '+rest.slice(form.length+1).trimStart() : rest.replace(match,' ')
+    }
+    return [chosen,rest.trim()]
+  }
+  const list = el('list')
+  const labels = ['.rd-label h2','.rd-label a','#rd-intro','#rd-city-label',
+    '#rd-city option','#rd-lang-label','#rd-lang option','#rd-search-label',
+    '#rd-clear','#rd-link','#rd-empty'].map(s=>document.querySelector(s))
+  let previous
+  function localize(tag) {
+    if (tag===previous) return
+    previous=tag
+    const words=ui[tag].words
+    document.getElementById('studies').lang=iso[tag]
+    labels.forEach((node,i)=>{
+      node.textContent=words[i].replace(/\{(studies|tools|films|areas)\}/g,(_,k)=>list.dataset[k])
+    })
+    for (const group of city.querySelectorAll('optgroup')) {
+      group.label=countries[tag][group.dataset.c]
+      for (const option of group.children) option.textContent=display(option.value,tag)
+    }
+    query.placeholder=words[12]
+  }
+
+  // Search vocabulary only. The labels and links keep the source study's scope.
+  const keywords = {
+    "rent-deposit": "fianza deposito deposit kaution caução borg waarborgsom dépôt de garantie 敷金 押金 保証金 初期費用 租房入住费用 入住資金",
+    "exam-rent": "exam exams examenes Prüfungszeit sessione esami 期末考试 期末考試 試験 退寮",
+    "semester-gaps": "move out checkout logement étudiant Übergang 高校宿舍 大学宿舍 宿舍退房 宿舍退租",
+    "rent-library": "rent prices median percentiles alquileres preço da renda loyers Miete Mietpreise affitti 統計 统计 賃貸相場 租金中位数",
+    "campus-lines": "metro subway campus lines overlap 地铁 换乘 校区 地鐵",
+    "tokyo-lines": "Tokyo train line rail commute 线路 駅から 徒歩 路線 车站 电车",
+    "rent-fit": "budget range 费用 区间 欧元 单间 預算",
+    "term-budget": "semester rent budget currency comparison 家賃 房租 换算 生活费 一学期 學期 租金 匯率",
+    "erasmus-rent": "Erasmus grant stipend mobility stipendium ajuda 月租 补贴 助学金 交换生 奖学金",
+    "studio-or-room": "studio room bedsit 私人房间 开间 单间 套房",
+    "italy-stays": "vacation rentals Istat case vacanze 容量 旅遊住宿 床位 短租",
+    "mietvergleich": "Unterrichtsmaterial Arbeitsblatt Praktikum Mietrechner"
+  }
+  const rows = Array.from(list.children, node=>{
+    const title=node.querySelector('h3'),description=node.querySelector('p')
+    const head=title.querySelector('a'),context=node.querySelector('small span')
+    const choices=Array.from(node.querySelectorAll('[data-code]'))
+    const editions=Object.fromEntries(choices.map(a=>[a.dataset.code,{
+      key:a.dataset.code, lang:a.lang, place:a.dataset.place, href:a.getAttribute('href'),
+      title:a.dataset.title, description:a.dataset.summary
+    }]))
+    const main={key:choices[0].dataset.code,lang:title.lang,place:context.textContent,
+      href:head.getAttribute('href'),title:head.textContent,description:description.textContent}
+    const cities=node.dataset.cities.split(' ').filter(Boolean)
+    const full=tidy([node.textContent,main.href,keywords[node.dataset.topic],...cities.map(k=>tokens[k]),
+      ...choices.flatMap(a=>[a.dataset.place,a.dataset.title,a.dataset.summary])].join(' '))
+    return {node,title,description,head,context,cities,editions,main,choices,full}
+  })
+
+  function localLink(article,key) {
+    const {href,key:tag}=article
+    if (!key) return href
+    const r=areas[key]
+    switch (codeOf(href)) {
+      case 'rent-library': return href+'#rent='+[r.c,key,r.u].join('/')
+      case 'rent-deposit': return href+'#area='+key+'&unit='+r.deposit
+      case 'exam-rent': return href+'#'+r.exam
+      case 'semester-gaps': return href+'#'+r.gap
+      case 'rent-fit': return href+'#'+r.u+'-'+key
+      case 'studio-or-room': return href+'?area='+key
+      case 'campus-lines': return href+'#'+r.lines
+      case 'term-budget':
+        return href+'#'+new URLSearchParams({unit:r.u,a:key,ma:'5',b:r.b,mb:'5',w:'18',fx:fx[tag]})
+      case 'erasmus-rent': {
+        const from=eligible[r.c].includes(fromProfile[tag]) ? fromProfile[tag] : 'utrecht'
+        return href+'#'+new URLSearchParams({from,area:key,unit:r.u,rent:'5'})
       }
-      item.head.setAttribute("href",href);
-      item.head.textContent = target.title;
-      item.node.querySelector("small span").textContent = target.place;
-      item.description.textContent = target.description;
+      case 'italy-stays':
+        return href+'#a='+r.istat+'&b='+areas[key==='milan'?'rome':'milan'].istat
+      case 'rent-decisions': {
+        const anchor={alghero:'alghero',lisbon:'lisboa',tokyo:'tokyo'}[key] || 'bills'
+        return href.split('#')[0]+'#'+anchor
+      }
+      default: return href
     }
-    el("count").textContent = localize(code).replace("{n}",count).replace("{t}",rows.length);
-    el("empty").hidden = count !== 0;
-    el("share").open = false;
-    el("share").hidden = !!terms.length || !(place || code);
-    el("url").value = location.origin + location.pathname + "#studies/" + (place||"all") + "/" + (code||"all");
   }
-  function restore() {
-    const found = location.hash.match(/^#studies\/([a-z]+)\/([a-z]+)$/);
+  function contextFor(key,selected,tag,showAll) {
+    el('context').hidden=!key
+    if (!key) return
+    const version=areas[key].versions.includes(tag) ? tag :
+      tag==='zh-hant' && areas[key].versions.includes('zh') ? 'zh' : 'en'
+    const guide=el('guide')
+    guide.textContent=ui[tag].guide.replace('{area}',display(key,tag))
+    guide.href='https://catcasa.io/'+version+'/'+key
+    guide.hreflang=iso[version]
+    el('target').textContent=ui[tag].version.replace('{lang}',langName[version])
+    el('note').textContent=ui[tag].caveat
+    const all=el('other')
+    all.hidden=!selected || !showAll
+    all.href='#studies/'+key+'/all'
+    all.textContent=ui[tag].all
+  }
+
+  function apply(){
+    const selected=language.value,tag=selected||'en'
+    localize(tag)
+    const phrase=tidy(query.value)
+    const [guess,remainder]=inferred(phrase)
+    const key=city.value||guess
+    const terms=(guess && key===guess ? remainder : phrase).split(/\s+/).filter(Boolean)
+    let count=0,other=0
+    for (const row of rows) {
+      const entry=selected ? row.editions[selected] : row.main
+      const matches=(!key || row.cities.includes(key)) && terms.every(t=>row.full.includes(t))
+      row.node.hidden=!entry || !matches
+      if (!matches) continue
+      if (!entry) { other++; continue }
+      count++
+      row.title.lang=row.description.lang=entry.lang
+      row.head.setAttribute('href',localLink(entry,key))
+      row.head.hreflang=entry.lang
+      row.head.textContent=entry.title
+      const kind=row.node.dataset.kind
+      row.context.lang=kind ? iso[tag] : entry.lang
+      row.context.textContent=kind ? [ui[tag][kind],key ? display(key,tag) : ''].filter(Boolean).join(' · ') : entry.place
+      row.description.textContent=entry.description
+      for(const link of row.choices) {
+        link.setAttribute('href',localLink(row.editions[link.dataset.code],key))
+      }
+    }
+    contextFor(key,selected,tag,other>0)
+    el('count').textContent=ui[tag].words[11].replace('{n}',count).replace('{t}',rows.length)
+    el('empty').hidden=count!==0
+    el('share').open=false
+    el('share').hidden=!!query.value.trim() || !(city.value || selected)
+    el('url').value=location.origin+location.pathname+'#studies/'+(city.value||'all')+'/'+(selected||'all')
+  }
+
+  function restore(){
+    const hash=location.hash
+    const found=hash.match(/^#studies\/([a-z0-9-]{1,60})\/([a-z-]{1,16})$/)
     if (found) {
-      city.value = found[1]; language.value = found[2];
-      if (city.selectedIndex < 0) city.value = "";
-      if (language.selectedIndex < 0) language.value = "";
-      query.value = "";
-      apply();
-      document.getElementById("studies").scrollIntoView({block:"start"});
-    } else if (location.hash === "#studies" || location.hash === "") {
-      city.value = language.value = query.value = "";
-      apply();
-    } else apply();
+      city.value=Object.hasOwn(areas,found[1]) ? found[1] : ''
+      language.value=Object.hasOwn(ui,found[2]) ? found[2] : ''
+      query.value=''
+    } else if (hash==='' || hash==='#studies' || hash.startsWith('#studies/')) {
+      city.value=language.value=query.value=''
+    }
+    apply()
+    if (found) document.getElementById('studies').scrollIntoView({block:'start'})
   }
   function change() {
-    apply();
-    const hash = el("share").hidden ? "#studies" : new URL(el("url").value).hash;
-    if (location.hash !== hash) history.replaceState(null,"",hash);
+    apply()
+    const hash=el('share').hidden ? '#studies' : new URL(el('url').value).hash
+    if (location.hash!==hash) {
+      try { history.replaceState(null,'',hash) } catch { /* file-based preview */ }
+    }
   }
-  for (const control of [city,language]) control.addEventListener("change",change);
-  query.addEventListener("input",change);
-  el("clear").addEventListener("click",()=>{
-    city.value = language.value = query.value = "";
-    change();
-    city.focus({preventScroll:true});
-  });
-  el("url").addEventListener("focus",e=>e.target.select());
-  el("url").addEventListener("click",e=>e.target.select());
-  el("filters").hidden = false;
-  document.querySelector(".rd-status").hidden = false;
-  window.addEventListener("hashchange",restore);
-  restore();
-})();
+  for (const control of [city,language]) control.addEventListener('change',change)
+  query.addEventListener('input',change)
+  el('clear').addEventListener('click',()=>{
+    city.value=language.value=query.value=''
+    change()
+    city.focus({preventScroll:true})
+  })
+  for (const type of ['focus','click']) el('url').addEventListener(type,e=>e.target.select())
+  el('filters').hidden=false
+  document.querySelector('.rd-status').hidden=false
+  window.addEventListener('hashchange',restore)
+  restore()
+})()

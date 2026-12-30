@@ -3,16 +3,11 @@ import json
 from html import escape as esc
 from pathlib import Path
 from subscriptions.atom import chooser as feed_chooser
+from research_index.data import names, EDITIONS
 
 ROOT = Path(__file__).resolve().parent
-PLACES = {
-    "berlin":"Berlin", "bologna":"Bologna", "florence":"Florence", "gaeta":"Gaeta",
-    "lisbon":"Lisbon", "madrid":"Madrid", "milan":"Milan", "montesilvano":"Montesilvano",
-    "ostuni":"Ostuni", "padua":"Padua", "paris":"Paris", "pescara":"Pescara", "porto":"Porto",
-    "rome":"Rome", "tokyo":"Tokyo", "turin":"Turin", "valencia":"Valencia", "vimodrone":"Vimodrone", "alghero":"Alghero",
-}
-NAMES = {"en":"English","it":"Italiano","zh":"中文","fr":"Français","es":"Español",
-         "pt":"Português","ja":"日本語","de":"Deutsch"}
+PLACES = {k:v['en'] for k,v in names().items()}
+NAMES = {tag:fields[1] for tag,fields in EDITIONS.items()}
 CITIES = {
     "milan-naba-ied-sciesa":"milan",
     "vimodrone-milano-m2":"milan vimodrone",
@@ -111,7 +106,7 @@ TITLES = {
 
 
 def lang(k):
-    return "zh-Hans" if k == "zh" else k
+    return EDITIONS[k][0]
 
 
 TOPICS = {
