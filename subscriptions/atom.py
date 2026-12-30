@@ -33,6 +33,20 @@ TERMS = {
     'ko': ('유학생 주거 정보와 임대료 자료', '주거', '예산 관리', '대중교통', '학사 일정', '임대료 자료'),
     'id': ('Hunian mahasiswa dan data biaya sewa', 'Hunian', 'Anggaran', 'Transportasi umum', 'Kalender akademik', 'Data biaya sewa'),
 }
+SUBTITLES = {
+    "en": "What does a room cost for a semester? Compare advertised rents, minimum stays and the extra nights you may need if your lease ends before exams.",
+    "it": "Cerchi una stanza a Milano con 650 € al mese? Confronta gli annunci lungo le cinque linee della metro. Per un semestre in Europa, verifica anche la durata minima e calcola le spese.",
+    "zh": "在米兰或东京租房，多查一条地铁线能找到多少新挂牌？按月租上限比较搜索结果，另有欧洲留学最短租期、押金和考期住宿费试算。",
+    "zh-hant": "交換一學期，租約能涵蓋最後一場考試嗎？比較各地的開價與最短租期，試算延住費用，並以港幣比較東京和米蘭的租金。",
+    "fr": "Un bail qui se termine avant les examens peut coûter quelques nuits de plus. Comparez les loyers affichés, la durée minimale et le budget à prévoir pour le semestre.",
+    "es": "¿Te alcanza la beca para alquilar una habitación todo el semestre? Compara los precios de los anuncios, la estancia mínima y el coste de quedarte hasta el último examen.",
+    "pt": "Quanto custa arrendar um quarto até ao último exame? Compare as rendas anunciadas, a duração mínima do contrato e as despesas que a bolsa pode não cobrir.",
+    "de": "Wie viel kostet ein Zimmer für ein Semester? Vergleiche Angebotsmieten, Mindestmietzeiten und die Kosten für zusätzliche Nächte bis zur letzten Prüfung.",
+    "ja": "東京で部屋を探すとき、沿線を変えると候補はどれだけ増える？ 募集家賃や初期費用を比べ、欧州への留学では最低入居期間と試験日程も確認できます。",
+    "nl": "Past een kamer binnen je Erasmusbudget? Vergelijk de gevraagde huur, de minimale huurperiode en de kosten van extra nachten tot je laatste tentamen.",
+    "ko": "교환학생으로 한 학기를 보내려면 월세가 얼마나 들까요? 베를린과 뮌헨의 방값을 원화로 비교하고 최소 임대 기간과 시험 전까지 더 머물 비용을 계산해 보세요.",
+    "id": "Berapa biaya sewa kamar selama satu semester? Bandingkan harga sewa di Paris dan Lyon dalam rupiah, cek masa sewa minimum dan hitung biaya menginap hingga ujian terakhir."
+}
 KINDS = {
     'metro':3, 'minimum-stay':2, 'exam-rent':4, 'semester-gaps':4, 'campus-lines':3, 'tokyo-lines':3,
     'rent-deposit':2, 'term-budget':2, 'erasmus-rent':2, 'rent-fit':2,
@@ -133,6 +147,7 @@ def feed(tag, items):
     root = ET.Element(ATOM+'feed', {LANG:language(tag)})
     ET.SubElement(root, ATOM+'id').text = url
     ET.SubElement(root, ATOM+'title').text = title(tag)
+    ET.SubElement(root, ATOM+'subtitle').text = SUBTITLES[tag]
     ET.SubElement(root, ATOM+'link', href=url, rel='self', type=XML)
     ET.SubElement(root, ATOM+'link', href=canonical(tag), rel='alternate', type='text/html')
     owner = ET.SubElement(root, ATOM+'author')

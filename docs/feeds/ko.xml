@@ -2,6 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ko">
   <id>https://jason-shen2.github.io/catcasa-rental-data/feeds/ko.xml</id>
   <title>CatCasa · 유학생 주거 정보와 임대료 자료</title>
+  <subtitle>교환학생으로 한 학기를 보내려면 월세가 얼마나 들까요? 베를린과 뮌헨의 방값을 원화로 비교하고 최소 임대 기간과 시험 전까지 더 머물 비용을 계산해 보세요.</subtitle>
   <link href="https://jason-shen2.github.io/catcasa-rental-data/feeds/ko.xml" rel="self" type="application/atom+xml" />
   <link href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/ko/" rel="alternate" type="text/html" />
   <author>

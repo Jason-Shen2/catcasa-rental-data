@@ -2,6 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://jason-shen2.github.io/catcasa-rental-data/feeds/en.xml</id>
   <title>CatCasa · Student housing and rental data</title>
+  <subtitle>What does a room cost for a semester? Compare advertised rents, minimum stays and the extra nights you may need if your lease ends before exams.</subtitle>
   <link href="https://jason-shen2.github.io/catcasa-rental-data/feeds/en.xml" rel="self" type="application/atom+xml" />
   <link href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/" rel="alternate" type="text/html" />
   <author>

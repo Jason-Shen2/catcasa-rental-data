@@ -4,7 +4,7 @@ from html.parser import HTMLParser
 import json
 from xml.etree import ElementTree as ET
 from library.model import DOCS, SITE, EDITIONS, canonical, path, language
-from .atom import articles, feed, filename, NS, LANG, XML, HOLD, chooser, title, abstracts
+from .atom import articles, feed, filename, NS, LANG, XML, HOLD, chooser, title, abstracts, SUBTITLES
 
 class Reader(HTMLParser):
     def __init__(self, file):
@@ -36,6 +36,8 @@ def verify():
     assert chooser() in root.read_text(encoding='utf-8')
     assert Reader(root).links == [filename(tag) for tag in EDITIONS]
     assert {x.name for x in (DOCS/'feeds').glob('*.xml')} == {k+'.xml' for k in EDITIONS}
+    assert set(SUBTITLES) == set(EDITIONS)
+    assert len(set(SUBTITLES.values())) == len(EDITIONS)
     notes = abstracts()
     sizes = {}
     for tag, parts in articles().items():
@@ -45,6 +47,10 @@ def verify():
         doc = ET.fromstring(data)
         assert doc.tag == '{'+NS+'}feed' and doc.attrib[LANG] == language(tag)
         assert doc.findtext('{*}id') == url and doc.findtext('{*}title') == title(tag)
+        assert len(doc.findall('{*}subtitle')) == 1
+        line = doc.findtext('{*}subtitle')
+        assert line == line.strip() == SUBTITLES[tag] and 30 <= len(line) <= 200
+        assert not any(bad in line for bad in ('<','>','http','@','\n'))
         assert doc.findtext('{*}author/{*}name') == 'CatCasa'
         assert doc.findtext('{*}author/{*}uri') == 'https://catcasa.io/'
         assert [a.attrib['href'] for a in doc.findall('{*}link') if a.attrib['rel'] == 'self'] == [url]

@@ -2,6 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://jason-shen2.github.io/catcasa-rental-data/feeds/zh-hant.xml</id>
   <title>CatCasa · 留學生租屋與租金資料</title>
+  <subtitle>交換一學期，租約能涵蓋最後一場考試嗎？比較各地的開價與最短租期，試算延住費用，並以港幣比較東京和米蘭的租金。</subtitle>
   <link href="https://jason-shen2.github.io/catcasa-rental-data/feeds/zh-hant.xml" rel="self" type="application/atom+xml" />
   <link href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/zh-hant/" rel="alternate" type="text/html" />
   <author>

@@ -2,6 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hans">
   <id>https://jason-shen2.github.io/catcasa-rental-data/feeds/zh.xml</id>
   <title>CatCasa · 留学生租房与租金数据</title>
+  <subtitle>在米兰或东京租房，多查一条地铁线能找到多少新挂牌？按月租上限比较搜索结果，另有欧洲留学最短租期、押金和考期住宿费试算。</subtitle>
   <link href="https://jason-shen2.github.io/catcasa-rental-data/feeds/zh.xml" rel="self" type="application/atom+xml" />
   <link href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/zh/" rel="alternate" type="text/html" />
   <author>
