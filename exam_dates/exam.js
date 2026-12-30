@@ -2,7 +2,7 @@
 (() => {
   'use strict'
   const el = id => document.getElementById(id)
-  const { calendars, t, messages, canonical, locale, initial } = JSON.parse(el('cases').textContent)
+  const { calendars, t, messages, canonical, locale, initial, file } = JSON.parse(el('cases').textContent)
   const course = el('school')
   const day = 86400000
   const next = d => new Date(d + day).toISOString().slice(0, 10)
@@ -26,11 +26,80 @@
     return yen ? Number(whole) : 100 * Number(whole) + Number(cents.padEnd(2, '0'))
   }
   let selected = null
+  // RFC 5545 section 3.1. Count UTF-8 octets and keep each character on one physical line.
+  const fold = line => {
+    let size = 0
+    let output = ''
+    for (const item of line) {
+      const cp = item.codePointAt(0)
+      const bytes = cp < 128 ? 1 : cp < 2048 ? 2 : cp < 65536 ? 3 : 4
+      if (size + bytes > 75) {
+        output += '\r\n '
+        size = 1
+      }
+      output += item
+      size += bytes
+    }
+    return output
+  }
+  const textValue = value => value.replace(/\\/g, '\\\\')
+    .replace(/\r\n?|\n/g, '\\n').replace(/([;,])/g, '\\$1')
+  function checkoutFile() {
+    const original = el('out').value
+    const from = date(original)
+    const exam = date(el('exam').value)
+    if (![exam, from].every(Number.isFinite) || exam >= date('9999-12-31')) return null
+    const dates = [[original, file.planned]]
+    if (exam >= from) dates.push([next(exam), file.later])
+    const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//CatCasa//Rental dates 1.0//EN', 'CALSCALE:GREGORIAN']
+    const stamp = new Date().toISOString().slice(0,19).replace(/[-:]/g, '') + 'Z'
+    const id = Array.from(crypto.getRandomValues(new Uint8Array(16)), b => b.toString(16).padStart(2, '0')).join('')
+    // Tentative, transparent, all-day markers. No price, attendees, invitations or reminders.
+    for (const [i, [day, label]] of dates.entries()) {
+      lines.push('BEGIN:VEVENT', 'UID:' + id + '-' + i + '@catcasa.io',
+        'DTSTAMP:' + stamp, 'DTSTART;VALUE=DATE:' + day.replace(/-/g, ''))
+      // A DATE without DTEND already spans one day, including the last representable day.
+      if (day !== '9999-12-31') lines.push('DTEND;VALUE=DATE:' + next(date(day)).replace(/-/g, ''))
+      lines.push('SUMMARY:' + textValue(selected.name + ' · ' + label),
+        'DESCRIPTION:' + textValue(file.caution), 'URL:' + canonical + '#' + selected.id,
+        'CLASS:PRIVATE', 'STATUS:TENTATIVE', 'TRANSP:TRANSPARENT', 'END:VEVENT')
+    }
+    lines.push('END:VCALENDAR')
+    return lines.map(fold).join('\r\n') + '\r\n'
+  }
+  const calendarButton = el('save-dates')
+  const calendarStatus = el('save-status')
+  // An older HTML response can be paired with an updated script during a cache refresh.
+  const saveControl = calendarButton && calendarStatus && file
+  if (saveControl) calendarButton.addEventListener('click', () => {
+    let url
+    const a = document.createElement('a')
+    try {
+      const body = checkoutFile()
+      if (!body) { calendarStatus.textContent = file.dates; return }
+      const blob = new Blob([body], { type: 'text/calendar;charset=utf-8' })
+      url = URL.createObjectURL(blob)
+      a.href = url
+      a.download = 'catcasa-checkout.ics'
+      a.hidden = true
+      document.body.appendChild(a)
+      a.click()
+      calendarStatus.textContent = file.open
+    } catch { calendarStatus.textContent = file.failed }
+    finally {
+      a.remove()
+      if (url) setTimeout(() => URL.revokeObjectURL(url), 30000)
+    }
+  })
   function summary() {
     el('copied').textContent = ''
     const from = date(el('out').value)
     const exam = date(el('exam').value)
     const valid = [from, exam].every(Number.isFinite) && exam < date('9999-12-31')
+    if (saveControl) {
+      calendarButton.disabled = !valid
+      calendarStatus.textContent = valid ? '' : file.dates
+    }
     const n = valid ? Math.max(0, (exam + day - from) / day) : null
     const currency = el('currency').value
     const yen = currency === 'JPY'

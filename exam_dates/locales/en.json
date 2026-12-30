@@ -64,7 +64,7 @@
   "guide": "How the count works",
   "rules": "Each row covers one programme or calendar, not a citywide exam schedule. We subtract two local checkout dates and count the intervening nights, including weekends and study days. Separate resit periods are excluded.",
   "tip": "Check your department’s timetable for practical work, resits and any arrival or checkout restrictions. Both quotes must cover the same dates.",
-  "privacy": "Dates and quotes stay in this tab. Nothing is sent to the landlord. Copy the text only if you want to share it.",
+  "privacy": "Your browser calculates the dates and costs locally. The file includes the city and dates, with no prices or alerts. Check who can see your calendar before importing. Contact the property yourself.",
   "cite": "Cite CatCasa, Exam rent dates, 2026/27, checked 29 December 2026. Link the university calendar for official dates and this table for the calculation.",
   "linked": "Browse rent data",
   "find": "Explore rentals",
@@ -92,5 +92,15 @@
   "discard": "Switching calendars or resetting clears the quotes. Changing currency clears prices without converting them.",
   "before": "Nights before the exam window",
   "during": "Nights in the exam window",
-  "chart": "Checkout moves from the day after classes to the day after exams"
+  "chart": "Checkout moves from the day after classes to the day after exams",
+  "calendarFile": {
+    "save": "Save checkout dates (.ics)",
+    "scope": "The file shows your planned checkout and, if you need more nights, the morning after your last exam.",
+    "planned": "Planned checkout",
+    "later": "Later checkout to confirm",
+    "caution": "Estimate only. Check your exam schedule and agree on a date with the property manager.",
+    "dates": "Check both dates before saving.",
+    "open": "Choose a calendar app to open the downloaded file.",
+    "failed": "This browser couldn’t create the file. Copy the dates above."
+  }
 }

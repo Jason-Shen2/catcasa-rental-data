@@ -64,7 +64,7 @@
   "guide": "Como se contam as noites",
   "rules": "Cada linha corresponde a um curso ou a um calendário específico. Calculamos a diferença entre as duas datas locais de saída, incluindo fins de semana e dias de estudo. Excluímos épocas de recurso separadas.",
   "tip": "Confirma estágios e exames de recurso com o teu curso e as condições de entrada e saída com o alojamento. Compara propostas para as mesmas datas.",
-  "privacy": "As datas e os valores ficam neste separador. A página não envia nada ao senhorio. Podes copiar a mensagem se quiseres usá-la.",
+  "privacy": "Os cálculos são feitos no teu dispositivo. O ficheiro inclui a cidade e as datas, sem preços nem alertas. Antes de o importares, verifica quem pode ver o teu calendário. Cabe-te a ti enviar a mensagem.",
   "cite": "Para citar o cálculo, indica CatCasa, Exam rent dates, 2026/27, consulta de 29 de dezembro de 2026. Inclui a ligação para o calendário oficial e para esta tabela.",
   "linked": "Consultar valores das rendas",
   "find": "Procurar casa na cidade",
@@ -92,5 +92,15 @@
   "discard": "Mudar de calendário ou de moeda ou repor as datas apaga os preços. Não há conversão de moeda.",
   "before": "Noites antes da época de exames",
   "during": "Noites durante a época de exames",
-  "chart": "Da manhã após o fim das aulas à manhã após a época de exames"
+  "chart": "Da manhã após o fim das aulas à manhã após a época de exames",
+  "calendarFile": {
+    "save": "Guardar datas de saída (.ics)",
+    "scope": "O ficheiro inclui a data de saída prevista. Se precisares de mais noites, inclui também a manhã seguinte ao último exame como alternativa.",
+    "planned": "Saída prevista",
+    "later": "Saída mais tarde por confirmar",
+    "caution": "É uma estimativa. Confirma as datas dos teus exames e combina a entrega das chaves com o senhorio.",
+    "dates": "Confirma as duas datas antes de guardar.",
+    "open": "Abre o ficheiro descarregado na aplicação de calendário.",
+    "failed": "O navegador não conseguiu criar o ficheiro. Copia as datas acima."
+  }
 }

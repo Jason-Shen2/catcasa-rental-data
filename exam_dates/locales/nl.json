@@ -64,7 +64,7 @@
   "guide": "Zo tellen we de nachten",
   "rules": "Elke rij hoort bij één opleiding of kalender. We trekken de lokale vertrekdatums van elkaar af. Weekenden en studiedagen tellen mee, aparte herkansingsperiodes vallen erbuiten.",
   "tip": "Controleer stages en herkansingen bij je opleiding en de voorwaarden voor aankomst en vertrek bij de verhuurder. Vergelijk prijzen voor dezelfde datums.",
-  "privacy": "Datums en prijzen blijven in dit tabblad. Er gaat geen bericht naar de verhuurder. Je kunt de tekst zelf kopiëren.",
+  "privacy": "Je apparaat berekent de datums en kosten. Het bestand bevat de stad en de datums, zonder bedragen of meldingen. Kijk voor het importeren wie je agenda kan zien. Je verstuurt het bericht zelf.",
   "cite": "Vermeld als bron CatCasa, Exam rent dates, 2026/27, gecontroleerd op 29 december 2026. Link voor de datums naar de universiteit en voor de berekening naar deze tabel.",
   "linked": "Huurprijzen bekijken",
   "find": "Huurwoningen zoeken",
@@ -92,5 +92,15 @@
   "discard": "Bij wisselen van kalender of valuta of bij het terugzetten van de datums worden de prijzen gewist. We rekenen geen valuta om.",
   "before": "Nachten vóór de tentamenperiode",
   "during": "Nachten in de tentamenperiode",
-  "chart": "Van de dag na de laatste les tot de dag na de tentamenperiode"
+  "chart": "Van de dag na de laatste les tot de dag na de tentamenperiode",
+  "calendarFile": {
+    "save": "Vertrekdata opslaan (.ics)",
+    "scope": "Het bestand bevat je geplande vertrekdatum. Heb je extra nachten nodig, dan staat de ochtend na je laatste tentamen er ook als optie in.",
+    "planned": "Gepland vertrek",
+    "later": "Later vertrek nog afspreken",
+    "caution": "Dit is een schatting. Controleer je tentamenrooster en spreek met de verhuurder af wanneer je de sleutels inlevert.",
+    "dates": "Controleer beide datums voordat je ze opslaat.",
+    "open": "Open het gedownloade bestand in je agenda-app.",
+    "failed": "De browser kon het bestand niet maken. Kopieer de datums hierboven."
+  }
 }

@@ -64,7 +64,7 @@
   "guide": "So zählen wir die Nächte",
   "rules": "Jede Zeile steht für einen Studiengang oder Kalender. Wir ziehen die beiden örtlichen Abreisedaten voneinander ab. Wochenenden und Lerntage zählen mit, getrennte Nachprüfungszeiträume bleiben außen vor.",
   "tip": "Prüfe Praktika und Wiederholungsprüfungen in deinem Studiengang sowie die möglichen Ein- und Auszugstermine. Beide Angebote müssen denselben Zeitraum abdecken.",
-  "privacy": "Daten und Preise bleiben in diesem Tab. Die Seite sendet keine Nachricht an die Vermietung. Du kannst den Text selbst kopieren.",
+  "privacy": "Die Berechnung erfolgt auf deinem Gerät. Die Datei enthält die Stadt und die Termine, ohne Preise oder Erinnerungen. Prüfe vor dem Import, wer deinen Kalender sehen kann. Du versendest die Nachricht selbst.",
   "cite": "Quellenangabe für die Berechnung „CatCasa, Exam rent dates, 2026/27, geprüft am 29. Dezember 2026“. Verlinke für die Termine den Hochschulkalender und für die Berechnung die Tabelle.",
   "linked": "Mietdaten ansehen",
   "find": "Wohnungen suchen",
@@ -92,5 +92,15 @@
   "discard": "Zurücksetzen und ein Wechsel von Kalender oder Währung löschen die Preise. Es erfolgt keine Umrechnung.",
   "before": "Nächte vor der Prüfungszeit",
   "during": "Nächte in der Prüfungszeit",
-  "chart": "Abreise vom Tag nach Vorlesungsende auf den Tag nach Prüfungsende verlegt"
+  "chart": "Abreise vom Tag nach Vorlesungsende auf den Tag nach Prüfungsende verlegt",
+  "calendarFile": {
+    "save": "Auszugstermine speichern (.ics)",
+    "scope": "Die Datei enthält den geplanten Auszugstermin. Falls du weitere Nächte brauchst, steht auch der Morgen nach deiner letzten Prüfung als Alternative darin.",
+    "planned": "Geplanter Auszug",
+    "later": "Späteren Auszug abklären",
+    "caution": "Rechenbeispiel. Prüfe deinen Prüfungsplan und stimme die Schlüsselübergabe mit deiner Vermietung ab.",
+    "dates": "Prüfe vor dem Speichern beide Termine.",
+    "open": "Öffne die heruntergeladene Datei in deiner Kalender-App.",
+    "failed": "Die Datei ließ sich nicht erstellen. Kopiere die Termine oben."
+  }
 }

@@ -64,7 +64,7 @@
   "guide": "Cómo contamos las noches",
   "rules": "Cada fila corresponde a un curso o calendario concreto. Restamos las dos fechas locales de salida. Incluimos fines de semana y días de estudio y excluimos los periodos de recuperación independientes.",
   "tip": "Consulta las prácticas y recuperaciones de tu carrera y las condiciones de entrada y salida del alojamiento. Ambos presupuestos deben cubrir las mismas fechas.",
-  "privacy": "Los datos se quedan en esta pestaña. La página no envía ningún mensaje al arrendador. Puedes copiar el texto para usarlo por tu cuenta.",
+  "privacy": "Los cálculos se hacen en tu dispositivo. El archivo incluye la ciudad y las fechas, sin precios ni avisos. Antes de importarlo, comprueba quién puede ver tu calendario. Tú decides si envías el mensaje.",
   "cite": "Para citar el cálculo, indica CatCasa, Exam rent dates, 2026/27, consulta del 29 de diciembre de 2026. Enlaza el calendario oficial para las fechas y la tabla para el cálculo.",
   "linked": "Consultar alquileres por zona",
   "find": "Buscar alojamiento",
@@ -92,5 +92,15 @@
   "discard": "Al cambiar de calendario o moneda, o al restablecer las fechas, se borran los importes. No se aplica cambio de divisa.",
   "before": "Noches antes de la convocatoria",
   "during": "Noches de la convocatoria",
-  "chart": "Del día posterior al fin de las clases al día posterior al último examen"
+  "chart": "Del día posterior al fin de las clases al día posterior al último examen",
+  "calendarFile": {
+    "save": "Guardar fechas de salida (.ics)",
+    "scope": "El archivo incluye la fecha de salida prevista. Si necesitas más noches, añade como alternativa la mañana siguiente al último examen.",
+    "planned": "Salida prevista",
+    "later": "Salida posterior por confirmar",
+    "caution": "Es una estimación. Revisa tu calendario de exámenes y acuerda la entrega de llaves con quien te alquila la vivienda.",
+    "dates": "Revisa las dos fechas antes de guardar.",
+    "open": "Abre el archivo descargado con tu aplicación de calendario.",
+    "failed": "El navegador no ha podido crear el archivo. Copia las fechas de arriba."
+  }
 }

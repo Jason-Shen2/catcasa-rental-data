@@ -64,7 +64,7 @@
   "guide": "Comment compter les nuits",
   "rules": "Chaque ligne correspond à une formation ou à un calendrier précis. On soustrait les deux dates locales de départ, week-ends et jours de révision compris. Les sessions de rattrapage distinctes sont exclues.",
   "tip": "Vérifiez les stages et rattrapages auprès de votre formation, puis les contraintes d’arrivée et de départ du logement. Comparez les devis pour les mêmes dates.",
-  "privacy": "Les dates et les prix restent dans cet onglet. Aucun message ne part au bailleur. Copiez le texte si vous souhaitez l’utiliser.",
+  "privacy": "Le calcul se fait sur votre appareil. Le fichier contient la ville et les dates, sans tarif ni rappel. Vérifiez qui a accès à votre agenda avant l’import. L’envoi du message reste à votre initiative.",
   "cite": "Pour citer les résultats, indiquez CatCasa, Exam rent dates, 2026/27, vérification du 29 décembre 2026. Liez le calendrier officiel pour les dates et le tableau pour le calcul.",
   "linked": "Consulter les loyers",
   "find": "Voir les locations",
@@ -92,5 +92,15 @@
   "discard": "Changer de calendrier ou de devise ou rétablir les dates efface les devis. Les montants ne sont pas convertis.",
   "before": "Nuits avant la session",
   "during": "Nuits pendant la session",
-  "chart": "Du lendemain de la fin des cours au lendemain de la session"
+  "chart": "Du lendemain de la fin des cours au lendemain de la session",
+  "calendarFile": {
+    "save": "Enregistrer les dates de départ (.ics)",
+    "scope": "Le fichier indique la date de départ prévue. Si des nuits supplémentaires sont nécessaires, il propose aussi le lendemain matin du dernier examen.",
+    "planned": "Départ prévu",
+    "later": "Départ différé à confirmer",
+    "caution": "Estimation. Vérifiez vos dates d’examen et convenez de la remise des clés avec le bailleur.",
+    "dates": "Vérifiez les deux dates avant d’enregistrer.",
+    "open": "Ouvrez le fichier téléchargé avec votre application d’agenda.",
+    "failed": "Le navigateur n’a pas pu créer le fichier. Copiez les dates ci-dessus."
+  }
 }

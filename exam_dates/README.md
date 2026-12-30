@@ -17,6 +17,14 @@ The CSV contains 16 examples across eight countries. Each row identifies a progr
 
 The Porto FPCEUP PDF has a malformed year on the semester-end line. We use the separate explicit end of teaching and normal assessments. The Vienna guide is used only for summer 2027, with a separate reminder about the written exam. The Barcelona row uses the Translation undergraduate calendar for the third term. In Lyon and Bologna the regular teaching dates have additional intensive or catch-up weeks. The first Hohenheim window has an earlier, decentralised alternative for Faculty W. At Fukuoka certain medical students are excluded and reserve days are included. The calendar in Tokyo concerns regular Temple undergraduate classes. Select the right campus for the final schedule.
 
+## Save the two dates
+
+Use **Save checkout dates (.ics)** after setting the day you plan to return the keys and the day of your last in-person exam. The download always includes the current plan. If that plan leaves a gap, it adds the morning after the exam as a second option. For a lease ending on 25 June and a final exam on 27 June, the dates to check are 25 and 28 June. If the lease already covers 27 June overnight, there is only one entry.
+
+The browser creates the file when you press the button. The city and dates can appear in your calendar after import. There are no prices, contact details, alarms or invitations in the file. The link in each entry opens the public university example. Personal date changes stay out of that link. Check your calendar sharing settings and look for existing entries before importing a revision. Importing the file cannot change a booking or confirm a key handover.
+
+The file uses [iCalendar](https://www.rfc-editor.org/rfc/rfc5545) with date-only entries so that travelling across time zones won't shift the day. Each entry is marked tentative and leaves the time free. No calendar connection or account is required to create the file.
+
 ## Source files
 
 - [Calendars](calendars.json) and [local requests](messages.json) are shared among the twelve translations in [locales](locales/). The CSV is generated from the same source. The university links identify the original publishers. These calendars are a purposive sample selected for clear dates and a matching city search.

@@ -64,7 +64,7 @@
   "guide": "Cara menghitung jumlah malam",
   "rules": "Setiap baris merujuk pada satu program atau kalender. Kami menghitung selisih dua tanggal keluar setempat, termasuk akhir pekan dan hari belajar. Masa ujian ulang yang terpisah tidak dihitung.",
   "tip": "Periksa jadwal praktik dan ujian ulang dengan program studi serta ketentuan masuk dan keluar dengan pengelola hunian. Bandingkan harga untuk tanggal yang sama.",
-  "privacy": "Tanggal dan harga tetap berada di tab ini. Pesan tidak dikirim otomatis kepada pemilik hunian. Kamu bisa menyalinnya sendiri.",
+  "privacy": "Tanggal dan biaya dihitung di perangkatmu. Berkas berisi kota dan tanggal, tanpa harga atau pengingat. Periksa siapa yang dapat melihat kalendermu sebelum mengimpor berkas. Kamu perlu mengirim pesan sendiri.",
   "cite": "Saat mengutip, tulis CatCasa, Exam rent dates, 2026/27, diperiksa 29 Desember 2026. Tautkan kalender resmi untuk tanggal dan tabel ini untuk perhitungan.",
   "linked": "Lihat data sewa",
   "find": "Cari hunian di kota ini",
@@ -92,5 +92,15 @@
   "discard": "Mengganti kalender atau mata uang, atau mengatur ulang tanggal, akan menghapus harga. Tidak ada konversi mata uang.",
   "before": "Malam sebelum masa ujian",
   "during": "Malam selama masa ujian",
-  "chart": "Dari sehari setelah akhir kuliah hingga sehari setelah masa ujian"
+  "chart": "Dari sehari setelah akhir kuliah hingga sehari setelah masa ujian",
+  "calendarFile": {
+    "save": "Simpan tanggal pindah keluar (.ics)",
+    "scope": "Berkas memuat tanggal awal untuk pindah keluar. Jika perlu menginap lebih lama, pagi setelah ujian terakhir juga dicantumkan sebagai pilihan.",
+    "planned": "Rencana awal pindah keluar",
+    "later": "Tanggal pindah yang perlu dikonfirmasi",
+    "caution": "Ini perkiraan. Periksa jadwal ujianmu dan sepakati tanggal pengembalian kunci dengan pemilik tempat tinggal.",
+    "dates": "Periksa kedua tanggal sebelum menyimpan.",
+    "open": "Buka berkas yang diunduh dengan aplikasi kalender.",
+    "failed": "Peramban tidak dapat membuat berkas. Salin tanggal di atas."
+  }
 }

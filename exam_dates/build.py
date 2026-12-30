@@ -13,6 +13,7 @@ def text(tag):
     assert set(en)==set(t) and all(t.values())
     for field in ('cities','notes'):
         assert list(t[field])==[r['id']for r in CASES]
+    assert set(en['calendarFile'])==set(t['calendarFile']) and all(t['calendarFile'].values())
     return t
 
 def inline(obj):
@@ -47,9 +48,10 @@ def linked_data(tag,t,rows):
         'distribution':{'@type':'DataDownload','contentUrl':BASE+'calendar.csv','encodingFormat':'text/csv'}}
     page={'@type':'WebPage','@id':site+'#page','url':site,'name':t['title'],'description':t['desc'],
           'author':author,'inLanguage':lang,'mainEntity':{'@id':site+'#tool'},
-          'about':{'@id':dataset['@id']},'datePublished':CHECKED}
+          'about':{'@id':dataset['@id']},'datePublished':CHECKED,'dateModified':'2026-12-30'}
     tool={'@type':'WebApplication','@id':site+'#tool','url':site,'name':t['heading'],
           'description':t['intro'],'inLanguage':lang,'isAccessibleForFree':True,
+          'featureList':[t['change'],t['compare'],t['calendarFile']['save']],
           'applicationCategory':'UtilitiesApplication','operatingSystem':'Web','creator':author}
     return {'@context':'https://schema.org','@graph':[page,tool,dataset]}
 
@@ -88,7 +90,7 @@ def page(tag):
                      (' aria-current="page"'if k==tag else'')+'>'+esc(edition[1])+'</a>'for k,edition in EDITIONS.items())
     js_t={k:t[k]for k in ('single','numbers','oneCost','cost','invalid','saving','tie','lose','noSaving',
                          'stay','other','done','choose','find')}
-    payload=dict(calendars=rows,t=js_t,messages=MESSAGES,canonical=site,locale=lang,initial=r['id'])
+    payload=dict(calendars=rows,t=js_t,messages=MESSAGES,file=t['calendarFile'],canonical=site,locale=lang,initial=r['id'])
     head='\n'.join(dates)
     list_html='\n'.join(school_row(z,t) for z in rows)
     prefix='../' if tag!='en' else './'
@@ -109,7 +111,7 @@ def page(tag):
 {feed_metadata(tag)}
 <link rel="alternate" type="application/atom+xml" href="{SITE}studies.xml" title="CatCasa">
 <link rel="alternate" type="text/csv" href="{BASE}calendar.csv" title="{l('data')}">
-<link rel="stylesheet" href="{prefix}exam.css">
+<link rel="stylesheet" href="{prefix}exam.css?v=20261230">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="CatCasa">
 <meta property="og:title" content="{l('title')}">
@@ -124,7 +126,7 @@ def page(tag):
 <meta name="twitter:image:alt" content="{chart}">
 <script type="application/ld+json">{inline(linked_data(tag,t,rows))}</script>
 <script id="cases" type="application/json">{inline(payload)}</script>
-<script defer src="{prefix}exam.js"></script>
+<script defer src="{prefix}exam.js?v=20261230"></script>
 </head>
 <body>
 <header>
@@ -161,6 +163,11 @@ def page(tag):
 <label>{l('required')}<input type="date" autocomplete="off" id="exam" value="{h('exam_end')}"></label></div>
 <p class="small">{l('dayPattern')}</p>
 <div class="answer" role="status"><span>{l('actual')}<b id="new-date">{h('checkout_after_exams')}</b></span><strong id="answer">{esc(t['numbers'].format(n=r['nights']))}</strong></div>
+<div class="file-action">
+<button type="button" class="under" id="save-dates" aria-describedby="file-hint" disabled><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4M17 3v4M3 10h18M12 13v5m-2-2 2 2 2-2"/></svg>{esc(t['calendarFile']['save'])}</button>
+<p class="small" id="file-hint">{esc(t['calendarFile']['scope'])}</p>
+<p class="small" role="status" id="save-status"></p>
+</div>
 <div class="cap compare"><h3>{l('compare')}</h3>
 <select id="currency" aria-label="{l('currency')}" autocomplete="off"><option value="EUR">€ EUR</option><option value="JPY">¥ JPY</option></select></div>
 <p class="small">{l('introCost')}</p>
