@@ -23,7 +23,7 @@
 <meta property="og:image:alt" content="月租上限 700 欧元时，154 个地区中有 115 个的单间挂牌中位数在预算内。">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://jason-shen2.github.io/catcasa-rental-data/rent-fit/zh/","url":"https://jason-shen2.github.io/catcasa-rental-data/rent-fit/zh/","name":"欧洲租房预算计算器 · 193 个地区的单间、开间与整套租金 | CatCasa","description":"扣除账单与开通费，算出每月能付的租金。按房型比较两地挂牌价，查看 700 欧元能否达到单间中位数。数据来自欧洲七国 32,433 条长租广告。","inLanguage":"zh-Hans","image":"https://jason-shen2.github.io/catcasa-rental-data/rent-fit/compare-zh.png","publisher":{"@type":"Organization","name":"CatCasa","url":"https://catcasa.io/"},"mainEntity":{"@id":"https://jason-shen2.github.io/catcasa-rental-data/rent-fit/zh/#calculator"},"isBasedOn":"https://catcasa.io/rent-atlas-data/2026-12-26/all.meta.json","citation":["https://www.residenze.polimi.it/en/full-rate-accomodation/","https://www.uv.es/uvweb/colegio-mayor-rector-peset/es/colegio-mayor-rector-peset/preinscripcion-col-legi-major-rector-peset-1285910232936/Novetat.html?id=1286493216536","https://international-welcome.unistra.fr/funding-your-mobility-in-strasbourg/budgeting/","https://wiso.uni-koeln.de/en/studium/international/incoming-exchange-at-wiso/nomination-info-for-coordinators"]},{"@type":"WebApplication","@id":"https://jason-shen2.github.io/catcasa-rental-data/rent-fit/zh/#calculator","url":"https://jason-shen2.github.io/catcasa-rental-data/rent-fit/zh/","name":"每月能拿出多少钱付房租？","inLanguage":"zh-Hans","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","isAccessibleForFree":true,"description":"扣除账单与开通费，算出每月能付的租金。按房型比较两地挂牌价，查看 700 欧元能否达到单间中位数。数据来自欧洲七国 32,433 条长租广告。","publisher":{"@type":"Organization","name":"CatCasa","url":"https://catcasa.io/"},"featureList":["扣除其他费用后的月租上限","同房型两地比较","有日期的样本量与四分位数"]}]}</script>
-<script defer src="../app.js"></script>
+<script defer src="../app.js?v=rent1"></script>
 </head>
 <body>
 <a href="#calculator" class="skip">跳到租金对比</a>
@@ -52,7 +52,8 @@
 <div id="equation"><p class="cap-label">每月租金上限</p><output id="limit" for="budget bills oneoff months">€700</output>
 <p id="math">€800 − €80 − (€100 ÷ 5)</p></div>
 <p id="error" hidden role="alert"></p>
-<p class="privacy" id="privacy">在本机计算。打开带预算的找房链接时，只有月租上限随筛选条件传给 CatCasa。</p>
+<p id="search-limit" class="hint" role="status" hidden>找房支持的月租上限最高为 €50,000，仍可在下方比较历史样本。</p>
+<p class="privacy" id="privacy">账单和一次性费用只在本机计算。打开找房链接会将地区、房型和月租上限传给 CatCasa。试算挂牌租金还会带上你填写的月数，支持 1 至 12 个月。</p>
 </div>
 <div class="comparison">
 <div class="toolbar">
@@ -79,6 +80,7 @@
 <i data-tick style="left:73.5000%"></i><b data-pin style="left:70%"></b></div>
 <div class="fig-foot"><span data-range>中间 50% · €615–€840</span>
 <a href="https://catcasa.io/explore?term=long&amp;types=room&amp;lang=zh&amp;max=700" data-listings>查找 €700 以内的单间 ↗</a></div>
+<div class="fig-foot"><a data-stay data-one="按 1 个月试算挂牌租金" data-many="按 {n} 个月试算挂牌租金" href="https://catcasa.io/zh/milan?term=long&amp;types=room&amp;rentMonths=5&amp;max=700#rent-budget" hreflang="zh" aria-label="按 5 个月试算挂牌租金 · 米兰">按 5 个月试算挂牌租金 ↗</a></div>
 </article>
 <article class="panel" id="place-b">
 <div class="pair-title"><span class="dot" aria-hidden="true">B</span>
@@ -90,6 +92,7 @@
 <i data-tick style="left:69.5000%"></i><b data-pin style="left:70%"></b></div>
 <div class="fig-foot"><span data-range>中间 50% · €605–€840</span>
 <a href="https://catcasa.io/cities/madrid?term=long&amp;types=room&amp;lang=zh&amp;max=700" data-listings>查找 €700 以内的单间 ↗</a></div>
+<div class="fig-foot"><a data-stay data-one="按 1 个月试算挂牌租金" data-many="按 {n} 个月试算挂牌租金" href="https://catcasa.io/zh/madrid?term=long&amp;types=room&amp;rentMonths=5&amp;max=700#rent-budget" hreflang="zh" aria-label="按 5 个月试算挂牌租金 · 马德里">按 5 个月试算挂牌租金 ↗</a></div>
 </article>
 <p class="summary" id="gap" role="status">米兰的单间月租中位数比马德里高 40 欧元。五个月相差 200 欧元。</p>
 <p class="hint">数据为 2026 年 12 月 26 日的挂牌月租。可租日期、所含费用和当前房态请另行确认。</p>

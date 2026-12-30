@@ -67,7 +67,34 @@
       field.value = wanted[side];
     }
   }
-  function panel(side, row, total, part, code, weeks) {
+  // Reused by the term, exchange and budget tools. Never read personal amounts here.
+  function rentExample(link,guide,type,months,limitCents,place) {
+    if (!link) return
+    link.hidden=true
+    link.removeAttribute('href')
+    link.removeAttribute('hreflang')
+    link.removeAttribute('aria-label')
+    if (!Number.isInteger(months) || months<1 || months>12 || !['room','studio','apartment'].includes(type)) return
+    const url=new URL(guide)
+    if (url.pathname.endsWith('/tokyo')) return
+    if (url.origin!=='https://catcasa.io' || !/^\/(en|zh|it|fr|es|de|pt)\/[a-z0-9-]+$/.test(url.pathname)) return
+    const code=url.pathname.split('/')[1]
+    const other=code!==document.documentElement.lang.split('-')[0]
+    const types=type==='apartment'?'one-bedroom,multi-bedroom':type
+    url.search=new URLSearchParams({term:'long',types,rentMonths:String(months)})
+    if (limitCents!==undefined) {
+      if (!Number.isInteger(limitCents) || limitCents<=0 || limitCents>5000000) return
+      url.searchParams.set('max',String(limitCents/100))
+    }
+    url.hash='rent-budget'
+    link.href=url.href
+    link.hreflang=code
+    const label=months===1?link.dataset.one:link.dataset.many.replace('{n}',String(months))
+    link.textContent=label+(other?' · '+code.toUpperCase():'')+' ↗'
+    if (place) link.setAttribute('aria-label',link.textContent.slice(0,-2)+' · '+place)
+    link.hidden=false
+  }
+  function panel(side, row, total, part, code, weeks, months) {
     const at = key => byId('panel-'+side).querySelector('[data-'+key+']');
     const set = (k, v) => { at(k).textContent = v; };
     set('code', row.id);
@@ -78,6 +105,7 @@
     set('week', show([total[0],total[1]*BigInt(weeks)],code));
     at('bar').style.width = part + '%';
     set('homes',(row.country === 'JP' ? ui.tokyo : ui.search)+' ↗');
+    rentExample(at('stay'),row.guide,row.type,Number(months),undefined,row.display);
     at('homes').href = row.listings;
     at('city').href = row.guide;
   }
@@ -110,6 +138,7 @@
     const hash = invalid ? '' : '#' + new URLSearchParams(p).toString();
     for (const [a, url] of baseLinks) a.href = url + hash;
     if (invalid) {
+      document.querySelectorAll('[data-stay]').forEach(a=>rentExample(a));
       document.querySelectorAll('.links,.sample,.meta').forEach(el=>{el.hidden=true;});
       return;
     }
@@ -122,7 +151,7 @@
     const diff = [absolute(delta), a[1]*b[1]];
     for (const [i,s] of sides.entries()) {
       const width = Number((scaled[i]*10000n + biggest/2n) / biggest)/100;
-      panel(s,pair[i],cost[i],width,p.fx,p.w);
+      panel(s,pair[i],cost[i],width,p.fx,p.w,p['m'+s]);
     }
     const lower = delta < 0n ? 0 : 1;
     label('winner',delta === 0n ? ui.equal : [ui.lower,sides[lower].toUpperCase(),pair[lower].display].join(' · '));

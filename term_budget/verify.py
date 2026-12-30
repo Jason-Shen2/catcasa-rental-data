@@ -33,7 +33,13 @@ class Page(HTMLParser):
             assert a['hreflang'] not in self.alt
             self.alt[a['hreflang']]=a['href']
         if tag=='meta':self.meta[a.get('name',a.get('property'))]=a.get('content')
-        if tag=='a':self.urls.add(a['href'])
+        if tag=='a':
+            if 'href' not in a:
+                assert set(a)=={'data-stay','data-one','data-many','hidden'}
+                assert self.lang in ('zh-Hant','ja')
+            else:
+                assert a['href']
+                self.urls.add(a['href'])
 
 def decimal_str(v,code):
     scale = D('1') if code in ('ISK','IDR','JPY','KRW') else D('0.01')

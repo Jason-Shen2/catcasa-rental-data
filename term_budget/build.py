@@ -7,6 +7,7 @@ from io import StringIO
 import json
 from pathlib import Path
 from urllib.parse import urlencode
+from lease_bridge import anchor as rent_example
 from rent_fit.build import read, OBS, SOURCE, SITE, TYPES, NAMES as CITIES
 
 HERE = Path(__file__).resolve().parent
@@ -29,7 +30,7 @@ NUMBERS = {
     'pt-PT': ('\u00a0',','), 'ja': (',','.'), 'ko': (',','.'), 'id': ('.',','), 'nl': ('.',',')
 }
 LOCAL_MARKETS = {'es': ('valencia','madrid','barcelona','bilbao','seville'),
-                 'de': ('munich','vienna','berlin','hamburg','dusseldorf'),
+                 'de': ('munich','vienna','berlin','hamburg','dusseldorf','frankfurt-am-main','paris'),
                  'ja': ('tokyo','osaka','yokohama','fukuoka'), 'pt': ('lisbon','porto')}
 
 
@@ -156,7 +157,7 @@ def build(k, all_rows):
 <div class="charge"><span>{ui['total']}</span><strong data-total>{amt(cost)}</strong>
 <div class="meter" aria-hidden="true"><span data-bar style="width:{width(cost,amounts.values())}"></span></div>
 <div class="week"><span>{ui['weekly']}</span><b data-week>{amt(cost/c['w'])}</b></div></div>
-<div class="links"><a data-homes href="{esc(r['listings'])}" hreflang="{site}">{caption} ↗</a><a data-city href="{esc(r['guide'])}">{ui['city']} ↗</a></div>
+<div class="links">{rent_example(lang,r["guide"],r["type"],c["m"+s],place=r["display"])}<a data-homes href="{esc(r['listings'])}" hreflang="{site}">{caption} ↗</a><a data-city href="{esc(r['guide'])}">{ui['city']} ↗</a></div>
 </section>"""
     inputs={i:c[i] for i in FIELDS}
     # The client builds links only from the fixed origin and validated area/type keys.
@@ -230,7 +231,7 @@ def build(k, all_rows):
 <meta name="twitter:image:alt" content="{esc(description)}">
 <script type="application/ld+json">{js(schema)}</script>
 <script type="application/json" id="data">{js(payload)}</script>
-<script src="{prefix}term.js" defer></script>
+<script src="{prefix}term.js?v=rent1" defer></script>
 </head>
 <body>
 <a class="skip" href="#compare">{ui['tools']} ↓</a>

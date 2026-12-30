@@ -11,6 +11,10 @@ import re
 import unicodedata
 
 HERE = Path(__file__).resolve().parent
+if __package__ in (None, ''):
+    import sys
+    sys.path.insert(0, str(HERE.parent))
+from lease_bridge import anchor as rent_example
 OUT = HERE.parent / 'docs' / 'rent-fit'
 BASE = 'https://jason-shen2.github.io/catcasa-rental-data/rent-fit/'
 SITE = 'https://catcasa.io'
@@ -154,6 +158,7 @@ def lessons(rows,zh):
 
 def initial_panel(r,side,zh):
     t=lambda a,b:b if zh else a
+    link_to_stay=rent_example(t('en','zh-Hans'),SITE+'/'+t('en','zh')+'/'+r['id'],r['type'],5,700,place=name(r,zh))
     diff=70000-r['mid']
     gap=t('€5 below budget','比预算低 €5') if diff==500 else t('€35 over budget','比预算高 €35')
     assert diff in (500,-3500)
@@ -171,6 +176,7 @@ def initial_panel(r,side,zh):
 <i data-tick style="left:{percent(r['mid'])}"></i><b data-pin style="left:70%"></b></div>
 <div class="fig-foot"><span data-range>{t('Middle 50%','中间 50%')} · {euro(r['low'])}–{euro(r['high'])}</span>
 <a href="{esc(browse(r,zh,700))}" data-listings>{link} ↗</a></div>
+<div class="fig-foot">{link_to_stay}</div>
 </article>"""
 
 def raw_table(rows,zh):
@@ -249,7 +255,7 @@ def build(rows,zh):
 <meta property="og:image:alt" content="{t('At €700, 115 of 154 rental areas had median room rents at or under budget.','月租上限 700 欧元时，154 个地区中有 115 个的单间挂牌中位数在预算内。')}">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{json_safe(obj)}</script>
-<script defer src="{prefix}app.js"></script>
+<script defer src="{prefix}app.js?v=rent1"></script>
 </head>
 <body>
 <a href="#calculator" class="skip">{t('Skip to rent comparison','跳到租金对比')}</a>
@@ -279,7 +285,8 @@ def build(rows,zh):
 <div id="equation"><p class="cap-label">{t('Monthly rent limit','每月租金上限')}</p><output id="limit" for="budget bills oneoff months">€700</output>
 <p id="math">€800 − €80 − (€100 ÷ 5)</p></div>
 <p id="error" hidden role="alert"></p>
-<p class="privacy" id="privacy">{t('Calculated on this device. Only the rent limit goes to CatCasa if you open a filtered search.','在本机计算。打开带预算的找房链接时，只有月租上限随筛选条件传给 CatCasa。')}</p>
+<p id="search-limit" class="hint" role="status" hidden>{t('The search accepts a monthly limit up to €50,000. You can still compare the historical samples below.','找房支持的月租上限最高为 €50,000，仍可在下方比较历史样本。')}</p>
+<p class="privacy" id="privacy">{t('Your bills and fees stay on this device. A search sends the area, housing type and rent limit to CatCasa. Rent examples also use the number of months you enter, up to 12.','账单和一次性费用只在本机计算。打开找房链接会将地区、房型和月租上限传给 CatCasa。试算挂牌租金还会带上你填写的月数，支持 1 至 12 个月。')}</p>
 </div>
 <div class="comparison">
 <div class="toolbar">

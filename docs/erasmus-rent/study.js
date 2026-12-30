@@ -58,6 +58,33 @@
     return href+'#'+new URLSearchParams({from:source.value,area:area.value,unit:unit.value,rent:rents.value});
   }
   let revision=0;
+  // Reused by the term, exchange and budget tools. Never read personal amounts here.
+  function rentExample(link,guide,type,months,limitCents,place) {
+    if (!link) return
+    link.hidden=true
+    link.removeAttribute('href')
+    link.removeAttribute('hreflang')
+    link.removeAttribute('aria-label')
+    if (!Number.isInteger(months) || months<1 || months>12 || !['room','studio','apartment'].includes(type)) return
+    const url=new URL(guide)
+    if (url.pathname.endsWith('/tokyo')) return
+    if (url.origin!=='https://catcasa.io' || !/^\/(en|zh|it|fr|es|de|pt)\/[a-z0-9-]+$/.test(url.pathname)) return
+    const code=url.pathname.split('/')[1]
+    const other=code!==document.documentElement.lang.split('-')[0]
+    const types=type==='apartment'?'one-bedroom,multi-bedroom':type
+    url.search=new URLSearchParams({term:'long',types,rentMonths:String(months)})
+    if (limitCents!==undefined) {
+      if (!Number.isInteger(limitCents) || limitCents<=0 || limitCents>5000000) return
+      url.searchParams.set('max',String(limitCents/100))
+    }
+    url.hash='rent-budget'
+    link.href=url.href
+    link.hreflang=code
+    const label=months===1?link.dataset.one:link.dataset.many.replace('{n}',String(months))
+    link.textContent=label+(other?' · '+code.toUpperCase():'')+' ↗'
+    if (place) link.setAttribute('aria-label',link.textContent.slice(0,-2)+' · '+place)
+    link.hidden=false
+  }
   function show() {
     revision++;
     const p = programs.get(source.value);
@@ -79,6 +106,7 @@
     put('sample-ref',row.country+' / '+row.id+' · 2026-12-26 UTC');
     put('median',currency(row.mid));
     put('spread',currency(row.low)+' – '+currency(row.high));
+    rentExample(document.querySelector('[data-stay]'),row.guide,row.type,ok?n:null,undefined,row.display);
     $('homes').href=row.listings;
     $('guide').href=row.guide;
     const guideLang = new URL(row.guide).pathname.split('/')[1];

@@ -1,0 +1,50 @@
+{
+  "en": [
+    "Estimate one month’s rent from listings",
+    "Estimate {n} months’ rent from listings"
+  ],
+  "zh-Hans": [
+    "按 1 个月试算挂牌租金",
+    "按 {n} 个月试算挂牌租金"
+  ],
+  "zh-Hant": [
+    "按 1 個月試算刊登租金",
+    "按 {n} 個月試算刊登租金"
+  ],
+  "it": [
+    "Stima l’affitto di un mese dagli annunci",
+    "Stima l’affitto di {n} mesi dagli annunci"
+  ],
+  "fr": [
+    "Estimer un mois de loyer à partir des annonces",
+    "Estimer {n} mois de loyer à partir des annonces"
+  ],
+  "de": [
+    "Miete für einen Monat anhand von Inseraten berechnen",
+    "Miete für {n} Monate anhand von Inseraten berechnen"
+  ],
+  "es": [
+    "Estimar un mes de alquiler con los anuncios",
+    "Estimar {n} meses de alquiler con los anuncios"
+  ],
+  "pt-PT": [
+    "Estimar um mês de renda com base nos anúncios",
+    "Estimar {n} meses de renda com base nos anúncios"
+  ],
+  "ja": [
+    "掲載物件で1か月分の家賃を試算",
+    "掲載物件で{n}か月分の家賃を試算"
+  ],
+  "ko": [
+    "매물 월세로 한 달 임대료 계산",
+    "매물 월세로 {n}개월 임대료 계산"
+  ],
+  "nl": [
+    "Eén maand huur berekenen met advertenties",
+    "{n} maanden huur berekenen met advertenties"
+  ],
+  "id": [
+    "Hitung perkiraan sewa sebulan dari iklan",
+    "Hitung perkiraan sewa {n} bulan dari iklan"
+  ]
+}

@@ -136,7 +136,7 @@ def render(data):
             + f'>{escape(row["name"])}</option>' for row in areas
         ),
         "TABLE": "\n".join(render_row(row) for row in areas),
-        "AREA": escape(area["name"]), "AXIS_MID": euro(limit / 2), "AXIS_MAX": euro(limit),
+        "AREA_ID": escape(area["id"]), "AREA": escape(area["name"]), "AXIS_MID": euro(limit / 2), "AXIS_MAX": euro(limit),
         "MEDIAN_GAP": delta(area["median_gap"]), "QUARTILE_GAP": delta(area["quartile_gap"]),
         "TOTAL_GAP": euro(area["median_gap"] * 5),
     }

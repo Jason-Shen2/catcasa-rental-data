@@ -1,6 +1,7 @@
 """Render publication pages, support table and an offline rent calculator."""
 from html import escape
 import json
+from lease_bridge import anchor as rent_example
 from .data import (PROFILES, PROGS, LANGS, TYPES, OBS, COPY, SITE, SOURCE, BASE,
                    CODE, EU, DATE, STAMP, OUT, ROOT, canonical, localized, outputs, summary,
                    sheets, show, link, validate)
@@ -131,7 +132,7 @@ def page(k,rows):
 <meta name="twitter:image:alt" content="{esc(u['intro'])}">
 <script type="application/ld+json">{js(schema)}</script>
 <script type="application/json" id="dataset">{js(payload)}</script>
-<script src="{prefix}study.js" defer></script>
+<script src="{prefix}study.js?v=rent1" defer></script>
 </head>
 <body>
 <a href="#compare" class="skip">{u['top']}</a>
@@ -190,7 +191,7 @@ def page(k,rows):
 <div><b id="group">{esc(r['display'])} · {u[r['type']]} · {r['n']} {u['sample']}</b>
 <p>{u['monthly']} <strong id="median">{fmt(r['mid'])}</strong> · P25–P75 <span id="spread">{fmt(r['low'])} – {fmt(r['high'])}</span></p>
 <small id="sample-ref">{r['country']} / {r['id']} · 2026-12-26 UTC</small></div>
-<div class="links"><a id="homes" href="{esc(r['listings'])}" hreflang="{p['site']}">{u['market']}{lang_tag(p['site'])} ↗</a><a id="guide" href="{esc(r['guide'])}" hreflang="{gui}">{u['guide']}{lang_tag(gui)} ↗</a><a href="{calc}">{u['fee']}{lang_tag(target)} ↗</a></div>
+<div class="links">{rent_example(lang,r["guide"],r["type"],5,place=r["display"])}<a id="homes" href="{esc(r['listings'])}" hreflang="{p['site']}">{u['market']}{lang_tag(p['site'])} ↗</a><a id="guide" href="{esc(r['guide'])}" hreflang="{gui}">{u['guide']}{lang_tag(gui)} ↗</a><a href="{calc}">{u['fee']}{lang_tag(target)} ↗</a></div>
 </div>
 <div class="control" id="actions" hidden><button id="share" type="button">{u['share']} ↗</button>
 <button id="print" type="button">{u['print']}</button><span role="status" id="copied"></span>

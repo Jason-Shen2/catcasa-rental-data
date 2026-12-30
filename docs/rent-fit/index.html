@@ -23,7 +23,7 @@
 <meta property="og:image:alt" content="At €700, 115 of 154 rental areas had median room rents at or under budget.">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://jason-shen2.github.io/catcasa-rental-data/rent-fit/","url":"https://jason-shen2.github.io/catcasa-rental-data/rent-fit/","name":"Rent budget calculator for 193 European search areas | CatCasa","description":"Subtract bills and setup fees, compare two areas and see where a €700 limit reaches the median room rent. Based on 32,433 long-term ads in seven countries.","inLanguage":"en","image":"https://jason-shen2.github.io/catcasa-rental-data/rent-fit/compare-en.png","publisher":{"@type":"Organization","name":"CatCasa","url":"https://catcasa.io/"},"mainEntity":{"@id":"https://jason-shen2.github.io/catcasa-rental-data/rent-fit/#calculator"},"isBasedOn":"https://catcasa.io/rent-atlas-data/2026-12-26/all.meta.json","citation":["https://www.residenze.polimi.it/en/full-rate-accomodation/","https://www.uv.es/uvweb/colegio-mayor-rector-peset/es/colegio-mayor-rector-peset/preinscripcion-col-legi-major-rector-peset-1285910232936/Novetat.html?id=1286493216536","https://international-welcome.unistra.fr/funding-your-mobility-in-strasbourg/budgeting/","https://wiso.uni-koeln.de/en/studium/international/incoming-exchange-at-wiso/nomination-info-for-coordinators"]},{"@type":"WebApplication","@id":"https://jason-shen2.github.io/catcasa-rental-data/rent-fit/#calculator","url":"https://jason-shen2.github.io/catcasa-rental-data/rent-fit/","name":"How far will your rent budget go?","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","isAccessibleForFree":true,"description":"Subtract bills and setup fees, compare two areas and see where a €700 limit reaches the median room rent. Based on 32,433 long-term ads in seven countries.","publisher":{"@type":"Organization","name":"CatCasa","url":"https://catcasa.io/"},"featureList":["Monthly rent after other costs","Two-area comparison by housing type","Dated sample sizes and quartiles"]}]}</script>
-<script defer src="app.js"></script>
+<script defer src="app.js?v=rent1"></script>
 </head>
 <body>
 <a href="#calculator" class="skip">Skip to rent comparison</a>
@@ -52,7 +52,8 @@
 <div id="equation"><p class="cap-label">Monthly rent limit</p><output id="limit" for="budget bills oneoff months">€700</output>
 <p id="math">€800 − €80 − (€100 ÷ 5)</p></div>
 <p id="error" hidden role="alert"></p>
-<p class="privacy" id="privacy">Calculated on this device. Only the rent limit goes to CatCasa if you open a filtered search.</p>
+<p id="search-limit" class="hint" role="status" hidden>The search accepts a monthly limit up to €50,000. You can still compare the historical samples below.</p>
+<p class="privacy" id="privacy">Your bills and fees stay on this device. A search sends the area, housing type and rent limit to CatCasa. Rent examples also use the number of months you enter, up to 12.</p>
 </div>
 <div class="comparison">
 <div class="toolbar">
@@ -79,6 +80,7 @@
 <i data-tick style="left:73.5000%"></i><b data-pin style="left:70%"></b></div>
 <div class="fig-foot"><span data-range>Middle 50% · €615–€840</span>
 <a href="https://catcasa.io/explore?term=long&amp;types=room&amp;lang=en&amp;max=700" data-listings>Find rooms up to €700 ↗</a></div>
+<div class="fig-foot"><a data-stay data-one="Estimate one month’s rent from listings" data-many="Estimate {n} months’ rent from listings" href="https://catcasa.io/en/milan?term=long&amp;types=room&amp;rentMonths=5&amp;max=700#rent-budget" hreflang="en" aria-label="Estimate 5 months’ rent from listings · Milan">Estimate 5 months’ rent from listings ↗</a></div>
 </article>
 <article class="panel" id="place-b">
 <div class="pair-title"><span class="dot" aria-hidden="true">B</span>
@@ -90,6 +92,7 @@
 <i data-tick style="left:69.5000%"></i><b data-pin style="left:70%"></b></div>
 <div class="fig-foot"><span data-range>Middle 50% · €605–€840</span>
 <a href="https://catcasa.io/cities/madrid?term=long&amp;types=room&amp;lang=en&amp;max=700" data-listings>Find rooms up to €700 ↗</a></div>
+<div class="fig-foot"><a data-stay data-one="Estimate one month’s rent from listings" data-many="Estimate {n} months’ rent from listings" href="https://catcasa.io/en/madrid?term=long&amp;types=room&amp;rentMonths=5&amp;max=700#rent-budget" hreflang="en" aria-label="Estimate 5 months’ rent from listings · Madrid">Estimate 5 months’ rent from listings ↗</a></div>
 </article>
 <p class="summary" id="gap" role="status">The median room rent in Milan was €40 higher per month than in Madrid. Over five months, that is €200.</p>
 <p class="hint">Monthly asking rents on 26 December 2026. Dates, bills and current availability vary.</p>

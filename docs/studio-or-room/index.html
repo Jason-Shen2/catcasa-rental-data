@@ -21,7 +21,7 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","@id":"https://jason-shen2.github.io/catcasa-rental-data/studio-or-room/#data","url":"https://jason-shen2.github.io/catcasa-rental-data/studio-or-room/","name":"Room and studio asking rents in 11 European search areas, 26 December 2026","description":"CatCasa long-term asking rents in euros from 11 search areas in France, Germany, Italy, Portugal and Spain. Each housing category has at least 30 positive euro amounts per area. The table contains counts, quartiles and differences between groups. Each sample counts distinct ad IDs, which can refer to the same home.","inLanguage":"en","creator":{"@type":"Organization","name":"CatCasa","url":"https://catcasa.io/"},"image":"https://jason-shen2.github.io/catcasa-rental-data/studio-or-room/porto-lisbon.png","datePublished":"2026-12-26","temporalCoverage":"2026-12-26","isBasedOn":"https://catcasa.io/rent-atlas-data/2026-12-26/all.csv","measurementTechnique":"Linear interpolation of ordered asking rents at (n − 1) × p. Median gap equals studio median less room median. Quartile gap equals studio first quartile less room third quartile.","variableMeasured":["Public ad count","Monthly asking rent in EUR at the 25th, 50th and 75th percentiles","Median gap in EUR","Quartile gap in EUR"],"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://jason-shen2.github.io/catcasa-rental-data/studio-or-room/studio-room.csv"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://jason-shen2.github.io/catcasa-rental-data/studio-or-room/studio-room.json"}]}</script>
   <link rel="icon" href="mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
-  <script src="compare.js" defer></script>
+  <script src="compare.js?v=rent1" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -56,7 +56,7 @@
     <div class="intro">
       <div><h2 id="compare-title">Compare a room and a studio</h2>
       <p>Choose a search area to load its advertised medians. Replace either rent with a quote and add monthly costs you would pay separately.</p></div>
-      <p class="local-note">Your entries stay on this page.</p>
+      <p class="local-note">Your prices and extra costs stay on this page. Opening a rent example sends only the area, home type and number of months to CatCasa.</p>
     </div>
     <noscript><p class="notice">The Porto example and all 11 sample rows are available below. Enable JavaScript to change the inputs and copy an area link.</p></noscript>
     <div class="workspace">
@@ -121,6 +121,10 @@
           <div><dt>Median gap</dt><dd id="median-gap">+€827.50</dd></div>
           <div><dt>Quartile gap</dt><dd id="quartile-gap">+€375</dd></div>
         </dl>
+        <div class="search-links" aria-label="Estimate rent over this stay">
+          <a data-example="room" href="https://catcasa.io/en/porto?term=long&amp;types=room&amp;rentMonths=5#rent-budget">Room rent for 5 months ↗</a>
+          <a data-example="studio" href="https://catcasa.io/en/porto?term=long&amp;types=studio&amp;rentMonths=5#rent-budget">Studio rent for 5 months ↗</a>
+        </div>
         <div class="search-links" aria-label="Find long-term rentals">
           <a id="find-room" href="https://catcasa.io/cities/porto?term=long&amp;types=room&amp;lang=en&amp;utm_source=catcasa_editorial&amp;utm_medium=referral">Find rooms in Porto <span aria-hidden="true">↗</span></a>
           <a id="find-studio" href="https://catcasa.io/cities/porto?term=long&amp;types=studio&amp;lang=en&amp;utm_source=catcasa_editorial&amp;utm_medium=referral">Find studios in Porto <span aria-hidden="true">↗</span></a>

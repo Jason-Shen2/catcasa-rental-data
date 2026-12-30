@@ -89,7 +89,34 @@
       lang:zh?'zh':'en',max:String(cap/100)})
     return u.href
   }
-  function panel(r,key,cap,upper) {
+  // Reused by the term, exchange and budget tools. Never read personal amounts here.
+  function rentExample(link,guide,type,months,limitCents,place) {
+    if (!link) return
+    link.hidden=true
+    link.removeAttribute('href')
+    link.removeAttribute('hreflang')
+    link.removeAttribute('aria-label')
+    if (!Number.isInteger(months) || months<1 || months>12 || !['room','studio','apartment'].includes(type)) return
+    const url=new URL(guide)
+    if (url.pathname.endsWith('/tokyo')) return
+    if (url.origin!=='https://catcasa.io' || !/^\/(en|zh|it|fr|es|de|pt)\/[a-z0-9-]+$/.test(url.pathname)) return
+    const code=url.pathname.split('/')[1]
+    const other=code!==document.documentElement.lang.split('-')[0]
+    const types=type==='apartment'?'one-bedroom,multi-bedroom':type
+    url.search=new URLSearchParams({term:'long',types,rentMonths:String(months)})
+    if (limitCents!==undefined) {
+      if (!Number.isInteger(limitCents) || limitCents<=0 || limitCents>5000000) return
+      url.searchParams.set('max',String(limitCents/100))
+    }
+    url.hash='rent-budget'
+    link.href=url.href
+    link.hreflang=code
+    const label=months===1?link.dataset.one:link.dataset.many.replace('{n}',String(months))
+    link.textContent=label+(other?' · '+code.toUpperCase():'')+' ↗'
+    if (place) link.setAttribute('aria-label',link.textContent.slice(0,-2)+' · '+place)
+    link.hidden=false
+  }
+  function panel(r,key,cap,upper,months) {
     const node=id('place-'+key)
     const target=attr=>node.querySelector('[data-'+attr+']')
     const pct=v=>(v*100/upper).toFixed(5)+'%'
@@ -107,25 +134,33 @@
     target('band').style.width=pct(r.high-r.low)
     target('tick').style.left=pct(r.mid)
     target('pin').style.left=pct(cap)
-    target('listings').href=liveSearch(r,cap)
+    const mapLink=target('listings')
+    if (cap<=5000000) mapLink.href=liveSearch(r,cap)
+    else mapLink.removeAttribute('href')
+    mapLink.hidden=cap>5000000
+    rentExample(target('stay'),target('place').href,r.unit,months,cap,r.name)
     target('listings').textContent=text('Find '+modes[unit].label+' up to '+money(cap),
       '查找 '+money(cap)+' 以内的'+modes[unit].label)+' ↗'
   }
   function renderPair(v) {
     const ok=!v.error
+    if (id('search-limit')) id('search-limit').hidden=!ok||v.cap<=5000000
     id('error').hidden=id('stale').hidden=ok
     id('error').textContent=ok?'':v.error
     id('equation').hidden=id('comparison').hidden=id('scope').hidden=!ok
     id('coverage').disabled=!ok
-    if(!ok) return
+    if(!ok){
+      document.querySelectorAll('[data-stay]').forEach(a=>rentExample(a))
+      return
+    }
     const {budget,bills,oneoff,months,cap}=v
     id('limit').textContent=money(cap)
     id('math').textContent=money(budget)+' − '+money(bills)+' − ('+money(oneoff)+' ÷ '+months+')'
     const [a,b]=modes[unit].pair.map(x=>places.get(x))
     const upper=Math.ceil(Math.max(a.high,b.high,cap)*1.08/10000)*10000
     id('scale').textContent='€0–'+money(upper)
-    panel(a,'a',cap,upper)
-    panel(b,'b',cap,upper)
+    panel(a,'a',cap,upper,months)
+    panel(b,'b',cap,upper,months)
     const [larger,smaller]=a.mid>=b.mid?[a,b]:[b,a]
     const change=larger.mid-smaller.mid
     const period=text(months===1?'one month':months+' months',months+' 个月')

@@ -123,7 +123,7 @@ def check():
         page=Page(loc.read_text(encoding='utf8'))
         assert page.lang==ex['language'] and page.h1==1
         assert page.canon==[url] and page.alternates==languages
-        assert len(page.scripts)==1 and urljoin(url,page.scripts[0])==BASE+'study.js'
+        assert len(page.scripts)==1 and urljoin(url,page.scripts[0])==BASE+'study.js?v=rent1'
         ui=illustrations[page.lang]
         plain='\n'.join(page.alltext)
         for field in ('h1','intro','detail','ask','method','math','caveat'):

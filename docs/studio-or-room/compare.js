@@ -21,6 +21,16 @@ const cents = amount => Math.round(amount * 100);
 
 function updateBudget() {
   const valid = form.checkValidity();
+  const count = field("months").valueAsNumber;
+  for (const a of document.querySelectorAll("[data-example]")) {
+    a.hidden = !valid || !Number.isInteger(count) || count < 1 || count > 12;
+    a.removeAttribute("href");
+    if (a.hidden) continue;
+    const term = new URLSearchParams({term:"long", types:a.dataset.example, rentMonths:String(count)});
+    a.href = "https://catcasa.io/en/" + field("area").value + "?" + term + "#rent-budget";
+    const label = a.dataset.example === "room" ? "Room" : "Studio";
+    a.textContent = label + " rent for " + count + (count === 1 ? " month" : " months") + " ↗";
+  }
   field("invalid").hidden = valid;
   if (!valid) {
     for (const id of ["room-total", "studio-total", "stay-gap"]) field(id).textContent = "—";
