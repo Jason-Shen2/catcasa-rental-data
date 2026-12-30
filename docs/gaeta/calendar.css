@@ -87,6 +87,8 @@ td i{position:absolute;background:#dae8e4;left:0;top:12%;height:76%;z-index:0}
 td b{position:relative;font-weight:630}
 tr[aria-current]{color:var(--accent);font-weight:650}
 tr[aria-current] i{background:#fadbc8}
+#arrival{border-top:1px solid var(--rule);padding-top:28px;margin-top:40px;overflow-wrap:anywhere}
+#arrival p,#arrival blockquote{max-width:72ch}
 #method{border-top:1px solid var(--rule);margin-top:42px;padding:28px 0}
 #method p{max-width:850px}
 .links,footer{flex-wrap:wrap;gap:12px 24px;font-size:.95rem}
@@ -165,7 +167,7 @@ footer{border-top:1px solid var(--rule);padding:20px 0 34px}
   h1{font-size:22pt}
   h2{font-size:17pt}
   .lead{font-size:11pt}
-  .board,.lower section,article,#method{break-inside:avoid;box-shadow:none}
+  .board,.lower section,article,#arrival,#method{break-inside:avoid;box-shadow:none}
   .board{padding:0 12px}
   .lower{margin-top:14px}
   #chart,td i{print-color-adjust:exact;-webkit-print-color-adjust:exact}

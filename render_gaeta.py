@@ -73,7 +73,7 @@ def render(code, prices):
     calculation = " + ".join(money(value) for value in prices[5:8])
     schema = {
         "@context": "https://schema.org", "@type": "WebPage", "name": c["title"], "url": home,
-        "description": c["desc"], "datePublished": "2026-12-18", "inLanguage": lang,
+        "description": c["desc"], "datePublished": "2026-12-18", "dateModified": "2026-12-30", "inLanguage": lang,
         "publisher": ORG, "author": ORG, "citation": SOURCE,
         "mainEntity": {
             "@type": "WebApplication", "name": c["title"], "url": home, "inLanguage": lang,
@@ -83,6 +83,9 @@ def render(code, prices):
         }
     }
     js_data = dump({k: c[k] for k in ("short", "locale", "own", "sample", "now")})
+    guide = "it" if code == "it" else "en"
+    station = "https://www.rfi.it/" + ("it/stazioni" if guide == "it" else "en/stations") + "/formia-gaeta.html"
+    ask_it = "" if code == "it" else '<blockquote lang="it">' + escape(COPY["it"]["arrivalAsk"]) + '</blockquote>'
     compare = "https://catcasa.io" + ("" if code == "zh" else "/" + code) + "/guides/rent-comparison"
     html = f"""<!doctype html>
 <html lang="{lang}">
@@ -155,11 +158,19 @@ def render(code, prices):
 <article><h2>{c['caption']}</h2><p>{c['story']}</p><p>{c['count']}</p>
 <h2>{c['ask']}</h2><blockquote>{c['prompt']}</blockquote><p>{c['terms']}</p></article>
 </div>
+<section id="arrival" aria-labelledby="arrival-title">
+<h2 id="arrival-title">{escape(c['arrivalQ'])}</h2>
+<p>{escape(c['arrival'])}</p>
+<blockquote>{escape(c["arrivalAsk"])}</blockquote>{ask_it}
+<p>{escape(c["directory"])}</p>
+<div class="links"><a href="{station}" hreflang="{guide}" rel="noreferrer">{escape(c["stationLink"])}</a>
+<a href="https://www.parchilazio.it/monteorlando-ricerca_dormire" hreflang="it" rel="noreferrer">{escape(c["stayLink"])}</a></div>
+</section>
 <section id="method"><h2>{c['method']}</h2><p>{c['methodText']}</p>
 <div class="links"><a href="{SOURCE}">{c['source']}</a><a href="{GIST}">{c['study']}</a><a href="monthly.csv" download>{c['monthsCSV']} ↓ CSV</a><a href="periods.csv" download>{c['periodsCSV']} ↓ CSV</a><a href="{CHECKER}">{c['verify']}</a></div>
 </section>
 </main>
-<footer><a href="../">{c['other']}</a><a href="{compare}">{c['compareLink']}</a><a href="https://catcasa.io/{code}/gaeta">{c['cityLink']}</a></footer>
+<footer><a href="../">{c['other']}</a><a href="{compare}">{c['compareLink']}</a><a href="https://catcasa.io/{guide}/gaeta" hreflang="{guide}">{c['cityLink']}</a></footer>
 </body>
 </html>
 """
