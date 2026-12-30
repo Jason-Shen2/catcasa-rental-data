@@ -2,7 +2,41 @@
   'use strict'
   const $ = s => document.querySelector(s)
   const all = s => Array.from(document.querySelectorAll(s))
-  const {prices, groups, words, start, limit} = JSON.parse($('#sample').textContent)
+  const store=JSON.parse($('#sample').textContent)
+  const {words,start,limit,archive,active}=store
+  const supportsEdition=!!(archive && active && $('#searches') && $('#sample-day'))
+  let prices=store.prices, groups=store.groups, edition=supportsEdition?'30':'17'
+  function useEdition(value){
+    if(!supportsEdition)return
+    edition=value==='17'?'17':'30'
+    const old=edition==='17'
+    prices=old?archive.prices:store.prices
+    groups=old?archive.groups:store.groups
+    all('[data-edition]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.edition===edition)))
+    for(const time of [$('#sample-day'),$('#foot-date')]){
+      time.textContent=old?active.oldDate:active.date
+      time.dateTime='2026-12-'+edition
+    }
+    $('#scope-note').textContent=old?active.historical:active.summary
+    $('#groups .scenario').textContent=old?archive.scenario:active.tip
+  }
+  function searches(){
+    if(!supportsEdition)return
+    const price=cost==='all'?$('#max option[value=all]').textContent:'€'+cost
+    $('#map-cap').textContent=price
+    const sets=[[line],...lines.filter(x=>x!==line).map(k=>[line,k]),[]]
+    all('#searches a').forEach((a,i)=>{
+      const selected=sets[i]
+      const label=selected.length?fill(selected.length===1?active.single:active.pair,{f:line,s:selected[1]}):active.city
+      const params=new URLSearchParams({term:'long',types:'room'})
+      if(selected.length)params.set('lines',selected.join(','))
+      if(cost!=='all')params.set('max',cost)
+      params.set('lang',words.lang.split('-')[0])
+      a.href='https://catcasa.io/explore?'+params
+      a.textContent=label
+      a.setAttribute('aria-label',fill(active.mapTitle,{a:label,r:price}))
+    })
+  }
   const lines = all('[data-line]').map(button => button.dataset.line)
   const fill = (phrase, values) => phrase.replace(/{([a-z])}/g, (_, k) => String(values[k]))
   const sortRows = (first, rent) => lines.filter(k => k !== first).map(second => {
@@ -12,7 +46,7 @@
     return {f:first, s:second, x, y, i, a:y-i, t:x+y-i}
   }).sort((a,b) => b.a-a.a || a.s.localeCompare(b.s))
   let line, cost, clearTimer
-  const fragment = () => '#line=' + line + '&rent=' + cost + ($('#keep').checked ? '&keep=1' : '')
+  const fragment = () => '#line=' + line + '&rent=' + cost + ($('#keep').checked ? '&keep=1' : '') + (supportsEdition?'&sample='+edition:'')
   function coverage() {
     $('#other-budget').value = cost
     $('#fixed').textContent = line
@@ -44,6 +78,7 @@
       ? (best.a === 1 ? 'add1' : 'tie')
       : (best.a === 1 ? 'headline1' : 'headline')
     coverage()
+    searches()
     $('#max').value = cost
     all('[data-line]').forEach(b => b.setAttribute('aria-pressed', String(line === b.dataset.line)))
     all('[data-route]').forEach(g => {
@@ -77,9 +112,41 @@
   }
   const fromAddress = () => {
     const p = new URLSearchParams(location.hash.slice(1))
-    if (!p.has('line') && !p.has('rent') && line) return
+    const requested=p.get('sample')
+    const relevant=p.has('line')||p.has('rent')||p.has('sample')
+    if (!relevant && line && location.hash) return
+    // Shared links made by the earlier calculator always supplied both fields.
+    // Plain routes and malformed requests open the latest catalogue.
+    const shared=lines.includes(p.get('line'))&&Object.hasOwn(store.prices,p.get('rent'))
+    const legacy=requested==='17'||(requested===null&&shared)
+    useEdition(legacy?'17':'30')
     $('#keep').checked = p.get('keep') === '1'
     render(p.get('line'),p.get('rent'),false)
+  }
+  if (supportsEdition) {
+    all('[data-edition]').forEach(b=>{
+      b.hidden=false
+      b.addEventListener('click',()=>{
+        useEdition(b.dataset.edition)
+        render(line,cost,true)
+      })
+    })
+    all('.rent-compare [data-limit]').forEach(a=>{
+      const button=document.createElement('button')
+      button.textContent=a.textContent
+      button.type='button'
+      button.dataset.limit=a.dataset.limit
+      button.setAttribute('aria-controls','compare')
+      button.addEventListener('click',()=>{
+        useEdition('30')
+        $('#keep').checked=false
+        render('M1',button.dataset.limit,true)
+        $('#compare').focus({preventScroll:true})
+        $('#compare').scrollIntoView({block:'start'})
+      })
+      a.replaceWith(button)
+    })
+    $('#show-comparison').hidden=false
   }
   all('[data-line]').forEach(b => b.addEventListener('click', () => render(b.dataset.line,cost,true)))
   $('#max').addEventListener('change',e => render(line,e.target.value,true))

@@ -62,6 +62,12 @@ def publish(docs, base):
         text = path.read_text(encoding="utf-8")
         lang = re.search(r'<html[^>]+lang="([^"]+)"', text)[1].split("-")[0]
         assert lang == item["lang"], (key, lang)
+        if key in ("metro/index", "metro/it", "metro/zh"):
+            # The 17 Dec chart stays with its source table. The current renderer
+            # supplies a dated social preview and an additional PNG download.
+            assert f'href="{relative}" download' in text
+            assert f'property="og:image" content="{base}metro/after-m1-{lang}.png"' in text
+            continue
         assert 'name="twitter:' not in text and "data-chart" not in text
         text = text.replace(f'<meta property="og:image" content="{base}metro/catcasa.png">', "")
         assert 'property="og:image' not in text

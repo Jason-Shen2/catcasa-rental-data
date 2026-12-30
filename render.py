@@ -786,6 +786,7 @@ if __name__ == "__main__":
     from verify_metro import verify as check_metro
     check_metro(DOCS / "metro")
     import render_metro
+    render_metro.publish()
     PAGES.extend(render_metro.url(edition) for edition in render_metro.pages)
     import render_walk
     PAGES.extend(render_walk.publish())

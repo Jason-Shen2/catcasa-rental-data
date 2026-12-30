@@ -1,6 +1,7 @@
 # Static guide builder. Uses Python 3.9+, CSV, and local route geometry.
 import json,csv,math,sys,re
 import campus_revision
+from metro_search import data as recent
 from pathlib import Path
 from html import escape as e
 from urllib.parse import urljoin
@@ -33,7 +34,7 @@ data=unpack()
 groups={key:[] for key in data}
 for item in read('line-groups.csv'):
     groups[item['ceiling_eur']].append([item['lines'],int(item['distinct_ids']),int(item['city_room_ads'])])
-def frontier(q):
+def frontier(q,groups):
     rows=[]
     for k in range(1,6):
         entries=[v for v in groups[str(q['caseCap'])] if v[0].count('+')==k-1]
@@ -49,7 +50,7 @@ def frontier(q):
 <label class="keep"><input type="checkbox" id="keep"> {q['force']} <strong id="fixed">{q['caseLine']}</strong></label>
 </div></section>'''
 
-def rank(line,cap):
+def rank(line,cap,data):
     rows=[]
     for b in names:
         if line==b:continue
@@ -63,8 +64,8 @@ def link(page):
     return './' if page['file']=='index.html' else page['file']
 def text(tag,attrs,txt):
     return f'<{tag} {attrs}>{txt}</{tag}>'
-def chart(q):
-    ranked=rank(q['caseLine'],q['caseCap'])
+def chart(q,data):
+    ranked=rank(q['caseLine'],q['caseCap'],data)
     first=ranked[0]
     leaders=[r['s'] for r in ranked if r['a']==first['a']]
     mode='tie' if len(leaders)>1 else 'headline'
@@ -119,7 +120,12 @@ def matrix(q):
 def render(q):
     lang=q['lang']
     u=url(q)
-    title,maths,result,lead=chart(q)
+    tag=lang.split('-')[0]
+    copy=recent.COPY[tag]
+    latest,joined=recent.series()
+    history=dict(prices=data,groups=groups,scenario=q['global'])
+    q={**q,**{k:copy[k] for k in ('tab','desc','date','lead','intro')},'method':copy['oldMethod'],'download':copy['oldDownloads'],'global':copy['tip']}
+    title,maths,result,lead=chart(q,latest)
     site = 'https://catcasa.io/' + lang.split('-')[0] + '/milan'
     more=[repo+'methods.html',repo+'milan-campus-map.html','https://sites.google.com/view/catcasa-rental-phrasebook/italiano',site]
     seo=''.join(f'<link rel="alternate" hreflang="{p["lang"]}" href="{url(p)}">' for p in pages)
@@ -127,12 +133,15 @@ def render(q):
     control=''.join(f'<button type="button" class="pick {n}" data-line="{n}" aria-pressed="{str(n==q["caseLine"]).lower()}">{n}</button>' for n in names)
     options=''.join(f'<option value="{k}"'+(' selected' if str(q['caseCap'])==k else '')+'>'+(q['none'] if k=='all' else '€'+k)+'</option>' for k in data)
     keys=['headline','headline1','tie','add1','same','math','emptyLine','piece','done','failure','less','lang']
-    payload=json.dumps(dict(prices=data,groups=groups,words={k:q[k] for k in keys},start=q['caseLine'],limit=q['caseCap']),ensure_ascii=False,separators=(',',':'))
+    payload=json.dumps(dict(prices=latest,groups=joined,archive=history,active=copy,words={k:q[k] for k in keys},start=q['caseLine'],limit=q['caseCap']),ensure_ascii=False,separators=(',',':'))
     legend=''.join(f'<div><strong>{a}</strong><span>{b}</span><small>{c}</small></div>' for a,b,c in zip([207,205,195,29],q['columns'],q['legend']))
     downloads=''.join(f'<a href="{f}" download>{t} <span>CSV</span></a>' for f,t in zip(tables,q['files']))
+    chart_label={'en':'Download chart','zh':'下载图表','it':'Scarica il grafico'}[tag]
+    old_img='metro-'+q['file'].removesuffix('.html')+'.png'
+    downloads+=f'<a href="../charts/{old_img}" download>{chart_label} · {copy["oldDate"]} <span>PNG</span></a>'
     also=''.join(f'<a href="{h}">{t}</a>' for h,t in zip(more,q['more']))
     org={'@type':'Organization','name':'CatCasa','url':'https://catcasa.io/'}
-    ld=json.dumps({'@context':'https://schema.org','@type':'Article','dateModified':campus_revision.EDITED,'url':u,'mainEntityOfPage':u,'headline':q['intro'],'description':q['desc'],'author':org,'publisher':org,'inLanguage':lang,'isBasedOn':[base+t for t in ['line-groups.csv','milan-filters.csv','common-ads.csv','line-pairs.csv']],'about':{'@type':'City','name':'Milano'},'citation':repo+'methods.html'},ensure_ascii=False)
+    ld=json.dumps({'@context':'https://schema.org','@type':'Article','dateModified':recent.WHEN,'image':recent.image(tag),'url':u,'mainEntityOfPage':u,'headline':q['intro'],'description':q['desc'],'author':org,'publisher':org,'inLanguage':lang,'isBasedOn':[base+t for t in [recent.FILE,'line-groups.csv','milan-filters.csv','common-ads.csv','line-pairs.csv']],'about':{'@type':'City','name':'Milano'},'citation':repo+'methods.html'},ensure_ascii=False)
     return f'''<!doctype html>
 <html lang="{lang}">
 <head>
@@ -143,10 +152,12 @@ def render(q):
 <meta property="og:type" content="article"><meta property="og:site_name" content="CatCasa"><meta property="og:url" content="{u}">
 <meta property="og:title" content="{e(q['tab'])}"><meta property="og:description" content="{e(q['desc'])}">
 <meta name="theme-color" content="#102941"><link rel="icon" href="catcasa.png" type="image/png">
-<link rel="stylesheet" href="metro.css">
+<link rel="stylesheet" href="metro.css?v=series30">
+{recent.preview(tag)}
+<script type="application/ld+json">{recent.dataset(copy,lang)}</script>
 <script type="application/ld+json">{ld}</script>
 <script id="sample" type="application/json">{payload}</script>
-<script src="metro.js" defer></script>
+<script src="metro.js?v=series30" defer></script>
 </head>
 <body>
 <a class="visually skip" href="#compare">{q['skip']}</a>
@@ -158,11 +169,12 @@ def render(q):
 <main class="wrap">
 <article>
 <section class="hero">
-<div class="lead"><div class="eyebrow">{q['brief']} <span> / </span> <time datetime="2026-12-17">{q['date']}</time></div>
+<div class="lead"><div class="eyebrow">{q['brief']} <span> / </span> <time id="sample-day" datetime="2026-12-30">{q['date']}</time></div>
 <h1>{q['intro']}</h1><p>{q['lead']}</p></div>
 <div class="route">{route_map(q,lead)}</div>
 </section>
-<section class="calculator" id="compare" aria-label="{q['bars']}">
+<section class="calculator" tabindex="-1" id="compare" aria-label="{q['bars']}">
+{recent.switch(copy)}
 <div class="form">
 <div><div class="field" id="line-label">{q['line']}</div><div class="picks" role="group" aria-labelledby="line-label">{control}</div></div>
 <div class="filter"><label class="field" for="max">{q['cap']}</label><div class="select"><select id="max">{options}</select></div></div>
@@ -176,10 +188,12 @@ def render(q):
 <thead><tr><th scope="col">{q['lookup']}</th><th scope="col">{q['measure']}</th><th scope="col">{q['common']}</th><th scope="col">{q['united']}</th></tr></thead>
 <tbody>{result}</tbody></table>
 </div>
-<div class="copyrow"><span>{q['by']} · {q['date']}</span><button id="copy" type="button" hidden><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.75 1.75M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.75-1.75"/></svg><span>{q['piece']}</span></button>
+{recent.links(q)}
+<div class="copyrow"><span>{q['by']} · <time id="foot-date" datetime="2026-12-30">{q['date']}</time></span><button id="copy" type="button" hidden><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.75 1.75M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.75-1.75"/></svg><span>{q['piece']}</span></button>
 <input aria-label="{q['failure']}" readonly id="plain" hidden><span class="visually" role="status" id="status"></span></div>
 </section>
-{frontier(q)}
+{frontier(q,joined)}
+{recent.snapshot({**copy,"none":q["none"],"langKey":tag,"chart":chart_label})}
 <section class="reading">
 <div><p class="kicker">{q['read']}</p><h2>{q['story']}</h2><p>{q['body']}</p><p>{q['take']}</p></div>
 <div><h2>{q['countTitle']}</h2>{matrix(q)}<p class="note">{q['matrixBody']}</p></div>
@@ -193,7 +207,7 @@ def render(q):
 <div class="scroll" tabindex="0" role="region" aria-label="{q['tableCap']}">{table(q)}</div>
 <p class="note">{q['roomMed']}</p>
 </section>
-<section class="method" id="method">
+<section class="method" id="method-archive">
 <div><h2>{q['method']}</h2><p>{q['p1']}</p><p>{q['p2']}</p><p>{q['p3']}</p>
 <p class="note">{q['credit']} <a href="{transit['url']}">Comune di Milano / AMAT</a> · <a href="{transit['license']}">CC BY 4.0</a>. {q['adapt']}</p></div>
 <div><h2>{q['download']}</h2><div class="downloads">{downloads}</div></div></section>
@@ -201,6 +215,11 @@ def render(q):
 <footer><div class="wrap"><div>{also}</div><a class="up" href="#compare">{q['backTop']}</a></div></footer>
 </body></html>
 '''
-for page in pages:
-    (dist/page['file']).write_text(campus_revision.annotate('metro/'+page['file'],render(page)),encoding='utf8')
-print("Wrote three editions",len(data),"rent settings")
+def publish():
+    for page in pages:
+        tag=page['lang'].split('-')[0]
+        body=campus_revision.annotate('metro/'+page['file'],render(page))
+        (dist/page['file']).write_text(recent.campus_link(tag,body),encoding='utf8')
+    (dist/recent.FILE).write_bytes(recent.DATA)
+    print("Wrote three editions",len(data),"rent settings, archive and current counts")
+if __name__=='__main__':publish()

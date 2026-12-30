@@ -209,3 +209,59 @@ footer a{text-decoration:none;font-weight:540}
  .calculator,table,section h2{break-inside:avoid}
  .tag,.pick,button[aria-pressed=true],.steps,.group th{print-color-adjust:exact;-webkit-print-color-adjust:exact}
 }
+
+/* Dated catalogue comparison, its map links, and the archived study. */
+.switch-data,.map-options{padding:1.15rem 2.15rem;background:#f1f6fa}
+.switch-data{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem}
+.switch-data button{background:none;border:1px solid #a5b8cb;border-radius:.48rem;padding:.5rem 1rem;min-height:44px;color:var(--ink);font-size:.96rem;font-weight:610}
+.switch-data button[aria-pressed=true]{color:#fff;background:var(--blue);border-color:var(--blue)}
+.switch-data p{flex:1 1 20rem;color:var(--ink2);margin-inline-start:.65rem;font-size:.94rem;line-height:1.48}
+.map-options{padding-top:.15rem;padding-bottom:1.35rem;background:#fff}
+.map-options h3{font-size:1rem;color:var(--ink);margin:.35rem 0 .66rem}
+#map-cap{font-weight:550;white-space:nowrap;margin-left:.32rem}
+#searches{display:flex;gap:.5rem;flex-wrap:wrap;justify-content:flex-start}
+#searches a{display:inline-flex;align-items:center;min-height:44px;padding:.58rem .86rem;border-radius:.46rem;background:#e7f2fa;color:#084d82;font-weight:630;text-decoration:none}
+#searches a:hover{color:#fff;background:#0f577b;filter:none}
+#searches a:after{content:"↗";font-weight:400;margin-left:.4rem}
+.map-options p{font-size:.92rem;margin-top:.72rem;color:var(--ink2)}
+.compare-rent,.sample-notes{padding:2.5rem 0;border-top:1px solid var(--line)}
+.milan-questions,.sample-notes{display:grid;align-items:start;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:3rem}
+.milan-questions{margin-top:2rem}
+.milan-questions h3{font-size:1.15rem;letter-spacing:-.2px;line-height:1.42;margin:0 0 .56rem}
+.older{border-left:.28rem solid #8ba3b3;background:#f1f4f7;padding:1.35rem 1.65rem;scroll-margin-top:16px}
+.older h2{font-size:1.27rem}
+.older p{margin-top:.42rem}
+.rent-compare{min-width:650px;font-variant-numeric:tabular-nums}
+.rent-compare :is(th,td){font-size:1rem;padding:.45rem .84rem}
+.rent-compare tr :first-child{position:sticky;left:0;text-align:left;background:#fff;box-shadow:1px 0 #d9e1e9}
+.rent-compare tbody td:nth-child(5){color:#00624f;background:#eef8f4;font-weight:640}
+.rent-compare tbody td:nth-child(6){font-weight:710}
+.rent-compare tbody tr:hover td{background:#e1effa}
+.rent-compare button{cursor:pointer;border:none;color:var(--blue);text-decoration:underline;text-underline-offset:.21em;min-height:40px;min-width:44px;text-align:left;padding:0 .2rem;font-weight:660}
+.get-csv{display:flex;justify-content:space-between;gap:.9rem;font-size:1.05rem;font-weight:600;line-height:1.36;text-decoration:none;color:#fff;background:#006652;padding:1rem 1.25rem;border-radius:.55rem}
+.get-csv span{white-space:nowrap}
+@media(max-width:820px){
+ .switch-data,.map-options{padding-inline:1.3rem}
+ .switch-data p{flex-basis:100%;margin:.2rem 0}
+ .sample-notes,.milan-questions{grid-template-columns:minmax(0,1fr);gap:1.25rem}
+}
+@media(max-width:560px){
+ .switch-data{padding:.85rem 1.1rem}
+ .switch-data button{font-size:.88rem;flex:1 1 7.3rem;line-height:1.3;padding:.42rem}
+ .map-options{padding:.1rem 1.1rem 1.12rem}
+ #searches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ #searches a{font-size:.9rem;line-height:1.32;padding:.56rem;justify-content:center}
+ #searches a:after{margin-left:.25rem}
+ .rent-compare :is(th,td){padding:.16rem .6rem}
+ .rent-compare button{min-height:44px}
+ .sample-notes,.compare-rent{padding:2.1rem 0}
+ .older{padding:1rem 1.12rem}
+}
+@media print{
+ .switch-data button,.map-options,#show-comparison{display:none}
+ .rent-compare{min-width:0}
+ .rent-compare :is(th,td),.rent-compare button{position:static;font-size:10pt;padding:3px;min-height:auto}
+ .rent-compare tr{break-inside:avoid}
+ .sample-notes,.milan-questions{gap:1rem}
+ .get-csv{color:#000;background:white}
+}
