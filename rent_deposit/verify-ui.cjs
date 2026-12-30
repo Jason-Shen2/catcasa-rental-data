@@ -4,12 +4,13 @@ const assert = require('node:assert/strict')
 const {JSDOM,VirtualConsole} = require('jsdom')
 const fs = require('node:fs')
 const path = require('node:path')
+const routing = require('./examples.json')
 const profiles = require('./profiles.json')
 const {readFileSync:read} = fs
 const folder=path.join(__dirname,'../docs/rent-deposit')
 const script=read(path.join(folder,'cash.js'),'utf8')
 assert(!/XMLHttpRequest|document\.cookie|fetch\(|new Image|sendBeacon|localStorage|sessionStorage|innerHTML|\.submit\(/.test(script))
-const n={languages:0,groups:0,thresholds:0,matchedLinks:0,examples:0,invalid:0,copy:0,hash:0,manual:0,preloaded:0}
+const n={examplesByGroup:0,withoutScript:0,languages:0,groups:0,thresholds:0,matchedLinks:0,examples:0,invalid:0,copy:0,hash:0,manual:0,preloaded:0}
 function euros(v,lang) {
   const nf = new Intl.NumberFormat('en-US',{minimumFractionDigits:v%100?2:0,maximumFractionDigits:2})
   const str = nf.format(v/100)
@@ -43,6 +44,21 @@ async function test(p) {
   const data=Object.values(rows)
   assert.equal(new Set(data.map(v=>v.display)).size,78)
   for(const a of doc.querySelectorAll('a[href^="#"]'))assert(target(a.hash.slice(1)),a.hash)
+  const targetRoute = (row,view=doc) => {
+    const target = view.getElementById('example')
+    const group = routing.pages[row.id+'/'+row.type]
+    const requested = p.lang.split('-')[0]
+    const locale = group.languages.includes(requested)?requested:'en'
+    const path = 'https://catcasa.io/'+locale+'/'+row.id+'/by-price/'+group.page+'#move-in'
+    assert.equal(target.href,path)
+    assert.equal(target.hreflang,locale)
+    assert.equal(target.search,'')
+    assert.equal(target.textContent,routing.text[p.lang].compareLimit+' · '+locale.toUpperCase()+' ↗')
+    assert.equal(view.getElementById(target.getAttribute('aria-describedby')).textContent,routing.text[p.lang].scopeLimit)
+    return target.href
+  }
+  const startURL = targetRoute(rows[p.id+'/room'])
+  n.withoutScript++
   const copied=[]
   win.navigator.clipboard={writeText:async v=>copied.push(v)}
   win.eval(script)
@@ -76,6 +92,8 @@ async function test(p) {
     assert.equal(target('guide').href,row.guide)
     assert.equal(target('guide').hreflang,new URL(row.guide).pathname.split('/')[1])
     assert.equal(target('listings').href,row.listings)
+    targetRoute(row)
+    n.examplesByGroup++
     const query=new URL(row.listings).searchParams
     assert.equal(query.get('lang'),p.site)
     assert.equal(query.get('types'),row.type==='apartment'?'one-bedroom,multi-bedroom':row.type)
@@ -109,8 +127,10 @@ async function test(p) {
   const invalid=['#area=oops&unit=room','#area=rome&unit=room&unit=studio','#area=constructor&unit=__proto__','#area=__proto__&unit=room','#area=%3C&unit=room','#area=rome&unit=room&cash=3800']
   for(const h of invalid){
     const prev=snapshot()
+    const saved=target('example').href
     hash(h)
     assert.deepEqual(snapshot(),prev)
+    assert.equal(target('example').href,saved)
     n.hash++
   }
   hash('')
@@ -128,6 +148,7 @@ async function test(p) {
     assert.equal(txt('balance'),money(Math.abs(remaining)))
     assert.equal(txt('balance-label'),remaining>0?ui.left:remaining===0?ui.exact:ui.short)
     assert.equal(win.location.href,base)
+    assert.equal(target('example').href,startURL)
     n.manual++
   }
   checkUser(p.sample,p.sample.map(a=>a*100))
@@ -159,6 +180,7 @@ async function test(p) {
   assert.equal(txt('askFeedback'),ui.ready)
   assert.deepEqual(copied,[base+'#area=lisbon&unit=studio',ask.PT])
   win.navigator.clipboard=undefined
+  targetRoute(rows['lisbon/studio'])
   target('share').click()
   await new Promise(resolve=>setImmediate(resolve))
   assert(txt('perma').includes(copied[0]))
@@ -175,6 +197,7 @@ async function test(p) {
   assert.equal(get('unit').value,'apartment')
   assert.equal(get('sum').textContent,money(405000))
   assert.equal(get('v-rent').value,String(p.sample[0]))
+  targetRoute(rows['milan/apartment'],preview.window.document)
   n.preloaded++
   preview.window.close()
   assert.deepEqual(errors,[])
@@ -183,5 +206,7 @@ async function test(p) {
   for(const p of profiles)await test(p)
   assert.equal(n.groups,909)
   assert.equal(n.thresholds,279)
+  assert.equal(n.examplesByGroup,909)
+  assert.equal(n.withoutScript,9)
   console.log(JSON.stringify(n,null,2))
 })().catch(e=>{console.error(e);process.exitCode=1})

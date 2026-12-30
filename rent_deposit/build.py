@@ -5,6 +5,7 @@ from hashlib import sha256
 import json
 from .data import (KEYS, BASE, ROOT, SITE, CODE, TYPES, DATE, OBS, HASHES, PROFILES, REFERENCES, HERE, OUT,
                    TERRITORIES, calc, localized, canonical, link, observation, show)
+EXAMPLES=json.loads((HERE/'examples.json').read_bytes())
 COPY=json.loads((HERE/'copy.json').read_bytes())
 ASK=json.loads((HERE/'questions.json').read_bytes())
 SPEECH={'AT':'de-AT','DE':'de','BE':'fr-BE','FR':'fr','ES':'es','IT':'it','PT':'pt-PT'}
@@ -33,12 +34,21 @@ def render(profile,source,coverage):
     p=profile
     lang=p['lang']
     slug=p['slug']
-    t=COPY[lang]
+    t={**COPY[lang],**EXAMPLES['text'][lang]}
     names=t['names']
     here=canonical(p)
     prefix='../' if slug else ''
     local=slug if slug not in ('','nl') else 'en'
     rows=localized(p,source)
+    assert set(EXAMPLES['pages'])==set(rows) and set(EXAMPLES['text'])==set(COPY)
+    requested=lang.split('-')[0]
+    for group,values in rows.items():
+        route=EXAMPLES['pages'][group]
+        available=route['languages']
+        assert set(('zh','en','it','fr'))<=set(available)<=set(('zh','en','fr','it','de','pt','es'))
+        assert type(route['page'])==int and 1<=route['page']<=150
+        edition=requested if requested in available else 'en'
+        values['example']=f"{SITE}/{edition}/{values['id']}/by-price/{route['page']}#move-in"
     r=rows[p['id']+'/room']
     unit=r['type']
     cc=r['country']
@@ -220,6 +230,10 @@ def render(profile,source,coverage):
 <p class="warning">{own('warning')}</p>
 <div class="row paths">{linked}
 <a id="guide" hreflang="{langcap(r['guide'])}" href="{h(r['guide'])}">{own('guide')} · {langcap(r['guide']).upper()}</a></div>
+<div class="row paths">
+<a class="line" id="example" aria-describedby="example-scope" hreflang="{langcap(r['example'])}" href="{h(r['example'])}">{own('compareLimit')} · {langcap(r['example']).upper()} ↗</a>
+<span class="warning" id="example-scope">{own('scopeLimit')}</span>
+</div>
 </div>
 </article>
 <div class="words"><div><h3 id="placeRule">{h(names[cc])}</h3><p id="localNote">{h(t['notes'][cc])}</p>

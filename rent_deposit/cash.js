@@ -57,6 +57,14 @@
     el('guide').hreflang = language
     text('guide',ui.guide+' · '+language.toUpperCase())
     el('listings').href = r.listings
+    const example = el('example')
+    if (example && r.example) {
+      const view = new URL(r.example)
+      const locale = view.pathname.split('/')[1]
+      example.href = view.href
+      example.hreflang = locale
+      text('example',ui.compareLimit+' · '+locale.toUpperCase()+' ↗')
+    }
     const ref = sources[r.country]
     el('ref').href = ref.url
     el('ref').hreflang = speech[r.country].split('-')[0]
