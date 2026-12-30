@@ -260,19 +260,19 @@
     "sha256": "faa2d5b7e3c9279a4499993a2e91f4e74486ecb39055689bdc55368f2a36777e"
   },
   "gaeta/": {
-    "date": "2026-12-18",
-    "revision": "ccc721a970552ac9903c11b6c5762421f0f64d8c",
-    "sha256": "41fab05a5e929bf240952ef2086eef21068ceff238543f2ef55245f6b119f2d6"
+    "date": "2026-12-30",
+    "revision": "7e3bb0a86b55d72d510f0fcd62427d8d5d8e2c63",
+    "sha256": "ec7a450bc1184c8b3a5a6befc44598215e34201a1c7ef1d4533b2913639d0409"
   },
   "gaeta/en.html": {
-    "date": "2026-12-18",
-    "revision": "ccc721a970552ac9903c11b6c5762421f0f64d8c",
-    "sha256": "ae4f869ce75d3dbb8bff844fdcc2e4ca61ca09ae940428c289da287f647b5836"
+    "date": "2026-12-30",
+    "revision": "7e3bb0a86b55d72d510f0fcd62427d8d5d8e2c63",
+    "sha256": "7c0aa8955dccd565e3ba5640986a787eea854367f75656d786c3620e6148a4b6"
   },
   "gaeta/zh.html": {
-    "date": "2026-12-18",
-    "revision": "ccc721a970552ac9903c11b6c5762421f0f64d8c",
-    "sha256": "c3b85a862348557d239d2ab60dca2918877f107e2927b2a79d1c1dc798afd3c3"
+    "date": "2026-12-30",
+    "revision": "7e3bb0a86b55d72d510f0fcd62427d8d5d8e2c63",
+    "sha256": "931668bce89c33641a56a13b5e5bbfe30437507f45405d2d3518fb8e2583b053"
   },
   "italy-flatmates.html": {
     "date": "2026-12-19",
