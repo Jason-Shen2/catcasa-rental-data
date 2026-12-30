@@ -80,7 +80,20 @@ def verify():
             assert reader.links == [url]
             assert reader.canonicals == [SITE+section+'/'+path(tag)]
     assert Counter(expected) == checked
-    return dict(shortAbstracts=len(notes), languageFeeds=sizes, linkedPages=3*len(EDITIONS), articles=len(checked))
+    from metro_search.subscription import FILES, PUBLISHED, WHEN, ABSTRACTS
+    assert len(rows) == len(original.findall('{*}entry'))
+    for lang,file in FILES.items():
+        tag = lang.split('-')[0]
+        article = SITE+'metro/'+file
+        url = SITE+filename(tag)
+        reader = Reader(DOCS/'metro'/(file or 'index.html'))
+        assert reader.feeds == [url,SITE+'studies.xml']
+        assert reader.links == [url] and reader.canonicals == [article]
+        entry = rows[article]
+        assert entry.findtext('{*}summary') == ABSTRACTS[lang]
+        assert entry.findtext('{*}published') == PUBLISHED < WHEN == entry.findtext('{*}updated')
+        assert checked[article] == 1 and entry.attrib[LANG] == lang
+    return dict(shortAbstracts=len(notes), languageFeeds=sizes, linkedPages=3*len(EDITIONS)+len(FILES), articles=len(checked))
 
 if __name__ == '__main__':
     print(json.dumps(verify(), indent=2))

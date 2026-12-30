@@ -8,8 +8,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-30T06:15:00Z</updated>
+  <updated>2026-12-30T09:55:52Z</updated>
   <category term="Housing" />
+  <entry xml:lang="en">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/metro/</id>
+    <title>Milan rooms by metro line and budget | M1 to M5 · CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/metro/" />
+    <updated>2026-12-30T09:55:52Z</updated>
+    <published>2026-12-19T09:54:47Z</published>
+    <summary>M1 matched 392 room ads in Milan at €650 a month or less. M2 matched 256, including 124 already on M1. Searching both gave 524 different listings. CatCasa counted listing IDs on 30 December 2026. Different ads can describe the same room. Check dates and fees with the provider.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Public transport" />
+  </entry>
   <entry xml:lang="en">
     <id>https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/</id>
     <title>Minimum rental periods for students in Europe | CatCasa</title>

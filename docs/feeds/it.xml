@@ -8,8 +8,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-30T06:15:00Z</updated>
+  <updated>2026-12-30T09:55:52Z</updated>
   <category term="Abitare" />
+  <entry xml:lang="it">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/metro/it.html</id>
+    <title>Stanze in affitto a Milano per metro e canone | M1–M5 · CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/metro/it.html" />
+    <updated>2026-12-30T09:55:52Z</updated>
+    <published>2026-12-19T09:54:47Z</published>
+    <summary>Con un tetto di 650 € al mese, la ricerca di stanze a Milano ha dato 392 annunci sulla M1 e 256 sulla M2. I due elenchi ne avevano 124 in comune, per un totale di 524 annunci distinti. CatCasa ha contato gli identificativi il 30 dicembre 2026. Più annunci possono indicare la stessa stanza. Verifica date e spese con chi affitta.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Trasporti pubblici" />
+  </entry>
   <entry xml:lang="it">
     <id>https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/it/</id>
     <title>Affitti per studenti in Europa e durata minima | CatCasa</title>

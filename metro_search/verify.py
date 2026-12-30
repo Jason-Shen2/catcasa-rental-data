@@ -70,7 +70,9 @@ def main():
         assert len(ids)==len(set(ids))
         link=doc.tags('link')
         assert [a['href']for a in link if a['rel']=='canonical']==[canonical]
-        assert {a['hreflang']:a['href']for a in link if a['rel']=='alternate'}==targets
+        assert {a['hreflang']:a['href']for a in link if a['rel']=='alternate' and 'hreflang' in a}==targets
+        assert len([a for a in link if a['rel']=='alternate']) == len(targets)+2
+        assert [a['href'] for a in link if a.get('type')=='application/atom+xml'] == [BASE[:-6]+'feeds/'+tag+'.xml', BASE[:-6]+'studies.xml']
         assert list(a['src']for a in doc.tags('script')if 'src'in a)==['metro.js?v=series30']
         assert 'metro.css?v=series30'in [a['href']for a in link]
         assert (BASE[:-6]+'campus-lines/'+(''if tag=='en'else tag+'/'))in [a['href']for a in doc.tags('a')]

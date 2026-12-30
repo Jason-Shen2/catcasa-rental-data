@@ -134,12 +134,18 @@ def locale(tag):
     return json.loads((HERE/'ui.json').read_text())[tag]
 
 def editions():
+    # Manually curated cards already include these editions, including .html paths.
+    from catalogue import OTHER
+    curated = {link.split('#')[0]:lang for *_,links in OTHER for lang,link in links.items()}
     tools = defaultdict(dict)
     studies = {tag:text(tag)['studies'] for tag in EDITIONS}
     for tag,items in articles().items():
         for _,entry in items:
             path = entry.find(ATOM+'link').attrib['href'].removeprefix(SITE)
             if '/' not in path:
+                continue
+            if path in curated:
+                assert tag == curated[path]
                 continue
             key = path.split('/')[0]
             assert tag not in tools[key] and (DOCS/path/'index.html').is_file()

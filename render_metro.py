@@ -2,6 +2,8 @@
 import json,csv,math,sys,re
 import campus_revision
 from metro_search import data as recent
+from metro_search.subscription import PUBLISHED
+from subscriptions.atom import metadata, footer
 from pathlib import Path
 from html import escape as e
 from urllib.parse import urljoin
@@ -141,7 +143,7 @@ def render(q):
     downloads+=f'<a href="../charts/{old_img}" download>{chart_label} · {copy["oldDate"]} <span>PNG</span></a>'
     also=''.join(f'<a href="{h}">{t}</a>' for h,t in zip(more,q['more']))
     org={'@type':'Organization','name':'CatCasa','url':'https://catcasa.io/'}
-    ld=json.dumps({'@context':'https://schema.org','@type':'Article','dateModified':recent.WHEN,'image':recent.image(tag),'url':u,'mainEntityOfPage':u,'headline':q['intro'],'description':q['desc'],'author':org,'publisher':org,'inLanguage':lang,'isBasedOn':[base+t for t in [recent.FILE,'line-groups.csv','milan-filters.csv','common-ads.csv','line-pairs.csv']],'about':{'@type':'City','name':'Milano'},'citation':repo+'methods.html'},ensure_ascii=False)
+    ld=json.dumps({'@context':'https://schema.org','@type':'Article','datePublished':PUBLISHED,'dateModified':recent.WHEN,'image':recent.image(tag),'url':u,'mainEntityOfPage':u,'headline':q['intro'],'description':q['desc'],'author':org,'publisher':org,'inLanguage':lang,'isBasedOn':[base+t for t in [recent.FILE,'line-groups.csv','milan-filters.csv','common-ads.csv','line-pairs.csv']],'about':{'@type':'City','name':'Milano'},'citation':repo+'methods.html'},ensure_ascii=False)
     return f'''<!doctype html>
 <html lang="{lang}">
 <head>
@@ -154,6 +156,8 @@ def render(q):
 <meta name="theme-color" content="#102941"><link rel="icon" href="catcasa.png" type="image/png">
 <link rel="stylesheet" href="metro.css?v=series30">
 {recent.preview(tag)}
+{metadata(tag)}
+<link rel="alternate" type="application/atom+xml" href="{repo}studies.xml" title="CatCasa">
 <script type="application/ld+json">{recent.dataset(copy,lang)}</script>
 <script type="application/ld+json">{ld}</script>
 <script id="sample" type="application/json">{payload}</script>
@@ -212,7 +216,7 @@ def render(q):
 <p class="note">{q['credit']} <a href="{transit['url']}">Comune di Milano / AMAT</a> · <a href="{transit['license']}">CC BY 4.0</a>. {q['adapt']}</p></div>
 <div><h2>{q['download']}</h2><div class="downloads">{downloads}</div></div></section>
 </article></main>
-<footer><div class="wrap"><div>{also}</div><a class="up" href="#compare">{q['backTop']}</a></div></footer>
+<footer><div class="wrap"><div>{also}{footer(tag)}</div><a class="up" href="#compare">{q['backTop']}</a></div></footer>
 </body></html>
 '''
 def publish():

@@ -34,7 +34,7 @@ TERMS = {
     'id': ('Hunian mahasiswa dan data biaya sewa', 'Hunian', 'Anggaran', 'Transportasi umum', 'Kalender akademik', 'Data biaya sewa'),
 }
 KINDS = {
-    'minimum-stay':2, 'exam-rent':4, 'semester-gaps':4, 'campus-lines':3, 'tokyo-lines':3,
+    'metro':3, 'minimum-stay':2, 'exam-rent':4, 'semester-gaps':4, 'campus-lines':3, 'tokyo-lines':3,
     'rent-deposit':2, 'term-budget':2, 'erasmus-rent':2, 'rent-fit':2,
     'studio-or-room':2, 'mietvergleich':2, 'rent-library':5, 'italy-stays':5,
 }

@@ -838,6 +838,8 @@ if __name__ == "__main__":
     from minimum_stay.attach import attach as attach_lengths
     length_pages = publish_lengths()
     attach_lengths()
+    from metro_search.subscription import attach as attach_metro_articles
+    attach_metro_articles()
     from subscriptions.atom import publish as publish_feeds
     from research_index.build import attach as attach_directory
     publish_feeds()

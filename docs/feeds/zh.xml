@@ -8,8 +8,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-30T06:15:00Z</updated>
+  <updated>2026-12-30T09:55:52Z</updated>
   <category term="住房" />
+  <entry xml:lang="zh-Hans">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/metro/zh.html</id>
+    <title>米兰地铁沿线租房，按月租比较 M1 至 M5 单间 | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/metro/zh.html" />
+    <updated>2026-12-30T09:55:52Z</updated>
+    <published>2026-12-19T09:54:47Z</published>
+    <summary>在米兰找月租不超过 650 欧元的单间，M1 沿线有 392 条挂牌，M2 沿线有 256 条。其中 124 条两边都有，两线合并后共 524 条。CatCasa 按 2026 年 12 月 30 日的挂牌编号去重，同一间房仍可能对应多个编号。入住日期和额外费用需向出租方确认。</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="公共交通" />
+  </entry>
   <entry xml:lang="zh-Hans">
     <id>https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/zh/</id>
     <title>欧洲留学租房最低租期查询，比较 90 个地区 | CatCasa</title>
