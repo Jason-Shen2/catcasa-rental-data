@@ -1,8 +1,29 @@
 # CatCasa rental data
 
-[Read the studies](https://jason-shen2.github.io/catcasa-rental-data/) · [Explore budget counts](https://jason-shen2.github.io/catcasa-rental-data/explore.html) · [Read the methods](https://jason-shen2.github.io/catcasa-rental-data/methods.html)
+[Find a study by area](https://jason-shen2.github.io/catcasa-rental-data/#studies) · [Check a rent figure](https://jason-shen2.github.io/catcasa-rental-data/rent-library/) · [Browse CSV tables](https://jason-shen2.github.io/catcasa-rental-data/rent-library/tables.csv)
 
-CatCasa publishes rental research, aggregate tables and offline checks. The core monthly rent tables cover 17 December 2026 UTC. Later publications have their own dates. Report the date, home type and sample for each result. Listings can change and these samples cannot establish citywide rents.
+CatCasa publishes studies of asking rents, deposits and commuting options in seven European countries and Japan. The directory covers 201 search areas. Each study has its own date, eligibility rules and sample. One ad can describe a room in a building that has several ads.
+
+## Which asking rent does a figure describe?
+
+In Madrid, 3,203 private room ads had a median monthly rent of €695 on 26 December 2026. The middle half ranged from €605 to €840. A different type of home, city filter or observation date gives a different sample.
+
+The table shows the largest published group by ad count for each country in that day's [Rent Atlas](https://catcasa.io/en/rent-atlas). The Atlas has 267 groups across 194 areas. Select a city to check the row in a local language and download it. Each row describes ads in one search area. The mix of homes and currencies varies across rows.
+
+| Search area | Type | Ads | Monthly median | Middle half |
+| --- | --- | ---: | ---: | ---: |
+| [Vienna, Austria](https://jason-shen2.github.io/catcasa-rental-data/rent-library/de/#rent=AT/vienna/apartment) | Apartment | 368 | €2,141.50 | €1,705–2,970.50 |
+| [Brussels, Belgium](https://jason-shen2.github.io/catcasa-rental-data/rent-library/fr/#rent=BE/bruxelles/studio) | Studio | 60 | €2,285 | €1,415.75–2,285 |
+| [Paris, France](https://jason-shen2.github.io/catcasa-rental-data/rent-library/fr/#rent=FR/paris/apartment) | Apartment | 672 | €3,789 | €2,589–5,277.50 |
+| [Berlin, Germany](https://jason-shen2.github.io/catcasa-rental-data/rent-library/de/#rent=DE/berlin/room) | Private room | 624 | €682.50 | €610–799 |
+| [Milan, Italy](https://jason-shen2.github.io/catcasa-rental-data/rent-library/it/#rent=IT/milan/apartment) | Apartment | 2,097 | €1,867 | €1,400–2,600 |
+| [Tokyo, Japan](https://jason-shen2.github.io/catcasa-rental-data/rent-library/ja/#rent=JP/tokyo/room) | Private room | 73 | ¥47,000 | ¥41,000–50,000 |
+| [Lisbon, Portugal](https://jason-shen2.github.io/catcasa-rental-data/rent-library/pt/#rent=PT/lisbon/room) | Private room | 3,036 | €570 | €490–650 |
+| [Madrid, Spain](https://jason-shen2.github.io/catcasa-rental-data/rent-library/es/#rent=ES/madrid/room) | Private room | 3,203 | €695 | €605–840 |
+
+Private rooms can share facilities. Apartments here have at least one separate bedroom. The Tokyo table covers private and shared bedrooms only. Check the [source notes](https://catcasa.io/rent-atlas-data/2026-12-26/all.meta.json) for coverage and the [source CSV](https://catcasa.io/rent-atlas-data/2026-12-26/all.csv) for the figures. Asking rents in these ads cannot establish citywide rents, signed prices or availability.
+
+When citing a result, include CatCasa, the study title and date, the area key, housing category, currency, ad count, metric and source URL. For example, the Madrid row above is `ES/madrid/room` in *CatCasa Rent Atlas*, 26 December 2026 UTC. The repository's [citation file](CITATION.cff), [budget explorer](https://jason-shen2.github.io/catcasa-rental-data/explore.html) and [original methods](https://jason-shen2.github.io/catcasa-rental-data/methods.html) refer to the 17 December 2026 release covering 36 markets.
 
 [Read in your feed reader](subscriptions/README.md) · [English Atom feed](https://jason-shen2.github.io/catcasa-rental-data/feeds/en.xml) · [简体中文订阅](https://jason-shen2.github.io/catcasa-rental-data/feeds/zh.xml)
 
