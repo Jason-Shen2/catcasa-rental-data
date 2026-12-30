@@ -9,8 +9,24 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-30T06:15:00Z</updated>
+  <updated>2026-12-30T13:05:05Z</updated>
   <category term="住宅" />
+  <entry xml:lang="zh-Hant">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/zh-hant/</id>
+    <title>到職前後的租屋周轉試算 | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/first-pay/zh-hant/" />
+    <updated>2026-12-30T13:05:05Z</updated>
+    <published>2026-12-30T13:05:05Z</published>
+    <summary>租金和第一筆薪水在同一天，存款夠不夠用？試算先扣款、後入帳的情境。這組假設收支要先備妥 55,500 元，另可試算補助延遲的影響。</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="zh-Hant">
     <id>https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/zh-hant/</id>
     <title>歐洲留學租屋最低租期比較，涵蓋 90 個地區 | CatCasa</title>

@@ -9,8 +9,24 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-30T06:15:00Z</updated>
+  <updated>2026-12-30T13:05:05Z</updated>
   <category term="Habitação" />
+  <entry xml:lang="pt-PT">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/pt/</id>
+    <title>Renda e mudança antes do primeiro salário | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/first-pay/pt/" />
+    <updated>2026-12-30T13:05:05Z</updated>
+    <published>2026-12-30T13:05:05Z</published>
+    <summary>Quando o primeiro salário chega depois da segunda renda, as poupanças podem não chegar. Neste exemplo são precisos 2 150 € à partida, mesmo com um reembolso de 250 € em março.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="pt-PT">
     <id>https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/pt/</id>
     <title>Duração mínima do arrendamento para estudantes na Europa | CatCasa</title>

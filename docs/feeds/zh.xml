@@ -9,8 +9,24 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-30T09:55:52Z</updated>
+  <updated>2026-12-30T13:05:05Z</updated>
   <category term="住房" />
+  <entry xml:lang="zh-Hans">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/zh/</id>
+    <title>首薪前的租房垫资计算器 | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/first-pay/zh/" />
+    <updated>2026-12-30T13:05:05Z</updated>
+    <published>2026-12-30T13:05:05Z</published>
+    <summary>3 月 12 日抵达，16 日入住。四晚过渡住宿、押金和房租要先垫多少？这组假设报价里，若单位报销晚于下次交租，需备现金从 2,100 欧元升至 2,440 欧元。可在本地改成自己的日期试算。</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="zh-Hans">
     <id>https://jason-shen2.github.io/catcasa-rental-data/metro/zh.html</id>
     <title>米兰地铁沿线租房，按月租比较 M1 至 M5 单间 | CatCasa</title>

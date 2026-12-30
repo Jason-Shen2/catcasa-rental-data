@@ -840,11 +840,15 @@ if __name__ == "__main__":
     attach_lengths()
     from metro_search.subscription import attach as attach_metro_articles
     attach_metro_articles()
+    from first_pay.build import build as build_first_pay
+    from first_pay.attach import attach as attach_first_pay
+    build_first_pay()
+    first_pay = attach_first_pay()
     from subscriptions.atom import publish as publish_feeds
     from research_index.build import attach as attach_directory
     publish_feeds()
     attach_directory()
     from revisions.sitemap import apply as apply_reviewed_dates
     apply_reviewed_dates()
-    total = len(PAGES) + len(deposits.PROFILES) + len(comparison_pages) + len(library_pages) + len(date_pages) + len(length_pages)
+    total = len(PAGES) + len(deposits.PROFILES) + len(comparison_pages) + len(library_pages) + len(date_pages) + len(length_pages) + len(first_pay)
     print(f"Wrote {total} HTML pages and sitemap.xml.")

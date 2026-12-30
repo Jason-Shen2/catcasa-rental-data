@@ -9,8 +9,24 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-30T06:15:00Z</updated>
+  <updated>2026-12-30T13:05:05Z</updated>
   <category term="Hunian" />
+  <entry xml:lang="id">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/id/</id>
+    <title>Biaya sewa dan pindahan sebelum gaji pertama | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/first-pay/id/" />
+    <updated>2026-12-30T13:05:05Z</updated>
+    <published>2026-12-30T13:05:05Z</published>
+    <summary>Dalam contoh di Bologna, lima malam penginapan membuat dana awal yang dibutuhkan menjadi €2.270. Jika penggantian biaya terlambat, jumlahnya menjadi €2.540. Coba masukkan tanggal Anda sendiri.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="id">
     <id>https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/id/</id>
     <title>Masa sewa minimum untuk mahasiswa di Eropa | CatCasa</title>

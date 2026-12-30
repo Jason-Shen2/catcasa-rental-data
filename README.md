@@ -12,6 +12,12 @@ CatCasa publishes rental research, aggregate tables and offline checks. The core
 
 Choose a city and a language to open its rent table, deposits, university dates or transport comparisons where available. Sample dates and coverage vary by study. You can also follow a worked example in a [short rental video](https://catcasa.io/en/rent-atlas#rent-videos).
 
+## Moving for work
+
+[Plan housing payments before your first paycheck](https://jason-shen2.github.io/catcasa-rental-data/first-pay/) · [首薪前的租房垫资](https://jason-shen2.github.io/catcasa-rental-data/first-pay/zh/) · [Method and tests](first_pay/README.md)
+
+See how a deposit, temporary accommodation and two rent dates can fall before payroll or a relocation payment. The 12 examples use invented amounts. Edit the schedule locally without sharing any pay information.
+
 ## How many rooms fit a five-month stay?
 
 [Compare minimum stays](https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/) · [租期与月租一起比较](https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/zh/) · [CSV](docs/minimum-stay/minimum-stay-2026-12-30.csv) · [Method and scope](minimum_stay/README.md)

@@ -9,8 +9,24 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-30T06:15:00Z</updated>
+  <updated>2026-12-30T13:05:05Z</updated>
   <category term="Wohnen" />
+  <entry xml:lang="de">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/de/</id>
+    <title>Miete und Kaution vor dem ersten Gehalt | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/first-pay/de/" />
+    <updated>2026-12-30T13:05:05Z</updated>
+    <published>2026-12-30T13:05:05Z</published>
+    <summary>3.100 € Rücklagen reichen in dieser Beispielrechnung genau. Geht die Erstattung erst nach der nächsten Miete ein, fehlen 280 €. Mit dem Kalender lässt sich der eigene Einzug durchrechnen.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="de">
     <id>https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/de/</id>
     <title>Mindestmietdauer für Studierende in Europa | CatCasa</title>

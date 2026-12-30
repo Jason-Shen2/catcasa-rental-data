@@ -127,6 +127,8 @@ def covers(areas):
               'campus-lines':'lines', 'semester-gaps':'gap', 'tokyo-lines':'rail',
               'rent-fit':'grant','erasmus-rent':'grant'}
     by_topic = {key:[k for k,r in areas.items() if field in r] for key,field in fields.items()}
+    # The payment schedule can be used anywhere. No city has a dedicated preset.
+    by_topic['first-pay']=[]
     by_topic['mietvergleich']=[]
     return by_topic
 

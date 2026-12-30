@@ -9,8 +9,24 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-30T06:15:00Z</updated>
+  <updated>2026-12-30T13:05:05Z</updated>
   <category term="Vivienda" />
+  <entry xml:lang="es">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/es/</id>
+    <title>Alquiler y mudanza antes de la primera nómina | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/first-pay/es/" />
+    <updated>2026-12-30T13:05:05Z</updated>
+    <published>2026-12-30T13:05:05Z</published>
+    <summary>Si el alquiler se carga antes de recibir el reembolso de la empresa, puede hacer falta más dinero ese día. En este ejemplo, adelantar el ingreso un día reduce el máximo de 2.050 € a 1.770 €.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="es">
     <id>https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/es/</id>
     <title>Estancia mínima en alquileres para estudiantes en Europa | CatCasa</title>

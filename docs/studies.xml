@@ -5,7 +5,115 @@
 <link href="https://jason-shen2.github.io/catcasa-rental-data/studies.xml" rel="self" type="application/atom+xml"/>
 <link href="https://jason-shen2.github.io/catcasa-rental-data/" rel="alternate" type="text/html"/>
 <author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
-<updated>2026-12-30T09:55:52Z</updated>
+<updated>2026-12-30T13:05:05Z</updated>
+<entry xml:lang="en">
+<id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/</id>
+<title>Moving costs before your first paycheck | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/first-pay/"/>
+<updated>2026-12-30T13:05:05Z</updated>
+<published>2026-12-30T13:05:05Z</published>
+<summary>A £400 relocation payment changes peak cash needs by £250 in this worked example. Check when rent, the deposit and the housing portion of a first paycheck fall due. The calculator runs on your device.</summary>
+<author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
+</entry>
+<entry xml:lang="zh-Hans">
+<id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/zh/</id>
+<title>首薪前的租房垫资计算器 | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/first-pay/zh/"/>
+<updated>2026-12-30T13:05:05Z</updated>
+<published>2026-12-30T13:05:05Z</published>
+<summary>3 月 12 日抵达，16 日入住。四晚过渡住宿、押金和房租要先垫多少？这组假设报价里，若单位报销晚于下次交租，需备现金从 2,100 欧元升至 2,440 欧元。可在本地改成自己的日期试算。</summary>
+<author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
+</entry>
+<entry xml:lang="zh-Hant">
+<id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/zh-hant/</id>
+<title>到職前後的租屋周轉試算 | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/first-pay/zh-hant/"/>
+<updated>2026-12-30T13:05:05Z</updated>
+<published>2026-12-30T13:05:05Z</published>
+<summary>租金和第一筆薪水在同一天，存款夠不夠用？試算先扣款、後入帳的情境。這組假設收支要先備妥 55,500 元，另可試算補助延遲的影響。</summary>
+<author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
+</entry>
+<entry xml:lang="it">
+<id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/it/</id>
+<title>Affitto e trasloco prima del primo stipendio | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/first-pay/it/"/>
+<updated>2026-12-30T13:05:05Z</updated>
+<published>2026-12-30T13:05:05Z</published>
+<summary>Con una cauzione di 1.400 € e un canone di 700 €, in questo esempio servono 2.450 € alla partenza. Se il rimborso tarda, il fabbisogno sale a 2.650 €. Prova le tue scadenze nel calendario.</summary>
+<author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
+</entry>
+<entry xml:lang="fr">
+<id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/fr/</id>
+<title>Loyer et dépôt avant le premier salaire | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/first-pay/fr/"/>
+<updated>2026-12-30T13:05:05Z</updated>
+<published>2026-12-30T13:05:05Z</published>
+<summary>Si un acompte de 870 € tient lieu de dépôt, il ne faut le compter qu’une fois. Dans cet exemple, le besoin passe de 2 160 € avant la paie à 2 180 € après le deuxième loyer. Testez vos propres dates.</summary>
+<author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
+</entry>
+<entry xml:lang="es">
+<id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/es/</id>
+<title>Alquiler y mudanza antes de la primera nómina | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/first-pay/es/"/>
+<updated>2026-12-30T13:05:05Z</updated>
+<published>2026-12-30T13:05:05Z</published>
+<summary>Si el alquiler se carga antes de recibir el reembolso de la empresa, puede hacer falta más dinero ese día. En este ejemplo, adelantar el ingreso un día reduce el máximo de 2.050 € a 1.770 €.</summary>
+<author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
+</entry>
+<entry xml:lang="pt-PT">
+<id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/pt/</id>
+<title>Renda e mudança antes do primeiro salário | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/first-pay/pt/"/>
+<updated>2026-12-30T13:05:05Z</updated>
+<published>2026-12-30T13:05:05Z</published>
+<summary>Quando o primeiro salário chega depois da segunda renda, as poupanças podem não chegar. Neste exemplo são precisos 2 150 € à partida, mesmo com um reembolso de 250 € em março.</summary>
+<author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
+</entry>
+<entry xml:lang="de">
+<id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/de/</id>
+<title>Miete und Kaution vor dem ersten Gehalt | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/first-pay/de/"/>
+<updated>2026-12-30T13:05:05Z</updated>
+<published>2026-12-30T13:05:05Z</published>
+<summary>3.100 € Rücklagen reichen in dieser Beispielrechnung genau. Geht die Erstattung erst nach der nächsten Miete ein, fehlen 280 €. Mit dem Kalender lässt sich der eigene Einzug durchrechnen.</summary>
+<author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
+</entry>
+<entry xml:lang="ja">
+<id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/ja/</id>
+<title>初任給までの家賃と引っ越し費用の計算 | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/first-pay/ja/"/>
+<updated>2026-12-30T13:05:05Z</updated>
+<published>2026-12-30T13:05:05Z</published>
+<summary>初任給までの家賃と引っ越し代を試算。架空の例では最初に205,000円必要ですが、勤務先の精算が次の家賃より遅れると234,000円に増えます。日付と金額を変えて確認できます。</summary>
+<author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
+</entry>
+<entry xml:lang="nl">
+<id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/nl/</id>
+<title>Huur en borg vóór je eerste salaris | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/first-pay/nl/"/>
+<updated>2026-12-30T13:05:05Z</updated>
+<published>2026-12-30T13:05:05Z</published>
+<summary>In dit rekenvoorbeeld maakt de latere werkgeversvergoeding geen verschil voor het hoogste bedrag. De datum waarop de oude borg terugkomt doet dat wel. Vul je eigen betaaldata in.</summary>
+<author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
+</entry>
+<entry xml:lang="ko">
+<id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/ko/</id>
+<title>첫 월급 전 보증금과 이사비 계산기 | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/first-pay/ko/"/>
+<updated>2026-12-30T13:05:05Z</updated>
+<published>2026-12-30T13:05:05Z</published>
+<summary>보증금과 첫 월세, 숙박비, 이사비를 합친 가상 사례입니다. 정산이 늦어지면 미리 준비할 금액이 598만 원에서 622만 원으로 늘어납니다. 날짜를 바꿔 직접 계산해 보세요.</summary>
+<author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
+</entry>
+<entry xml:lang="id">
+<id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/id/</id>
+<title>Biaya sewa dan pindahan sebelum gaji pertama | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/first-pay/id/"/>
+<updated>2026-12-30T13:05:05Z</updated>
+<published>2026-12-30T13:05:05Z</published>
+<summary>Dalam contoh di Bologna, lima malam penginapan membuat dana awal yang dibutuhkan menjadi €2.270. Jika penggantian biaya terlambat, jumlahnya menjadi €2.540. Coba masukkan tanggal Anda sendiri.</summary>
+<author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
+</entry>
 <entry xml:lang="en">
 <id>https://jason-shen2.github.io/catcasa-rental-data/metro/</id>
 <title>Milan rooms by metro line and budget | M1 to M5 · CatCasa</title>

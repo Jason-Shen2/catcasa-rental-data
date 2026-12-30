@@ -30,11 +30,11 @@ const meta=JSON.parse(el('meta').textContent)
 const links=new Set(),examples=new Map()
 const stats={areas:option('city').length-1,languages:option('lang').length-1,rows:rows.length}
 const canonical=u=>new URL(u,site).href.split(/[?#]/)[0]
-assert.deepEqual(stats,{areas:201,languages:12,rows:64})
+assert.deepEqual(stats,{areas:201,languages:12,rows:65})
 assert.equal(el('filters').hidden,true)
-assert.equal(show().length,64)
+assert.equal(show().length,65)
 assert.equal(all(el('list'),'li[data-kind=film] [data-code]').length,24)
-assert.equal(all(el('list'),'li[data-kind=tool] [data-code]').length,94)
+assert.equal(all(el('list'),'li[data-kind=tool] [data-code]').length,106)
 for(const n of rows){
   const urls=all(n,'[data-code]')
   assert.ok(urls.length>0)
@@ -162,8 +162,13 @@ assert.equal(show().length,0)
 assert.equal(el('share').hidden,true)
 assert.doesNotMatch(w.location.href+el('url').value,/private|unknown/)
 el('clear').click()
-assert.equal(show().length,64)
+assert.equal(show().length,65)
 assert.equal(w.document.activeElement,el('city'))
+for (const query of ['payroll','首薪','umzug','gaji','월급']) {
+  active('keywords',query,'input')
+  assert.ok(show().some(n=>key(n)==='first-pay'),query)
+  el('clear').click()
+}
 w.close()
 for(const [file,id] of [['milan-campus-after-metro.html',''],['ostuni-affitto-annuale.html','annual']]){
   for (const lang of ['en','it','zh']) {

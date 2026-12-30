@@ -9,8 +9,24 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-30T06:15:00Z</updated>
+  <updated>2026-12-30T13:05:05Z</updated>
   <category term="주거" />
+  <entry xml:lang="ko">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/ko/</id>
+    <title>첫 월급 전 보증금과 이사비 계산기 | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/first-pay/ko/" />
+    <updated>2026-12-30T13:05:05Z</updated>
+    <published>2026-12-30T13:05:05Z</published>
+    <summary>보증금과 첫 월세, 숙박비, 이사비를 합친 가상 사례입니다. 정산이 늦어지면 미리 준비할 금액이 598만 원에서 622만 원으로 늘어납니다. 날짜를 바꿔 직접 계산해 보세요.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="ko">
     <id>https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/ko/</id>
     <title>유럽 유학생을 위한 최소 임대 기간 비교 | CatCasa</title>

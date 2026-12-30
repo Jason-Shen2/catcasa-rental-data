@@ -9,8 +9,24 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-30T09:55:52Z</updated>
+  <updated>2026-12-30T13:05:05Z</updated>
   <category term="Abitare" />
+  <entry xml:lang="it">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/it/</id>
+    <title>Affitto e trasloco prima del primo stipendio | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/first-pay/it/" />
+    <updated>2026-12-30T13:05:05Z</updated>
+    <published>2026-12-30T13:05:05Z</published>
+    <summary>Con una cauzione di 1.400 € e un canone di 700 €, in questo esempio servono 2.450 € alla partenza. Se il rimborso tarda, il fabbisogno sale a 2.650 €. Prova le tue scadenze nel calendario.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="it">
     <id>https://jason-shen2.github.io/catcasa-rental-data/metro/it.html</id>
     <title>Stanze in affitto a Milano per metro e canone | M1–M5 · CatCasa</title>
