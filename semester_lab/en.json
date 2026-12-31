@@ -1,0 +1,118 @@
+{
+  "nav": "Rental studies",
+  "workbook": "Student housing worksheet",
+  "title": "What will a semester of rent cost?",
+  "intro": "Try eight housing decisions, from a room search in Milan to a deposit in Paris. Work out a price, check the arithmetic, then change one detail in the quote.",
+  "help": "Watch the 5-minute film or go straight to an exercise. Choose an answer or reveal the working. Each problem stands on its own.",
+  "muted": "English AI narration and on-screen text. Eight subtitle languages.",
+  "chapter": "Chapters",
+  "watch": "Play from",
+  "jump": "Go to exercise",
+  "transcript": "Film transcript",
+  "question": "Question",
+  "show": "See the calculation",
+  "correct": "Correct",
+  "tryAgain": "Try again or check the calculation",
+  "alternative": "Change one detail",
+  "replace": "Choose a value",
+  "ask": "Ask the provider",
+  "source": "Source and city example",
+  "course": "Full film",
+  "print": "Print worksheet",
+  "key": "Include answer key",
+  "clear": "Clear answers",
+  "saved": "Answers stay on this page and disappear on reload.",
+  "quote": "Practice quotes",
+  "cases": "Answered",
+  "next": "Next question",
+  "teacher": "For teachers",
+  "note": "All amounts in the exercises are fictional. The film uses separate, dated listing samples and university calendars. Check actual costs, terms and availability with the provider.",
+  "tables": "Rent and deposit",
+  "extra": "The new answer",
+  "back": "Back to the film",
+  "hint": "Work without video using the questions below.",
+  "labels": [
+    "Milan",
+    "Berlin",
+    "Tokyo",
+    "Madrid",
+    "Porto",
+    "Brussels",
+    "Vienna",
+    "Paris"
+  ],
+  "license": "For a class, ask students to name the one fact they would confirm before paying. Print a blank sheet first, then add the worked answers for review.",
+  "cite": "Cite this worksheet",
+  "copy": "Copy citation",
+  "copied": "Citation copied",
+  "copyManual": "Select the citation and copy it.",
+  "unit": [
+    "ads",
+    "months",
+    "nights"
+  ],
+  "rows": [
+    [
+      "Count a listing once",
+      "A search near a Milan campus returns 46 ads on M2 and 31 on M4. The same 19 IDs appear in both lists. How many ads does the second search add?",
+      "Keep the original 46 and add only 12 new IDs. There are 58 distinct ads. Two IDs could still describe the same home.",
+      "IDs on both lists",
+      "Would you send the nearest street corner so I can check the walk from the metro exit?"
+    ],
+    [
+      "Set a cash limit",
+      "You have €1,400. The first month costs €685, the full deposit €690 and key collection €40. How much would you need to set aside for all three?",
+      "That is €15 over budget. Keep the refundable part separate from the cost of living there. Ask when each amount is due.",
+      "Key collection fee",
+      "What must I pay before collecting the keys, and what can wait until later?"
+    ],
+    [
+      "Find the cheaper month",
+      "Room A is ¥50,000 per month plus ¥10,000 to move in. Room B is ¥47,500 per month plus ¥17,000 to move in and ¥8,000 to leave. When does B first cost less overall?",
+      "B costs ¥15,000 more in fees but saves ¥2,500 each month. At six months the totals tie. In month seven B is ¥2,500 cheaper.",
+      "Room B move-out fee",
+      "Is the cleaning fee fixed even if I stay longer?"
+    ],
+    [
+      "Price the last three nights",
+      "Six months in Madrid cost €600 a month. In Barcelona you pay five months at €690, then need three extra nights. What nightly rate would make the totals equal?",
+      "The monthly payments leave a €150 difference. Divide it by the number of extra nights. Above that rate the Barcelona option costs more.",
+      "Extra nights in Barcelona",
+      "Can you quote the final nights separately and confirm which fees apply?"
+    ],
+    [
+      "Add the bills only once",
+      "A Porto room costs €600 plus €55 in bills each month and a €210 setup fee paid once. A studio costs €805 a month with bills included and no setup fee. Over three months, how much more does the studio cost?",
+      "The room costs €2,175 and the studio €2,415. The €210 is charged once for the room, so it reduces the gap.",
+      "Room setup fee",
+      "Which bills are included, and is there a limit on usage?"
+    ],
+    [
+      "Count nights after checkout",
+      "Your room must be empty on Friday afternoon. You fly on Sunday morning. A hotel charges €65 a night and one €12 fee for the entire stay. How much will the gap cost?",
+      "Count Friday night and Saturday night. Sunday is the departure date. Add the booking fee just once.",
+      "Nights before departure",
+      "When do I return the keys, and can I leave my bags until I depart?"
+    ],
+    [
+      "Compare weeks with nights",
+      "A Vienna stay runs from the afternoon of June 19 until the morning of July 3. You can pay €52 a night or €312 per full week. How much do you save with the weekly rate?",
+      "That is 14 nights or two full weeks. The nightly total is €728 and the weekly total is €624. Check the actual date of your last exam.",
+      "Price per seven nights",
+      "Does the weekly rate cover my exact dates and checkout time?"
+    ],
+    [
+      "Keep the two prices together",
+      "Three Paris studios list the following monthly rent and deposit pairs. A asks €800 and €1,400. B asks €950 and €900. C asks €1,100 and €1,000. What is the median of the three combined amounts?",
+      "Add within each ad before sorting. The middle total is C. Adding the two separate medians gives €1,950, a total none of these three offers has.",
+      "Deposit on studio A",
+      "What is the rent, what deposit applies to this lease and when is each payment due?"
+    ]
+  ],
+  "handout": [
+    "Download all eight worksheets",
+    "Pages 1–2 in English",
+    "Worked answers",
+    "After you check the arithmetic, read the question in green. It is written in the language of the city, ready to ask the housing provider. Scan the code for a translation."
+  ]
+}

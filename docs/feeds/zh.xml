@@ -9,8 +9,20 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T17:20:41Z</updated>
+  <updated>2026-12-31T19:39:28Z</updated>
   <category term="住房" />
+  <entry xml:lang="zh-Hans">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/semester-lab/zh/</id>
+    <title>留学租房，一个学期要花多少钱？ | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/semester-lab/zh/" />
+    <updated>2026-12-31T19:39:28Z</updated>
+    <published>2026-12-31T19:39:28Z</published>
+    <summary>从米兰地铁沿线找房到巴黎开间的押金，试算八个实际会遇到的问题。先算一次，再改一个报价条件，看看答案差多少。</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="zh-Hans">
     <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/zh/</id>
     <title>八国城市租金中位数与房型数据｜CatCasa 租房研究</title>

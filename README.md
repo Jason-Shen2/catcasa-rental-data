@@ -4,6 +4,12 @@
 
 CatCasa publishes studies of asking rents, deposits and commuting options in seven European countries and Japan. The directory covers 206 search areas. Each study has its own date, eligibility rules and sample. One ad can describe a room in a building that has several ads.
 
+## What will a semester of rent cost?
+
+[Try eight exercises](https://jason-shen2.github.io/catcasa-rental-data/semester-lab/) · [八城租房练习](https://jason-shen2.github.io/catcasa-rental-data/semester-lab/zh/) · [Classroom handout and answer key](https://jason-shen2.github.io/catcasa-rental-data/semester-lab/semester-rent.pdf)
+
+In a Tokyo practice quote, one room saves ¥2,500 per month but costs ¥15,000 more in fees. The two options tie at six months. What if the move-out charge changes? [Start with Tokyo](https://jason-shen2.github.io/catcasa-rental-data/semester-lab/#tokyo) or choose a chapter from the five-minute film. The [teaching notes](semester_lab/README.md) include all eight languages.
+
 ## Does a room get cheaper farther from campus?
 
 [Compare rooms around 19 university sites](https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/) in seven languages. In 14 places we could compare two distances. The median asking rent was lower in the outer band at eight sites. With equal weight for each advertised map point, that figure fell to seven. See the [worked cases and methods](campus_rooms/README.md), download the [33-row table](docs/campus-rooms/campus-rooms.csv) or [check the differences](campus_rooms/compare.py).

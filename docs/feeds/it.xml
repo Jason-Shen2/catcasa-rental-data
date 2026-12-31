@@ -9,8 +9,20 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T17:20:41Z</updated>
+  <updated>2026-12-31T19:39:28Z</updated>
   <category term="Abitare" />
+  <entry xml:lang="it">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/semester-lab/it/</id>
+    <title>Quanto costa l’affitto per un semestre? | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/semester-lab/it/" />
+    <updated>2026-12-31T19:39:28Z</updated>
+    <published>2026-12-31T19:39:28Z</published>
+    <summary>Otto scelte, dalla ricerca di una stanza a Milano alla cauzione per un monolocale a Parigi. Fai i conti, controlla i passaggi e cambia una voce del preventivo.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="it">
     <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/it/</id>
     <title>Dati sugli affitti per città e tipo di alloggio | CatCasa</title>

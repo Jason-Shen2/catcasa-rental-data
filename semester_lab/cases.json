@@ -1,0 +1,181 @@
+[
+  {
+    "slug": "milan",
+    "choices": [
+      12,
+      31,
+      58
+    ],
+    "ok": 0,
+    "unit": "ads",
+    "formula": "31 − 19 = 12",
+    "alt": [
+      9,
+      24,
+      28
+    ],
+    "altanswers": [
+      22,
+      7,
+      3
+    ],
+    "lang": "it"
+  },
+  {
+    "slug": "berlin",
+    "choices": [
+      1375,
+      1415,
+      2100
+    ],
+    "ok": 1,
+    "unit": "eur",
+    "formula": "685 + 690 + 40 = 1 415",
+    "alt": [
+      0,
+      15,
+      75
+    ],
+    "altanswers": [
+      1375,
+      1390,
+      1450
+    ],
+    "lang": "de"
+  },
+  {
+    "slug": "tokyo",
+    "choices": [
+      5,
+      6,
+      7
+    ],
+    "ok": 2,
+    "unit": "months",
+    "formula": "(17 000 + 8 000 − 10 000) ÷ (50 000 − 47 500) = 6",
+    "alt": [
+      5000,
+      10000,
+      13000
+    ],
+    "altanswers": [
+      5,
+      7,
+      9
+    ],
+    "altunit": "jpy",
+    "lang": "ja"
+  },
+  {
+    "slug": "madrid",
+    "choices": [
+      30,
+      50,
+      150
+    ],
+    "ok": 1,
+    "unit": "eur",
+    "formula": "(6 × 600 − 5 × 690) ÷ 3 = 50",
+    "alt": [
+      2,
+      5,
+      6
+    ],
+    "altanswers": [
+      75,
+      30,
+      25
+    ],
+    "altunit": "nights",
+    "lang": "es"
+  },
+  {
+    "slug": "porto",
+    "choices": [
+      450,
+      615,
+      240
+    ],
+    "ok": 2,
+    "unit": "eur",
+    "formula": "3 × (805 − 600 − 55) − 210 = 240",
+    "alt": [
+      90,
+      180,
+      240
+    ],
+    "altanswers": [
+      360,
+      270,
+      210
+    ],
+    "lang": "pt"
+  },
+  {
+    "slug": "brussels",
+    "choices": [
+      142,
+      154,
+      77
+    ],
+    "ok": 0,
+    "unit": "eur",
+    "formula": "2 × 65 + 12 = 142",
+    "alt": [
+      3,
+      4,
+      7
+    ],
+    "altanswers": [
+      207,
+      272,
+      467
+    ],
+    "altunit": "nights",
+    "lang": "fr"
+  },
+  {
+    "slug": "vienna",
+    "choices": [
+      52,
+      104,
+      416
+    ],
+    "ok": 1,
+    "unit": "eur",
+    "formula": "14 × 52 − 2 × 312 = 104",
+    "alt": [
+      295,
+      330,
+      345
+    ],
+    "altanswers": [
+      138,
+      68,
+      38
+    ],
+    "lang": "de"
+  },
+  {
+    "slug": "paris",
+    "choices": [
+      1950,
+      2200,
+      2100
+    ],
+    "ok": 2,
+    "unit": "eur",
+    "formula": "B 1 850 < C 2 100 < A 2 200",
+    "alt": [
+      1050,
+      1175,
+      1300
+    ],
+    "altanswers": [
+      1850,
+      1975,
+      2100
+    ],
+    "lang": "fr"
+  }
+]

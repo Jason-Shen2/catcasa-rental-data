@@ -30,11 +30,15 @@ const meta=JSON.parse(el('meta').textContent)
 const links=new Set(),examples=new Map()
 const stats={areas:option('city').length-1,languages:option('lang').length-1,rows:rows.length}
 const canonical=u=>new URL(u,site).href.split(/[?#]/)[0]
-assert.deepEqual(stats,{areas:206,languages:12,rows:70})
+assert.deepEqual(stats,{areas:206,languages:12,rows:71})
 assert.equal(el('filters').hidden,true)
-assert.equal(show().length,70)
+assert.equal(show().length,71)
 assert.equal(all(el('list'),'li[data-kind=film] [data-code]').length,24)
-assert.equal(all(el('list'),'li[data-kind=tool] [data-code]').length,154)
+assert.equal(all(el('list'),'li[data-kind=tool] [data-code]').length,162)
+const worksheet=rows.filter(n=>key(n)==='semester-lab')
+assert.equal(worksheet.length,1)
+assert.deepEqual(worksheet[0].dataset.langs.split(' ').sort(),['de','en','es','fr','it','ja','pt','zh'])
+assert.equal(worksheet[0].dataset.cities.split(' ').length,9)
 const distances=rows.filter(n=>key(n)==='campus-rooms')
 assert.equal(distances.length,1)
 assert.equal(distances[0].dataset.cities.split(' ').length,23)
@@ -121,6 +125,7 @@ for(const tag of languages){
         const q=new URLSearchParams(u.hash.slice(1))
         switch(key(n)){
           case 'campus-rooms':assert.equal(u.hash,'#'+r.campusRooms);break
+          case 'semester-lab':assert.equal(u.hash, '#'+({barcelona:'madrid',bruxelles:'brussels'}[area]||area));break
           case 'japan-rent':
           case 'room-message':assert.equal(q.get('area'),area);break
           case 'rent-library': assert.equal(q.get('rent'),[r.c,area,r.u].join('/'));break
@@ -191,7 +196,7 @@ assert.equal(show().length,0)
 assert.equal(el('share').hidden,true)
 assert.doesNotMatch(w.location.href+el('url').value,/private|unknown/)
 el('clear').click()
-assert.equal(show().length,70)
+assert.equal(show().length,71)
 assert.equal(w.document.activeElement,el('city'))
 for (const query of ['payroll','首薪','umzug','gaji','월급']) {
   active('keywords',query,'input')
@@ -253,6 +258,11 @@ if(!process.argv.includes('--directory-only')) {
        doc.eval(text(join(docs,local.slice(site.length))))
      }
      const check=(id,value)=>assert.equal(get(id).value,value,href+' · '+id)
+     if (kind==='semester-lab'){
+       assert.ok(get(url.hash.slice(1)).classList.contains('exercise'))
+       assert.equal(get('player').querySelectorAll('track').length,8)
+       assert.equal(get('done').value,0)
+     }
      if (kind==='term-budget')for(const id of ['a','b','fx','unit','ma','mb','w'])check(id,params.get(id))
      if (kind==='campus-rooms'){
        check('place',meta.areas[area].campusRooms)
@@ -290,7 +300,7 @@ if(!process.argv.includes('--directory-only')) {
    } finally {doc.close()}
  }
  stats.activated=verified
- if(!process.argv.includes('--fast'))assert.equal(verified,131)
+ if(!process.argv.includes('--fast'))assert.equal(verified,139)
 }
 assert.deepEqual(errors,[])
 console.log(JSON.stringify(stats,null,2))

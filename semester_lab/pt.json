@@ -1,0 +1,118 @@
+{
+  "nav": "Estudos sobre rendas",
+  "workbook": "Exercícios para estudantes",
+  "title": "Quanto custa arrendar casa por um semestre?",
+  "intro": "Tome oito decisões, desde a procura de um quarto em Milão até à caução de um estúdio em Paris. Faça as contas, confira o resultado e altere um valor da proposta.",
+  "help": "Veja o vídeo de cinco minutos ou escolha um exercício. Pode resolver as perguntas por qualquer ordem ou abrir logo a resolução.",
+  "muted": "Voz em inglês gerada por IA e texto no ecrã em inglês. Legendas em oito línguas.",
+  "chapter": "Capítulos",
+  "watch": "Ver a partir de",
+  "jump": "Ir para o exercício",
+  "transcript": "Transcrição do vídeo",
+  "question": "Pergunta",
+  "show": "Ver a resolução",
+  "correct": "Resposta certa",
+  "tryAgain": "Tente de novo ou consulte a resolução",
+  "alternative": "Altere um valor",
+  "replace": "Escolha um valor",
+  "ask": "Pergunta a fazer ao senhorio",
+  "source": "Exemplo e fontes da cidade",
+  "course": "Vídeo completo",
+  "print": "Imprimir os exercícios",
+  "key": "Incluir as soluções",
+  "clear": "Limpar as respostas",
+  "saved": "As respostas ficam apenas nesta página e desaparecem quando a recarregar.",
+  "quote": "Propostas de exemplo",
+  "cases": "Perguntas respondidas",
+  "next": "Pergunta seguinte",
+  "teacher": "Para docentes",
+  "note": "Os montantes dos exercícios são fictícios. O vídeo também recorre a amostras de anúncios com data e a calendários universitários. Confirme os preços reais, as condições e a disponibilidade com quem disponibiliza o alojamento.",
+  "tables": "Renda e caução",
+  "extra": "Novo resultado",
+  "back": "Voltar ao vídeo",
+  "hint": "Pode resolver os exercícios sem ver o vídeo.",
+  "labels": [
+    "Milão",
+    "Berlim",
+    "Tóquio",
+    "Madrid",
+    "Porto",
+    "Bruxelas",
+    "Viena",
+    "Paris"
+  ],
+  "license": "Peça a cada estudante que indique o que confirmaria antes de pagar. Imprima primeiro as perguntas e depois junte as soluções para discutir na aula.",
+  "cite": "Citar esta ficha",
+  "copy": "Copiar referência",
+  "copied": "Referência copiada",
+  "copyManual": "Selecione a referência e copie-a.",
+  "unit": [
+    "anúncios",
+    "meses",
+    "noites"
+  ],
+  "rows": [
+    [
+      "Conte cada anúncio uma só vez",
+      "Perto de um polo universitário em Milão, encontra 46 anúncios na linha M2 e 31 na M4. Há 19 identificadores nas duas listas. Quantos anúncios novos traz a segunda pesquisa?",
+      "Aos 46 anúncios iniciais juntam-se apenas 12 novos. Ficam 58 anúncios distintos. Mesmo assim, dois anúncios podem referir-se à mesma casa.",
+      "Identificadores comuns às duas listas",
+      "Pode indicar-me o cruzamento mais próximo para verificar o percurso a pé desde a saída do metro?"
+    ],
+    [
+      "Confirme se o dinheiro chega",
+      "Dispõe de 1 400 € para um quarto em Berlim. A primeira renda é de 685 €, a caução total de 690 € e a entrega das chaves custa 40 €. Quanto precisa de reservar para as três parcelas?",
+      "O total excede o orçamento em 15 €. Distinga a parte reembolsável da despesa efetiva e confirme as datas de pagamento.",
+      "Custo da entrega das chaves",
+      "Que montantes tenho de pagar antes de receber as chaves e quais posso pagar mais tarde?"
+    ],
+    [
+      "Quando passa o quarto B a ser mais barato?",
+      "Em Tóquio, o quarto A custa 50 000 ¥ por mês e 10 000 ¥ à entrada. No B paga 47 500 ¥ por mês, 17 000 ¥ à entrada e 8 000 ¥ à saída. Ao fim de quantos meses completos fica o B mais barato pela primeira vez?",
+      "As despesas pontuais do B são 15 000 ¥ mais altas, mas poupa 2 500 ¥ por mês. Aos seis meses os totais são iguais. Aos sete, o B fica 2 500 ¥ mais barato.",
+      "Custo de saída do quarto B",
+      "O preço da limpeza final mantém-se se prolongar a estadia?"
+    ],
+    [
+      "Calcule o preço das últimas três noites",
+      "Em Madrid paga seis rendas de 600 €. Em Barcelona paga cinco rendas de 690 € e precisa de mais três noites. A que preço por noite ficam as duas estadias pelo mesmo valor?",
+      "A diferença entre os totais das rendas é de 150 €. Divida-a pelo número de noites extra. Acima desse preço, a opção de Barcelona fica mais cara.",
+      "Noites extra em Barcelona",
+      "Pode indicar o valor das últimas noites em separado e confirmar se há despesas adicionais?"
+    ],
+    [
+      "Separe as contas mensais da ativação",
+      "No Porto, um quarto custa 600 € de renda e 55 € de contas por mês, mais um pagamento único de 210 € pela ativação dos serviços. Um estúdio custa 805 € por mês com contas incluídas e sem custo de ativação. Em três meses, quanto paga a mais pelo estúdio?",
+      "O quarto fica em 2 175 € e o estúdio em 2 415 €. Os 210 € pagam-se uma única vez pelo quarto e reduzem a diferença.",
+      "Ativação dos serviços no quarto",
+      "Que despesas estão incluídas na renda? Há algum limite de consumo?"
+    ],
+    [
+      "Conte as noites até à partida",
+      "Tem de sair do quarto em Bruxelas na sexta-feira à tarde. O voo parte no domingo de manhã. O hotel cobra 65 € por noite e 12 € uma única vez por reserva. Quanto custa a estadia no hotel?",
+      "Dorme no hotel na sexta-feira e no sábado. No domingo parte. Some a taxa de reserva apenas uma vez.",
+      "Noites até à partida",
+      "Quando tenho de devolver as chaves? Posso deixar as malas até à hora da partida?"
+    ],
+    [
+      "Compare a semana com o preço por noite",
+      "Em Viena chega a 19 de junho à tarde e sai a 3 de julho de manhã. Pode pagar 52 € por noite ou 312 € por semana completa. Quanto poupa com a tarifa semanal?",
+      "São 14 noites ou duas semanas completas. Ao preço por noite paga 728 € no total, enquanto as duas semanas ficam em 624 €. Confirme a data do último exame.",
+      "Preço por sete noites",
+      "A tarifa semanal cobre as datas exatas e a hora a que vou entregar o quarto?"
+    ],
+    [
+      "Some a renda e a caução de cada anúncio",
+      "Três estúdios em Paris indicam a renda mensal e a caução. O A pede 800 € e 1 400 €, o B pede 950 € e 900 €, o C pede 1 100 € e 1 000 €. Qual é a mediana das três somas?",
+      "Primeiro some os valores de cada anúncio e só depois ordene os totais. O C fica a meio. Se somasse as duas medianas em separado, obteria 1 950 €, um total que não consta de nenhuma das propostas.",
+      "Caução do estúdio A",
+      "Qual é a renda, que caução está prevista no contrato e em que data devo pagar cada montante?"
+    ]
+  ],
+  "handout": [
+    "Descarregar as oito fichas",
+    "Português nas páginas 13 e 14",
+    "Soluções",
+    "Confira as contas e leia a pergunta a verde. Pode fazê-la ao senhorio na língua da cidade. Leia o código QR para consultar a tradução."
+  ]
+}

@@ -9,8 +9,20 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T17:20:41Z</updated>
+  <updated>2026-12-31T19:39:28Z</updated>
   <category term="Wohnen" />
+  <entry xml:lang="de">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/semester-lab/de/</id>
+    <title>Wie viel kostet das Wohnen für ein Semester? | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/semester-lab/de/" />
+    <updated>2026-12-31T19:39:28Z</updated>
+    <published>2026-12-31T19:39:28Z</published>
+    <summary>Acht Aufgaben von der Zimmersuche in Mailand bis zur Kaution in Paris. Rechne selbst, prüfe den Lösungsweg und ändere dann einen Wert im Angebot.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="de">
     <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/de/</id>
     <title>Mietdaten nach Stadt und Wohnform | CatCasa</title>

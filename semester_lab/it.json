@@ -1,0 +1,118 @@
+{
+  "nav": "Studi sugli affitti",
+  "workbook": "Esercizi per studenti",
+  "title": "Quanto costa l’affitto per un semestre?",
+  "intro": "Otto scelte, dalla ricerca di una stanza a Milano alla cauzione per un monolocale a Parigi. Fai i conti, controlla i passaggi e cambia una voce del preventivo.",
+  "help": "Guarda il video di cinque minuti o scegli una città. Ogni esercizio è autonomo. Puoi rispondere o aprire subito la soluzione.",
+  "muted": "Voce in inglese generata con IA e testi a video in inglese. Sottotitoli in otto lingue.",
+  "chapter": "Capitoli",
+  "watch": "Riproduci da",
+  "jump": "Vai all’esercizio",
+  "transcript": "Trascrizione del video",
+  "question": "Domanda",
+  "show": "Mostra i passaggi",
+  "correct": "Risposta esatta",
+  "tryAgain": "Riprova o controlla i passaggi",
+  "alternative": "Cambia una voce",
+  "replace": "Scegli un valore",
+  "ask": "Da chiedere a chi affitta",
+  "source": "Esempio e fonti per la città",
+  "course": "Video completo",
+  "print": "Stampa gli esercizi",
+  "key": "Includi le soluzioni",
+  "clear": "Azzera le risposte",
+  "saved": "Le risposte restano nella pagina e si cancellano quando la ricarichi.",
+  "quote": "Preventivi di esempio",
+  "cases": "Risposte date",
+  "next": "Domanda successiva",
+  "teacher": "Per chi insegna",
+  "note": "Gli importi degli esercizi sono inventati. Il video usa anche campioni di annunci datati e calendari universitari. Verifica costi, condizioni e disponibilità con chi affitta.",
+  "tables": "Canone e cauzione",
+  "extra": "Nuovo risultato",
+  "back": "Torna al video",
+  "hint": "Puoi fare gli esercizi anche senza vedere il video.",
+  "labels": [
+    "Milano",
+    "Berlino",
+    "Tokyo",
+    "Madrid",
+    "Porto",
+    "Bruxelles",
+    "Vienna",
+    "Parigi"
+  ],
+  "license": "Chiedi a ogni studente quale dato verificherebbe prima di pagare. Stampa prima le domande e poi aggiungi le soluzioni per il confronto in aula.",
+  "cite": "Come citare la scheda",
+  "copy": "Copia la citazione",
+  "copied": "Citazione copiata",
+  "copyManual": "Seleziona e copia la citazione.",
+  "unit": [
+    "annunci",
+    "mesi",
+    "notti"
+  ],
+  "rows": [
+    [
+      "Conta una volta sola ogni annuncio",
+      "Vicino a una sede universitaria di Milano trovi 46 annunci sulla M2 e 31 sulla M4. Ci sono 19 codici in comune. Quanti annunci aggiunge la seconda ricerca?",
+      "Ai 46 risultati iniziali aggiungi solo 12 codici nuovi. Ottieni 58 annunci distinti. Due codici potrebbero comunque riferirsi alla stessa casa.",
+      "Codici in comune",
+      "Mi indica l’incrocio più vicino? Vorrei controllare il percorso a piedi dall’uscita della metro."
+    ],
+    [
+      "Basta il denaro che hai da parte?",
+      "A Berlino hai a disposizione 1.400 €. Il primo mese costa 685 €, la cauzione intera 690 € e la consegna delle chiavi 40 €. Quanto devi mettere da parte in tutto?",
+      "Superi il budget di 15 €. Tieni distinta la parte rimborsabile dalla spesa effettiva e chiedi quando va versata ciascuna somma.",
+      "Costo della consegna delle chiavi",
+      "Quali somme vanno versate prima del ritiro delle chiavi e quali si possono pagare dopo?"
+    ],
+    [
+      "Da quale mese conviene?",
+      "A Tokyo la stanza A costa 50.000 ¥ al mese più 10.000 ¥ all’ingresso. Per B paghi 47.500 ¥ al mese, 17.000 ¥ all’ingresso e 8.000 ¥ all’uscita. Dopo quanti mesi interi il totale di B diventa inferiore per la prima volta?",
+      "Per B paghi 15.000 ¥ in più una tantum, ma risparmi 2.500 ¥ al mese. Dopo sei mesi i totali coincidono. Al settimo B costa 2.500 ¥ in meno.",
+      "Spesa di uscita per B",
+      "Se resto più a lungo, la pulizia finale ha lo stesso prezzo?"
+    ],
+    [
+      "Quanto possono costare le ultime tre notti?",
+      "A Madrid paghi sei mesi a 600 € al mese. A Barcellona paghi cinque mesi a 690 € e ti servono altre tre notti. A quale tariffa per notte i totali si equivalgono?",
+      "Tra i due totali dei canoni ci sono 150 € di differenza. Dividi la differenza per le notti in più. Sopra questa tariffa spendi di più a Barcellona.",
+      "Notti extra a Barcellona",
+      "Potrei avere un preventivo separato per le ultime notti, con le eventuali spese aggiuntive?"
+    ],
+    [
+      "Distingui le spese mensili da quelle iniziali",
+      "A Porto una stanza costa 600 € più 55 € di bollette al mese e 210 € di attivazione una tantum. Il monolocale costa 805 € al mese, bollette incluse e senza costi di attivazione. In tre mesi quanto spendi in più per il monolocale?",
+      "La stanza costa 2.175 € e il monolocale 2.415 €. I 210 € si pagano una sola volta per la stanza e riducono il divario.",
+      "Attivazione per la stanza",
+      "Quali utenze sono comprese nel canone? C’è un limite di consumo?"
+    ],
+    [
+      "Conta le notti dopo la riconsegna",
+      "A Bruxelles devi lasciare la stanza venerdì pomeriggio. Il volo parte domenica mattina. L’albergo chiede 65 € a notte e 12 € per l’intera prenotazione. Quanto paghi in tutto?",
+      "Dormi in albergo venerdì e sabato. Domenica parti. Aggiungi le spese di prenotazione una sola volta.",
+      "Notti prima della partenza",
+      "Quando devo restituire le chiavi? Posso lasciare i bagagli fino alla partenza?"
+    ],
+    [
+      "Confronta la settimana con le singole notti",
+      "A Vienna resti dal pomeriggio del 19 giugno alla mattina del 3 luglio. Puoi pagare 52 € a notte oppure 312 € per settimana intera. Quanto risparmi pagando a settimana?",
+      "Sono 14 notti, cioè due settimane intere. La somma delle tariffe per notte è 728 €. Con la tariffa settimanale il totale scende a 624 €. Controlla la data dell’ultimo esame.",
+      "Prezzo per sette notti",
+      "La tariffa settimanale vale per le mie date e per l’orario in cui lascerò la stanza?"
+    ],
+    [
+      "Somma gli importi dello stesso annuncio",
+      "Tre monolocali a Parigi indicano canone mensile e cauzione. A chiede 800 € e 1.400 €, B 950 € e 900 €, C 1.100 € e 1.000 €. Qual è la mediana delle tre somme?",
+      "Somma canone e cauzione per ogni annuncio e ordina i totali. Al centro trovi C. Sommando le due mediane separate otterresti 1.950 €, importo che non compare in nessuna delle tre offerte.",
+      "Cauzione del monolocale A",
+      "Qual è il canone, quale cauzione prevede il contratto e quando dovrò pagare ciascuna voce?"
+    ]
+  ],
+  "handout": [
+    "Scarica le otto schede",
+    "Italiano alle pagine 5–6",
+    "Soluzioni",
+    "Controlla i calcoli, poi prova a fare la domanda in verde a chi affitta. È già nella lingua della città. Inquadra il codice per leggere la traduzione."
+  ]
+}

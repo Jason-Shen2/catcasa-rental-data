@@ -1,0 +1,118 @@
+{
+  "nav": "Mietstudien",
+  "workbook": "Übungsblatt für Studierende",
+  "title": "Wie viel kostet das Wohnen für ein Semester?",
+  "intro": "Acht Aufgaben von der Zimmersuche in Mailand bis zur Kaution in Paris. Rechne selbst, prüfe den Lösungsweg und ändere dann einen Wert im Angebot.",
+  "help": "Schau dir den fünfminütigen Film an oder wähle direkt eine Aufgabe. Du kannst jede Frage einzeln lösen und den Rechenweg jederzeit aufklappen.",
+  "muted": "Englischer Text und KI-generierte englische Stimme. Untertitel in acht Sprachen.",
+  "chapter": "Kapitel",
+  "watch": "Ab hier abspielen",
+  "jump": "Zur Aufgabe",
+  "transcript": "Mitschrift zum Film",
+  "question": "Aufgabe",
+  "show": "Rechenweg anzeigen",
+  "correct": "Richtig",
+  "tryAgain": "Versuche es noch einmal oder prüfe den Rechenweg",
+  "alternative": "Einen Wert ändern",
+  "replace": "Wert auswählen",
+  "ask": "Frage an die Vermietung",
+  "source": "Beispiel und Quellen zur Stadt",
+  "course": "Ganzer Film",
+  "print": "Übungsblatt drucken",
+  "key": "Lösungen mitdrucken",
+  "clear": "Antworten löschen",
+  "saved": "Deine Antworten bleiben auf dieser Seite. Beim Neuladen werden sie gelöscht.",
+  "quote": "Beispielangebote",
+  "cases": "Beantwortet",
+  "next": "Nächste Aufgabe",
+  "teacher": "Für Lehrkräfte",
+  "note": "Die Beträge in den Aufgaben sind frei erfunden. Der Film verwendet auch datierte Stichproben aus Mietanzeigen und Hochschulkalender. Preise, Bedingungen und Verfügbarkeit bitte direkt beim Anbieter prüfen.",
+  "tables": "Miete und Kaution",
+  "extra": "Neues Ergebnis",
+  "back": "Zurück zum Film",
+  "hint": "Du kannst alle Aufgaben auch ohne Video lösen.",
+  "labels": [
+    "Mailand",
+    "Berlin",
+    "Tokio",
+    "Madrid",
+    "Porto",
+    "Brüssel",
+    "Wien",
+    "Paris"
+  ],
+  "license": "Fragen Sie, welche Angabe die Studierenden vor einer Zahlung klären würden. Drucken Sie zuerst ein leeres Blatt aus und besprechen Sie danach die Lösungswege.",
+  "cite": "Dieses Übungsblatt zitieren",
+  "copy": "Quellenangabe kopieren",
+  "copied": "Quellenangabe kopiert",
+  "copyManual": "Markiere und kopiere die Quellenangabe.",
+  "unit": [
+    "Anzeigen",
+    "Monate",
+    "Nächte"
+  ],
+  "rows": [
+    [
+      "Doppelte Anzeigen erkennen",
+      "In der Nähe einer Mailänder Hochschule findest du 46 Anzeigen an der M2 und 31 an der M4. In beiden Listen stehen dieselben 19 Anzeigenummern. Wie viele Anzeigen kommen durch die zweite Suche hinzu?",
+      "Zu den ersten 46 kommen nur 12 neue Nummern. Das ergibt 58 verschiedene Anzeigen. Zwei Anzeigen können sich trotzdem auf dieselbe Wohnung beziehen.",
+      "Nummern in beiden Listen",
+      "Könnten Sie mir die nächste Straßenkreuzung nennen? Ich möchte den Fußweg vom U-Bahn-Ausgang prüfen."
+    ],
+    [
+      "Geld für den Einzug zurücklegen",
+      "Für ein Berliner Zimmer hast du 1.400 € zur Verfügung. Die erste Monatsmiete beträgt 685 €, die gesamte Kaution 690 € und die Schlüsselübergabe kostet 40 €. Wie viel Geld brauchst du für alle drei Posten zusammen?",
+      "Das sind 15 € mehr als geplant. Trenne erstattungsfähige Beträge von den endgültigen Kosten und frage nach den Fälligkeitsterminen.",
+      "Gebühr für die Schlüsselübergabe",
+      "Was muss ich vor der Schlüsselübergabe bezahlen und was erst später?"
+    ],
+    [
+      "Wann wird Zimmer B günstiger?",
+      "In Tokio kostet A monatlich 50.000 ¥ und beim Einzug 10.000 ¥. Für B zahlst du monatlich 47.500 ¥, beim Einzug 17.000 ¥ und beim Auszug 8.000 ¥. Nach wie vielen vollen Monaten kostet B erstmals insgesamt weniger?",
+      "Die einmaligen Kosten sind bei B um 15.000 ¥ höher. Du sparst monatlich 2.500 ¥. Nach sechs Monaten kosten beide gleich viel, nach sieben ist B um 2.500 ¥ günstiger.",
+      "Auszugskosten für B",
+      "Bleibt der Preis für die Endreinigung gleich, wenn ich länger bleibe?"
+    ],
+    [
+      "Die letzten drei Nächte einrechnen",
+      "In Madrid zahlst du sechs Monate lang je 600 €. In Barcelona zahlst du fünf Monate lang je 690 € und brauchst dann noch drei Nächte. Bei welchem Preis pro Nacht kosten beide Aufenthalte gleich viel?",
+      "Zwischen den Mietzahlungen liegen insgesamt 150 €. Teile die Differenz durch die zusätzlichen Nächte. Bei einem höheren Preis wird Barcelona teurer.",
+      "Zusätzliche Nächte in Barcelona",
+      "Könnten Sie mir den Preis für die letzten Nächte getrennt nennen und alle Zuschläge aufführen?"
+    ],
+    [
+      "Einmalige Kosten nur einmal zählen",
+      "In Porto kostet ein Zimmer monatlich 600 € plus 55 € Nebenkosten. Dazu kommen einmalig 210 € für die Einrichtung der Anschlüsse. Ein Studio kostet monatlich 805 € inklusive Nebenkosten und ohne Anschlussgebühr. Wie viel mehr kostet das Studio für drei Monate?",
+      "Für das Zimmer zahlst du 2.175 €, für das Studio 2.415 €. Die 210 € fallen beim Zimmer nur einmal an und verringern den Unterschied.",
+      "Anschlussgebühr für das Zimmer",
+      "Welche Nebenkosten sind enthalten? Gibt es eine Verbrauchsgrenze?"
+    ],
+    [
+      "Nächte bis zum Abflug zählen",
+      "Am Freitagnachmittag musst du dein Zimmer in Brüssel räumen. Dein Flug geht am Sonntagmorgen. Das Hotel kostet 65 € pro Nacht und einmalig 12 € pro Buchung. Was kostet die Überbrückung?",
+      "Du übernachtest von Freitag auf Samstag und von Samstag auf Sonntag. Am Sonntag reist du ab. Die Buchungsgebühr kommt nur einmal dazu.",
+      "Nächte bis zur Abreise",
+      "Wann muss ich die Schlüssel abgeben? Kann ich mein Gepäck bis zur Abreise hierlassen?"
+    ],
+    [
+      "Wochenpreis und Nachtpreis vergleichen",
+      "In Wien bleibst du vom Nachmittag des 19. Juni bis zum Morgen des 3. Juli. Du kannst 52 € pro Nacht oder 312 € pro voller Woche zahlen. Wie viel sparst du mit dem Wochenpreis?",
+      "Das sind 14 Nächte oder zwei volle Wochen. Einzeln kosten die Nächte zusammen 728 €, im Wochentarif zahlst du 624 €. Prüfe deinen letzten Prüfungstermin.",
+      "Preis für sieben Nächte",
+      "Gilt der Wochenpreis für meine genauen Daten und meine Abreisezeit?"
+    ],
+    [
+      "Miete und Kaution richtig zuordnen",
+      "Drei Pariser Studios geben Monatsmiete und Kaution an. Bei A sind es 800 € und 1.400 €, bei B 950 € und 900 €, bei C 1.100 € und 1.000 €. Wie hoch ist der Median der drei Summen?",
+      "Addiere die Beträge jeder Anzeige und sortiere erst dann die Summen. C liegt in der Mitte. Addierst du die beiden getrennten Mediane, kommst du auf 1.950 €. Keine der drei Anzeigen hat diese Summe.",
+      "Kaution für Studio A",
+      "Wie hoch sind die Miete und die Kaution für diesen Vertrag, und wann muss ich die jeweiligen Beträge zahlen?"
+    ]
+  ],
+  "handout": [
+    "Alle acht Arbeitsblätter herunterladen",
+    "Deutsch auf den Seiten 9 und 10",
+    "Lösungen",
+    "Prüfe die Rechnung und lies die grüne Frage. Du kannst sie in der Sprache der Stadt an die Vermietung richten. Über den QR-Code findest du die Übersetzung."
+  ]
+}

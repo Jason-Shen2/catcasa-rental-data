@@ -143,6 +143,7 @@ def covers(areas):
     assert all(areas[k]['c']=='JP' for k in JAPAN)
     by_topic['japan-rent']=list(JAPAN)
     by_topic['campus-rooms']=[k for k,a in areas.items() if 'campusRooms' in a]
+    by_topic['semester-lab']=['milan','berlin','tokyo','madrid','barcelona','porto','bruxelles','vienna','paris']
     by_topic['mietvergleich']=[]
     by_topic['read-rent']=[]
     assert 'lyon' in areas

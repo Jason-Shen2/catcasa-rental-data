@@ -9,8 +9,20 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T17:20:41Z</updated>
+  <updated>2026-12-31T19:39:28Z</updated>
   <category term="住まい" />
+  <entry xml:lang="ja">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/semester-lab/ja/</id>
+    <title>留学中の家賃、1学期でいくらかかる？ | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/semester-lab/ja/" />
+    <updated>2026-12-31T19:39:28Z</updated>
+    <published>2026-12-31T19:39:28Z</published>
+    <summary>ミラノの部屋探しからパリの保証金まで、8つの場面で費用や件数を計算します。答えを確認したら、条件を1つ変えて比べてみましょう。</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="ja">
     <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/ja/</id>
     <title>都市・住まいのタイプ別の家賃データ｜CatCasa</title>

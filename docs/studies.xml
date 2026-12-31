@@ -5,7 +5,71 @@
 <link href="https://jason-shen2.github.io/catcasa-rental-data/studies.xml" rel="self" type="application/atom+xml"/>
 <link href="https://jason-shen2.github.io/catcasa-rental-data/" rel="alternate" type="text/html"/>
 <author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
-<updated>2026-12-31T17:20:41Z</updated>
+<updated>2026-12-31T19:39:28Z</updated>
+<entry xml:lang="en">
+<id>https://jason-shen2.github.io/catcasa-rental-data/semester-lab/</id>
+<title>What will a semester of rent cost? | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/semester-lab/"/>
+<updated>2026-12-31T19:39:28Z</updated>
+<published>2026-12-31T19:39:28Z</published>
+<summary>Try eight housing decisions, from a room search in Milan to a deposit in Paris. Work out a price, check the arithmetic, then change one detail in the quote.</summary>
+</entry>
+<entry xml:lang="zh-Hans">
+<id>https://jason-shen2.github.io/catcasa-rental-data/semester-lab/zh/</id>
+<title>留学租房，一个学期要花多少钱？ | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/semester-lab/zh/"/>
+<updated>2026-12-31T19:39:28Z</updated>
+<published>2026-12-31T19:39:28Z</published>
+<summary>从米兰地铁沿线找房到巴黎开间的押金，试算八个实际会遇到的问题。先算一次，再改一个报价条件，看看答案差多少。</summary>
+</entry>
+<entry xml:lang="it">
+<id>https://jason-shen2.github.io/catcasa-rental-data/semester-lab/it/</id>
+<title>Quanto costa l’affitto per un semestre? | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/semester-lab/it/"/>
+<updated>2026-12-31T19:39:28Z</updated>
+<published>2026-12-31T19:39:28Z</published>
+<summary>Otto scelte, dalla ricerca di una stanza a Milano alla cauzione per un monolocale a Parigi. Fai i conti, controlla i passaggi e cambia una voce del preventivo.</summary>
+</entry>
+<entry xml:lang="fr">
+<id>https://jason-shen2.github.io/catcasa-rental-data/semester-lab/fr/</id>
+<title>Quel budget logement pour un semestre ? | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/semester-lab/fr/"/>
+<updated>2026-12-31T19:39:28Z</updated>
+<published>2026-12-31T19:39:28Z</published>
+<summary>Huit choix à faire, de la recherche d’une chambre à Milan au dépôt de garantie à Paris. Faites vos calculs, vérifiez le résultat puis modifiez une donnée du devis.</summary>
+</entry>
+<entry xml:lang="de">
+<id>https://jason-shen2.github.io/catcasa-rental-data/semester-lab/de/</id>
+<title>Wie viel kostet das Wohnen für ein Semester? | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/semester-lab/de/"/>
+<updated>2026-12-31T19:39:28Z</updated>
+<published>2026-12-31T19:39:28Z</published>
+<summary>Acht Aufgaben von der Zimmersuche in Mailand bis zur Kaution in Paris. Rechne selbst, prüfe den Lösungsweg und ändere dann einen Wert im Angebot.</summary>
+</entry>
+<entry xml:lang="es">
+<id>https://jason-shen2.github.io/catcasa-rental-data/semester-lab/es/</id>
+<title>¿Cuánto cuesta alquilar durante un semestre? | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/semester-lab/es/"/>
+<updated>2026-12-31T19:39:28Z</updated>
+<published>2026-12-31T19:39:28Z</published>
+<summary>Ocho decisiones, desde buscar habitación en Milán hasta calcular la fianza en París. Haz las cuentas, comprueba el resultado y cambia una condición de la oferta.</summary>
+</entry>
+<entry xml:lang="pt-PT">
+<id>https://jason-shen2.github.io/catcasa-rental-data/semester-lab/pt/</id>
+<title>Quanto custa arrendar casa por um semestre? | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/semester-lab/pt/"/>
+<updated>2026-12-31T19:39:28Z</updated>
+<published>2026-12-31T19:39:28Z</published>
+<summary>Tome oito decisões, desde a procura de um quarto em Milão até à caução de um estúdio em Paris. Faça as contas, confira o resultado e altere um valor da proposta.</summary>
+</entry>
+<entry xml:lang="ja">
+<id>https://jason-shen2.github.io/catcasa-rental-data/semester-lab/ja/</id>
+<title>留学中の家賃、1学期でいくらかかる？ | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/semester-lab/ja/"/>
+<updated>2026-12-31T19:39:28Z</updated>
+<published>2026-12-31T19:39:28Z</published>
+<summary>ミラノの部屋探しからパリの保証金まで、8つの場面で費用や件数を計算します。答えを確認したら、条件を1つ変えて比べてみましょう。</summary>
+</entry>
 <entry xml:lang="en">
 <id>https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/</id>
 <title>Monthly room rents near 19 European university sites | CatCasa</title>

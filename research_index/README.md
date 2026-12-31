@@ -6,6 +6,7 @@ Select a place and open an example. For instance, choose Madrid, then open the d
 
 The collection spans 206 search areas in eight countries. The rent table has 194 areas, the deposit study has 78, and the exam tool has 16 academic calendars. Some locations have only a few resources. Each home type and area keeps its own sample key.
 
+* The [student worksheet](../semester_lab/README.md) opens a specific exercise in nine search areas. Madrid and Barcelona share a comparison. The Brussels entry uses the local directory key `bruxelles`.
 * [Rooms near campus](../campus_rooms/README.md) opens at one of 19 reference points for 23 named search areas. Choose a different campus or cap in the tool. The two distance bands can cross city boundaries.
 * [Monthly rent in Japan](../japan_rent/README.md) opens with the selected area. The amounts are examples for you to edit. The directory has 12 interface languages and the Japan card links directly to its 18 translations.
 * [Writing to a landlord](../room_message/README.md) carries the chosen search area into the message template. It selects a suggested language and links to the relevant guide. You can change the language. Examples are fixed, fictional conversations, independent of the selected area.

@@ -1,0 +1,118 @@
+{
+  "nav": "Estudios sobre alquiler",
+  "workbook": "Ejercicios para estudiantes",
+  "title": "¿Cuánto cuesta alquilar durante un semestre?",
+  "intro": "Ocho decisiones, desde buscar habitación en Milán hasta calcular la fianza en París. Haz las cuentas, comprueba el resultado y cambia una condición de la oferta.",
+  "help": "Ve el vídeo de cinco minutos o pasa directamente a un ejercicio. Cada pregunta es independiente. Puedes responder o consultar la solución.",
+  "muted": "Voz en inglés generada con IA y textos en pantalla en inglés. Subtítulos en ocho idiomas.",
+  "chapter": "Capítulos",
+  "watch": "Reproducir desde",
+  "jump": "Ir al ejercicio",
+  "transcript": "Transcripción del vídeo",
+  "question": "Pregunta",
+  "show": "Ver el cálculo",
+  "correct": "Respuesta correcta",
+  "tryAgain": "Inténtalo de nuevo o consulta el cálculo",
+  "alternative": "Cambia un dato",
+  "replace": "Elige un valor",
+  "ask": "Pregunta para quien alquila la vivienda",
+  "source": "Ejemplo y fuentes de la ciudad",
+  "course": "Vídeo completo",
+  "print": "Imprimir los ejercicios",
+  "key": "Incluir las soluciones",
+  "clear": "Borrar las respuestas",
+  "saved": "Las respuestas solo se conservan en esta página y se borran al recargarla.",
+  "quote": "Ofertas de ejemplo",
+  "cases": "Respuestas dadas",
+  "next": "Siguiente pregunta",
+  "teacher": "Para el profesorado",
+  "note": "Los importes de los ejercicios son ficticios. El vídeo también utiliza muestras fechadas de anuncios y calendarios universitarios. Confirma los importes reales, las condiciones y la disponibilidad con quien ofrece el alojamiento.",
+  "tables": "Alquiler y fianza",
+  "extra": "Nuevo resultado",
+  "back": "Volver al vídeo",
+  "hint": "Puedes hacer los ejercicios sin ver el vídeo.",
+  "labels": [
+    "Milán",
+    "Berlín",
+    "Tokio",
+    "Madrid",
+    "Oporto",
+    "Bruselas",
+    "Viena",
+    "París"
+  ],
+  "license": "Pide al alumnado que indique qué dato comprobaría antes de pagar. Imprime primero las preguntas y después añade las soluciones para comentarlas en clase.",
+  "cite": "Citar esta ficha",
+  "copy": "Copiar referencia",
+  "copied": "Referencia copiada",
+  "copyManual": "Selecciona y copia la referencia.",
+  "unit": [
+    "anuncios",
+    "meses",
+    "noches"
+  ],
+  "rows": [
+    [
+      "Cuenta cada anuncio una sola vez",
+      "Cerca de un campus de Milán encuentras 46 anuncios en la línea M2 y 31 en la M4. Las dos listas tienen 19 identificadores en común. ¿Cuántos anuncios nuevos aporta la segunda búsqueda?",
+      "A los 46 iniciales se suman solo 12 nuevos. Hay 58 anuncios distintos, aunque dos de ellos podrían ofrecer la misma vivienda.",
+      "Identificadores en común",
+      "¿Me indica el cruce más cercano para comprobar el recorrido a pie desde la salida del metro?"
+    ],
+    [
+      "Calcula cuánto dinero debes reservar",
+      "Tienes 1.400 € para entrar en una habitación en Berlín. El primer mes cuesta 685 €, la fianza completa son 690 € y la entrega de llaves cuesta 40 €. ¿Cuánto debes reservar para las tres partidas?",
+      "El total supera el presupuesto en 15 €. Separa la parte reembolsable de los gastos definitivos y pregunta cuándo vence cada pago.",
+      "Coste de la entrega de llaves",
+      "¿Qué tengo que abonar antes de recoger las llaves y qué puedo pagar después?"
+    ],
+    [
+      "¿Cuándo conviene la segunda habitación?",
+      "En Tokio, la habitación A cuesta 50.000 ¥ al mes más 10.000 ¥ al entrar. La B cuesta 47.500 ¥ al mes, 17.000 ¥ al entrar y 8.000 ¥ al salir. ¿Tras cuántos meses completos sale B más barata por primera vez?",
+      "Las cuotas puntuales de B suman 15.000 ¥ más, pero ahorras 2.500 ¥ cada mes. A los seis meses hay empate y a los siete B cuesta 2.500 ¥ menos.",
+      "Gastos de salida de B",
+      "Si alargo la estancia, ¿se mantiene el precio de la limpieza final?"
+    ],
+    [
+      "Pon precio a las tres últimas noches",
+      "En Madrid pagas seis mensualidades de 600 €. En Barcelona pagas cinco de 690 € y necesitas tres noches más. ¿A qué precio por noche saldrían iguales las dos estancias?",
+      "La diferencia entre los alquileres acumulados es de 150 €. Divídela entre las noches extra. Por encima de ese precio, Barcelona sale más cara.",
+      "Noches extra en Barcelona",
+      "¿Me pueden dar un precio aparte para las últimas noches e indicar los suplementos?"
+    ],
+    [
+      "Distingue las facturas del alta",
+      "En Oporto, una habitación cuesta 600 € más 55 € de suministros al mes y un único pago de 210 € por el alta. El estudio cuesta 805 € al mes, con suministros incluidos y sin gastos de alta. ¿Cuánto más cuesta el estudio en tres meses?",
+      "La habitación sale por 2.175 € y el estudio por 2.415 €. Los 210 € se pagan una sola vez por la habitación y reducen la diferencia.",
+      "Alta de los suministros de la habitación",
+      "¿Qué suministros entran en el precio? ¿Hay un límite de consumo?"
+    ],
+    [
+      "Cuenta las noches tras dejar la habitación",
+      "Tienes que dejar la habitación de Bruselas el viernes por la tarde. El vuelo sale el domingo por la mañana. El hotel cobra 65 € por noche y un único cargo de 12 € por la reserva. ¿Cuánto pagarás en total?",
+      "Duermes allí el viernes y el sábado. El domingo es el día de salida. Suma los gastos de reserva una sola vez.",
+      "Noches hasta la salida",
+      "¿Cuándo tengo que devolver las llaves? ¿Puedo dejar las maletas hasta que me vaya?"
+    ],
+    [
+      "Compara el precio semanal con el precio por noche",
+      "En Viena llegas el 19 de junio por la tarde y sales el 3 de julio por la mañana. Puedes pagar 52 € por noche o 312 € por semana completa. ¿Cuánto ahorras pagando por semanas?",
+      "Son 14 noches o dos semanas enteras. Al pagar por noches, el total es de 728 €. Con dos semanas completas, pagas 624 €. Comprueba la fecha de tu último examen.",
+      "Precio por siete noches",
+      "¿La tarifa semanal cubre mis fechas y la hora a la que entregaré la habitación?"
+    ],
+    [
+      "Mantén juntos el alquiler y la fianza",
+      "Tres estudios en París indican el alquiler mensual y la fianza. En A piden 800 € y 1.400 €, en B 950 € y 900 €, en C 1.100 € y 1.000 €. ¿Cuál es la mediana de las tres sumas?",
+      "Suma los dos importes de cada anuncio antes de ordenar los totales. C queda en el centro. Sumar las dos medianas por separado daría 1.950 €, un total que no aparece en ninguna de las tres ofertas.",
+      "Fianza del estudio A",
+      "¿Qué alquiler y qué fianza corresponden a este contrato? ¿En qué fecha se abona cada importe?"
+    ]
+  ],
+  "handout": [
+    "Descargar las ocho fichas",
+    "Español en las páginas 11 y 12",
+    "Soluciones",
+    "Comprueba el cálculo y lee la pregunta en verde. Puedes hacérsela a quien alquila el alojamiento en el idioma de la ciudad. Escanea el código para ver la traducción."
+  ]
+}

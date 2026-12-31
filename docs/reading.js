@@ -64,6 +64,7 @@
   // Search vocabulary only. The labels and links keep the source study's scope.
   const keywords = {
     "rent-deposit": "fianza deposito deposit kaution caução borg waarborgsom dépôt de garantie 敷金 押金 保証金 初期費用 租房入住费用 入住資金",
+    "semester-lab": "worksheet student rental quiz school classroom budget deposit cases esercizi semestre preguntas ficha exercícios logement corrigé Übungsblatt 留学費用 練習問題 租房练习 视频 字幕",
     "campus-rooms": "campus university distance km room budget quartier chambre loyer distance affitto stanza università habitación alquiler universidad quarto universidade renda WG Uni Entfernung Zimmer Miete 大学 校区 单间 距离 月租",
     "japan-rent": "Japan JPY starting rent utilities service charge furnished apartment electric bill Japanische Miete 家賃 光熱費 共益費 家具付き 家具家電付き シェアハウス 月額 水电费 家具 租房 水電費 전기세 공과금 월세 giá thuê tiền điện nước कोठा भाडा किराया வாடகை කුලිය အိမ်ငှားခ",
     "room-message": "landlord message rental enquiry bedroom size room area colloquio proprietario messaggio stanza chambre propriétaire Vermieter Zimmeranfrage habitación mensaje senhorio quarto kamer verhuurder 询房 房东 询问 房東 詢問 問い合わせ 問合せ 内見 문의 pesan kamar",
@@ -104,6 +105,7 @@
     if (!key) return href
     const r=areas[key]
     switch (codeOf(href)) {
+      case 'semester-lab': return href+'#'+({barcelona:'madrid',bruxelles:'brussels'}[key] || key)
       case 'campus-rooms': return href+'#'+r.campusRooms
       case 'japan-rent':
       case 'room-message': return href+'#area='+key

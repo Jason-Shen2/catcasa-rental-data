@@ -1,0 +1,107 @@
+{
+  "program": "eight-cities.mp4",
+  "sha256": "aa46007bdd91f55557c2f22dd9698d7c29487bdf83fada0cb07bcb52b9e2f019",
+  "bytes": 34770737,
+  "time": 313,
+  "cover": "6fb58648b46314b4278ea46c8b03c33ce983f5b8b308265d5cc3034d8703b4d2",
+  "tracks": {
+    "en": "7012a3060c6f44054528b520b6f5003fe9c7d05871456078ce09c3f20444f540",
+    "zh": "e47b855c8800de78eeba392d9c753ba2c0fbd16d1fe1367c1fe102e64d8cef80",
+    "it": "7f324d6369549b120461cbdea832c2fecb894fb4df54103240f03ab62f2afd86",
+    "de": "0d97c694b9f63a80aba2c481dfa6aa66d48b15bf436b8f243358dbacab518323",
+    "ja": "1dae398446272c0a3fdd0875744b74c4d5920d7e5bc5059ddca2742b5195dc42",
+    "es": "7c74ad604ca54c1b054ad04dd06ffce55edec79d6205047c10c47420cc4fd8c4",
+    "pt": "a11680273335e96e3370a75fad7bc4994b39a864a779ad57c4a67431331dbf9f",
+    "fr": "c1eb67c9372797ddb5e68d6017266fb15ea4457a6749b2ba3e7838f4986eaa81"
+  },
+  "chapters": [
+    {
+      "slug": "milan",
+      "start": 0,
+      "end": 39500,
+      "native": "it",
+      "sources": {
+        "en": "https://catcasa.io/en/rent-videos/milan",
+        "it": "https://catcasa.io/it/rent-videos/milan",
+        "zh": "https://catcasa.io/zh/rent-videos/milan"
+      }
+    },
+    {
+      "slug": "berlin",
+      "start": 39500,
+      "end": 79000,
+      "native": "de",
+      "sources": {
+        "en": "https://catcasa.io/en/rent-videos/berlin",
+        "de": "https://catcasa.io/de/rent-videos/berlin",
+        "zh": "https://catcasa.io/zh/rent-videos/berlin"
+      }
+    },
+    {
+      "slug": "tokyo",
+      "start": 79000,
+      "end": 116500,
+      "native": "ja",
+      "sources": {
+        "en": "https://catcasa.io/en/rent-videos/tokyo",
+        "ja": "https://catcasa.io/ja/rent-videos/tokyo",
+        "zh": "https://catcasa.io/zh/rent-videos/tokyo"
+      }
+    },
+    {
+      "slug": "madrid",
+      "start": 116500,
+      "end": 155000,
+      "native": "es",
+      "sources": {
+        "en": "https://catcasa.io/en/rent-videos/madrid",
+        "es": "https://catcasa.io/es/rent-videos/madrid",
+        "zh": "https://catcasa.io/zh/rent-videos/madrid"
+      }
+    },
+    {
+      "slug": "porto",
+      "start": 155000,
+      "end": 195000,
+      "native": "pt",
+      "sources": {
+        "en": "https://catcasa.io/en/rent-videos/porto",
+        "pt": "https://catcasa.io/pt/rent-videos/porto",
+        "zh": "https://catcasa.io/zh/rent-videos/porto"
+      }
+    },
+    {
+      "slug": "brussels",
+      "start": 195000,
+      "end": 233000,
+      "native": "fr",
+      "sources": {
+        "en": "https://catcasa.io/en/rent-videos/brussels",
+        "fr": "https://catcasa.io/fr/rent-videos/brussels",
+        "zh": "https://catcasa.io/zh/rent-videos/brussels"
+      }
+    },
+    {
+      "slug": "vienna",
+      "start": 233000,
+      "end": 273000,
+      "native": "de",
+      "sources": {
+        "en": "https://catcasa.io/en/rent-videos/vienna",
+        "de": "https://catcasa.io/de/rent-videos/vienna",
+        "zh": "https://catcasa.io/zh/rent-videos/vienna"
+      }
+    },
+    {
+      "slug": "paris",
+      "start": 273000,
+      "end": 313000,
+      "native": "fr",
+      "sources": {
+        "en": "https://catcasa.io/en/rent-videos/paris",
+        "fr": "https://catcasa.io/fr/rent-videos/paris",
+        "zh": "https://catcasa.io/zh/rent-videos/paris"
+      }
+    }
+  ]
+}

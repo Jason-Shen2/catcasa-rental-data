@@ -9,8 +9,20 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T17:20:41Z</updated>
+  <updated>2026-12-31T19:39:28Z</updated>
   <category term="Logement" />
+  <entry xml:lang="fr">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/semester-lab/fr/</id>
+    <title>Quel budget logement pour un semestre ? | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/semester-lab/fr/" />
+    <updated>2026-12-31T19:39:28Z</updated>
+    <published>2026-12-31T19:39:28Z</published>
+    <summary>Huit choix à faire, de la recherche d’une chambre à Milan au dépôt de garantie à Paris. Faites vos calculs, vérifiez le résultat puis modifiez une donnée du devis.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="fr">
     <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/fr/</id>
     <title>Loyers par ville et par type de logement | Données CatCasa</title>
