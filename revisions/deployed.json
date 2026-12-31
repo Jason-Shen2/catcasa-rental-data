@@ -1,8 +1,8 @@
 {
   "": {
     "date": "2026-12-31",
-    "revision": "553753c0afe6630eebdec8d0edc5144a2e64418d",
-    "sha256": "a284ab08f589d31bb6a1b01bf597ca02e443c7fe5cf667f7fbc794af9c9e0aa9"
+    "revision": "069dbcd221acdbcadf544c0c1e0fc540b327da41",
+    "sha256": "a3c7c8a753b93692fb58f8ce9399543d16c5cd92a71310c208af0ce5b930d196"
   },
   "berlin-warmmiete.html": {
     "date": "2026-12-19",
@@ -498,6 +498,51 @@
     "date": "2026-12-19",
     "revision": "5bdda9a1c20b5c44fd66f4afe8de23a96f8dcc4e",
     "sha256": "8e916e67ad2c224fdb173c54a7dc6e86d439e2d823dbbcc452b7eccd6f5f0d09"
+  },
+  "lower-rent/": {
+    "date": "2026-12-31",
+    "revision": "069dbcd221acdbcadf544c0c1e0fc540b327da41",
+    "sha256": "5d34455aaf5701ab9456b40c5cbd30b934ba8445a704447f01f0a0c5d9eca617"
+  },
+  "lower-rent/de/": {
+    "date": "2026-12-31",
+    "revision": "069dbcd221acdbcadf544c0c1e0fc540b327da41",
+    "sha256": "592177422690ea21474540c6318b31863b074e41acd176b5b57fd2edf93d5c02"
+  },
+  "lower-rent/es/": {
+    "date": "2026-12-31",
+    "revision": "069dbcd221acdbcadf544c0c1e0fc540b327da41",
+    "sha256": "32d7fe3a3f646b9e0aa4f5240f6e9e37f7a4721faba36ebb3269b88c622e5a75"
+  },
+  "lower-rent/fr/": {
+    "date": "2026-12-31",
+    "revision": "069dbcd221acdbcadf544c0c1e0fc540b327da41",
+    "sha256": "a7e91f7bd93e48e0482fb4f4edf1fa884e2a9eee2c1532acbbecc1708e254044"
+  },
+  "lower-rent/it/": {
+    "date": "2026-12-31",
+    "revision": "069dbcd221acdbcadf544c0c1e0fc540b327da41",
+    "sha256": "dae9618ae77ae03089ad7ff68f0b8061e9e7d7b4e4ff3cb0395338aca8d53f28"
+  },
+  "lower-rent/ja/": {
+    "date": "2026-12-31",
+    "revision": "069dbcd221acdbcadf544c0c1e0fc540b327da41",
+    "sha256": "842f7cabc0ca9626e005d584d234ca2b6df00065af32e0252155dd3742b840e7"
+  },
+  "lower-rent/nl/": {
+    "date": "2026-12-31",
+    "revision": "069dbcd221acdbcadf544c0c1e0fc540b327da41",
+    "sha256": "27e206f01df5211cd7daf36ab5a1584031d358e844b6c9a97c939c8dd27c3f4c"
+  },
+  "lower-rent/pt/": {
+    "date": "2026-12-31",
+    "revision": "069dbcd221acdbcadf544c0c1e0fc540b327da41",
+    "sha256": "30f1529ad76a80ed686216da1469083f5d30f676f3aa087430f9cb39b20a8566"
+  },
+  "lower-rent/zh/": {
+    "date": "2026-12-31",
+    "revision": "069dbcd221acdbcadf544c0c1e0fc540b327da41",
+    "sha256": "7a6674c8fca0f1beca98b4f6b59076746dee46da0a921776901ffc0e5bcbc1de"
   },
   "madrid-roma.html": {
     "date": "2026-12-19",
