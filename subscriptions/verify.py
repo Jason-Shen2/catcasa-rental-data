@@ -4,7 +4,7 @@ from html.parser import HTMLParser
 import json
 from xml.etree import ElementTree as ET
 from library.model import DOCS, SITE, EDITIONS, canonical, path, language
-from .atom import articles, feed, filename, NS, LANG, XML, HOLD, chooser, title, abstracts, SUBTITLES
+from .atom import articles, feed, filename, NS, LANG, XML, HOLD, chooser, title, abstracts, SUBTITLES, COMBINED_ONLY
 
 class Reader(HTMLParser):
     def __init__(self, file):
@@ -31,7 +31,9 @@ def verify():
     original = ET.parse(DOCS/'studies.xml')
     rows = {x.findtext('{*}id'): x for x in original.findall('{*}entry')}
     assert original.findtext('{*}updated')==max(x.findtext('{*}updated')for x in rows.values())
-    expected = set(rows) - {SITE+name for name in HOLD}
+    combined = {SITE+part:tag for part,tag in COMBINED_ONLY.items()}
+    assert all(rows[url].attrib[LANG]==tag for url,tag in combined.items())
+    expected = set(rows) - {SITE+name for name in HOLD} - set(combined)
     checked = Counter()
     root = DOCS/'index.html'
     assert chooser() in root.read_text(encoding='utf-8')
@@ -100,7 +102,7 @@ def verify():
         assert entry.findtext('{*}summary') == ABSTRACTS[lang]
         assert entry.findtext('{*}published') == PUBLISHED < WHEN == entry.findtext('{*}updated')
         assert checked[article] == 1 and entry.attrib[LANG] == lang
-    return dict(shortAbstracts=len(notes), languageFeeds=sizes, linkedPages=3*len(EDITIONS)+len(FILES), articles=len(checked))
+    return dict(combinedOnly=len(combined),shortAbstracts=len(notes), languageFeeds=sizes, linkedPages=3*len(EDITIONS)+len(FILES), articles=len(checked))
 
 if __name__ == '__main__':
     print(json.dumps(verify(), indent=2))

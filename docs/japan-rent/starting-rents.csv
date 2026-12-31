@@ -1,0 +1,10 @@
+observation_utc,country,operator,city_filter,category,listings,median_starting_rent_jpy_per_month,at_most_50000_jpy,at_most_60000_jpy,at_most_70000_jpy,at_most_80000_jpy,at_most_90000_jpy,at_most_100000_jpy
+2026-12-31T09:37:45.086Z,JP,XROSS HOUSE,tokyo,furnished apartment,955,77000,0,32,228,618,872,936
+2026-12-31T09:37:45.086Z,JP,XROSS HOUSE,osaka,furnished apartment,148,63000,20,58,124,147,147,148
+2026-12-31T09:37:45.086Z,JP,XROSS HOUSE,fukuoka,furnished apartment,105,75000,1,8,34,81,100,105
+2026-12-31T09:37:45.086Z,JP,XROSS HOUSE,yokohama,furnished apartment,88,69000,3,12,56,88,88,88
+2026-12-31T09:37:45.086Z,JP,XROSS HOUSE,kawasaki,furnished apartment,61,73000,0,13,28,44,56,61
+2026-12-31T09:37:45.086Z,JP,XROSS HOUSE,nagoya,furnished apartment,51,66000,2,15,40,47,51,51
+2026-12-31T09:37:45.086Z,JP,XROSS HOUSE,ichikawa,furnished apartment,29,75000,0,0,8,28,29,29
+2026-12-31T09:37:45.086Z,JP,XROSS HOUSE,tokyo,private room,73,47000,55,72,73,73,73,73
+2026-12-31T09:37:45.086Z,JP,XROSS HOUSE,tokyo,shared room,21,34000,21,21,21,21,21,21

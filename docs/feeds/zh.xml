@@ -9,8 +9,20 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T10:30:00Z</updated>
+  <updated>2026-12-31T17:02:54Z</updated>
   <category term="住房" />
+  <entry xml:lang="zh-Hans">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/zh/</id>
+    <title>日本租房每月留出水电费后，还能租哪些房？ | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/japan-rent/zh/" />
+    <updated>2026-12-31T17:02:54Z</updated>
+    <published>2026-12-31T17:02:54Z</published>
+    <summary>大阪有 124 条带家具公寓的起租价不超过 ¥70,000。如果每月先留 ¥10,000 付水电等费用，房租上限就剩 ¥60,000。符合上限的有 58 条，少了 66 条。</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="zh-Hans">
     <id>https://jason-shen2.github.io/catcasa-rental-data/read-rent/zh/</id>
     <title>日本租房广告里的共益費、込み、別途怎么算？日语阅读练习 | CatCasa</title>

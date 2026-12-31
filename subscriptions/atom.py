@@ -54,6 +54,9 @@ KINDS = {
 }
 TO_TAG = {language(k):k for k in EDITIONS}
 TO_TAG['pt'] = 'pt'
+# These translations are in the combined feed. There is one publication so far
+# in each language, and there is no dedicated subscription for them.
+COMBINED_ONLY = {'japan-rent/'+k+'/':k for k in ('vi','ne','hi','my','si','ta')}
 
 def slots(entry):
     """Read the permanent ID. Never derive a new article URL from a feed title."""
@@ -68,7 +71,12 @@ def slots(entry):
     if not (url == entry.find(ATOM+'link').attrib['href'] and
             datetime.fromisoformat(first.replace('Z','+00:00')) <= datetime.fromisoformat(stamp.replace('Z','+00:00'))):
         raise ValueError('Article date or address mismatch')
-    return TO_TAG[entry.attrib[LANG]], part, stamp
+    lang = entry.attrib[LANG]
+    if part in COMBINED_ONLY:
+        if lang != COMBINED_ONLY[part]:
+            raise ValueError('Translation path does not match the feed language')
+        return lang, part, stamp
+    return TO_TAG[lang], part, stamp
 
 def shorten(part, tag, original, items):
     note = items.get(part)
@@ -105,6 +113,10 @@ def articles():
         if ('<link rel="canonical" href="'+SITE+part+'">' not in body or
                 'noindex' in body.lower() or '<html lang="'+entry.attrib[LANG]+'"' not in body):
             raise ValueError('Check the language and indexing status of '+part)
+        if part in COMBINED_ONLY:
+            if not entry.findtext(ATOM+'title') or not entry.findtext(ATOM+'summary'):
+                raise ValueError('Empty translation')
+            continue
         copy = deepcopy(entry)
         abstract = copy.find(ATOM+'summary')
         abstract.text = shorten(part, tag, abstract.text, notes)

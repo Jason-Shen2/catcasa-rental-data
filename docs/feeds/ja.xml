@@ -9,8 +9,20 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T10:30:00Z</updated>
+  <updated>2026-12-31T17:02:54Z</updated>
   <category term="住まい" />
+  <entry xml:lang="ja">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/ja/</id>
+    <title>日本の家賃と光熱費を試算｜家具付き賃貸を7都市で比較 | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/japan-rent/ja/" />
+    <updated>2026-12-31T17:02:54Z</updated>
+    <published>2026-12-31T17:02:54Z</published>
+    <summary>福岡で掲載家賃の下限が月80,000円以下の家具家電付きアパートは81件。光熱費などに10,000円を取っておくと、家賃の上限は70,000円です。該当するのは34件で、47件減ります。</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="ja">
     <id>https://jason-shen2.github.io/catcasa-rental-data/read-rent/ja/</id>
     <title>「共益費込み」「別途」の意味は？ 賃貸の広告を読む日本語練習 | CatCasa</title>

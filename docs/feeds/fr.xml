@@ -9,8 +9,20 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T08:58:00Z</updated>
+  <updated>2026-12-31T17:02:54Z</updated>
   <category term="Logement" />
+  <entry xml:lang="fr">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/fr/</id>
+    <title>Loyer au Japon après les charges · Comparer sept villes | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/japan-rent/fr/" />
+    <updated>2026-12-31T17:02:54Z</updated>
+    <published>2026-12-31T17:02:54Z</published>
+    <summary>À Tokyo, 618 annonces de meublés affichaient un loyer de départ de 80 000 JPY par mois au plus. En réservant 20 000 JPY aux autres dépenses, il reste 60 000 JPY pour le loyer. On passe à 32 annonces, soit 586 de moins.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="fr">
     <id>https://jason-shen2.github.io/catcasa-rental-data/fle-logement/</id>
     <title>Louer une chambre à Lyon · Activité FLE A2-B1 et corrigé | CatCasa</title>

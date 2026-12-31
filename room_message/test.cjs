@@ -13,7 +13,7 @@ const editions = Object.fromEntries(fs.readdirSync(path.join(__dirname,"editions
 const keys = Object.keys(editions);
 const languages = {IT:"it",DE:"de",AT:"de",JP:"ja",FR:"fr",BE:"fr",ES:"es",PT:"pt"};
 const areas = JSON.parse(new JSDOM(read(path.join(docs,"../index.html"))).window.document.getElementById("rd-meta").textContent).areas;
-assert.equal(Object.keys(areas).length,201);
+assert.equal(Object.keys(areas).length,206);
 assert.equal(keys.length,12);
 assert.equal(read(path.join(__dirname,"room.css")),css);
 assert.equal(read(path.join(__dirname,"room.js")),source);
@@ -197,9 +197,9 @@ async function test(tag) {
   for (const key of keys) await test(key);
   stats.guideURLs=stats.guideURLs.size;
   stats.questions=stats.questions.size;
-  assert.equal(stats.positions,12*201);
+  assert.equal(stats.positions,12*206);
   assert.equal(stats.presetMessages,4*144);
-  assert.equal(stats.guideURLs,818);
+  assert.equal(stats.guideURLs,843);
   assert.equal(stats.questions,144);
   console.log(JSON.stringify(stats,null,2));
 })().catch(err=>{console.error(err);process.exitCode=1;});

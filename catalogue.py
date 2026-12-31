@@ -3,7 +3,7 @@ import json
 from html import escape as esc
 from pathlib import Path
 from subscriptions.atom import chooser as feed_chooser
-from research_index.data import names, EDITIONS
+from research_index.data import names, EDITIONS, JAPAN_COPY
 
 ROOT = Path(__file__).resolve().parent
 PLACES = {k:v['en'] for k,v in names().items()}
@@ -106,7 +106,10 @@ TITLES = {
 
 
 def lang(k):
-    return EDITIONS[k][0]
+    return EDITIONS[k][0] if k in EDITIONS else JAPAN_COPY[k]['tag']
+
+def edition_name(k):
+    return NAMES[k] if k in NAMES else JAPAN_COPY[k]['variant']
 
 
 TOPICS = {
@@ -158,7 +161,7 @@ def card(place, cities, editions, direct=None):
     for key,(link,heading,description) in editions.items():
         code = lang(key)
         choices.append(f'<a href="{esc(link)}" lang="{code}" hreflang="{code}" data-code="{key}" '
-                       f'data-place="{esc(places.get(key, place))}" data-title="{esc(heading)}" data-summary="{esc(description)}">{NAMES[key]}</a>')
+                       f'data-place="{esc(places.get(key, place))}" data-title="{esc(heading)}" data-summary="{esc(description)}">{esc(edition_name(key))}</a>')
     assert all(x in PLACES for x in cities.split())
     return f"""<li data-cities="{cities}" data-langs="{' '.join(editions)}">
 <small><span>{esc(places.get(primary,place))}</span></small>

@@ -6,16 +6,17 @@ from collections import defaultdict
 from pathlib import Path
 
 from exam_dates.model import CASES
+from japan_rent.model import NAMES as JAPAN, LABELS as JAPAN_COPY, lead as japan_lead
 from library.model import DOCS, EDITIONS, SITE, area_label, atlas, language
 from library.build import text
-from subscriptions.atom import ATOM, articles
+from subscriptions.atom import ATOM, articles, COMBINED_ONLY
 
 HERE = Path(__file__).parent
 EXTRA = {
     'gaeta': ('IT', 'Gaeta'), 'alghero': ('IT', 'Alghero'),
     'montesilvano': ('IT', 'Montesilvano'), 'ostuni': ('IT', 'Ostuni'),
     'vimodrone': ('IT', 'Vimodrone'), 'mannheim': ('DE', 'Mannheim'),
-    'fukuoka': ('JP', 'Fukuoka'),
+    **{k:('JP',n['en']) for k,n in JAPAN.items() if k!='tokyo'},
 }
 EXONYMS = {
     'zh': {'gaeta':'加埃塔','alghero':'阿尔盖罗','montesilvano':'蒙特西尔瓦诺',
@@ -24,11 +25,13 @@ EXONYMS = {
                 'ostuni':'奧斯圖尼','vimodrone':'維莫德羅內','mannheim':'曼海姆','fukuoka':'福岡'},
     'ja': {'mannheim':'マンハイム','fukuoka':'福岡'}, 'ko': {'fukuoka':'후쿠오카','mannheim':'만하임'}
 }
+for tag,items in EXONYMS.items():
+    items.update({k:n[tag] for k,n in JAPAN.items() if k!='tokyo'})
 # Only paths that have a landing page in the corresponding language.
 LOCAL = {
     'de': 'berlin dusseldorf frankfurt-am-main hamburg munich paris vienna'.split(),
     'es': 'barcelona bilbao madrid seville valencia'.split(),
-    'pt': ['lisbon','porto'], 'ja':['tokyo','fukuoka'],
+    'pt': ['lisbon','porto'], 'ja':list(JAPAN),
 }
 ISO_TO_KEY = {language(k): k for k in EDITIONS}
 PRIORITY = ('room', 'studio', 'apartment')
@@ -131,6 +134,8 @@ def covers(areas):
     by_topic['first-pay']=[]
     # The selected area sets the initial message language and a direct local rental guide.
     by_topic['room-message']=list(areas)
+    assert all(areas[k]['c']=='JP' for k in JAPAN)
+    by_topic['japan-rent']=list(JAPAN)
     by_topic['mietvergleich']=[]
     by_topic['read-rent']=[]
     assert 'lyon' in areas
@@ -164,6 +169,10 @@ def editions():
                 title = entry.findtext(ATOM+'title').removesuffix(' | CatCasa')
                 summary = (locale(tag)['gaps'] if key=='semester-gaps' else entry.findtext(ATOM+'summary'))
             tools[key][tag] = (path,title,summary)
+    for path,tag in COMBINED_ONLY.items():
+        assert path=='japan-rent/'+tag+'/' and (DOCS/path/'index.html').is_file()
+        tools['japan-rent'][tag]=(path,JAPAN_COPY[tag]['title'],japan_lead(tag))
+    assert set(tools['japan-rent'])==set(JAPAN_COPY)
     return tools
 
 def videos():

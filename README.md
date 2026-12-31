@@ -2,7 +2,11 @@
 
 [Find a study by area](https://jason-shen2.github.io/catcasa-rental-data/#studies) · [Check a rent figure](https://jason-shen2.github.io/catcasa-rental-data/rent-library/) · [Browse CSV tables](https://jason-shen2.github.io/catcasa-rental-data/rent-library/tables.csv)
 
-CatCasa publishes studies of asking rents, deposits and commuting options in seven European countries and Japan. The directory covers 201 search areas. Each study has its own date, eligibility rules and sample. One ad can describe a room in a building that has several ads.
+CatCasa publishes studies of asking rents, deposits and commuting options in seven European countries and Japan. The directory covers 206 search areas. Each study has its own date, eligibility rules and sample. One ad can describe a room in a building that has several ads.
+
+## What if rent leaves too little for bills?
+
+[Check a monthly budget in Japan](https://jason-shen2.github.io/catcasa-rental-data/japan-rent/) in 18 languages. In Fukuoka on 31 December 2026, 81 of 105 furnished apartment ads from XROSS HOUSE started at ¥80,000 a month or less. Keeping ¥10,000 aside would leave ¥70,000 for rent and 34 ads. The allowance is an example. [Review the seven search areas and the sampling rules](japan_rent/README.md).
 
 ## Which asking rent does a figure describe?
 
@@ -33,7 +37,7 @@ When citing a result, include CatCasa, the study title and date, the area key, h
 
 ## Find studies and videos by city
 
-[Browse 201 areas](https://jason-shen2.github.io/catcasa-rental-data/#studies) · [Choose an example](research_index/README.md)
+[Browse 206 areas](https://jason-shen2.github.io/catcasa-rental-data/#studies) · [Choose an example](research_index/README.md)
 
 Choose a city and a language to open its rent table, deposits, university dates or transport comparisons where available. Sample dates and coverage vary by study. You can also follow a worked example in a [short rental video](https://catcasa.io/en/rent-atlas#rent-videos).
 

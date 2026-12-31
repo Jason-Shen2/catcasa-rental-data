@@ -5,7 +5,151 @@
 <link href="https://jason-shen2.github.io/catcasa-rental-data/studies.xml" rel="self" type="application/atom+xml"/>
 <link href="https://jason-shen2.github.io/catcasa-rental-data/" rel="alternate" type="text/html"/>
 <author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
-<updated>2026-12-31T10:30:00Z</updated>
+<updated>2026-12-31T17:02:54Z</updated>
+<entry xml:lang="en">
+<id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/</id>
+<title>Rent in Japan after bills · Seven cities compared | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/japan-rent/"/>
+<updated>2026-12-31T17:02:54Z</updated>
+<published>2026-12-31T17:02:54Z</published>
+<summary>In Tokyo, 618 furnished apartments started at ¥80,000 a month or less. Set aside ¥10,000 for bills and the count falls to 228. The other 390 start above your rent limit of ¥70,000.</summary>
+</entry>
+<entry xml:lang="ja">
+<id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/ja/</id>
+<title>日本の家賃と光熱費を試算｜家具付き賃貸を7都市で比較 | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/japan-rent/ja/"/>
+<updated>2026-12-31T17:02:54Z</updated>
+<published>2026-12-31T17:02:54Z</published>
+<summary>福岡で掲載家賃の下限が月80,000円以下の家具家電付きアパートは81件。光熱費などに10,000円を取っておくと、家賃の上限は70,000円です。該当するのは34件で、47件減ります。</summary>
+</entry>
+<entry xml:lang="zh-Hans">
+<id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/zh/</id>
+<title>日本租房每月留出水电费后，还能租哪些房？ | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/japan-rent/zh/"/>
+<updated>2026-12-31T17:02:54Z</updated>
+<published>2026-12-31T17:02:54Z</published>
+<summary>大阪有 124 条带家具公寓的起租价不超过 ¥70,000。如果每月先留 ¥10,000 付水电等费用，房租上限就剩 ¥60,000。符合上限的有 58 条，少了 66 条。</summary>
+</entry>
+<entry xml:lang="zh-Hant">
+<id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/zh-hant/</id>
+<title>日本租屋預算怎麼抓？七座城市的月租與雜費試算 | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/japan-rent/zh-hant/"/>
+<updated>2026-12-31T17:02:54Z</updated>
+<published>2026-12-31T17:02:54Z</published>
+<summary>橫濱有 56 筆附家具公寓的月租起價在 ¥70,000 以內。假設先預留 ¥10,000 繳水電等費用，剩下 ¥60,000 可以付房租，符合的物件就少了 44 筆，剩 12 筆。</summary>
+</entry>
+<entry xml:lang="ko">
+<id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/ko/</id>
+<title>일본 자취방 예산 계산기 · 7개 도시 월세 비교 | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/japan-rent/ko/"/>
+<updated>2026-12-31T17:02:54Z</updated>
+<published>2026-12-31T17:02:54Z</published>
+<summary>나고야에서 월세가 ¥70,000 이하부터 시작하는 가구·가전 포함 아파트는 40건입니다. 공과금 등으로 ¥10,000 정도를 남기면 월세 한도는 ¥60,000입니다. 조건에 맞는 매물은 25건 줄어 15건이 됩니다.</summary>
+</entry>
+<entry xml:lang="vi">
+<id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/vi/</id>
+<title>Thuê nhà ở Nhật sau khi trừ tiền điện nước · So sánh 7 thành phố | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/japan-rent/vi/"/>
+<updated>2026-12-31T17:02:54Z</updated>
+<published>2026-12-31T17:02:54Z</published>
+<summary>Ở Kawasaki có 44 tin căn hộ đủ nội thất với giá thuê khởi điểm không quá 80.000 JPY mỗi tháng. Nếu dành 10.000 JPY cho các khoản khác, bạn còn 70.000 JPY cho tiền thuê. Số tin phù hợp giảm 16, còn 28 tin.</summary>
+</entry>
+<entry xml:lang="id">
+<id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/id/</id>
+<title>Berapa sisa anggaran sewa di Jepang? Bandingkan 7 kota | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/japan-rent/id/"/>
+<updated>2026-12-31T17:02:54Z</updated>
+<published>2026-12-31T17:02:54Z</published>
+<summary>Di Ichikawa, 28 iklan apartemen berperabot menawarkan harga awal hingga 80.000 JPY per bulan. Jika 10.000 JPY disisihkan untuk tagihan lain, batas sewa menjadi 70.000 JPY. Tersisa 8 iklan, berkurang 20 dari semula.</summary>
+</entry>
+<entry xml:lang="ne">
+<id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/ne/</id>
+<title>जापानमा कोठा भाडा र मासिक खर्चको हिसाब | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/japan-rent/ne/"/>
+<updated>2026-12-31T17:02:54Z</updated>
+<published>2026-12-31T17:02:54Z</published>
+<summary>टोकियोमा साझा घरका निजी कोठाका 72 वटा विज्ञापनमा सुरुको मासिक भाडा ¥60,000 वा त्यसभन्दा कम थियो। अन्य खर्चका लागि ¥10,000 छुट्याउँदा भाडाका लागि ¥50,000 बाँकी रहन्छ। यो सीमाभित्र 55 वटा विज्ञापन पर्छन्, अर्थात् पहिलेभन्दा 17 कम।</summary>
+</entry>
+<entry xml:lang="hi">
+<id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/hi/</id>
+<title>जापान में किराया और बिल · सात शहरों का हिसाब | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/japan-rent/hi/"/>
+<updated>2026-12-31T17:02:54Z</updated>
+<published>2026-12-31T17:02:54Z</published>
+<summary>टोक्यो में फ़र्नीचर वाले अपार्टमेंट के 872 विज्ञापनों का शुरुआती मासिक किराया ¥90,000 या उससे कम था। दूसरे बिलों के लिए ¥10,000 अलग रखने पर किराए के लिए ¥80,000 बचते हैं। इस सीमा में 618 विज्ञापन आते हैं, यानी 254 कम।</summary>
+</entry>
+<entry xml:lang="my">
+<id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/my/</id>
+<title>ဂျပန်မှာ အိမ်လခနဲ့ လစဉ်ကုန်ကျစရိတ် တွက်ကြည့်ပါ | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/japan-rent/my/"/>
+<updated>2026-12-31T17:02:54Z</updated>
+<published>2026-12-31T17:02:54Z</published>
+<summary>အိုဆာကာမှာ လစဉ်ငှားခ ¥60,000 အောက် သို့မဟုတ် အဲဒီပမာဏကနေ စတဲ့ ပရိဘောဂပါတိုက်ခန်း ကြော်ငြာ 58 ခု ရှိပါတယ်။ အခြားစရိတ်အတွက် ¥10,000 ဖယ်ထားရင် အိမ်လခအတွက် ¥50,000 ကျန်ပါတယ်။ ဒီပမာဏနဲ့ ကိုက်ညီတာ 20 ခုရှိပြီး အရင်ထက် 38 ခု လျော့သွားပါတယ်။</summary>
+</entry>
+<entry xml:lang="si">
+<id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/si/</id>
+<title>ජපානයේ කුලිය හා මාසික බිල්පත් ගණනය කරමු | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/japan-rent/si/"/>
+<updated>2026-12-31T17:02:54Z</updated>
+<published>2026-12-31T17:02:54Z</published>
+<summary>ෆුකුඕකාහි ගෘහ භාණ්ඩ සහිත මහල් නිවාස දැන්වීම් 34 ක ආරම්භක මාසික කුලිය ¥70,000 හෝ ඊට අඩු විය. වෙනත් වියදම් සඳහා ¥10,000 වෙන් කළ විට කුලියට ඉතිරි වන්නේ ¥60,000 යි. ඒ සීමාවට ගැළපෙන දැන්වීම් ගණන 26 කින් අඩු වී 8 ක් වේ.</summary>
+</entry>
+<entry xml:lang="ta">
+<id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/ta/</id>
+<title>ஜப்பானில் வீட்டு வாடகையும் மாதச் செலவுகளும் | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/japan-rent/ta/"/>
+<updated>2026-12-31T17:02:54Z</updated>
+<published>2026-12-31T17:02:54Z</published>
+<summary>யோகோஹாமாவில் தளபாடங்கள் கொண்ட அடுக்குமாடி வீடுகளுக்கான 88 விளம்பரங்களில் தொடக்க மாத வாடகை ¥80,000 அல்லது அதற்குக் குறைவாக இருந்தது. மற்ற செலவுகளுக்கு ¥10,000 ஒதுக்கினால் வாடகைக்கு ¥70,000 மிஞ்சும். இந்த வரம்புக்குள் 56 விளம்பரங்கள் வருகின்றன. இது முன்பைவிட 32 குறைவு.</summary>
+</entry>
+<entry xml:lang="it">
+<id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/it/</id>
+<title>Quanto resta per l’affitto in Giappone dopo le bollette? | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/japan-rent/it/"/>
+<updated>2026-12-31T17:02:54Z</updated>
+<published>2026-12-31T17:02:54Z</published>
+<summary>A Osaka, 147 annunci di appartamenti arredati partivano da un canone mensile entro 80.000 JPY. Tenendo da parte 10.000 JPY per le altre spese, il limite scende a 70.000 JPY. Restano 124 annunci, 23 in meno.</summary>
+</entry>
+<entry xml:lang="de">
+<id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/de/</id>
+<title>Miete in Japan nach Abzug der Nebenkosten | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/japan-rent/de/"/>
+<updated>2026-12-31T17:02:54Z</updated>
+<published>2026-12-31T17:02:54Z</published>
+<summary>In Ichikawa gab es 28 Inserate für möblierte Wohnungen mit einer Einstiegsmiete bis 80.000 JPY im Monat. Wer 10.000 JPY für weitere Kosten einplant, hat noch 70.000 JPY für die Miete. Damit passen 8 Angebote ins Budget, also 20 weniger.</summary>
+</entry>
+<entry xml:lang="es">
+<id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/es/</id>
+<title>Alquilar en Japón · ¿Cuánto queda para la renta tras pagar los suministros? | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/japan-rent/es/"/>
+<updated>2026-12-31T17:02:54Z</updated>
+<published>2026-12-31T17:02:54Z</published>
+<summary>En Nagoya había 47 anuncios de pisos amueblados con un alquiler inicial de hasta 80.000 JPY al mes. Si apartas 20.000 JPY para otros gastos, el tope baja a 60.000 JPY. Quedan 15 anuncios, 32 menos.</summary>
+</entry>
+<entry xml:lang="fr">
+<id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/fr/</id>
+<title>Loyer au Japon après les charges · Comparer sept villes | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/japan-rent/fr/"/>
+<updated>2026-12-31T17:02:54Z</updated>
+<published>2026-12-31T17:02:54Z</published>
+<summary>À Tokyo, 618 annonces de meublés affichaient un loyer de départ de 80 000 JPY par mois au plus. En réservant 20 000 JPY aux autres dépenses, il reste 60 000 JPY pour le loyer. On passe à 32 annonces, soit 586 de moins.</summary>
+</entry>
+<entry xml:lang="pt-PT">
+<id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/pt/</id>
+<title>Arrendar no Japão · Quanto sobra para a renda depois das contas? | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/japan-rent/pt/"/>
+<updated>2026-12-31T17:02:54Z</updated>
+<published>2026-12-31T17:02:54Z</published>
+<summary>Em Kawasaki, 28 anúncios de apartamentos mobilados tinham uma renda inicial até 70 000 JPY por mês. Se reservar 10 000 JPY para outras despesas, pode gastar 60 000 JPY na renda. Ficam 13 anúncios, menos 15 do que antes.</summary>
+</entry>
+<entry xml:lang="nl">
+<id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/nl/</id>
+<title>Huren in Japan met ruimte voor de vaste lasten | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/japan-rent/nl/"/>
+<updated>2026-12-31T17:02:54Z</updated>
+<published>2026-12-31T17:02:54Z</published>
+<summary>In Tokio hadden 228 advertenties voor gemeubileerde appartementen een vanafprijs van hoogstens 70.000 JPY per maand. Zet je 10.000 JPY opzij voor andere kosten, dan blijft er 60.000 JPY over voor huur. Dat levert 32 advertenties op, 196 minder.</summary>
+</entry>
 <entry xml:lang="en">
 <id>https://jason-shen2.github.io/catcasa-rental-data/read-rent/</id>
 <title>Read a Japanese rental ad. Does the rent include 共益費? | CatCasa</title>

@@ -28,7 +28,7 @@ def tests():
     assert all(isinstance(v,list) and len(v)==2 and all(v) for d in DATA.values() for v in d['questions'].values())
     assert all(tuple(t['questions'])==KEYS for t in DATA.values())
     assert len(REPLY)==8
-    assert all(len(guides(t))==201 for t in TAGS)
+    assert all(len(guides(t))==206 for t in TAGS)
     urls=[x.findtext('{*}loc') for x in ET.fromstring((DOCS/'sitemap.xml').read_bytes())]
     assert len(set(urls))==len(urls)
     got=Html()

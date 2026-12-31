@@ -9,8 +9,20 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T05:24:00Z</updated>
+  <updated>2026-12-31T17:02:54Z</updated>
   <category term="Vivienda" />
+  <entry xml:lang="es">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/es/</id>
+    <title>Alquilar en Japón · ¿Cuánto queda para la renta tras pagar los suministros? | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/japan-rent/es/" />
+    <updated>2026-12-31T17:02:54Z</updated>
+    <published>2026-12-31T17:02:54Z</published>
+    <summary>En Nagoya había 47 anuncios de pisos amueblados con un alquiler inicial de hasta 80.000 JPY al mes. Si apartas 20.000 JPY para otros gastos, el tope baja a 60.000 JPY. Quedan 15 anuncios, 32 menos.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="es">
     <id>https://jason-shen2.github.io/catcasa-rental-data/room-message/es/</id>
     <title>Cómo escribir para alquilar una habitación en 12 idiomas | CatCasa</title>

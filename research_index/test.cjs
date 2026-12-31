@@ -30,11 +30,15 @@ const meta=JSON.parse(el('meta').textContent)
 const links=new Set(),examples=new Map()
 const stats={areas:option('city').length-1,languages:option('lang').length-1,rows:rows.length}
 const canonical=u=>new URL(u,site).href.split(/[?#]/)[0]
-assert.deepEqual(stats,{areas:201,languages:12,rows:68})
+assert.deepEqual(stats,{areas:206,languages:12,rows:69})
 assert.equal(el('filters').hidden,true)
-assert.equal(show().length,68)
+assert.equal(show().length,69)
 assert.equal(all(el('list'),'li[data-kind=film] [data-code]').length,24)
-assert.equal(all(el('list'),'li[data-kind=tool] [data-code]').length,125)
+assert.equal(all(el('list'),'li[data-kind=tool] [data-code]').length,143)
+const japan=rows.filter(n=>key(n)==='japan-rent')
+assert.equal(japan.length,1)
+assert.equal(japan[0].dataset.cities.split(' ').length,7)
+assert.equal(japan[0].dataset.langs.split(' ').length,18)
 const japanese=rows.filter(n=>key(n)==='read-rent')
 assert.equal(japanese.length,1)
 assert.equal(japanese[0].dataset.cities,'')
@@ -68,7 +72,7 @@ const restore=hash=>{
 let empty=0,combos=0,chosen=0,variants=0
 let languages=option('lang')
 if(process.argv.includes('--fast'))languages=['','zh-hant']
-const quick=process.argv.includes('--fast')?['','milan','madrid','fukuoka','alghero','gaeta','bruxelles','paris','berlin','tokyo','porto','barcelona','munich','sao-joao-da-madeira','barcellona']:option('city')
+const quick=process.argv.includes('--fast')?['','milan','madrid','osaka','kawasaki','fukuoka','alghero','gaeta','bruxelles','paris','berlin','tokyo','porto','barcelona','munich','sao-joao-da-madeira','barcellona']:option('city')
 for(const tag of languages){
   active('lang',tag)
   for(const area of quick){
@@ -102,6 +106,7 @@ for(const tag of languages){
         const u=new URL(href)
         const q=new URLSearchParams(u.hash.slice(1))
         switch(key(n)){
+          case 'japan-rent':
           case 'room-message':assert.equal(q.get('area'),area);break
           case 'rent-library': assert.equal(q.get('rent'),[r.c,area,r.u].join('/'));break
           case 'term-budget':
@@ -135,7 +140,7 @@ for(const tag of languages){
   }
 }
 stats.empty=empty;stats.combos=combos;stats.selected=chosen;stats.scenarios=variants;stats.routes=links.size
-if(!process.argv.includes('--fast'))assert.equal(links.size,818)
+if(!process.argv.includes('--fast'))assert.equal(links.size,843)
 for(const [hash,area,tag] of [['#studies/sao-joao-da-madeira/zh-hant','sao-joao-da-madeira','zh-hant'],
  ['#studies/bruxelles/fr','bruxelles','fr'],['#studies/all/ja','','ja'],
  ['#studies/tokyo/all','tokyo',''],['#studies/constructor/toString','',''],
@@ -171,7 +176,7 @@ assert.equal(show().length,0)
 assert.equal(el('share').hidden,true)
 assert.doesNotMatch(w.location.href+el('url').value,/private|unknown/)
 el('clear').click()
-assert.equal(show().length,68)
+assert.equal(show().length,69)
 assert.equal(w.document.activeElement,el('city'))
 for (const query of ['payroll','首薪','umzug','gaji','월급']) {
   active('keywords',query,'input')
@@ -183,6 +188,25 @@ for (const [query,area] of [['Vienna landlord','vienna'],['米兰房东','milan'
   const row=show().find(n=>key(n)==='room-message')
   assert.ok(row,query)
   assert.ok(row.querySelector('h3 a').href.endsWith('#area='+area))
+  el('clear').click()
+}
+for (const [kind,terms] of [
+ ['read-rent',['furigana','共益费','租屋廣告','水道光熱費','후리가나','iklan sewa']],
+ ['fle-logement',['loyer corrigé','FLE A2','role play rent','法语租房']]
+]) {
+  for (const word of terms) {
+    active('keywords',word,'input')
+    const row=show().find(n=>key(n)===kind)
+    assert.ok(row,word)
+    assert.ok(all(row,'[data-code]').every(a=>a.href.startsWith(site+kind+'/')))
+    el('clear').click()
+  }
+}
+for(const [phrase,k] of [['東京光熱費','tokyo'],['横浜 家具付き','yokohama'],['名古屋水电费','nagoya'],['Fukuoka utilities','fukuoka']]){
+  active('keywords',phrase,'input')
+  const row=show().find(n=>key(n)==='japan-rent')
+  assert.ok(row,phrase)
+  assert.ok(all(row,'[data-code]').every(a=>a.href.endsWith('#area='+k)))
   el('clear').click()
 }
 w.close()
@@ -215,6 +239,11 @@ if(!process.argv.includes('--directory-only')) {
      }
      const check=(id,value)=>assert.equal(get(id).value,value,href+' · '+id)
      if (kind==='term-budget')for(const id of ['a','b','fx','unit','ma','mb','w'])check(id,params.get(id))
+     if (kind==='japan-rent'){
+       check('market',area)
+       assert.equal(get('inputs').hidden,false)
+       assert.equal(get('guide').href.split('/').pop(),area)
+     }
      if (kind==='room-message'){
        const lang={IT:'it',DE:'de',AT:'de',PT:'pt',FR:'fr',BE:'fr',JP:'ja',ES:'es'}[meta.areas[area].c]
        check('to',lang)
@@ -242,7 +271,7 @@ if(!process.argv.includes('--directory-only')) {
    } finally {doc.close()}
  }
  stats.activated=verified
- if(!process.argv.includes('--fast'))assert.equal(verified,106)
+ if(!process.argv.includes('--fast'))assert.equal(verified,124)
 }
 assert.deepEqual(errors,[])
 console.log(JSON.stringify(stats,null,2))

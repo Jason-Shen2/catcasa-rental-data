@@ -4,8 +4,9 @@
 
 Select a place and open an example. For instance, choose Madrid, then open the deposit tool to see the initial payment in a sample of matching ads. Switch the type of home in the tool if you are comparing a different offer. The date, unit, sample, limits and source accompany each study. Check the lease and ask the provider for current prices and availability.
 
-The collection spans 201 search areas in eight countries. The rent table has 194 areas, the deposit study has 78, and the exam tool has 16 academic calendars. Some locations have only a few resources. Each home type and area keeps its own sample key.
+The collection spans 206 search areas in eight countries. The rent table has 194 areas, the deposit study has 78, and the exam tool has 16 academic calendars. Some locations have only a few resources. Each home type and area keeps its own sample key.
 
+* [Monthly rent in Japan](../japan_rent/README.md) opens with the selected area. The amounts are examples for you to edit. The directory has 12 interface languages and the Japan card links directly to its 18 translations.
 * [Writing to a landlord](../room_message/README.md) carries the chosen search area into the message template. It selects a suggested language and links to the relevant guide. You can change the language. Examples are fixed, fictional conversations, independent of the selected area.
 * [Cash before the first paycheck](../first_pay/README.md) has 12 localized examples and no preset tied to the area selector. Use all areas and search for “payroll” to find it.
 * A [minimum stay comparison](../minimum_stay/README.md) covers 90 European search areas. A city link opens with five months and no rent ceiling. It compares the same housing category in another area. A shared calculator link retains both areas and your selected limits.

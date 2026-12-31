@@ -1,0 +1,146 @@
+{
+  "startUTC": "2026-12-31T09:37:34.791Z",
+  "endUTC": "2026-12-31T09:37:45.086Z",
+  "source": "XROSS HOUSE",
+  "region": "JP",
+  "minimum": 20,
+  "thresholds": [
+    50000,
+    60000,
+    70000,
+    80000,
+    90000,
+    100000
+  ],
+  "visibleLongTerm": 1642,
+  "furnishedCount": 1529,
+  "sampledFurnished": 1437,
+  "rows": [
+    {
+      "city": "tokyo",
+      "type": "apt",
+      "n": 955,
+      "medianJPY": 77000,
+      "atMost": [
+        0,
+        32,
+        228,
+        618,
+        872,
+        936
+      ]
+    },
+    {
+      "city": "osaka",
+      "type": "apt",
+      "n": 148,
+      "medianJPY": 63000,
+      "atMost": [
+        20,
+        58,
+        124,
+        147,
+        147,
+        148
+      ]
+    },
+    {
+      "city": "fukuoka",
+      "type": "apt",
+      "n": 105,
+      "medianJPY": 75000,
+      "atMost": [
+        1,
+        8,
+        34,
+        81,
+        100,
+        105
+      ]
+    },
+    {
+      "city": "yokohama",
+      "type": "apt",
+      "n": 88,
+      "medianJPY": 69000,
+      "atMost": [
+        3,
+        12,
+        56,
+        88,
+        88,
+        88
+      ]
+    },
+    {
+      "city": "kawasaki",
+      "type": "apt",
+      "n": 61,
+      "medianJPY": 73000,
+      "atMost": [
+        0,
+        13,
+        28,
+        44,
+        56,
+        61
+      ]
+    },
+    {
+      "city": "nagoya",
+      "type": "apt",
+      "n": 51,
+      "medianJPY": 66000,
+      "atMost": [
+        2,
+        15,
+        40,
+        47,
+        51,
+        51
+      ]
+    },
+    {
+      "city": "ichikawa",
+      "type": "apt",
+      "n": 29,
+      "medianJPY": 75000,
+      "atMost": [
+        0,
+        0,
+        8,
+        28,
+        29,
+        29
+      ]
+    },
+    {
+      "city": "tokyo",
+      "type": "private",
+      "n": 73,
+      "medianJPY": 47000,
+      "atMost": [
+        55,
+        72,
+        73,
+        73,
+        73,
+        73
+      ]
+    },
+    {
+      "city": "tokyo",
+      "type": "shared",
+      "n": 21,
+      "medianJPY": 34000,
+      "atMost": [
+        21,
+        21,
+        21,
+        21,
+        21,
+        21
+      ]
+    }
+  ]
+}

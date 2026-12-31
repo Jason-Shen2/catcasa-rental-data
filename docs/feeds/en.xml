@@ -9,8 +9,20 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T10:30:00Z</updated>
+  <updated>2026-12-31T17:02:54Z</updated>
   <category term="Housing" />
+  <entry xml:lang="en">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/</id>
+    <title>Rent in Japan after bills · Seven cities compared | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/japan-rent/" />
+    <updated>2026-12-31T17:02:54Z</updated>
+    <published>2026-12-31T17:02:54Z</published>
+    <summary>In Tokyo, 618 furnished apartments started at ¥80,000 a month or less. Set aside ¥10,000 for bills and the count falls to 228. The other 390 start above your rent limit of ¥70,000.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="en">
     <id>https://jason-shen2.github.io/catcasa-rental-data/read-rent/</id>
     <title>Read a Japanese rental ad. Does the rent include 共益費? | CatCasa</title>

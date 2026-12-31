@@ -9,8 +9,20 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T05:24:00Z</updated>
+  <updated>2026-12-31T17:02:54Z</updated>
   <category term="Habitação" />
+  <entry xml:lang="pt-PT">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/pt/</id>
+    <title>Arrendar no Japão · Quanto sobra para a renda depois das contas? | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/japan-rent/pt/" />
+    <updated>2026-12-31T17:02:54Z</updated>
+    <published>2026-12-31T17:02:54Z</published>
+    <summary>Em Kawasaki, 28 anúncios de apartamentos mobilados tinham uma renda inicial até 70 000 JPY por mês. Se reservar 10 000 JPY para outras despesas, pode gastar 60 000 JPY na renda. Ficam 13 anúncios, menos 15 do que antes.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="pt-PT">
     <id>https://jason-shen2.github.io/catcasa-rental-data/room-message/pt/</id>
     <title>Como pedir informações sobre um quarto em 12 línguas | CatCasa</title>

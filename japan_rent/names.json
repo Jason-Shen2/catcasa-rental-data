@@ -1,0 +1,51 @@
+{
+  "tokyo": {
+    "en": "Tokyo",
+    "ja": "東京",
+    "zh": "东京",
+    "zh-hant": "東京",
+    "ko": "도쿄"
+  },
+  "osaka": {
+    "en": "Osaka",
+    "ja": "大阪",
+    "zh": "大阪",
+    "zh-hant": "大阪",
+    "ko": "오사카"
+  },
+  "fukuoka": {
+    "en": "Fukuoka",
+    "ja": "福岡",
+    "zh": "福冈",
+    "zh-hant": "福岡",
+    "ko": "후쿠오카"
+  },
+  "yokohama": {
+    "en": "Yokohama",
+    "ja": "横浜",
+    "zh": "横滨",
+    "zh-hant": "橫濱",
+    "ko": "요코하마"
+  },
+  "kawasaki": {
+    "en": "Kawasaki",
+    "ja": "川崎",
+    "zh": "川崎",
+    "zh-hant": "川崎",
+    "ko": "가와사키"
+  },
+  "nagoya": {
+    "en": "Nagoya",
+    "ja": "名古屋",
+    "zh": "名古屋",
+    "zh-hant": "名古屋",
+    "ko": "나고야"
+  },
+  "ichikawa": {
+    "en": "Ichikawa",
+    "ja": "市川",
+    "zh": "市川",
+    "zh-hant": "市川",
+    "ko": "이치카와"
+  }
+}

@@ -9,8 +9,20 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T10:30:00Z</updated>
+  <updated>2026-12-31T17:02:54Z</updated>
   <category term="Hunian" />
+  <entry xml:lang="id">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/id/</id>
+    <title>Berapa sisa anggaran sewa di Jepang? Bandingkan 7 kota | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/japan-rent/id/" />
+    <updated>2026-12-31T17:02:54Z</updated>
+    <published>2026-12-31T17:02:54Z</published>
+    <summary>Di Ichikawa, 28 iklan apartemen berperabot menawarkan harga awal hingga 80.000 JPY per bulan. Jika 10.000 JPY disisihkan untuk tagihan lain, batas sewa menjadi 70.000 JPY. Tersisa 8 iklan, berkurang 20 dari semula.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="id">
     <id>https://jason-shen2.github.io/catcasa-rental-data/read-rent/id/</id>
     <title>Membaca iklan sewa Jepang dan arti 共益費, 込み serta 別途 | CatCasa</title>

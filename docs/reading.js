@@ -64,6 +64,7 @@
   // Search vocabulary only. The labels and links keep the source study's scope.
   const keywords = {
     "rent-deposit": "fianza deposito deposit kaution caução borg waarborgsom dépôt de garantie 敷金 押金 保証金 初期費用 租房入住费用 入住資金",
+    "japan-rent": "Japan JPY starting rent utilities service charge furnished apartment electric bill Japanische Miete 家賃 光熱費 共益費 家具付き 家具家電付き シェアハウス 月額 水电费 家具 租房 水電費 전기세 공과금 월세 giá thuê tiền điện nước कोठा भाडा किराया வாடகை කුලිය အိမ်ငှားခ",
     "room-message": "landlord message rental enquiry bedroom size room area colloquio proprietario messaggio stanza chambre propriétaire Vermieter Zimmeranfrage habitación mensaje senhorio quarto kamer verhuurder 询房 房东 询问 房東 詢問 問い合わせ 問合せ 内見 문의 pesan kamar",
     "first-pay": "salary payroll relocation reimbursement cash deposit transfer paycheck Umzug Gehalt prime déménagement nómina stipendio salário salaris 首薪 搬迁补助 薪水 周轉 初任給 給料 이사 월급 gaji",
     "minimum-stay": "minimum lease period duration Mietdauer durata minima aluguer estancia mínima bail séjour minimumduur Mindestmietdauer 最低租期 最短租期 最低契約期間 최소 임대 기간 masa sewa minimum",
@@ -77,6 +78,8 @@
     "erasmus-rent": "Erasmus grant stipend mobility stipendium ajuda 月租 补贴 助学金 交换生 奖学金",
     "studio-or-room": "studio room bedsit 私人房间 开间 单间 套房",
     "italy-stays": "vacation rentals Istat case vacanze 容量 旅遊住宿 床位 短租",
+    "read-rent": "Japanese reading furigana apartment advert utilities rent included service fee 日本租房广告 日语阅读 共益费 公益费 另付 假名 共益費 家賃 水道光熱費 ふりがな ひらがな 別途 込み 日本語 読解 日本租屋廣告 日語閱讀 管理費 房租 일본어 후리가나 월세 광고 공과금 관리비 membaca iklan sewa Jepang furigana",
+    "fle-logement": "FLE français A2 B1 annonce logement location jeux de rôle clés loyer corrigé fiche élève enseignant French role play rent lease worksheet PDF 法语租房 角色扮演",
     "mietvergleich": "Unterrichtsmaterial Arbeitsblatt Praktikum Mietrechner"
   }
   const rows = Array.from(list.children, node=>{
@@ -100,6 +103,7 @@
     if (!key) return href
     const r=areas[key]
     switch (codeOf(href)) {
+      case 'japan-rent':
       case 'room-message': return href+'#area='+key
       case 'rent-library': return href+'#rent='+[r.c,key,r.u].join('/')
       case 'rent-deposit': return href+'#area='+key+'&unit='+r.deposit
