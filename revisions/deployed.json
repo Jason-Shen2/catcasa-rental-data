@@ -1,8 +1,8 @@
 {
   "": {
     "date": "2026-12-31",
-    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
-    "sha256": "2f7bbb72971e7af7afa4686cfbda7ca5bb75609216babc02ca8ff63444df315f"
+    "revision": "6029b827dac862629647163ec205a95b45c35469",
+    "sha256": "4ac163327a931ca01f4f10b24a735919854426778c39e22b205f03b8b7569071"
   },
   "berlin-warmmiete.html": {
     "date": "2026-12-19",
@@ -83,6 +83,41 @@
     "date": "2026-12-29",
     "revision": "f3e14830982e41e9fa616ca0c092c8ffc96e56fa",
     "sha256": "c0db41973b9577fecda26221ceba3de0bd14c21fc90fde11dcf74bb46b266746"
+  },
+  "campus-rooms/": {
+    "date": "2026-12-31",
+    "revision": "6029b827dac862629647163ec205a95b45c35469",
+    "sha256": "dca5b21eade26372ec819e77830371a0aba266f0fc09160edab7539e9aa38dd2"
+  },
+  "campus-rooms/de/": {
+    "date": "2026-12-31",
+    "revision": "6029b827dac862629647163ec205a95b45c35469",
+    "sha256": "47de825452b2b64060f6380df09b9b6a564d09f494a99d88c5805a0ec29fad32"
+  },
+  "campus-rooms/es/": {
+    "date": "2026-12-31",
+    "revision": "6029b827dac862629647163ec205a95b45c35469",
+    "sha256": "b1b9f7f9e92343d1ce8adbb589d0fdb1fa5ee6b1aaa1e9e48e5130c8064cb3e2"
+  },
+  "campus-rooms/fr/": {
+    "date": "2026-12-31",
+    "revision": "6029b827dac862629647163ec205a95b45c35469",
+    "sha256": "de2095c1e7485c7b9e376aefd2f852dfe9fa8d471624e76480f64975bf9d73bd"
+  },
+  "campus-rooms/it/": {
+    "date": "2026-12-31",
+    "revision": "6029b827dac862629647163ec205a95b45c35469",
+    "sha256": "da9148b40ea5450991d33453bf358190f44c061f6f6012ff7a464cfb9d941788"
+  },
+  "campus-rooms/pt/": {
+    "date": "2026-12-31",
+    "revision": "6029b827dac862629647163ec205a95b45c35469",
+    "sha256": "24c8bfee15cde9a0accb7f6108a6e930765f985625a6c205315e23d58e485460"
+  },
+  "campus-rooms/zh/": {
+    "date": "2026-12-31",
+    "revision": "6029b827dac862629647163ec205a95b45c35469",
+    "sha256": "5bb29dc08f600a1c15521c563d79861ed28f134a8d838bbd9a11aebb10b51cdc"
   },
   "city-weights.html": {
     "date": "2026-12-19",
