@@ -71,6 +71,6 @@ def attach():
     head = body[:first]
     a = head.index('<section class="block" id="minimum-stay">')
     top = head[:a].replace('Browse by city ↓',f'Browse {len(places)} areas ↓')
-    top = top.replace('href="reading.css"','href="reading.css?v=2"').replace('src="reading.js"','src="reading.js?v=8"')
+    top = top.replace('href="reading.css"','href="reading.css?v=2"').replace('src="reading.js"','src="reading.js?v=9"')
     home.write_text(top+directory+'\n'+head[a:]+body[last:],encoding='utf-8')
     print('Reading directory',counts,'with',len(NAMES),'languages')

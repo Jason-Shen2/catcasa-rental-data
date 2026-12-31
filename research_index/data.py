@@ -102,6 +102,9 @@ def targets(places):
         areas[r['city_filter']]['exam'] = r['id']
     for k,v in istat(places).items():
         areas[k]['istat'] = v
+    for r in csvfile('lower-rent/by-area.csv'):
+        data = areas[r['area_id']]
+        data['lowerRent'] = typ([data.get('lowerRent',r['type']),r['type']])
     for r in csvfile('rent-deposit/pairs.csv'):
         data = areas[r['area_id']]
         data['deposit'] = typ([data.get('deposit',r['type']),r['type']])
@@ -132,7 +135,7 @@ def targets(places):
 
 def covers(areas):
     fields = {'minimum-stay':'minimum','rent-library':'u', 'term-budget':'u', 'exam-rent':'exam',
-              'italy-stays':'istat','rent-deposit':'deposit', 'studio-or-room':'both',
+              'italy-stays':'istat','rent-deposit':'deposit', 'lower-rent':'lowerRent', 'studio-or-room':'both',
               'campus-lines':'lines', 'semester-gaps':'gap', 'tokyo-lines':'rail',
               'rent-fit':'grant','erasmus-rent':'grant'}
     by_topic = {key:[k for k,r in areas.items() if field in r] for key,field in fields.items()}

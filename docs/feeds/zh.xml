@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T19:39:28Z</updated>
+  <updated>2026-12-31T21:44:45Z</updated>
   <category term="住房" />
+  <entry xml:lang="zh-Hans">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/lower-rent/zh/</id>
+    <title>月租低了，加上押金要多准备多少钱？ | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/lower-rent/zh/" />
+    <updated>2026-12-31T21:44:45Z</updated>
+    <published>2026-12-31T21:44:45Z</published>
+    <summary>CatCasa 在欧洲七国比较了 71,524 组房源。其中 21,160 组的低月租房源，按一个月租金加全额押金算，反而需要准备更多钱。</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="租房预算" />
+  </entry>
   <entry xml:lang="zh-Hans">
     <id>https://jason-shen2.github.io/catcasa-rental-data/semester-lab/zh/</id>
     <title>留学租房，一个学期要花多少钱？ | CatCasa</title>

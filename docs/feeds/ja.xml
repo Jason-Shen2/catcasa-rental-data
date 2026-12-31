@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T19:39:28Z</updated>
+  <updated>2026-12-31T21:44:45Z</updated>
   <category term="住まい" />
+  <entry xml:lang="ja">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/lower-rent/ja/</id>
+    <title>家賃が安い部屋でも、保証金を足すといくらになる？ | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/lower-rent/ja/" />
+    <updated>2026-12-31T21:44:45Z</updated>
+    <published>2026-12-31T21:44:45Z</published>
+    <summary>CatCasa が欧州7か国の募集広告を 71,524 組比較したところ、21,160 組では、家賃が安い方が家賃1か月分と保証金全額の合計は高くなりました。</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="家計管理" />
+  </entry>
   <entry xml:lang="ja">
     <id>https://jason-shen2.github.io/catcasa-rental-data/semester-lab/ja/</id>
     <title>留学中の家賃、1学期でいくらかかる？ | CatCasa</title>

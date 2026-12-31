@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://jason-shen2.github.io/catcasa-rental-data/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/</loc></url>
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/methods.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/explore.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/workbook.html</loc><lastmod>2026-12-19</lastmod></url>
@@ -228,4 +228,13 @@
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/semester-lab/pt/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/semester-lab/ja/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/keys-at-eight/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/lower-rent/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/lower-rent/zh/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/lower-rent/it/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/lower-rent/es/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/lower-rent/pt/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/lower-rent/fr/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/lower-rent/de/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/lower-rent/nl/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/lower-rent/ja/</loc></url>
 </urlset>

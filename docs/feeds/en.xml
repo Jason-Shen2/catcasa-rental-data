@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T20:18:11Z</updated>
+  <updated>2026-12-31T21:44:45Z</updated>
   <category term="Housing" />
+  <entry xml:lang="en">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/lower-rent/</id>
+    <title>When does a lower rent mean more cash for the deposit and first month? | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/lower-rent/" />
+    <updated>2026-12-31T21:44:45Z</updated>
+    <published>2026-12-31T21:44:45Z</published>
+    <summary>In 21,160 of 71,524 comparisons on CatCasa, the cheaper ad had a higher subtotal for one full month of rent plus the entire deposit. The comparison covers seven European countries.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Budgeting" />
+  </entry>
   <entry xml:lang="en">
     <id>https://jason-shen2.github.io/catcasa-rental-data/keys-at-eight/</id>
     <title>Student accommodation listening practice with answers | CatCasa</title>

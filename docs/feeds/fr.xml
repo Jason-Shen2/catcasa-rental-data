@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T19:39:28Z</updated>
+  <updated>2026-12-31T21:44:45Z</updated>
   <category term="Logement" />
+  <entry xml:lang="fr">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/lower-rent/fr/</id>
+    <title>Loyer plus bas, dépôt de garantie plus élevé. Quelle somme prévoir ? | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/lower-rent/fr/" />
+    <updated>2026-12-31T21:44:45Z</updated>
+    <published>2026-12-31T21:44:45Z</published>
+    <summary>CatCasa a comparé 71 524 paires d’annonces dans sept pays européens. Dans 21 160 cas, en ajoutant le dépôt de garantie à un mois de loyer, la somme était plus élevée pour le logement au loyer le plus bas.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Budget" />
+  </entry>
   <entry xml:lang="fr">
     <id>https://jason-shen2.github.io/catcasa-rental-data/semester-lab/fr/</id>
     <title>Quel budget logement pour un semestre ? | CatCasa</title>

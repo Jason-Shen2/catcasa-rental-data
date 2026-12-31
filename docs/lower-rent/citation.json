@@ -1,0 +1,23 @@
+[
+  {
+    "id": "catcasa-lower-rent-20261231",
+    "type": "dataset",
+    "title": "When does a lower rent mean more cash for the deposit and first month?",
+    "URL": "https://jason-shen2.github.io/catcasa-rental-data/lower-rent/",
+    "publisher": "CatCasa",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "author": [
+      {
+        "literal": "CatCasa"
+      }
+    ]
+  }
+]

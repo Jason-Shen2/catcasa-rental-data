@@ -4,6 +4,12 @@
 
 CatCasa publishes studies of asking rents, deposits and commuting options in seven European countries and Japan. The directory covers 206 search areas. Each study has its own date, eligibility rules and sample. One ad can describe a room in a building that has several ads.
 
+## When does a lower rent leave you needing more cash?
+
+[Compare two offers](https://jason-shen2.github.io/catcasa-rental-data/lower-rent/#compare) · [Look up an area](https://jason-shen2.github.io/catcasa-rental-data/lower-rent/#areas) · [Tables and methods](lower_rent/README.md)
+
+CatCasa compared 71,524 links to cheaper offers for which both deposits could be used. On 21,160 of them (29.6%), a full month of rent plus the entire deposit was higher at the lower rent. Across all eligible pairings for the same starting ads the share was 22.7%. The same ad can appear many times. These counts describe a website snapshot on 31 December 2026 and say nothing about a particular tenant’s payment schedule.
+
 ## Can you pick up the key after eight?
 
 [Listen to a student welcome talk](https://jason-shen2.github.io/catcasa-rental-data/keys-at-eight/) · [Print the ten questions and answer sheet](https://jason-shen2.github.io/catcasa-rental-data/keys-at-eight/collecting-your-keys.pdf)

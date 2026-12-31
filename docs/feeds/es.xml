@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T19:39:28Z</updated>
+  <updated>2026-12-31T21:44:45Z</updated>
   <category term="Vivienda" />
+  <entry xml:lang="es">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/lower-rent/es/</id>
+    <title>¿Baja el alquiler pero sube la suma con la fianza? | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/lower-rent/es/" />
+    <updated>2026-12-31T21:44:45Z</updated>
+    <published>2026-12-31T21:44:45Z</published>
+    <summary>En 21.160 de las 71.524 comparaciones de CatCasa en siete países europeos, al sumar una mensualidad y la fianza completa, el anuncio con el alquiler más bajo exigía una suma mayor.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Presupuesto" />
+  </entry>
   <entry xml:lang="es">
     <id>https://jason-shen2.github.io/catcasa-rental-data/semester-lab/es/</id>
     <title>¿Cuánto cuesta alquilar durante un semestre? | CatCasa</title>

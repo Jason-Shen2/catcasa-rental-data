@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T17:20:41Z</updated>
+  <updated>2026-12-31T21:44:45Z</updated>
   <category term="Wonen" />
+  <entry xml:lang="nl">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/lower-rent/nl/</id>
+    <title>Minder huur, meer waarborg. Hoeveel moet je voorzien? | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/lower-rent/nl/" />
+    <updated>2026-12-31T21:44:45Z</updated>
+    <published>2026-12-31T21:44:45Z</published>
+    <summary>CatCasa vergeleek 71.524 paren huuradvertenties in zeven Europese landen. In 21.160 gevallen lag de som van één maand huur en de volledige huurwaarborg hoger bij het aanbod met de lagere huurprijs.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Budgetteren" />
+  </entry>
   <entry xml:lang="nl">
     <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/nl/</id>
     <title>Huurprijzen per stad en woningtype | Cijfers van CatCasa</title>
