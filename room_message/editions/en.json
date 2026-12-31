@@ -1,0 +1,125 @@
+{
+  "title": "How to ask about a room for rent in another language",
+  "heading": "What should I ask before renting a room?",
+  "intro": "Write a first message to a landlord in 12 languages. Check the size of the bedroom, monthly bills and move-in costs. Read each question in your own language before you copy it.",
+  "uiLanguage": "Page language",
+  "destination": "Write to the landlord in",
+  "dates": "Add dates if you know them",
+  "arrival": "Move in",
+  "leaving": "Return keys",
+  "clearDates": "Clear dates",
+  "dateError": "Enter both dates. Return the keys after moving in, or clear the dates to continue.",
+  "choice": "What do you need to know?",
+  "hint": "Choose up to four questions. A short first message is easier to answer.",
+  "presets": [
+    "The room",
+    "Costs",
+    "Short term",
+    "Viewing"
+  ],
+  "reset": "Start over",
+  "message": "Your message",
+  "copy": "Copy message",
+  "copied": "Copied",
+  "fallback": "Select the text and copy it manually.",
+  "print": "Print",
+  "translation": "Check the meaning",
+  "sheet": "All 12 questions, side by side",
+  "privacy": "Only the message in the selected language is copied. Nothing is sent. Dates stay on this page. Check the listing and recipient before sharing personal details.",
+  "noJS": "You can copy this example and the questions below without JavaScript. Turn it on to change the language, questions or dates.",
+  "example": "How to read a reply",
+  "examNote": "Invented conversation and figures for practice. The university does not set these terms.",
+  "source": "Local reading",
+  "guideLabel": "Look for a room in Bologna",
+  "compareLabel": "Compare two offers",
+  "library": "Rental research",
+  "plan": "Example floor plan",
+  "bed": "Bedroom",
+  "home": "Entire flat",
+  "card": "Asking about a room",
+  "languages": [
+    "English",
+    "Simplified Chinese",
+    "Traditional Chinese",
+    "Italian",
+    "French",
+    "Spanish",
+    "Portuguese",
+    "German",
+    "Japanese",
+    "Dutch",
+    "Korean",
+    "Indonesian"
+  ],
+  "hello": "Hello, I’m interested in the room in your listing.",
+  "free": "Is it still available?",
+  "span": "Could I move in on {from} and return the keys on {to}?",
+  "thanks": "Thank you for your help.",
+  "situation": "Bologna · Is €480 the monthly total?",
+  "answer": "Il canone è di 480 euro. Le utenze sono a parte, circa 60 euro a testa al mese.",
+  "gloss": "The rent is €480. Utilities are separate, about €60 per person per month.",
+  "explain": "Budget about €540 per month for one person before any other fees. “A testa” means per person. The University of Bologna lists utilities separately in its room examples. Confirm how the bill is settled.",
+  "follow": "I 60 euro sono un acconto con conguaglio o una quota fissa?",
+  "followGloss": "Is the €60 an advance adjusted to actual bills or a fixed amount?",
+  "id": [
+    "en",
+    "English"
+  ],
+  "links": {
+    "target": "it",
+    "ref": "https://www.unibo.it/en/study/life-at-university-and-in-the-city/living-in-the-city/living-costs-in-bologna",
+    "institution": "Università di Bologna",
+    "guide": "https://catcasa.io/en/bologna",
+    "compare": "https://catcasa.io/en/guides/rent-comparison"
+  },
+  "questions": {
+    "area": [
+      "Bedroom size",
+      "How many square metres does the bedroom alone measure, excluding all shared areas?"
+    ],
+    "share": [
+      "Who shares what",
+      "Would I have the bedroom to myself? How many people share the bathroom and the kitchen?"
+    ],
+    "bills": [
+      "Monthly total",
+      "How much would I pay per month for my share, which bills are included and what costs extra?"
+    ],
+    "cap": [
+      "Utility limits",
+      "Are there caps on water, electricity or heating? How are extra charges split?"
+    ],
+    "first": [
+      "Move-in costs",
+      "How much is due at move-in? Please list rent, the deposit and any non-refundable fees separately."
+    ],
+    "return": [
+      "Deposit refund",
+      "When would the deposit be returned and what could be deducted?"
+    ],
+    "minimum": [
+      "Minimum stay",
+      "What is the shortest rental period and how much notice must I give before moving out?"
+    ],
+    "partial": [
+      "Partial months",
+      "If I move in or out mid-month, do I pay by the day or for the full month?"
+    ],
+    "handover": [
+      "Key collection",
+      "When can I collect the keys? Is there an extra fee for a late arrival?"
+    ],
+    "cleaning": [
+      "Exit costs",
+      "Is there a cleaning or check-out fee? Is it already in the quoted price?"
+    ],
+    "visit": [
+      "Viewing",
+      "Could I see this exact room and the shared spaces in person or on a live video call?"
+    ],
+    "contract": [
+      "Agreement",
+      "Could you send a draft rental agreement and tell me who would sign it with me?"
+    ]
+  }
+}

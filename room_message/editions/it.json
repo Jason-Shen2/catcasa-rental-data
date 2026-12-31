@@ -1,0 +1,125 @@
+{
+  "title": "Come scrivere a chi affitta una stanza in 12 lingue",
+  "heading": "Cosa chiedere nel primo messaggio per una stanza?",
+  "intro": "Prepara il testo nella lingua di chi affitta. Chiedi quanti metri quadrati misura la camera, quali spese sono incluse e quanto pagare all’ingresso. Hai 12 lingue e il testo italiano a fronte.",
+  "uiLanguage": "Lingua della pagina",
+  "destination": "Lingua del messaggio",
+  "dates": "Aggiungi le date se le conosci",
+  "arrival": "Ingresso",
+  "leaving": "Riconsegna delle chiavi",
+  "clearDates": "Cancella date",
+  "dateError": "Completa le due date. Le chiavi vanno riconsegnate dopo l’ingresso. In alternativa cancella le date.",
+  "choice": "Cosa vuoi sapere?",
+  "hint": "Scegli fino a quattro domande. Parti da quelle che influiscono di più sulla tua decisione.",
+  "presets": [
+    "La stanza",
+    "I costi",
+    "Soggiorno breve",
+    "Visita e contratto"
+  ],
+  "reset": "Ricomincia",
+  "message": "Il tuo messaggio",
+  "copy": "Copia messaggio",
+  "copied": "Copiato",
+  "fallback": "Seleziona il testo e copialo manualmente.",
+  "print": "Stampa",
+  "translation": "Testo in italiano",
+  "sheet": "Le 12 domande a fronte",
+  "privacy": "Copi solo il messaggio nella lingua scelta. La pagina non invia nulla e le date restano sul dispositivo. Verifica annuncio e destinatario prima di condividere dati personali.",
+  "noJS": "Anche senza JavaScript puoi copiare il modello e le domande qui sotto. Attivalo per scegliere lingua, domande e date.",
+  "example": "Come leggere la risposta",
+  "examNote": "Dialogo e cifre di fantasia. Le condizioni non provengono dall’istituto citato.",
+  "source": "Per approfondire",
+  "guideLabel": "Cerca una stanza a Parigi",
+  "compareLabel": "Confronta due offerte",
+  "library": "Ricerche sugli affitti",
+  "plan": "Pianta di esempio",
+  "bed": "Camera",
+  "home": "Intero alloggio",
+  "card": "Scrivere per una stanza",
+  "languages": [
+    "Inglese",
+    "Cinese semplificato",
+    "Cinese tradizionale",
+    "Italiano",
+    "Francese",
+    "Spagnolo",
+    "Portoghese",
+    "Tedesco",
+    "Giapponese",
+    "Olandese",
+    "Coreano",
+    "Indonesiano"
+  ],
+  "hello": "Buongiorno, mi interessa la stanza dell’annuncio.",
+  "free": "È ancora disponibile?",
+  "span": "Sarebbe possibile entrare il {from} e riconsegnare le chiavi il {to}?",
+  "thanks": "Grazie per la disponibilità.",
+  "situation": "Parigi · Cosa significa «CC» nell’annuncio?",
+  "answer": "La chambre est à 790 € CC. L’électricité et Internet sont à régler en plus.",
+  "gloss": "La stanza costa 790 € spese comprese. Elettricità e Internet sono da pagare a parte.",
+  "explain": "Campus France spiega la sigla CC, charges comprises. In questa offerta i 790 € non bastano per coprire le due voci escluse. Prima di confrontare le stanze, chiedi la quota mensile per persona.",
+  "follow": "À combien s’élèvent en moyenne l’électricité et Internet par personne et par mois ?",
+  "followGloss": "In media, quanto costano elettricità e Internet al mese a persona?",
+  "id": [
+    "it",
+    "Italiano"
+  ],
+  "links": {
+    "target": "fr",
+    "ref": "https://www.campusfrance.org/fr/logement-etudiant-en-France",
+    "institution": "Campus France",
+    "guide": "https://catcasa.io/it/paris",
+    "compare": "https://catcasa.io/it/guides/rent-comparison"
+  },
+  "questions": {
+    "area": [
+      "Superficie della camera",
+      "Quanti metri quadrati misura la sola camera, esclusi gli spazi comuni?"
+    ],
+    "share": [
+      "Spazi condivisi",
+      "La camera è a uso singolo? Quante persone usano il bagno e quante la cucina?"
+    ],
+    "bills": [
+      "Totale al mese",
+      "Quanto pagherei al mese a persona? Quali spese sono comprese e quali restano a parte?"
+    ],
+    "cap": [
+      "Limiti sui consumi",
+      "Ci sono soglie per acqua, luce o riscaldamento? Come si dividono gli eventuali extra?"
+    ],
+    "first": [
+      "Spese all’ingresso",
+      "Quanto dovrei versare per entrare? Potrebbe indicarmi separatamente canone, deposito cauzionale e spese non rimborsabili?"
+    ],
+    "return": [
+      "Restituzione del deposito",
+      "Quando viene restituito il deposito cauzionale e quali trattenute sono possibili?"
+    ],
+    "minimum": [
+      "Durata minima",
+      "Qual è la durata minima della locazione e con quanto preavviso devo comunicare che lascerò la stanza?"
+    ],
+    "partial": [
+      "Mesi parziali",
+      "Se entro o lascio la stanza a metà mese, pago i giorni effettivi o l’intero mese?"
+    ],
+    "handover": [
+      "Ritiro delle chiavi",
+      "In quali orari posso ritirare le chiavi? È previsto un supplemento se arrivo tardi?"
+    ],
+    "cleaning": [
+      "Spese all’uscita",
+      "Sono previste spese di pulizia o di fine soggiorno? Sono già nel prezzo indicato?"
+    ],
+    "visit": [
+      "Visita",
+      "Potrei vedere proprio questa camera e gli spazi comuni di persona o in videochiamata in diretta?"
+    ],
+    "contract": [
+      "Contratto",
+      "Potrebbe inviarmi una bozza del contratto e indicarmi chi lo firmerebbe con me?"
+    ]
+  }
+}

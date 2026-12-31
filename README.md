@@ -33,6 +33,12 @@ When citing a result, include CatCasa, the study title and date, the area key, h
 
 Choose a city and a language to open its rent table, deposits, university dates or transport comparisons where available. Sample dates and coverage vary by study. You can also follow a worked example in a [short rental video](https://catcasa.io/en/rent-atlas#rent-videos).
 
+## Is 64 m² the bedroom or the flat?
+
+[Ask about a room](https://jason-shen2.github.io/catcasa-rental-data/room-message/) · [用当地语言询房](https://jason-shen2.github.io/catcasa-rental-data/room-message/zh/) · [部屋の問い合わせ](https://jason-shen2.github.io/catcasa-rental-data/room-message/ja/)
+
+A room ad can give the size of the entire flat. Use the [bilingual phrasebook](room_message/README.md) to ask about the bedroom alone, who shares the bathroom and how monthly charges are split. Choose up to four questions and see the meaning before copying. The 12 language editions include worked replies with invented figures.
+
 ## Moving for work
 
 [Plan housing payments before your first paycheck](https://jason-shen2.github.io/catcasa-rental-data/first-pay/) · [首薪前的租房垫资](https://jason-shen2.github.io/catcasa-rental-data/first-pay/zh/) · [Method and tests](first_pay/README.md)

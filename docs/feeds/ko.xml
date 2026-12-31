@@ -9,8 +9,20 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-30T17:22:40Z</updated>
+  <updated>2026-12-31T05:24:00Z</updated>
   <category term="주거" />
+  <entry xml:lang="ko">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/room-message/ko/</id>
+    <title>해외에서 방을 구할 때 보내는 첫 문의 메시지 12개 언어 지원 | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-message/ko/" />
+    <updated>2026-12-31T05:24:00Z</updated>
+    <published>2026-12-31T05:24:00Z</published>
+    <summary>침실만의 면적과 매달 내는 비용, 입주할 때 필요한 금액을 물어보세요. 12개 언어 중 하나를 골라 메시지를 만들고 한국어로 뜻을 확인할 수 있습니다.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="ko">
     <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/ko/</id>
     <title>도시와 주거 유형별 월세 자료 | CatCasa</title>

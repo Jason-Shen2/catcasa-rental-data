@@ -9,8 +9,20 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-30T17:22:40Z</updated>
+  <updated>2026-12-31T05:24:00Z</updated>
   <category term="Abitare" />
+  <entry xml:lang="it">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/room-message/it/</id>
+    <title>Come scrivere a chi affitta una stanza in 12 lingue | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-message/it/" />
+    <updated>2026-12-31T05:24:00Z</updated>
+    <published>2026-12-31T05:24:00Z</published>
+    <summary>Prepara il testo nella lingua di chi affitta. Chiedi quanti metri quadrati misura la camera, quali spese sono incluse e quanto pagare all’ingresso. Hai 12 lingue e il testo italiano a fronte.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="it">
     <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/it/</id>
     <title>Dati sugli affitti per città e tipo di alloggio | CatCasa</title>

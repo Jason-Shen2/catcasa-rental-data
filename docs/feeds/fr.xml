@@ -9,8 +9,20 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-30T17:22:40Z</updated>
+  <updated>2026-12-31T05:24:00Z</updated>
   <category term="Logement" />
+  <entry xml:lang="fr">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/room-message/fr/</id>
+    <title>Quel message envoyer pour louer une chambre à l’étranger ? | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-message/fr/" />
+    <updated>2026-12-31T05:24:00Z</updated>
+    <published>2026-12-31T05:24:00Z</published>
+    <summary>Préparez un premier message dans l’une des 12 langues. Demandez la surface de la chambre, le détail des charges et la somme à verser à l’entrée. Relisez chaque question en français.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="fr">
     <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/fr/</id>
     <title>Loyers par ville et par type de logement | Données CatCasa</title>

@@ -5,7 +5,103 @@
 <link href="https://jason-shen2.github.io/catcasa-rental-data/studies.xml" rel="self" type="application/atom+xml"/>
 <link href="https://jason-shen2.github.io/catcasa-rental-data/" rel="alternate" type="text/html"/>
 <author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
-<updated>2026-12-30T17:22:40Z</updated>
+<updated>2026-12-31T05:24:00Z</updated>
+<entry xml:lang="en">
+<id>https://jason-shen2.github.io/catcasa-rental-data/room-message/</id>
+<title>How to ask about a room for rent in another language | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-message/"/>
+<updated>2026-12-31T05:24:00Z</updated>
+<published>2026-12-31T05:24:00Z</published>
+<summary>Write a first message to a landlord in 12 languages. Check the size of the bedroom, monthly bills and move-in costs. Read each question in your own language before you copy it.</summary>
+</entry>
+<entry xml:lang="zh-Hans">
+<id>https://jason-shen2.github.io/catcasa-rental-data/room-message/zh/</id>
+<title>海外租房怎么给房东发消息？12 种语言的询房模板 | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-message/zh/"/>
+<updated>2026-12-31T05:24:00Z</updated>
+<published>2026-12-31T05:24:00Z</published>
+<summary>选好房东使用的语言，问清卧室独用面积、每月杂费和入住要付多少钱。支持 12 种语言，复制前可以逐句对照中文。</summary>
+</entry>
+<entry xml:lang="zh-Hant">
+<id>https://jason-shen2.github.io/catcasa-rental-data/room-message/zh-hant/</id>
+<title>海外租屋怎麼聯絡房東？12 種語言的詢問範本 | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-message/zh-hant/"/>
+<updated>2026-12-31T05:24:00Z</updated>
+<published>2026-12-31T05:24:00Z</published>
+<summary>選擇房東使用的語言，問清楚房間面積、水電費和入住前要繳的款項。支援 12 種語言，複製前可逐句對照中文。</summary>
+</entry>
+<entry xml:lang="it">
+<id>https://jason-shen2.github.io/catcasa-rental-data/room-message/it/</id>
+<title>Come scrivere a chi affitta una stanza in 12 lingue | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-message/it/"/>
+<updated>2026-12-31T05:24:00Z</updated>
+<published>2026-12-31T05:24:00Z</published>
+<summary>Prepara il testo nella lingua di chi affitta. Chiedi quanti metri quadrati misura la camera, quali spese sono incluse e quanto pagare all’ingresso. Hai 12 lingue e il testo italiano a fronte.</summary>
+</entry>
+<entry xml:lang="fr">
+<id>https://jason-shen2.github.io/catcasa-rental-data/room-message/fr/</id>
+<title>Quel message envoyer pour louer une chambre à l’étranger ? | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-message/fr/"/>
+<updated>2026-12-31T05:24:00Z</updated>
+<published>2026-12-31T05:24:00Z</published>
+<summary>Préparez un premier message dans l’une des 12 langues. Demandez la surface de la chambre, le détail des charges et la somme à verser à l’entrée. Relisez chaque question en français.</summary>
+</entry>
+<entry xml:lang="es">
+<id>https://jason-shen2.github.io/catcasa-rental-data/room-message/es/</id>
+<title>Cómo escribir para alquilar una habitación en 12 idiomas | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-message/es/"/>
+<updated>2026-12-31T05:24:00Z</updated>
+<published>2026-12-31T05:24:00Z</published>
+<summary>Prepara un primer mensaje para saber cuánto mide la habitación, qué gastos incluye la renta y cuánto pagas al entrar. Elige entre 12 idiomas y comprueba el texto en español.</summary>
+</entry>
+<entry xml:lang="pt-PT">
+<id>https://jason-shen2.github.io/catcasa-rental-data/room-message/pt/</id>
+<title>Como pedir informações sobre um quarto em 12 línguas | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-message/pt/"/>
+<updated>2026-12-31T05:24:00Z</updated>
+<published>2026-12-31T05:24:00Z</published>
+<summary>Prepare uma primeira mensagem para confirmar a área do quarto, as despesas mensais e o valor a pagar à entrada. Escolha uma de 12 línguas e confira o texto em português.</summary>
+</entry>
+<entry xml:lang="de">
+<id>https://jason-shen2.github.io/catcasa-rental-data/room-message/de/</id>
+<title>Ein Zimmer anfragen in 12 Sprachen mit Übersetzung | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-message/de/"/>
+<updated>2026-12-31T05:24:00Z</updated>
+<published>2026-12-31T05:24:00Z</published>
+<summary>Frage nach der reinen Zimmerfläche, den monatlichen Nebenkosten und den Zahlungen zum Einzug. Wähle aus 12 Sprachen und lies jede Frage auf Deutsch nach.</summary>
+</entry>
+<entry xml:lang="ja">
+<id>https://jason-shen2.github.io/catcasa-rental-data/room-message/ja/</id>
+<title>海外の部屋探しで使える問い合わせ例文を12言語で作成 | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-message/ja/"/>
+<updated>2026-12-31T05:24:00Z</updated>
+<published>2026-12-31T05:24:00Z</published>
+<summary>部屋だけの広さ、毎月の支払い、入居時の費用をまとめて質問できます。12言語から相手に合わせて選び、送る前に日本語で意味を確認しましょう。</summary>
+</entry>
+<entry xml:lang="nl">
+<id>https://jason-shen2.github.io/catcasa-rental-data/room-message/nl/</id>
+<title>Een eerste bericht over een huurkamer in 12 talen | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-message/nl/"/>
+<updated>2026-12-31T05:24:00Z</updated>
+<published>2026-12-31T05:24:00Z</published>
+<summary>Schrijf een eerste bericht in een van de 12 talen. Vraag naar de grootte van je eigen kamer, de maandlasten en de kosten bij aankomst. Lees de tekst eerst in het Nederlands na.</summary>
+</entry>
+<entry xml:lang="ko">
+<id>https://jason-shen2.github.io/catcasa-rental-data/room-message/ko/</id>
+<title>해외에서 방을 구할 때 보내는 첫 문의 메시지 12개 언어 지원 | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-message/ko/"/>
+<updated>2026-12-31T05:24:00Z</updated>
+<published>2026-12-31T05:24:00Z</published>
+<summary>침실만의 면적과 매달 내는 비용, 입주할 때 필요한 금액을 물어보세요. 12개 언어 중 하나를 골라 메시지를 만들고 한국어로 뜻을 확인할 수 있습니다.</summary>
+</entry>
+<entry xml:lang="id">
+<id>https://jason-shen2.github.io/catcasa-rental-data/room-message/id/</id>
+<title>Contoh pesan untuk menanyakan kamar sewa dalam 12 bahasa | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-message/id/"/>
+<updated>2026-12-31T05:24:00Z</updated>
+<published>2026-12-31T05:24:00Z</published>
+<summary>Buat pesan pertama untuk menanyakan luas kamar pribadi, tagihan bulanan dan biaya awal. Pilih satu dari 12 bahasa lalu periksa artinya dalam bahasa Indonesia.</summary>
+</entry>
 <entry xml:lang="en">
 <id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/</id>
 <title>Moving costs before your first paycheck | CatCasa</title>

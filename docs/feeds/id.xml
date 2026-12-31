@@ -9,8 +9,20 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-30T17:22:40Z</updated>
+  <updated>2026-12-31T05:24:00Z</updated>
   <category term="Hunian" />
+  <entry xml:lang="id">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/room-message/id/</id>
+    <title>Contoh pesan untuk menanyakan kamar sewa dalam 12 bahasa | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-message/id/" />
+    <updated>2026-12-31T05:24:00Z</updated>
+    <published>2026-12-31T05:24:00Z</published>
+    <summary>Buat pesan pertama untuk menanyakan luas kamar pribadi, tagihan bulanan dan biaya awal. Pilih satu dari 12 bahasa lalu periksa artinya dalam bahasa Indonesia.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="id">
     <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/id/</id>
     <title>Data sewa menurut kota dan jenis hunian | CatCasa</title>

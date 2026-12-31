@@ -9,8 +9,20 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-30T17:22:40Z</updated>
+  <updated>2026-12-31T05:24:00Z</updated>
   <category term="住まい" />
+  <entry xml:lang="ja">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/room-message/ja/</id>
+    <title>海外の部屋探しで使える問い合わせ例文を12言語で作成 | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-message/ja/" />
+    <updated>2026-12-31T05:24:00Z</updated>
+    <published>2026-12-31T05:24:00Z</published>
+    <summary>部屋だけの広さ、毎月の支払い、入居時の費用をまとめて質問できます。12言語から相手に合わせて選び、送る前に日本語で意味を確認しましょう。</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="ja">
     <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/ja/</id>
     <title>都市・住まいのタイプ別の家賃データ｜CatCasa</title>

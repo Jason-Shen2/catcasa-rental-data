@@ -9,8 +9,20 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-30T17:22:40Z</updated>
+  <updated>2026-12-31T05:24:00Z</updated>
   <category term="Habitação" />
+  <entry xml:lang="pt-PT">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/room-message/pt/</id>
+    <title>Como pedir informações sobre um quarto em 12 línguas | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-message/pt/" />
+    <updated>2026-12-31T05:24:00Z</updated>
+    <published>2026-12-31T05:24:00Z</published>
+    <summary>Prepare uma primeira mensagem para confirmar a área do quarto, as despesas mensais e o valor a pagar à entrada. Escolha uma de 12 línguas e confira o texto em português.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="pt-PT">
     <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/pt/</id>
     <title>Rendas por cidade e tipo de alojamento | Dados da CatCasa</title>

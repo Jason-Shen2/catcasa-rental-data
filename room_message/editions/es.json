@@ -1,0 +1,125 @@
+{
+  "title": "Cómo escribir para alquilar una habitación en 12 idiomas",
+  "heading": "¿Qué le pregunto a quien alquila la habitación?",
+  "intro": "Prepara un primer mensaje para saber cuánto mide la habitación, qué gastos incluye la renta y cuánto pagas al entrar. Elige entre 12 idiomas y comprueba el texto en español.",
+  "uiLanguage": "Idioma de la página",
+  "destination": "Idioma del mensaje",
+  "dates": "Añade las fechas si ya las sabes",
+  "arrival": "Entrada",
+  "leaving": "Devolución de llaves",
+  "clearDates": "Borrar fechas",
+  "dateError": "Indica las dos fechas. La devolución de llaves debe ser posterior a la entrada. También puedes borrar las fechas.",
+  "choice": "¿Qué necesitas saber?",
+  "hint": "Elige hasta cuatro preguntas. Empieza por las que más influyen en tu decisión.",
+  "presets": [
+    "La habitación",
+    "Gastos",
+    "Estancia corta",
+    "Visita y contrato"
+  ],
+  "reset": "Empezar de nuevo",
+  "message": "Tu mensaje",
+  "copy": "Copiar mensaje",
+  "copied": "Mensaje copiado",
+  "fallback": "Selecciona el texto y cópialo manualmente.",
+  "print": "Imprimir",
+  "translation": "Texto en español",
+  "sheet": "Las 12 preguntas en ambos idiomas",
+  "privacy": "Solo se copia el mensaje en el idioma elegido. La página no envía nada y las fechas se quedan en tu dispositivo. Verifica el anuncio y el destinatario antes de compartir datos personales.",
+  "noJS": "Sin JavaScript puedes copiar el modelo y las preguntas de abajo. Actívalo para cambiar el idioma, las preguntas o las fechas.",
+  "example": "Cómo interpretar la respuesta",
+  "examNote": "Conversación y cifras ficticias para practicar. Estas condiciones no proceden de la institución citada.",
+  "source": "Información local",
+  "guideLabel": "Buscar habitación en Lisboa",
+  "compareLabel": "Comparar dos ofertas",
+  "library": "Estudios sobre alquileres",
+  "plan": "Ejemplo de plano",
+  "bed": "Habitación",
+  "home": "Piso completo",
+  "card": "Preguntar por una habitación",
+  "languages": [
+    "Inglés",
+    "Chino simplificado",
+    "Chino tradicional",
+    "Italiano",
+    "Francés",
+    "Español",
+    "Portugués",
+    "Alemán",
+    "Japonés",
+    "Neerlandés",
+    "Coreano",
+    "Indonesio"
+  ],
+  "hello": "Hola, me interesa la habitación del anuncio.",
+  "free": "¿Sigue disponible?",
+  "span": "¿Sería posible entrar el {from} y devolver las llaves el {to}?",
+  "thanks": "Muchas gracias por su ayuda.",
+  "situation": "Lisboa · ¿Se puede usar toda la vivienda?",
+  "answer": "O quarto custa 520 € com despesas incluídas. Pode usar a cozinha, mas a sala é de uso privado.",
+  "gloss": "La habitación cuesta 520 € con gastos incluidos. Se puede usar la cocina, pero el salón es privado.",
+  "explain": "La Facultad de Ciencias de la Universidad de Lisboa recomienda comprobar tanto los gastos como el acceso a las distintas zonas del piso. En este caso, si necesitas un sitio para estudiar fuera del dormitorio, aún falta una respuesta.",
+  "follow": "Há alguma zona comum onde possa estudar à noite?",
+  "followGloss": "¿Hay alguna zona común donde pueda estudiar por la noche?",
+  "id": [
+    "es",
+    "Español"
+  ],
+  "links": {
+    "target": "pt",
+    "ref": "https://ciencias.ulisboa.pt/estudante-internacional/ciencias-incoming/alojamento",
+    "institution": "Faculdade de Ciências da Universidade de Lisboa",
+    "guide": "https://catcasa.io/pt/lisbon",
+    "compare": "https://catcasa.io/es/guides/rent-comparison"
+  },
+  "questions": {
+    "area": [
+      "Metros de la habitación",
+      "¿Cuántos metros cuadrados tiene la habitación sin contar las zonas comunes?"
+    ],
+    "share": [
+      "Zonas compartidas",
+      "¿La habitación sería solo para mí? ¿Cuántas personas comparten el baño y cuántas la cocina?"
+    ],
+    "bills": [
+      "Total mensual",
+      "¿Cuánto pagaría al mes por mi parte? ¿Qué gastos se incluyen y cuáles se pagan aparte?"
+    ],
+    "cap": [
+      "Límites de consumo",
+      "¿Hay un límite para el agua, la luz o la calefacción? ¿Cómo se reparte lo que exceda ese límite?"
+    ],
+    "first": [
+      "Pago al entrar",
+      "¿Cuánto tendría que pagar al entrar? ¿Podría separar el alquiler, la fianza y los gastos no reembolsables?"
+    ],
+    "return": [
+      "Devolución de la fianza",
+      "¿Cuándo se devuelve la fianza y por qué conceptos se podría descontar dinero?"
+    ],
+    "minimum": [
+      "Estancia mínima",
+      "¿Cuál es el periodo mínimo de alquiler y con cuánta antelación debo avisar antes de irme?"
+    ],
+    "partial": [
+      "Meses incompletos",
+      "Si entro o me voy a mitad de mes, ¿se cobra por días o por el mes completo?"
+    ],
+    "handover": [
+      "Recogida de llaves",
+      "¿En qué horario se pueden recoger las llaves? ¿Hay un suplemento por llegar tarde?"
+    ],
+    "cleaning": [
+      "Gastos de salida",
+      "¿Hay gastos de limpieza o de salida? ¿Están incluidos en el precio anunciado?"
+    ],
+    "visit": [
+      "Visita",
+      "¿Podría ver esta habitación en concreto y las zonas comunes en persona o por videollamada en directo?"
+    ],
+    "contract": [
+      "Contrato",
+      "¿Podría enviarme un borrador del contrato y decirme quién lo firmaría conmigo?"
+    ]
+  }
+}

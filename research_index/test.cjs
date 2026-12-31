@@ -30,11 +30,11 @@ const meta=JSON.parse(el('meta').textContent)
 const links=new Set(),examples=new Map()
 const stats={areas:option('city').length-1,languages:option('lang').length-1,rows:rows.length}
 const canonical=u=>new URL(u,site).href.split(/[?#]/)[0]
-assert.deepEqual(stats,{areas:201,languages:12,rows:65})
+assert.deepEqual(stats,{areas:201,languages:12,rows:66})
 assert.equal(el('filters').hidden,true)
-assert.equal(show().length,65)
+assert.equal(show().length,66)
 assert.equal(all(el('list'),'li[data-kind=film] [data-code]').length,24)
-assert.equal(all(el('list'),'li[data-kind=tool] [data-code]').length,106)
+assert.equal(all(el('list'),'li[data-kind=tool] [data-code]').length,118)
 for(const n of rows){
   const urls=all(n,'[data-code]')
   assert.ok(urls.length>0)
@@ -94,6 +94,7 @@ for(const tag of languages){
         const u=new URL(href)
         const q=new URLSearchParams(u.hash.slice(1))
         switch(key(n)){
+          case 'room-message':assert.equal(q.get('area'),area);break
           case 'rent-library': assert.equal(q.get('rent'),[r.c,area,r.u].join('/'));break
           case 'term-budget':
             assert.equal(q.get('a'),area)
@@ -162,11 +163,18 @@ assert.equal(show().length,0)
 assert.equal(el('share').hidden,true)
 assert.doesNotMatch(w.location.href+el('url').value,/private|unknown/)
 el('clear').click()
-assert.equal(show().length,65)
+assert.equal(show().length,66)
 assert.equal(w.document.activeElement,el('city'))
 for (const query of ['payroll','首薪','umzug','gaji','월급']) {
   active('keywords',query,'input')
   assert.ok(show().some(n=>key(n)==='first-pay'),query)
+  el('clear').click()
+}
+for (const [query,area] of [['Vienna landlord','vienna'],['米兰房东','milan'],['東京内見','tokyo'],['Berlin Zimmeranfrage','berlin']]) {
+  active('keywords',query,'input')
+  const row=show().find(n=>key(n)==='room-message')
+  assert.ok(row,query)
+  assert.ok(row.querySelector('h3 a').href.endsWith('#area='+area))
   el('clear').click()
 }
 w.close()
@@ -199,6 +207,12 @@ if(!process.argv.includes('--directory-only')) {
      }
      const check=(id,value)=>assert.equal(get(id).value,value,href+' · '+id)
      if (kind==='term-budget')for(const id of ['a','b','fx','unit','ma','mb','w'])check(id,params.get(id))
+     if (kind==='room-message'){
+       const lang={IT:'it',DE:'de',AT:'de',PT:'pt',FR:'fr',BE:'fr',JP:'ja',ES:'es'}[meta.areas[area].c]
+       check('to',lang)
+       assert.equal(get('area').hidden,false)
+       assert.ok(get('area').href.endsWith('/'+area))
+     }
      if (kind==='rent-library')check('area-select',area)
      if (kind==='rent-deposit'||kind==='erasmus-rent'){
         check('area',area);check('unit',params.get('unit'))
@@ -214,7 +228,7 @@ if(!process.argv.includes('--directory-only')) {
    } finally {doc.close()}
  }
  stats.activated=verified
- if(!process.argv.includes('--fast'))assert.equal(verified,93)
+ if(!process.argv.includes('--fast'))assert.equal(verified,105)
 }
 assert.deepEqual(errors,[])
 console.log(JSON.stringify(stats,null,2))

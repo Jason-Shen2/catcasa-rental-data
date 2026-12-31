@@ -1,0 +1,125 @@
+{
+  "title": "Contoh pesan untuk menanyakan kamar sewa dalam 12 bahasa",
+  "heading": "Apa yang perlu ditanyakan sebelum menyewa kamar?",
+  "intro": "Buat pesan pertama untuk menanyakan luas kamar pribadi, tagihan bulanan dan biaya awal. Pilih satu dari 12 bahasa lalu periksa artinya dalam bahasa Indonesia.",
+  "uiLanguage": "Bahasa halaman",
+  "destination": "Bahasa pesan",
+  "dates": "Tambahkan tanggal jika sudah pasti",
+  "arrival": "Mulai menempati kamar",
+  "leaving": "Pengembalian kunci",
+  "clearDates": "Hapus tanggal",
+  "dateError": "Isi kedua tanggal. Tanggal pengembalian kunci harus setelah tanggal masuk. Anda juga dapat menghapus keduanya.",
+  "choice": "Apa yang ingin Anda tanyakan?",
+  "hint": "Pilih maksimal empat pertanyaan. Dahulukan hal yang paling menentukan pilihan Anda.",
+  "presets": [
+    "Kamar",
+    "Biaya",
+    "Sewa singkat",
+    "Kunjungan dan kontrak"
+  ],
+  "reset": "Mulai lagi",
+  "message": "Pesan Anda",
+  "copy": "Salin pesan",
+  "copied": "Pesan disalin",
+  "fallback": "Pilih teks lalu salin secara manual.",
+  "print": "Cetak",
+  "translation": "Arti dalam bahasa Indonesia",
+  "sheet": "Bandingkan 12 pertanyaan dalam dua bahasa",
+  "privacy": "Hanya pesan dalam bahasa pilihan yang disalin. Halaman ini tidak mengirim pesan atau mengunggah tanggal. Periksa iklan dan penerimanya sebelum berbagi data pribadi.",
+  "noJS": "Tanpa JavaScript, Anda tetap bisa menyalin contoh dan pertanyaan di bawah. Aktifkan JavaScript untuk mengganti bahasa, pertanyaan atau tanggal.",
+  "example": "Memahami balasan",
+  "examNote": "Percakapan dan angka ini hanya contoh untuk latihan. Ketentuannya bukan dari lembaga yang disebutkan.",
+  "source": "Bacaan setempat",
+  "guideLabel": "Cari kamar di Wina",
+  "compareLabel": "Bandingkan dua penawaran",
+  "library": "Riset harga sewa",
+  "plan": "Contoh denah",
+  "bed": "Kamar tidur",
+  "home": "Seluruh unit",
+  "card": "Menanyakan kamar sewa",
+  "languages": [
+    "Bahasa Inggris",
+    "Bahasa Tionghoa (aksara sederhana)",
+    "Bahasa Tionghoa (aksara tradisional)",
+    "Bahasa Italia",
+    "Bahasa Prancis",
+    "Bahasa Spanyol",
+    "Bahasa Portugis",
+    "Bahasa Jerman",
+    "Bahasa Jepang",
+    "Bahasa Belanda",
+    "Bahasa Korea",
+    "Bahasa Indonesia"
+  ],
+  "hello": "Halo, saya tertarik dengan kamar yang diiklankan.",
+  "free": "Apakah kamar ini masih tersedia?",
+  "span": "Apakah saya bisa mulai menempati kamar pada {from} dan mengembalikan kunci pada {to}?",
+  "thanks": "Terima kasih atas bantuannya.",
+  "situation": "Wina · Arti fasilitas bersama di iklan kamar",
+  "answer": "Sie haben ein Einzelzimmer. Bad und Küche teilen Sie mit einer weiteren Person.",
+  "gloss": "Anda mendapat kamar untuk satu orang. Kamar mandi dan dapur dipakai bersama satu orang lain.",
+  "explain": "Berarti ada dua pengguna kamar mandi, termasuk Anda. Dalam deskripsi akomodasi OeAD di Sechshauser Straße, perhatikan keterangan fasilitas bersama seperti geteiltes Bad. Tanyakan juga peralatan yang dipakai bersama.",
+  "follow": "Gibt es im gemeinsamen Kühlschrank ein eigenes Fach für mich?",
+  "followGloss": "Apakah ada rak khusus untuk saya di kulkas bersama?",
+  "id": [
+    "id",
+    "Bahasa Indonesia"
+  ],
+  "links": {
+    "target": "de",
+    "ref": "https://www.oeadstudenthousing.at/de/unterkuenfte/wien/oead-gaestehaus-sechshauser-strasse/",
+    "institution": "OeAD student housing · Sechshauser Straße",
+    "guide": "https://catcasa.io/en/vienna",
+    "compare": "https://catcasa.io/en/guides/rent-comparison"
+  },
+  "questions": {
+    "area": [
+      "Luas kamar",
+      "Berapa meter persegi luas kamar tidur saja tanpa area bersama?"
+    ],
+    "share": [
+      "Fasilitas bersama",
+      "Apakah kamar tidur hanya untuk saya? Berapa orang yang menggunakan kamar mandi dan berapa yang menggunakan dapur?"
+    ],
+    "bills": [
+      "Total per bulan",
+      "Berapa total yang harus saya bayar per bulan untuk bagian saya? Tagihan apa yang sudah termasuk dan apa yang dibayar terpisah?"
+    ],
+    "cap": [
+      "Batas pemakaian",
+      "Apakah pemakaian air, listrik atau pemanas dibatasi? Bagaimana biaya kelebihannya dibagi?"
+    ],
+    "first": [
+      "Biaya awal",
+      "Berapa yang harus dibayar saat masuk? Mohon rincian uang sewa, deposit dan biaya yang tidak dapat dikembalikan."
+    ],
+    "return": [
+      "Pengembalian deposit",
+      "Kapan deposit dikembalikan dan biaya apa saja yang bisa dipotong?"
+    ],
+    "minimum": [
+      "Masa sewa minimum",
+      "Berapa lama masa sewa minimal dan berapa lama sebelumnya saya harus memberi tahu jika ingin pindah?"
+    ],
+    "partial": [
+      "Sebagian bulan",
+      "Jika saya masuk atau keluar di pertengahan bulan, apakah sewa dihitung per hari atau sebulan penuh?"
+    ],
+    "handover": [
+      "Pengambilan kunci",
+      "Jam berapa saya bisa mengambil kunci? Apakah ada biaya tambahan jika saya datang terlambat?"
+    ],
+    "cleaning": [
+      "Biaya saat keluar",
+      "Apakah ada biaya kebersihan atau biaya saat keluar? Apakah sudah termasuk dalam harga yang ditawarkan?"
+    ],
+    "visit": [
+      "Melihat kamar",
+      "Bolehkah saya melihat langsung kamar yang ditawarkan dan area bersama, baik di lokasi maupun lewat panggilan video langsung?"
+    ],
+    "contract": [
+      "Perjanjian",
+      "Bolehkah saya meminta draf perjanjian sewa dan mengetahui siapa yang akan menandatanganinya bersama saya?"
+    ]
+  }
+}

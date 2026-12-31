@@ -1,0 +1,125 @@
+{
+  "title": "Quel message envoyer pour louer une chambre à l’étranger ?",
+  "heading": "Comment écrire pour une chambre à louer ?",
+  "intro": "Préparez un premier message dans l’une des 12 langues. Demandez la surface de la chambre, le détail des charges et la somme à verser à l’entrée. Relisez chaque question en français.",
+  "uiLanguage": "Langue de la page",
+  "destination": "Langue du message",
+  "dates": "Ajoutez les dates si vous les connaissez",
+  "arrival": "Entrée",
+  "leaving": "Remise des clés au départ",
+  "clearDates": "Effacer les dates",
+  "dateError": "Indiquez les deux dates. La remise des clés au départ doit suivre l’entrée. Vous pouvez aussi effacer les dates.",
+  "choice": "Que souhaitez-vous savoir ?",
+  "hint": "Choisissez quatre questions au maximum. Commencez par celles qui guideront votre choix.",
+  "presets": [
+    "La chambre",
+    "Les frais",
+    "Court séjour",
+    "Visite et bail"
+  ],
+  "reset": "Recommencer",
+  "message": "Votre message",
+  "copy": "Copier le message",
+  "copied": "Message copié",
+  "fallback": "Sélectionnez le texte et copiez-le vous-même.",
+  "print": "Imprimer",
+  "translation": "Version française",
+  "sheet": "Les 12 questions en regard",
+  "privacy": "Seul le message dans la langue choisie est copié. Rien n’est envoyé. Les dates restent sur votre appareil. Vérifiez l’annonce et le destinataire avant de transmettre des informations personnelles.",
+  "noJS": "Sans JavaScript, vous pouvez copier le modèle et les questions ci-dessous. Activez-le pour changer la langue, les questions ou les dates.",
+  "example": "Comprendre la réponse",
+  "examNote": "Dialogue et montants fictifs. Ces conditions ne viennent pas de l’organisme cité.",
+  "source": "Pour aller plus loin",
+  "guideLabel": "Chercher une chambre à Vienne",
+  "compareLabel": "Comparer deux offres",
+  "library": "Études sur les loyers",
+  "plan": "Exemple de plan",
+  "bed": "Chambre",
+  "home": "Logement entier",
+  "card": "Écrire pour une chambre",
+  "languages": [
+    "Anglais",
+    "Chinois simplifié",
+    "Chinois traditionnel",
+    "Italien",
+    "Français",
+    "Espagnol",
+    "Portugais",
+    "Allemand",
+    "Japonais",
+    "Néerlandais",
+    "Coréen",
+    "Indonésien"
+  ],
+  "hello": "Bonjour, je vous contacte au sujet de la chambre que vous proposez.",
+  "free": "Est-elle toujours disponible ?",
+  "span": "Serait-il possible d’emménager le {from} et de vous rendre les clés le {to} ?",
+  "thanks": "Merci d’avance pour votre réponse.",
+  "situation": "Vienne · L’électricité est-elle comprise sans limite ?",
+  "answer": "Strom ist bis 35 Euro im Monat enthalten. Den Mehrverbrauch berechnen wir extra.",
+  "gloss": "L’électricité est comprise jusqu’à 35 € par mois. Le dépassement est facturé en plus.",
+  "explain": "Pour une facture individuelle de 49 €, prévoyez 14 € de plus. La résidence Sonnenallee de l’OeAD indique les services compris. Pour une autre offre, demandez si le plafond concerne une personne ou tout le logement.",
+  "follow": "Gilt die Grenze von 35 Euro pro Person oder für die ganze Wohnung?",
+  "followGloss": "Le plafond de 35 € vaut-il pour chaque personne ou pour tout l’appartement ?",
+  "id": [
+    "fr",
+    "Français"
+  ],
+  "links": {
+    "target": "de",
+    "ref": "https://www.oeadstudenthousing.at/en/accommodation/vienna/sonnenallee/",
+    "institution": "OeAD student housing · Sonnenallee",
+    "guide": "https://catcasa.io/fr/vienna",
+    "compare": "https://catcasa.io/fr/guides/rent-comparison"
+  },
+  "questions": {
+    "area": [
+      "Surface de la chambre",
+      "Quelle est la superficie de la chambre seule, en mètres carrés, sans les parties communes ?"
+    ],
+    "share": [
+      "Espaces partagés",
+      "La chambre serait-elle pour moi uniquement ? À combien partage-t-on la salle de bains et la cuisine ?"
+    ],
+    "bills": [
+      "Total par mois",
+      "Combien devrais-je payer par mois pour ma part ? Quelles charges sont comprises et que faut-il ajouter ?"
+    ],
+    "cap": [
+      "Plafonds",
+      "Y a-t-il un plafond pour l’eau, l’électricité ou le chauffage ? Comment les dépassements sont-ils répartis ?"
+    ],
+    "first": [
+      "Frais à l’entrée",
+      "Pourriez-vous détailler le montant à verser à l’entrée en distinguant le loyer, le dépôt de garantie et les frais non remboursables ?"
+    ],
+    "return": [
+      "Restitution du dépôt",
+      "Quand le dépôt de garantie est-il restitué et quelles retenues sont possibles ?"
+    ],
+    "minimum": [
+      "Durée minimale",
+      "Quelle est la durée minimale de location et quel préavis faut-il donner avant de quitter la chambre ?"
+    ],
+    "partial": [
+      "Mois incomplets",
+      "En cas d’arrivée ou de départ en milieu de mois, le loyer est-il calculé au jour près ou pour le mois entier ?"
+    ],
+    "handover": [
+      "Retrait des clés",
+      "À quelles heures puis-je récupérer les clés ? Y a-t-il des frais en cas d’arrivée tardive ?"
+    ],
+    "cleaning": [
+      "Frais au départ",
+      "Des frais de ménage ou de départ sont-ils prévus ? Sont-ils déjà compris dans le prix annoncé ?"
+    ],
+    "visit": [
+      "Visite",
+      "Pourrais-je visiter cette chambre précise et les parties communes sur place ou en appel vidéo en direct ?"
+    ],
+    "contract": [
+      "Bail",
+      "Pourriez-vous m’envoyer un projet de bail et m’indiquer qui le signerait avec moi ?"
+    ]
+  }
+}

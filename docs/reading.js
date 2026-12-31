@@ -64,6 +64,7 @@
   // Search vocabulary only. The labels and links keep the source study's scope.
   const keywords = {
     "rent-deposit": "fianza deposito deposit kaution caução borg waarborgsom dépôt de garantie 敷金 押金 保証金 初期費用 租房入住费用 入住資金",
+    "room-message": "landlord message rental enquiry bedroom size room area colloquio proprietario messaggio stanza chambre propriétaire Vermieter Zimmeranfrage habitación mensaje senhorio quarto kamer verhuurder 询房 房东 询问 房東 詢問 問い合わせ 問合せ 内見 문의 pesan kamar",
     "first-pay": "salary payroll relocation reimbursement cash deposit transfer paycheck Umzug Gehalt prime déménagement nómina stipendio salário salaris 首薪 搬迁补助 薪水 周轉 初任給 給料 이사 월급 gaji",
     "minimum-stay": "minimum lease period duration Mietdauer durata minima aluguer estancia mínima bail séjour minimumduur Mindestmietdauer 最低租期 最短租期 最低契約期間 최소 임대 기간 masa sewa minimum",
     "exam-rent": "exam exams examenes Prüfungszeit sessione esami 期末考试 期末考試 試験 退寮",
@@ -99,6 +100,7 @@
     if (!key) return href
     const r=areas[key]
     switch (codeOf(href)) {
+      case 'room-message': return href+'#area='+key
       case 'rent-library': return href+'#rent='+[r.c,key,r.u].join('/')
       case 'rent-deposit': return href+'#area='+key+'&unit='+r.deposit
       case 'minimum-stay': return href+'#compare/'+key+'.'+r.minimum

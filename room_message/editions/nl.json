@@ -1,0 +1,125 @@
+{
+  "title": "Een eerste bericht over een huurkamer in 12 talen",
+  "heading": "Wat vraag je als je een kamer wilt huren?",
+  "intro": "Schrijf een eerste bericht in een van de 12 talen. Vraag naar de grootte van je eigen kamer, de maandlasten en de kosten bij aankomst. Lees de tekst eerst in het Nederlands na.",
+  "uiLanguage": "Taal van de pagina",
+  "destination": "Taal van je bericht",
+  "dates": "Vul de data in als je ze al weet",
+  "arrival": "Verhuisdatum",
+  "leaving": "Sleutels inleveren",
+  "clearDates": "Data wissen",
+  "dateError": "Vul beide data in. Lever de sleutels na de verhuisdatum in of wis beide data.",
+  "choice": "Wat wil je weten?",
+  "hint": "Kies maximaal vier vragen. Begin met wat voor jou de doorslag geeft.",
+  "presets": [
+    "De kamer",
+    "Kosten",
+    "Kort verblijf",
+    "Bezichtiging"
+  ],
+  "reset": "Opnieuw beginnen",
+  "message": "Je bericht",
+  "copy": "Bericht kopiëren",
+  "copied": "Gekopieerd",
+  "fallback": "Selecteer de tekst en kopieer die zelf.",
+  "print": "Afdrukken",
+  "translation": "Nederlandse versie",
+  "sheet": "Alle 12 vragen naast elkaar",
+  "privacy": "Je kopieert alleen het bericht in de gekozen taal. De pagina verstuurt niets. De data blijven op je apparaat. Controleer de advertentie en de ontvanger voor je persoonsgegevens deelt.",
+  "noJS": "Zonder JavaScript kun je het voorbeeld en de vragen hieronder kopiëren. Schakel JavaScript in om de taal, vragen of data aan te passen.",
+  "example": "Zo lees je het antwoord",
+  "examNote": "Verzonnen gesprek en bedragen om mee te oefenen. De voorwaarden komen niet van de genoemde instelling.",
+  "source": "Lokale informatie",
+  "guideLabel": "Kamer zoeken in Brussel",
+  "compareLabel": "Twee aanbiedingen vergelijken",
+  "library": "Onderzoek naar huurprijzen",
+  "plan": "Voorbeeldplattegrond",
+  "bed": "Slaapkamer",
+  "home": "Hele woning",
+  "card": "Reageren op een kamer",
+  "languages": [
+    "Engels",
+    "Vereenvoudigd Chinees",
+    "Traditioneel Chinees",
+    "Italiaans",
+    "Frans",
+    "Spaans",
+    "Portugees",
+    "Duits",
+    "Japans",
+    "Nederlands",
+    "Koreaans",
+    "Indonesisch"
+  ],
+  "hello": "Goedendag, ik heb interesse in de kamer uit uw advertentie.",
+  "free": "Is die nog beschikbaar?",
+  "span": "Kan ik op {from} intrekken en op {to} de sleutels inleveren?",
+  "thanks": "Alvast bedankt voor uw hulp.",
+  "situation": "Brussel · Krijg je het juiste kot te zien?",
+  "answer": "Je peux vous montrer la chambre du premier étage. Celle à louer est au deuxième.",
+  "gloss": "Ik kan je de kamer op de eerste verdieping laten zien. De kamer die te huur staat ligt op de tweede.",
+  "explain": "Je krijgt een andere kamer te zien. Vraag naar het juiste kot voordat je beslist. De ULB waarschuwt voor misleidende advertenties. Een videogesprek alleen geeft geen zekerheid over de verhuurder.",
+  "follow": "Serait-il possible de voir la chambre du deuxième étage et sa fenêtre en direct ?",
+  "followGloss": "Kan ik de kamer op de tweede verdieping en het raam ervan live zien?",
+  "id": [
+    "nl",
+    "Nederlands"
+  ],
+  "links": {
+    "target": "fr",
+    "ref": "https://www.ulb.be/fr/vie-sur-les-campus/logement",
+    "institution": "Université libre de Bruxelles",
+    "guide": "https://catcasa.io/en/bruxelles",
+    "compare": "https://catcasa.io/en/guides/rent-comparison"
+  },
+  "questions": {
+    "area": [
+      "Oppervlakte",
+      "Hoeveel vierkante meter is de slaapkamer zelf, zonder de gemeenschappelijke ruimtes?"
+    ],
+    "share": [
+      "Gedeelde ruimtes",
+      "Heb ik de slaapkamer voor mij alleen? Hoeveel mensen delen de badkamer en hoeveel de keuken?"
+    ],
+    "bills": [
+      "Maandbedrag",
+      "Hoeveel betaal ik zelf per maand? Welke kosten zijn inbegrepen en welke komen erbij?"
+    ],
+    "cap": [
+      "Verbruikslimiet",
+      "Gelden er limieten voor water, elektriciteit of verwarming? Hoe worden eventuele meerkosten verdeeld?"
+    ],
+    "first": [
+      "Kosten bij aanvang",
+      "Wat moet ik betalen als ik intrek? Kunt u de huur, de waarborg en de kosten die ik niet terugkrijg apart vermelden?"
+    ],
+    "return": [
+      "Terugbetaling",
+      "Wanneer krijg ik de waarborg terug en welke bedragen kunnen worden ingehouden?"
+    ],
+    "minimum": [
+      "Minimumduur",
+      "Hoe lang moet ik minimaal huren en hoe lang vooraf moet ik mijn vertrek melden?"
+    ],
+    "partial": [
+      "Deel van een maand",
+      "Betaal ik per dag of voor de hele maand als ik halverwege de maand intrek of vertrek?"
+    ],
+    "handover": [
+      "Sleuteloverdracht",
+      "Hoe laat kan ik de sleutels ophalen? Betaal ik extra als ik laat aankom?"
+    ],
+    "cleaning": [
+      "Kosten bij vertrek",
+      "Zijn er schoonmaak- of vertrekkosten? Zitten die al in de genoemde prijs?"
+    ],
+    "visit": [
+      "Bezichtiging",
+      "Kan ik deze specifieke kamer en de gedeelde ruimtes ter plaatse of via een live videogesprek bekijken?"
+    ],
+    "contract": [
+      "Huurcontract",
+      "Kunt u een concept van het huurcontract sturen en laten weten wie het samen met mij ondertekent?"
+    ]
+  }
+}

@@ -9,8 +9,20 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-30T17:22:40Z</updated>
+  <updated>2026-12-31T05:24:00Z</updated>
   <category term="Wohnen" />
+  <entry xml:lang="de">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/room-message/de/</id>
+    <title>Ein Zimmer anfragen in 12 Sprachen mit Übersetzung | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-message/de/" />
+    <updated>2026-12-31T05:24:00Z</updated>
+    <published>2026-12-31T05:24:00Z</published>
+    <summary>Frage nach der reinen Zimmerfläche, den monatlichen Nebenkosten und den Zahlungen zum Einzug. Wähle aus 12 Sprachen und lies jede Frage auf Deutsch nach.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="de">
     <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/de/</id>
     <title>Mietdaten nach Stadt und Wohnform | CatCasa</title>

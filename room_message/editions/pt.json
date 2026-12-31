@@ -1,0 +1,125 @@
+{
+  "title": "Como pedir informações sobre um quarto em 12 línguas",
+  "heading": "Que mensagem enviar para arrendar um quarto?",
+  "intro": "Prepare uma primeira mensagem para confirmar a área do quarto, as despesas mensais e o valor a pagar à entrada. Escolha uma de 12 línguas e confira o texto em português.",
+  "uiLanguage": "Língua da página",
+  "destination": "Língua da mensagem",
+  "dates": "Acrescente as datas se já as souber",
+  "arrival": "Entrada",
+  "leaving": "Devolução das chaves",
+  "clearDates": "Apagar datas",
+  "dateError": "Indique as duas datas. A devolução das chaves deve ser posterior à entrada. Também pode apagar as datas.",
+  "choice": "O que pretende saber?",
+  "hint": "Escolha até quatro perguntas. Comece pelas que mais pesam na sua decisão.",
+  "presets": [
+    "O quarto",
+    "Despesas",
+    "Estadia curta",
+    "Visita e contrato"
+  ],
+  "reset": "Recomeçar",
+  "message": "A sua mensagem",
+  "copy": "Copiar mensagem",
+  "copied": "Mensagem copiada",
+  "fallback": "Selecione o texto e copie-o manualmente.",
+  "print": "Imprimir",
+  "translation": "Texto em português",
+  "sheet": "As 12 perguntas lado a lado",
+  "privacy": "Apenas se copia a mensagem na língua escolhida. A página não envia nada e as datas ficam no seu dispositivo. Confirme o anúncio e o destinatário antes de partilhar dados pessoais.",
+  "noJS": "Sem JavaScript pode copiar o exemplo e as perguntas abaixo. Ative-o para alterar a língua, as perguntas ou as datas.",
+  "example": "Como interpretar a resposta",
+  "examNote": "Diálogo e valores fictícios para praticar. As condições não são da instituição citada.",
+  "source": "Informação local",
+  "guideLabel": "Procurar quarto em Valência",
+  "compareLabel": "Comparar duas propostas",
+  "library": "Estudos sobre rendas",
+  "plan": "Exemplo de planta",
+  "bed": "Quarto",
+  "home": "Casa inteira",
+  "card": "Pedir informações sobre um quarto",
+  "languages": [
+    "Inglês",
+    "Chinês simplificado",
+    "Chinês tradicional",
+    "Italiano",
+    "Francês",
+    "Espanhol",
+    "Português",
+    "Alemão",
+    "Japonês",
+    "Neerlandês",
+    "Coreano",
+    "Indonésio"
+  ],
+  "hello": "Olá, tenho interesse no quarto do anúncio.",
+  "free": "Ainda está disponível?",
+  "span": "Seria possível entrar a {from} e devolver as chaves a {to}?",
+  "thanks": "Agradeço desde já a sua ajuda.",
+  "situation": "Valência · Três quartos, quantas pessoas?",
+  "answer": "El piso tiene tres habitaciones. Una es doble y la cocina se comparte entre cuatro personas.",
+  "gloss": "O apartamento tem três quartos. Um é duplo e a cozinha é partilhada por quatro pessoas.",
+  "explain": "A UPV descreve quartos em apartamentos com espaços comuns. Três quartos não dizem quantas pessoas partilham a casa de banho. A resposta só confirma o número de utilizadores da cozinha.",
+  "follow": "¿Cuántos baños hay y cuántas personas usarían el mismo baño que yo?",
+  "followGloss": "Quantas casas de banho há e quantas pessoas usariam a mesma que eu?",
+  "id": [
+    "pt-PT",
+    "Português"
+  ],
+  "links": {
+    "target": "es",
+    "ref": "https://www.upv.es/entidades/sint/prepara-tu-estancia-upv/",
+    "institution": "Universitat Politècnica de València",
+    "guide": "https://catcasa.io/es/valencia",
+    "compare": "https://catcasa.io/pt/guides/rent-comparison"
+  },
+  "questions": {
+    "area": [
+      "Área do quarto",
+      "Quantos metros quadrados tem só o quarto, excluindo as zonas comuns?"
+    ],
+    "share": [
+      "Espaços partilhados",
+      "O quarto seria só para mim? Quantas pessoas partilham a casa de banho e quantas partilham a cozinha?"
+    ],
+    "bills": [
+      "Total por mês",
+      "Quanto pagaria por mês pela minha parte? Que despesas estão incluídas e quais são pagas à parte?"
+    ],
+    "cap": [
+      "Limites de consumo",
+      "Há limites para a água, a eletricidade ou o aquecimento? Como se divide o que exceder esses limites?"
+    ],
+    "first": [
+      "Pagamento à entrada",
+      "Quanto teria de pagar à entrada? Poderia discriminar a renda, a caução e as despesas não reembolsáveis?"
+    ],
+    "return": [
+      "Devolução da caução",
+      "Quando é devolvida a caução e que valores poderão ser descontados?"
+    ],
+    "minimum": [
+      "Estadia mínima",
+      "Qual é o período mínimo de arrendamento e com que antecedência tenho de avisar antes de sair?"
+    ],
+    "partial": [
+      "Meses incompletos",
+      "Se entrar ou sair a meio do mês, pago ao dia ou o mês inteiro?"
+    ],
+    "handover": [
+      "Recolha das chaves",
+      "A que horas posso ir buscar as chaves? Há algum custo adicional se chegar tarde?"
+    ],
+    "cleaning": [
+      "Custos à saída",
+      "Há despesas de limpeza ou de saída? Já estão incluídas no preço anunciado?"
+    ],
+    "visit": [
+      "Visita",
+      "Posso ver este quarto em concreto e as zonas comuns presencialmente ou por videochamada em direto?"
+    ],
+    "contract": [
+      "Contrato",
+      "Poderia enviar uma minuta do contrato e indicar quem o assinaria comigo?"
+    ]
+  }
+}

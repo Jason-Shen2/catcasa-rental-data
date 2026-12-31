@@ -129,6 +129,8 @@ def covers(areas):
     by_topic = {key:[k for k,r in areas.items() if field in r] for key,field in fields.items()}
     # The payment schedule can be used anywhere. No city has a dedicated preset.
     by_topic['first-pay']=[]
+    # The selected area sets the initial message language and a direct local rental guide.
+    by_topic['room-message']=list(areas)
     by_topic['mietvergleich']=[]
     return by_topic
 

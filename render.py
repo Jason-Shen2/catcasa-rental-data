@@ -844,11 +844,15 @@ if __name__ == "__main__":
     from first_pay.attach import attach as attach_first_pay
     build_first_pay()
     first_pay = attach_first_pay()
+    from room_message.build import publish as publish_room
+    from room_message.attach import attach as attach_room
+    publish_room()
+    room_messages = attach_room()
     from subscriptions.atom import publish as publish_feeds
     from research_index.build import attach as attach_directory
     publish_feeds()
     attach_directory()
     from revisions.sitemap import apply as apply_reviewed_dates
     apply_reviewed_dates()
-    total = len(PAGES) + len(deposits.PROFILES) + len(comparison_pages) + len(library_pages) + len(date_pages) + len(length_pages) + len(first_pay)
+    total = len(PAGES) + len(deposits.PROFILES) + len(comparison_pages) + len(library_pages) + len(date_pages) + len(length_pages) + len(first_pay) + len(room_messages)
     print(f"Wrote {total} HTML pages and sitemap.xml.")

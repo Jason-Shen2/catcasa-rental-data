@@ -1,0 +1,125 @@
+{
+  "title": "Ein Zimmer anfragen in 12 Sprachen mit Übersetzung",
+  "heading": "Was schreibe ich bei der ersten Zimmeranfrage?",
+  "intro": "Frage nach der reinen Zimmerfläche, den monatlichen Nebenkosten und den Zahlungen zum Einzug. Wähle aus 12 Sprachen und lies jede Frage auf Deutsch nach.",
+  "uiLanguage": "Sprache der Seite",
+  "destination": "Sprache der Nachricht",
+  "dates": "Optional den Mietzeitraum angeben",
+  "arrival": "Einzug",
+  "leaving": "Schlüsselrückgabe",
+  "clearDates": "Daten löschen",
+  "dateError": "Gib beide Daten an. Die Schlüsselrückgabe muss nach dem Einzug liegen. Alternativ kannst du beide Daten löschen.",
+  "choice": "Was möchtest du wissen?",
+  "hint": "Wähle bis zu vier Fragen. Fange mit dem an, was für deine Entscheidung ausschlaggebend ist.",
+  "presets": [
+    "Das Zimmer",
+    "Kosten",
+    "Kurze Mietzeit",
+    "Besichtigung"
+  ],
+  "reset": "Neu beginnen",
+  "message": "Deine Nachricht",
+  "copy": "Nachricht kopieren",
+  "copied": "Nachricht kopiert",
+  "fallback": "Markiere den Text und kopiere ihn selbst.",
+  "print": "Drucken",
+  "translation": "Deutsche Fassung",
+  "sheet": "Alle 12 Fragen im Vergleich",
+  "privacy": "Kopiert wird nur die Nachricht in der gewählten Sprache. Die Seite verschickt nichts. Deine Daten bleiben auf diesem Gerät. Prüfe Anzeige und Empfänger, bevor du persönliche Angaben weitergibst.",
+  "noJS": "Ohne JavaScript kannst du das Beispiel und die Fragen unten kopieren. Aktiviere JavaScript, um Sprache, Fragen oder Daten zu ändern.",
+  "example": "Die Antwort verstehen",
+  "examNote": "Frei erfundenes Beispiel mit fiktiven Zahlen. Die Bedingungen stammen nicht von der genannten Einrichtung.",
+  "source": "Anlaufstelle vor Ort",
+  "guideLabel": "Zimmer in Mailand suchen",
+  "compareLabel": "Zwei Angebote vergleichen",
+  "library": "Studien zu Mietkosten",
+  "plan": "Beispielgrundriss",
+  "bed": "Zimmer",
+  "home": "Ganze Wohnung",
+  "card": "Ein Zimmer anfragen",
+  "languages": [
+    "Englisch",
+    "Chinesisch (vereinfacht)",
+    "Chinesisch (traditionell)",
+    "Italienisch",
+    "Französisch",
+    "Spanisch",
+    "Portugiesisch",
+    "Deutsch",
+    "Japanisch",
+    "Niederländisch",
+    "Koreanisch",
+    "Indonesisch"
+  ],
+  "hello": "Guten Tag, ich interessiere mich für das angebotene Zimmer.",
+  "free": "Ist es noch frei?",
+  "span": "Könnte ich am {from} einziehen und die Schlüssel am {to} zurückgeben?",
+  "thanks": "Vielen Dank für Ihre Hilfe.",
+  "situation": "Mailand · Welches Zimmer steht im Vertrag?",
+  "answer": "La casa è di 64 m². La camera libera è la seconda a destra, di 12 m².",
+  "gloss": "Die Wohnung hat 64 m². Frei ist das zweite Zimmer rechts mit 12 m².",
+  "explain": "Die 64 m² beziehen sich auf die ganze Wohnung. Bitte um eine Kennzeichnung im Grundriss, bevor du den Vertrag prüfst. StudMIHome am Politecnico di Milano bietet Studierenden Informationen zur Wohnungssuche und Unterstützung bei Vertragsfragen.",
+  "follow": "Può segnare la stanza sulla pianta e indicarla anche nel contratto?",
+  "followGloss": "Können Sie das Zimmer auf dem Grundriss markieren und auch im Vertrag bezeichnen?",
+  "id": [
+    "de",
+    "Deutsch"
+  ],
+  "links": {
+    "target": "it",
+    "ref": "https://www.studentslivinginmilan.polimi.it/",
+    "institution": "StudMIHome · Politecnico di Milano",
+    "guide": "https://catcasa.io/it/milan",
+    "compare": "https://catcasa.io/de/guides/rent-comparison"
+  },
+  "questions": {
+    "area": [
+      "Zimmergröße",
+      "Wie viele Quadratmeter hat das Zimmer allein, ohne Gemeinschaftsflächen?"
+    ],
+    "share": [
+      "Mitbewohner",
+      "Hätte ich das Zimmer für mich allein? Wie viele Personen teilen sich jeweils Bad und Küche?"
+    ],
+    "bills": [
+      "Monatliche Kosten",
+      "Wie viel zahle ich monatlich für meinen Anteil? Welche Kosten sind enthalten und welche kommen noch dazu?"
+    ],
+    "cap": [
+      "Verbrauchsgrenzen",
+      "Gibt es Obergrenzen für Wasser, Strom oder Heizung? Wie werden Mehrkosten aufgeteilt?"
+    ],
+    "first": [
+      "Zahlung zum Einzug",
+      "Wie viel ist zum Einzug fällig? Könnten Sie Miete, Kaution und nicht erstattungsfähige Gebühren einzeln aufführen?"
+    ],
+    "return": [
+      "Rückzahlung der Kaution",
+      "Wann wird die Kaution zurückgezahlt und welche Abzüge sind möglich?"
+    ],
+    "minimum": [
+      "Mindestmietdauer",
+      "Wie lange muss ich mindestens mieten und wie früh muss ich meinen Auszug ankündigen?"
+    ],
+    "partial": [
+      "Angebrochene Monate",
+      "Zahle ich bei Einzug oder Auszug zur Monatsmitte tageweise oder für den ganzen Monat?"
+    ],
+    "handover": [
+      "Schlüssel abholen",
+      "Wann kann ich die Schlüssel abholen? Fallen bei später Ankunft zusätzliche Kosten an?"
+    ],
+    "cleaning": [
+      "Auszugskosten",
+      "Gibt es Kosten für die Reinigung oder den Auszug? Sind sie schon im angegebenen Preis enthalten?"
+    ],
+    "visit": [
+      "Besichtigung",
+      "Könnte ich genau dieses Zimmer und die Gemeinschaftsräume vor Ort oder per Live-Videoanruf besichtigen?"
+    ],
+    "contract": [
+      "Mietvertrag",
+      "Könnten Sie mir einen Vertragsentwurf schicken und mitteilen, wer den Mietvertrag mit mir unterzeichnen würde?"
+    ]
+  }
+}

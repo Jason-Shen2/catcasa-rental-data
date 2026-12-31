@@ -9,8 +9,20 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-30T17:22:40Z</updated>
+  <updated>2026-12-31T05:24:00Z</updated>
   <category term="Wonen" />
+  <entry xml:lang="nl">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/room-message/nl/</id>
+    <title>Een eerste bericht over een huurkamer in 12 talen | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-message/nl/" />
+    <updated>2026-12-31T05:24:00Z</updated>
+    <published>2026-12-31T05:24:00Z</published>
+    <summary>Schrijf een eerste bericht in een van de 12 talen. Vraag naar de grootte van je eigen kamer, de maandlasten en de kosten bij aankomst. Lees de tekst eerst in het Nederlands na.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="nl">
     <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/nl/</id>
     <title>Huurprijzen per stad en woningtype | Cijfers van CatCasa</title>

@@ -1,0 +1,125 @@
+{
+  "title": "海外租房怎么给房东发消息？12 种语言的询房模板",
+  "heading": "看中一间房，第一条消息怎么写？",
+  "intro": "选好房东使用的语言，问清卧室独用面积、每月杂费和入住要付多少钱。支持 12 种语言，复制前可以逐句对照中文。",
+  "uiLanguage": "页面语言",
+  "destination": "发给房东的语言",
+  "dates": "有确定的租期再填日期",
+  "arrival": "入住日",
+  "leaving": "交还钥匙日",
+  "clearDates": "清空日期",
+  "dateError": "请填全两个日期，交还钥匙日应晚于入住日。也可以清空日期。",
+  "choice": "最想先问什么？",
+  "hint": "最多选 4 项。先问最影响决定的几件事，方便对方逐一回复。",
+  "presets": [
+    "房间情况",
+    "费用明细",
+    "短学期",
+    "看房签约"
+  ],
+  "reset": "重新开始",
+  "message": "发给房东的消息",
+  "copy": "复制消息",
+  "copied": "已复制消息",
+  "fallback": "请选中文字手动复制。",
+  "print": "打印",
+  "translation": "中文对照",
+  "sheet": "12 个常用问题逐句对照",
+  "privacy": "只复制所选语言的消息。页面不会代发，也不会上传所填日期。提供个人资料前，请核对房源和收件人。",
+  "noJS": "不启用 JavaScript 也能复制示范消息和下方问句。开启后可选语言、问题和日期。",
+  "example": "收到回复后怎么看",
+  "examNote": "以下对话和数字均为练习示例，和学校的收费无关。",
+  "source": "当地参考",
+  "guideLabel": "在柏林找房",
+  "compareLabel": "比较两份租房报价",
+  "library": "租房资料库",
+  "plan": "户型示意",
+  "bed": "卧室",
+  "home": "整套住房",
+  "card": "租房第一条消息",
+  "languages": [
+    "英语",
+    "简体中文",
+    "繁体中文",
+    "意大利语",
+    "法语",
+    "西班牙语",
+    "葡萄牙语",
+    "德语",
+    "日语",
+    "荷兰语",
+    "韩语",
+    "印尼语"
+  ],
+  "hello": "您好，我想咨询您发布的这间房。",
+  "free": "请问现在还能租吗？",
+  "span": "我可以在{from}入住、{to}交还钥匙吗？",
+  "thanks": "谢谢您的帮助！",
+  "situation": "柏林 · 暖租 620 欧元，还要加钱吗？",
+  "answer": "Die Warmmiete beträgt 620 Euro. Strom und Internet kosten zusammen noch 45 Euro pro Person im Monat.",
+  "gloss": "暖租为 620 欧元，电费和网络费合计每人每月另付 45 欧元。",
+  "explain": "按这份回复，每月先算 620 + 45 = 665 欧元。柏林自由大学的找房资料区分了冷租和暖租。看到 Warmmiete 时，仍要按这间房的书面明细核对。",
+  "follow": "Sind die 45 Euro eine Pauschale oder wird später nach Verbrauch abgerechnet?",
+  "followGloss": "这 45 欧元是固定费用，还是之后按实际用量结算？",
+  "id": [
+    "zh-Hans",
+    "简体中文"
+  ],
+  "links": {
+    "target": "de",
+    "ref": "https://www.fu-berlin.de/en/studium/international/degree_seeking/housing/index.html",
+    "institution": "Freie Universität Berlin",
+    "guide": "https://catcasa.io/zh/berlin",
+    "compare": "https://catcasa.io/guides/rent-comparison"
+  },
+  "questions": {
+    "area": [
+      "卧室面积",
+      "不算任何公共区域，卧室本身有多少平方米？"
+    ],
+    "share": [
+      "独用和共用",
+      "这间卧室是我一个人住吗？卫生间和厨房分别有几个人共用？"
+    ],
+    "bills": [
+      "每月总额",
+      "我个人每月一共要付多少？已包含哪些费用，还有哪些要另付？"
+    ],
+    "cap": [
+      "水电暖上限",
+      "水、电或暖气有使用上限吗？超出的费用怎么分摊？"
+    ],
+    "first": [
+      "入住要付的钱",
+      "入住一共要付多少？能否分列房租、押金和不退还的费用？"
+    ],
+    "return": [
+      "押金退还",
+      "押金什么时候退还？哪些情况会扣款？"
+    ],
+    "minimum": [
+      "最短租期",
+      "至少要租多久？搬走前要提前多久通知？"
+    ],
+    "partial": [
+      "不足整月",
+      "如果月中入住或搬走，按天算还是收整月房租？"
+    ],
+    "handover": [
+      "领取钥匙",
+      "什么时间能拿钥匙？晚到需要额外付费吗？"
+    ],
+    "cleaning": [
+      "退房费用",
+      "有清洁费或退房费吗？报价里算过这笔钱了吗？"
+    ],
+    "visit": [
+      "预约看房",
+      "可以现场看这间房和公共区域，或者视频连线实时看房吗？"
+    ],
+    "contract": [
+      "租约草稿",
+      "能否先发我一份租约草稿，并说明和我签约的是谁？"
+    ]
+  }
+}
