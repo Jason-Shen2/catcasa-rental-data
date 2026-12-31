@@ -1,0 +1,51 @@
+{
+  "seconds": 63.03,
+  "rate": 48000,
+  "samples": 3025440,
+  "level": -21.4,
+  "truePeak": -2.2,
+  "mp3Level": -21.4,
+  "mp3Peak": -2.1,
+  "words": 176,
+  "sections": {
+    "1-b": {
+      "before": -27.3,
+      "peak": -7.8,
+      "gain": 5.6,
+      "achieved": [
+        -21.7,
+        -2.2
+      ]
+    },
+    "2": {
+      "before": -32.3,
+      "peak": -16.7,
+      "gain": 10.9,
+      "achieved": [
+        -21.4,
+        -5.8
+      ]
+    },
+    "3": {
+      "before": -39.4,
+      "peak": -23.3,
+      "gain": 18.0,
+      "achieved": [
+        -21.4,
+        -5.3
+      ]
+    },
+    "4": {
+      "before": -36.5,
+      "peak": -19.6,
+      "gain": 15.1,
+      "achieved": [
+        -21.4,
+        -4.5
+      ]
+    }
+  },
+  "wav": "f77424a8c47d8c86dd6a45c6f611937578b17ccbb407896c232f41ce11389b83",
+  "mp3": "7a11c124217f2fb6cae6389c06d9fddc9fae63fcab7913615a986bc33c8c42d4",
+  "mp3Bytes": 721787
+}

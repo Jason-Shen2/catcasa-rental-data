@@ -30,11 +30,11 @@ const meta=JSON.parse(el('meta').textContent)
 const links=new Set(),examples=new Map()
 const stats={areas:option('city').length-1,languages:option('lang').length-1,rows:rows.length}
 const canonical=u=>new URL(u,site).href.split(/[?#]/)[0]
-assert.deepEqual(stats,{areas:206,languages:12,rows:71})
+assert.deepEqual(stats,{areas:206,languages:12,rows:72})
 assert.equal(el('filters').hidden,true)
-assert.equal(show().length,71)
+assert.equal(show().length,72)
 assert.equal(all(el('list'),'li[data-kind=film] [data-code]').length,24)
-assert.equal(all(el('list'),'li[data-kind=tool] [data-code]').length,162)
+assert.equal(all(el('list'),'li[data-kind=tool] [data-code]').length,163)
 const worksheet=rows.filter(n=>key(n)==='semester-lab')
 assert.equal(worksheet.length,1)
 assert.deepEqual(worksheet[0].dataset.langs.split(' ').sort(),['de','en','es','fr','it','ja','pt','zh'])
@@ -61,6 +61,10 @@ const japanese=rows.filter(n=>key(n)==='read-rent')
 assert.equal(japanese.length,1)
 assert.equal(japanese[0].dataset.cities,'')
 assert.deepEqual(japanese[0].dataset.langs.split(' ').sort(),['en','id','ja','ko','zh','zh-hant'])
+const keysLesson=rows.filter(n=>key(n)==='keys-at-eight')
+assert.equal(keysLesson.length,1)
+assert.equal(keysLesson[0].dataset.cities,'milan')
+assert.equal(keysLesson[0].dataset.langs,'en')
 const lesson=rows.filter(n=>key(n)==='fle-logement')
 assert.equal(lesson.length,1)
 assert.equal(lesson[0].dataset.cities,'lyon')
@@ -196,7 +200,7 @@ assert.equal(show().length,0)
 assert.equal(el('share').hidden,true)
 assert.doesNotMatch(w.location.href+el('url').value,/private|unknown/)
 el('clear').click()
-assert.equal(show().length,71)
+assert.equal(show().length,72)
 assert.equal(w.document.activeElement,el('city'))
 for (const query of ['payroll','首薪','umzug','gaji','월급']) {
   active('keywords',query,'input')
@@ -212,6 +216,7 @@ for (const [query,area] of [['Vienna landlord','vienna'],['米兰房东','milan'
 }
 for (const [kind,terms] of [
  ['read-rent',['furigana','共益费','租屋廣告','水道光熱費','후리가나','iklan sewa']],
+ ['keys-at-eight',['IELTS','student accommodation','英语听力','ingles escucha']],
  ['fle-logement',['loyer corrigé','FLE A2','role play rent','法语租房']]
 ]) {
   for (const word of terms) {
@@ -279,6 +284,12 @@ if(!process.argv.includes('--directory-only')) {
        assert.equal(get('area').hidden,false)
        assert.ok(get('area').href.endsWith('/'+area))
      }
+     if (kind==='keys-at-eight'){
+       assert.equal(href,site+'keys-at-eight/')
+       assert.equal(area,'milan')
+       assert.equal(doc.document.documentElement.lang,'en')
+       assert.equal(get('actions').hidden,false)
+     }
      if (kind==='fle-logement'){
        assert.equal(href,site+'fle-logement/')
        assert.equal(area,'lyon')
@@ -300,7 +311,7 @@ if(!process.argv.includes('--directory-only')) {
    } finally {doc.close()}
  }
  stats.activated=verified
- if(!process.argv.includes('--fast'))assert.equal(verified,139)
+ if(!process.argv.includes('--fast'))assert.equal(verified,140)
 }
 assert.deepEqual(errors,[])
 console.log(JSON.stringify(stats,null,2))

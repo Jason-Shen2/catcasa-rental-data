@@ -884,11 +884,15 @@ if __name__ == "__main__":
     from semester_lab.attach import attach as attach_lesson
     build_lesson()
     new_lessons = attach_lesson()
+    from key_audio.build import build as build_listening
+    from key_audio.attach import attach as attach_listening
+    build_listening()
+    listening_lesson = attach_listening()
     from subscriptions.atom import publish as publish_feeds
     from research_index.build import attach as attach_directory
     publish_feeds()
     attach_directory()
     from revisions.sitemap import apply as apply_reviewed_dates
     apply_reviewed_dates()
-    total = len(PAGES) + len(deposits.PROFILES) + len(comparison_pages) + len(library_pages) + len(date_pages) + len(length_pages) + len(first_pay) + len(room_messages) + len(fr_activities) + len(japanese_lesson) + len(japan_studies) + len(campus_rents) + len(new_lessons)
+    total = len(PAGES) + len(deposits.PROFILES) + len(comparison_pages) + len(library_pages) + len(date_pages) + len(length_pages) + len(first_pay) + len(room_messages) + len(fr_activities) + len(japanese_lesson) + len(japan_studies) + len(campus_rents) + len(new_lessons) + len(listening_lesson)
     print(f"Wrote {total} HTML pages and sitemap.xml.")

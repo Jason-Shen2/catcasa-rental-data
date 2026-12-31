@@ -1,0 +1,193 @@
+[
+  {
+    "before": "Walk past the",
+    "after": "",
+    "answers": [
+      "pharmacy"
+    ],
+    "first": 1,
+    "last": 2,
+    "notes": {
+      "en": "“Walk past” means keep going. This is a landmark along the way.",
+      "zh": "“Walk past” 意思是经过，药房只是途中的地标。",
+      "it": "“Walk past” indica un punto che si supera lungo il percorso. Prosegui oltre la farmacia.",
+      "fr": "« Walk past » invite à dépasser la pharmacie et à continuer.",
+      "de": "„Walk past“ heißt, an der Apotheke vorbeizugehen und weiterzulaufen.",
+      "es": "«Walk past» indica que debes pasar de largo la farmacia y seguir caminando.",
+      "pt": "«Walk past» indica que deve passar pela farmácia e seguir em frente.",
+      "ja": "“Walk past” は通り過ぎるという意味です。薬局の先へ進みます。"
+    }
+  },
+  {
+    "before": "The main entrance faces a",
+    "after": "",
+    "answers": [
+      "bookshop"
+    ],
+    "first": 3,
+    "last": 3,
+    "notes": {
+      "en": "“Opposite” puts the shop across from the entrance. It’s the second landmark.",
+      "zh": "“Opposite” 表示在对面。正门对面是第二个地标，也就是书店。",
+      "it": "“Opposite” colloca la libreria di fronte all’ingresso. È il secondo riferimento.",
+      "fr": "« Opposite » situe la librairie en face de l’entrée. C’est le deuxième repère.",
+      "de": "„Opposite“ heißt gegenüber. Der Buchladen ist der zweite Orientierungspunkt.",
+      "es": "«Opposite» sitúa la librería enfrente de la entrada. Es la segunda referencia.",
+      "pt": "«Opposite» situa a livraria em frente à entrada. É o segundo ponto de referência.",
+      "ja": "“Opposite” は向かい側のことです。正面玄関の向かいにあるのは、二つ目の目印の書店です。"
+    }
+  },
+  {
+    "before": "Keys are usually given out in a small",
+    "after": "on the left",
+    "answers": [
+      "office"
+    ],
+    "first": 4,
+    "last": 4,
+    "notes": {
+      "en": "“Normally” signals the usual arrangement. Listen for the change that follows.",
+      "zh": "“Normally” 说明平时在办公室取钥匙。注意接下来的临时变动。",
+      "it": "“Normally” introduce la procedura abituale. Di solito le chiavi si ritirano in ufficio.",
+      "fr": "« Normally » indique le lieu habituel de retrait des clés, le bureau.",
+      "de": "„Normally“ beschreibt den üblichen Ablauf. Normalerweise gibt es die Schlüssel im Büro.",
+      "es": "«Normally» indica dónde se recogen las llaves habitualmente, en la oficina.",
+      "pt": "«Normally» apresenta o local habitual de entrega das chaves, o escritório.",
+      "ja": "“Normally” は普段の場合を指します。通常は事務室で鍵を受け取ります。"
+    }
+  },
+  {
+    "before": "This Saturday, the key desk will be in the",
+    "after": "",
+    "answers": [
+      "gym"
+    ],
+    "first": 5,
+    "last": 7,
+    "notes": {
+      "en": "Nearly a hundred students are due at once. Jo moves the desk to a larger room.",
+      "zh": "周六近百人同时到达，领钥匙的柜台临时移到体育馆。",
+      "it": "Sabato arrivano quasi cento persone insieme. Il banco si sposta in palestra.",
+      "fr": "Près de cent étudiants arrivent ensemble samedi. Le comptoir sera donc dans le gymnase.",
+      "de": "Am Samstag kommen fast hundert Personen gleichzeitig. Deshalb steht der Tisch in der Sporthalle.",
+      "es": "El sábado llegan casi cien personas a la vez. Por eso llevan el mostrador al gimnasio.",
+      "pt": "No sábado chegam quase cem pessoas ao mesmo tempo. Por isso, o balcão muda para o ginásio.",
+      "ja": "土曜日は百人近くが同時に到着するため、受付を体育館に移します。"
+    }
+  },
+  {
+    "before": "First-time residents should follow the",
+    "after": "sign",
+    "answers": [
+      "orange"
+    ],
+    "first": 9,
+    "last": 10,
+    "notes": {
+      "en": "The blue sign is for people who have lived there before.",
+      "zh": "蓝色标牌对应老住户，新住户要找橙色标牌。",
+      "it": "Il cartello blu è per chi ritorna. Per chi arriva la prima volta il colore è arancione.",
+      "fr": "Le panneau bleu est réservé aux anciens résidents. Les nouveaux suivent le panneau orange.",
+      "de": "Das blaue Schild ist für Rückkehrer. Wer neu ist, folgt dem orangefarbenen Schild.",
+      "es": "El cartel azul es para quienes vuelven. Los nuevos deben buscar el naranja.",
+      "pt": "A placa azul é para quem regressa. Os novos residentes devem procurar a placa cor de laranja.",
+      "ja": "青い表示は以前からの入居者用です。新しく入る人はオレンジ色の表示を探します。"
+    }
+  },
+  {
+    "before": "The queue for new students is near the",
+    "after": "",
+    "answers": [
+      "windows"
+    ],
+    "first": 10,
+    "last": 11,
+    "notes": {
+      "en": "“Over by” tells you which side of the room to look on. Listen for the plural.",
+      "zh": "“Over by” 表示在附近。新生队伍靠窗，注意名词复数。",
+      "it": "“Over by” indica la posizione vicino alle finestre. Ascolta il plurale.",
+      "fr": "« Over by » situe la file près des fenêtres. Écoutez le pluriel.",
+      "de": "„Over by“ beschreibt die Schlange bei den Fenstern. Achte auf die Mehrzahl.",
+      "es": "«Over by» sitúa la cola junto a las ventanas. Fíjate en el plural.",
+      "pt": "«Over by» indica que a fila fica junto às janelas. Repare no plural.",
+      "ja": "“Over by” は近くという意味です。窓のそばに並びます。複数形に注意しましょう。"
+    }
+  },
+  {
+    "before": "Before the room is ready, luggage can go in the free",
+    "after": "",
+    "answers": [
+      "lockers"
+    ],
+    "first": 12,
+    "last": 13,
+    "notes": {
+      "en": "“There’s no charge” means you can leave your bags there for free.",
+      "zh": "“There’s no charge” 表示免费。提前到达可以把行李放入储物柜。",
+      "it": "“There’s no charge” indica che gli armadietti sono gratuiti.",
+      "fr": "« There’s no charge » signifie que les casiers sont gratuits.",
+      "de": "„There’s no charge“ bedeutet, dass die Schließfächer kostenlos sind.",
+      "es": "«There’s no charge» significa que las taquillas son gratuitas.",
+      "pt": "«There’s no charge» indica que os cacifos são gratuitos.",
+      "ja": "“There’s no charge” は料金がかからないという意味です。ロッカーは無料です。"
+    }
+  },
+  {
+    "before": "On Saturday, the key desk closes at",
+    "after": "p.m.",
+    "answers": [
+      "8",
+      "eight"
+    ],
+    "first": 14,
+    "last": 15,
+    "notes": {
+      "en": "“In the evening” tells you to use p.m. Write 8 or eight in the gap.",
+      "zh": "说的是晚上八点，题干已有 p.m.，填 8 或 eight 都可以。",
+      "it": "Jo dice le otto di sera. La scheda riporta già p.m. Scrivi 8 oppure eight.",
+      "fr": "Jo dit huit heures du soir. La mention p.m. figure déjà sur la fiche. Écrivez 8 ou eight.",
+      "de": "Jo sagt acht Uhr abends. Auf dem Blatt steht bereits p.m. Gib 8 oder eight ein.",
+      "es": "Jo dice las ocho de la tarde. La ficha ya indica p.m. Escribe 8 o eight.",
+      "pt": "A Jo diz oito da noite. A ficha já indica p.m. Escreva 8 ou eight.",
+      "ja": "夜の8時です。問題用紙にはすでに p.m. とあるので、8 または eight と書きます。"
+    }
+  },
+  {
+    "before": "Late arrivals should use the",
+    "after": "entrance and ring the bell",
+    "answers": [
+      "side"
+    ],
+    "first": 16,
+    "last": 16,
+    "notes": {
+      "en": "After the desk closes, follow a different route from the one at the start.",
+      "zh": "柜台关闭后改走侧门，和最开始提到的正门不同。",
+      "it": "A banco chiuso si usa l’ingresso laterale, diverso da quello principale.",
+      "fr": "Une fois le comptoir fermé, passez par l’entrée latérale.",
+      "de": "Nach der Schließzeit geht es zum Seiteneingang.",
+      "es": "Cuando cierra el mostrador hay que usar la entrada lateral.",
+      "pt": "Depois de o balcão fechar, use a entrada lateral.",
+      "ja": "受付が閉まった後は正面玄関ではなく、横の入り口に回ります。"
+    }
+  },
+  {
+    "before": "A night",
+    "after": "meets late arrivals",
+    "answers": [
+      "porter"
+    ],
+    "first": 17,
+    "last": 17,
+    "notes": {
+      "en": "The missing word is a job title. The bell is what you ring to call that person.",
+      "zh": "空格要填接待人员的职务。门铃是用来叫夜班门房的。",
+      "it": "Qui serve il nome della professione. Il campanello serve a chiamare il portiere di notte.",
+      "fr": "Il faut indiquer un métier. La sonnette sert à appeler le veilleur de nuit.",
+      "de": "Gesucht ist eine Berufsbezeichnung. Mit der Klingel ruft man den Nachtportier.",
+      "es": "Falta el nombre de un oficio. El timbre sirve para avisar al portero de noche.",
+      "pt": "Falta o nome da profissão. A campainha serve para chamar o porteiro da noite.",
+      "ja": "職名を入れます。ベルを鳴らすと夜間担当の係員が来ます。"
+    }
+  }
+]

@@ -9,8 +9,20 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T19:39:28Z</updated>
+  <updated>2026-12-31T20:18:11Z</updated>
   <category term="Housing" />
+  <entry xml:lang="en">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/keys-at-eight/</id>
+    <title>Student accommodation listening practice with answers | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/keys-at-eight/" />
+    <updated>2026-12-31T20:18:11Z</updated>
+    <published>2026-12-31T20:18:11Z</published>
+    <summary>Listen to a 63-second talk about collecting keys in Milan. Complete ten notes, replay the exact sentences and read the explanations in eight languages.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="en">
     <id>https://jason-shen2.github.io/catcasa-rental-data/semester-lab/</id>
     <title>What will a semester of rent cost? | CatCasa</title>

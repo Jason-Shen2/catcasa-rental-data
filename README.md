@@ -4,6 +4,12 @@
 
 CatCasa publishes studies of asking rents, deposits and commuting options in seven European countries and Japan. The directory covers 206 search areas. Each study has its own date, eligibility rules and sample. One ad can describe a room in a building that has several ads.
 
+## Can you pick up the key after eight?
+
+[Listen to a student welcome talk](https://jason-shen2.github.io/catcasa-rental-data/keys-at-eight/) · [Print the ten questions and answer sheet](https://jason-shen2.github.io/catcasa-rental-data/keys-at-eight/collecting-your-keys.pdf)
+
+A flight gets in late on a Saturday. Listen for a change of venue and work out where to meet the night porter. The 63-second exercise uses a fictional residence and an English synthetic voice. The [teaching notes](key_audio/README.md) explain the ten answers and eight languages.
+
 ## What will a semester of rent cost?
 
 [Try eight exercises](https://jason-shen2.github.io/catcasa-rental-data/semester-lab/) · [八城租房练习](https://jason-shen2.github.io/catcasa-rental-data/semester-lab/zh/) · [Classroom handout and answer key](https://jason-shen2.github.io/catcasa-rental-data/semester-lab/semester-rent.pdf)

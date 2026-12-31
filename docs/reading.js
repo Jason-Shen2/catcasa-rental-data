@@ -81,6 +81,7 @@
     "studio-or-room": "studio room bedsit 私人房间 开间 单间 套房",
     "italy-stays": "vacation rentals Istat case vacanze 容量 旅遊住宿 床位 短租",
     "read-rent": "Japanese reading furigana apartment advert utilities rent included service fee 日本租房广告 日语阅读 共益费 公益费 另付 假名 共益費 家賃 水道光熱費 ふりがな ひらがな 別途 込み 日本語 読解 日本租屋廣告 日語閱讀 管理費 房租 일본어 후리가나 월세 광고 공과금 관리비 membaca iklan sewa Jepang furigana",
+    "keys-at-eight": "English listening practice IELTS student accommodation check-in room keys note completion arrival housing learn ingles escucha chiavi alloggio Hörverstehen Schlüssel étudiant compréhension orale arrivée 英语听力 租房英语 入住 鍵 受け取り",
     "fle-logement": "FLE français A2 B1 annonce logement location jeux de rôle clés loyer corrigé fiche élève enseignant French role play rent lease worksheet PDF 法语租房 角色扮演",
     "mietvergleich": "Unterrichtsmaterial Arbeitsblatt Praktikum Mietrechner"
   }
