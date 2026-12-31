@@ -1,0 +1,108 @@
+/* A workbook with the text and the question side by side where space permits. */
+:root{
+  color-scheme:light;--paper:#faf7ee;--print:#172e3c;--warm:#a83418;--blue:#164963;
+  --line:#b9b8a8;--light:#fffef9;--cool:#e0eeef;--mint:#005747;--gold:#f4c870;
+  font:106.25%/1.67 system-ui,"Hiragino Kaku Gothic ProN","Yu Gothic","PingFang SC","Noto Sans CJK JP",sans-serif;color:var(--print);background:var(--paper)
+}
+*{box-sizing:border-box}
+body{max-width:70rem;margin:0 auto;padding:0 clamp(.85rem,4vw,3.4rem);overflow-wrap:anywhere}
+a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:.23em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #af4106;outline-offset:4px}
+input,button{accent-color:var(--blue);font:inherit}
+[hidden]{display:none!important}
+button{min-height:2.8rem;padding:.55rem 1rem;font-weight:700;border:2px solid var(--blue);background:var(--blue);color:white;border-radius:.25rem;cursor:pointer}
+button.clear{background:transparent;color:var(--blue)}
+button:hover{background:#092e41;color:white}
+input[type=checkbox],input[type=radio]{width:1.15rem;height:1.15rem;margin:0;flex:none}
+p{margin:.55rem 0 1rem;max-width:71ch}
+section,.actions,.intro{padding:clamp(1.65rem,4vw,3.4rem) 0}
+section{border-top:1px solid var(--line)}
+.skip{position:absolute;top:-20rem;left:.9rem}
+.skip:focus{top:.7rem;background:white;padding:.7rem;z-index:3}
+.mast,nav,.flag,section header,.actions,footer,.pair,.totals,#control,.choices label{display:flex;align-items:center}
+.mast,footer{flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem;padding:1rem 0;border-bottom:3px solid var(--print)}
+.brand{font:bold 1.7rem/1.1 Georgia,serif;text-decoration:none;color:var(--print);letter-spacing:-.04em}
+nav{flex-wrap:wrap;font-size:.88rem;gap:.35rem .95rem}
+nav a,footer a{padding:.44rem 0}
+nav a[aria-current]{color:var(--warm);font-weight:bold;text-decoration-thickness:3px}
+.flag{color:var(--warm);font-size:.92rem;font-weight:700;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+time{font-variant-numeric:tabular-nums;font-size:.88rem;color:var(--print);font-weight:500}
+h1,h2{font-family:ui-serif,Georgia,"Hiragino Mincho ProN","Songti SC",serif;font-weight:700;text-wrap:balance}
+h1{font-size:clamp(2.05rem,5.5vw,4rem);line-height:1.2;letter-spacing:-.03em;margin:.85rem 0 1rem}
+h2{font-size:clamp(1.45rem,3.2vw,2.1rem);line-height:1.28;margin:0}
+.lead{font-size:clamp(1.12rem,2.1vw,1.35rem);max-width:57ch}
+.scope,.help,#sources p{font-size:.95rem;color:#405462}
+#control{gap:.6rem;min-height:2.65rem;font-weight:600;cursor:pointer;width:fit-content;color:var(--blue)}
+section header{gap:.9rem;margin-bottom:1.25rem}
+.num{display:block;flex:none;font:italic 1.6rem/1.1 Georgia,serif;color:var(--warm);font-variant-numeric:tabular-nums}
+.two{display:grid;grid-template-columns:1.08fr 1fr;gap:clamp(1.6rem,4vw,3.3rem)}
+.two>div,.task,fieldset{min-width:0}
+.ad,.speech{background:var(--light);margin:0 0 .85rem;padding:1.15rem clamp(.9rem,2vw,1.35rem);font-size:1.19rem;font-weight:550;line-height:2.22;line-break:strict;letter-spacing:.012em;border-top:4px solid var(--blue);box-shadow:0 1px 2px #13282220}
+.ad.t1{border-color:var(--warm)}
+.ad.t2{border-color:var(--mint)}
+rt{font-weight:500;font-size:.58em;line-height:1.1}
+.plain rt{display:none}
+.plain .ad,.plain .speech{line-height:1.8}
+details{border-bottom:1px dotted #969687}
+summary{font-weight:650;color:var(--blue);cursor:pointer;padding:.57rem .16rem}
+summary::marker{color:var(--warm)}
+details p{padding:0 .15rem}
+fieldset{margin:0;border:0;padding:0;min-inline-size:0}
+legend{font-weight:650;font-size:1.13rem;padding:0;line-height:1.52;max-width:100%}
+.choices{display:grid;gap:.4rem;margin:1rem 0}
+.choices label{gap:.68rem;background:var(--light);border:1px solid var(--line);cursor:pointer;line-height:1.4;min-height:2.8rem;padding:.55rem .9rem;font-variant-numeric:tabular-nums}
+.choices label:has(input:checked){border-color:var(--blue);box-shadow:inset .22rem 0 var(--blue);background:var(--cool)}
+.choices label:hover{border-color:var(--blue)}
+.mark{font-weight:bold;margin:.3rem 0;color:var(--mint)}
+.wrong .mark,#bad{color:var(--warm);font-weight:bold}
+.actions{gap:.8rem;flex-wrap:wrap;padding-top:0}
+.example{padding:1.2rem;background:var(--cool);align-self:start}
+.example label{font-weight:bold}
+.pair,.totals{gap:.75rem;flex-wrap:wrap}
+#amount{min-width:5rem;flex:1;width:7rem;color:var(--print);background:white;padding:.6rem .8rem;border:1px solid var(--blue);border-radius:.25rem}
+#amount[aria-invalid=true]{border-color:var(--warm)}
+#result{font-variant-numeric:tabular-nums}
+#change{border-bottom:1px solid #96aeb0;padding-bottom:1.1rem;margin-bottom:1.1rem}
+.totals{justify-content:space-between;color:var(--blue);font-size:1.2rem}
+#winner{margin:.9rem 0 0;border-left:4px solid var(--mint);padding:.15rem .6rem;color:var(--mint);font-weight:bold}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:clamp(.86rem,2vw,1rem)}
+th,td{text-align:right;font-weight:500;padding:.48rem .3rem;border-bottom:1px solid var(--line)}
+td{white-space:nowrap}
+th:first-child,caption{text-align:left}
+caption{font-weight:bold;color:var(--warm)}
+thead th{font-weight:700}
+.cap{margin-top:1rem}
+.speech{border-color:var(--gold)}
+.follow{display:inline-block;padding:.5rem 0;font-weight:700}
+li{margin:.8rem 0}
+ul{padding-inline-start:1.3rem}
+footer{border-top:3px solid var(--print);border-bottom:0;font-size:.93rem;padding-bottom:2.5rem}
+#chart img{display:block;max-width:100%;height:auto;margin:.5rem auto 1rem}
+.use textarea{display:block;width:100%;padding:.7rem;color:var(--print);border:1px solid var(--blue);background:white;font:inherit;line-height:1.55}
+.use button{margin:.5rem 0;font-size:.91rem}
+rt{user-select:none}
+@media(max-width:48rem){
+ .two{grid-template-columns:minmax(0,1fr);gap:1.25rem}
+ .ad,.speech{font-size:1.1rem}
+ .mast{align-items:start;flex-direction:column}
+ .example{padding:.95rem}
+}
+@media(max-width:23rem){
+ :root{font-size:100%}th,td{padding:.4rem .15rem}table{font-size:.8rem}
+}
+@media print{
+ @page{margin:1.4cm}
+ :root{font-size:10pt;background:white;color:black}
+ body{padding:0}
+ .skip,nav,footer,.actions,#control,#change,.follow,summary,.mark,.answer,.tip,.translation{display:none!important}
+ .mast,.intro,section{padding:.7rem 0}
+ section{break-inside:avoid}
+ .two{grid-template-columns:1fr 1fr;gap:1.6rem}
+ .choices{margin:.7rem 0}
+ .choices label{padding:.4rem;min-height:2rem}
+ .ad,.speech{font-size:12pt;padding:.65rem;box-shadow:none}
+ h1{font-size:22pt}h2{font-size:16pt}
+ #bill{break-before:page}
+ #sources a{color:black;text-decoration:none}
+}

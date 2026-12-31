@@ -9,8 +9,20 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T05:24:00Z</updated>
+  <updated>2026-12-31T10:30:00Z</updated>
   <category term="住まい" />
+  <entry xml:lang="ja">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/read-rent/ja/</id>
+    <title>「共益費込み」「別途」の意味は？ 賃貸の広告を読む日本語練習 | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/read-rent/ja/" />
+    <updated>2026-12-31T10:30:00Z</updated>
+    <published>2026-12-31T10:30:00Z</published>
+    <summary>家賃5.8万円〜と書かれた広告と、共益費込みの広告を読みます。部屋ごとの家賃や光熱費の上限を確かめ、毎月の支払いを日本語で質問しましょう。</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="ja">
     <id>https://jason-shen2.github.io/catcasa-rental-data/room-message/ja/</id>
     <title>海外の部屋探しで使える問い合わせ例文を12言語で作成 | CatCasa</title>

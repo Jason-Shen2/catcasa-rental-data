@@ -5,7 +5,55 @@
 <link href="https://jason-shen2.github.io/catcasa-rental-data/studies.xml" rel="self" type="application/atom+xml"/>
 <link href="https://jason-shen2.github.io/catcasa-rental-data/" rel="alternate" type="text/html"/>
 <author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
-<updated>2026-12-31T08:58:00Z</updated>
+<updated>2026-12-31T10:30:00Z</updated>
+<entry xml:lang="en">
+<id>https://jason-shen2.github.io/catcasa-rental-data/read-rent/</id>
+<title>Read a Japanese rental ad. Does the rent include 共益費? | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/read-rent/"/>
+<updated>2026-12-31T10:30:00Z</updated>
+<published>2026-12-31T10:30:00Z</published>
+<summary>Read two Japanese rental ads and a reply about room 305. Find the starting price, spot a cap on utilities and ask for a monthly total in Japanese.</summary>
+</entry>
+<entry xml:lang="zh-Hans">
+<id>https://jason-shen2.github.io/catcasa-rental-data/read-rent/zh/</id>
+<title>日本租房广告里的共益費、込み、別途怎么算？日语阅读练习 | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/read-rent/zh/"/>
+<updated>2026-12-31T10:30:00Z</updated>
+<published>2026-12-31T10:30:00Z</published>
+<summary>读两张日文租房广告和一封回信，分辨「5.8万円〜」的起价、共益费是否另付和水电燃气费上限，学会用日语问清每月总额。</summary>
+</entry>
+<entry xml:lang="zh-Hant">
+<id>https://jason-shen2.github.io/catcasa-rental-data/read-rent/zh-hant/</id>
+<title>看懂日本租屋廣告的共益費、込み、別途，試算每月租金 | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/read-rent/zh-hant/"/>
+<updated>2026-12-31T10:30:00Z</updated>
+<published>2026-12-31T10:30:00Z</published>
+<summary>從兩則日文租屋廣告和一封回信找線索，讀懂「5.8万円〜」、共益費是否另計和水電瓦斯費的上限，再用日文問清每月總額。</summary>
+</entry>
+<entry xml:lang="ja">
+<id>https://jason-shen2.github.io/catcasa-rental-data/read-rent/ja/</id>
+<title>「共益費込み」「別途」の意味は？ 賃貸の広告を読む日本語練習 | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/read-rent/ja/"/>
+<updated>2026-12-31T10:30:00Z</updated>
+<published>2026-12-31T10:30:00Z</published>
+<summary>家賃5.8万円〜と書かれた広告と、共益費込みの広告を読みます。部屋ごとの家賃や光熱費の上限を確かめ、毎月の支払いを日本語で質問しましょう。</summary>
+</entry>
+<entry xml:lang="ko">
+<id>https://jason-shen2.github.io/catcasa-rental-data/read-rent/ko/</id>
+<title>일본 집 구하기 광고 읽기 연습, 共益費와 込み, 別途의 차이 | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/read-rent/ko/"/>
+<updated>2026-12-31T10:30:00Z</updated>
+<published>2026-12-31T10:30:00Z</published>
+<summary>일본어 임대 광고 두 건과 답장을 읽고 5.8万円〜의 뜻, 공용 관리비 포함 여부와 수도·전기·가스 요금 상한을 확인한 뒤 일본어로 한 달 총액을 물어보세요.</summary>
+</entry>
+<entry xml:lang="id">
+<id>https://jason-shen2.github.io/catcasa-rental-data/read-rent/id/</id>
+<title>Membaca iklan sewa Jepang dan arti 共益費, 込み serta 別途 | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/read-rent/id/"/>
+<updated>2026-12-31T10:30:00Z</updated>
+<published>2026-12-31T10:30:00Z</published>
+<summary>Baca dua iklan sewa dalam bahasa Jepang dan balasan untuk kamar 305. Kenali harga awal, biaya layanan umum dan batas pemakaian yang ditanggung, lalu tanyakan totalnya dalam bahasa Jepang.</summary>
+</entry>
 <entry xml:lang="fr">
 <id>https://jason-shen2.github.io/catcasa-rental-data/fle-logement/</id>
 <title>Louer une chambre à Lyon · Activité FLE A2-B1 et corrigé | CatCasa</title>

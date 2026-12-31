@@ -25,6 +25,8 @@ Private rooms can share facilities. Apartments here have at least one separate b
 
 When citing a result, include CatCasa, the study title and date, the area key, housing category, currency, ad count, metric and source URL. For example, the Madrid row above is `ES/madrid/room` in *CatCasa Rent Atlas*, 26 December 2026 UTC. The repository's [citation file](CITATION.cff), [budget explorer](https://jason-shen2.github.io/catcasa-rental-data/explore.html) and [original methods](https://jason-shen2.github.io/catcasa-rental-data/methods.html) refer to the 17 December 2026 release covering 36 markets.
 
+[Read two Japanese rental ads](https://jason-shen2.github.io/catcasa-rental-data/read-rent/) · Work out what the rent includes in a fictional exchange about room 305. Change the utility bill to see when the cheaper room changes. The Japanese text has optional furigana and explanations in [简体中文](docs/read-rent/zh/), [繁體中文](docs/read-rent/zh-hant/), [日本語](docs/read-rent/ja/), [한국어](docs/read-rent/ko/), [Bahasa Indonesia](docs/read-rent/id/) and [English](docs/read-rent/).
+
 [Une chambre à Lyon pour 480 € ?](https://jason-shen2.github.io/catcasa-rental-data/fle-logement/) · A French lesson for pairs. Practise asking what a rent includes and who will hand over the keys. The offer is fictional. [Printable role cards and answers](docs/fle-logement/chambre-a-lyon.pdf).
 
 [Read in your feed reader](subscriptions/README.md) · [English Atom feed](https://jason-shen2.github.io/catcasa-rental-data/feeds/en.xml) · [简体中文订阅](https://jason-shen2.github.io/catcasa-rental-data/feeds/zh.xml)

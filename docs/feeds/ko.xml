@@ -9,8 +9,20 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T05:24:00Z</updated>
+  <updated>2026-12-31T10:30:00Z</updated>
   <category term="주거" />
+  <entry xml:lang="ko">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/read-rent/ko/</id>
+    <title>일본 집 구하기 광고 읽기 연습, 共益費와 込み, 別途의 차이 | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/read-rent/ko/" />
+    <updated>2026-12-31T10:30:00Z</updated>
+    <published>2026-12-31T10:30:00Z</published>
+    <summary>일본어 임대 광고 두 건과 답장을 읽고 5.8万円〜의 뜻, 공용 관리비 포함 여부와 수도·전기·가스 요금 상한을 확인한 뒤 일본어로 한 달 총액을 물어보세요.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="ko">
     <id>https://jason-shen2.github.io/catcasa-rental-data/room-message/ko/</id>
     <title>해외에서 방을 구할 때 보내는 첫 문의 메시지 12개 언어 지원 | CatCasa</title>

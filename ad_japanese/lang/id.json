@@ -1,0 +1,87 @@
+{
+  "title": "Membaca iklan sewa Jepang dan arti 共益費, 込み serta 別途",
+  "headline": "Berapa biaya bulanan kamar 305?",
+  "summary": "Baca dua iklan sewa dalam bahasa Jepang dan balasan untuk kamar 305. Kenali harga awal, biaya layanan umum dan batas pemakaian yang ditanggung, lalu tanyakan totalnya dalam bahasa Jepang.",
+  "lead": "Iklan pertama menawarkan sewa mulai 58.000 yen. Iklan kedua mencantumkan 71.000 yen. Jika tagihan air, listrik dan gas bulan ini 10.500 yen, kamar kedua justru lebih murah 2.000 yen. Kata apa yang mengubah hitungannya?",
+  "line": "Latihan membaca bahasa Jepang · 10 menit",
+  "roles": "Kedua iklan dan balasan ini fiktif. Anggap masa sewa satu bulan penuh dan tagihan air, listrik serta gas sama untuk kedua kamar. Hitung hanya biaya bulanan yang tertera. Biaya awal kontrak dan pindahan di luar latihan ini.",
+  "ui": [
+    "Bahasa penjelasan",
+    "Tampilkan furigana",
+    "Terjemahan",
+    "Petunjuk membaca",
+    "Lihat pembahasan",
+    "Periksa jawaban",
+    "Ulangi",
+    "Benar",
+    "Coba lagi",
+    "Pilih jawaban",
+    "benar",
+    "Langsung ke iklan",
+    "Teks Jepang tanpa furigana",
+    "Kembali ke iklan"
+  ],
+  "blocks": [
+    "Iklan A · beberapa kamar",
+    "Balasan A · kamar 305",
+    "Iklan B · kamar 203",
+    "Ubah jumlah tagihan",
+    "Tanyakan kamar yang Anda minati",
+    "Cari contoh pemakaian"
+  ],
+  "translations": [
+    "Sewa mulai 58.000 yen per bulan. Biaya layanan umum 4.000 yen per bulan dibayar terpisah. Air, listrik dan gas dibayar sesuai pemakaian.",
+    "Untuk kamar 305, sewanya 61.000 yen per bulan. Biaya layanan umum sesuai iklan.",
+    "Sewa 71.000 yen per bulan sudah termasuk biaya layanan umum. Sewa juga mencakup air, listrik dan gas hingga 8.000 yen per bulan. Kelebihannya ditagih terpisah."
+  ],
+  "notes": [
+    "Tanda 〜 setelah angka di sini dibaca kara dan berarti mulai dari. 共益費 membiayai kebutuhan bersama seperti lampu dan kebersihan lorong. Di iklan A biaya ini terpisah. 実費 berarti biaya yang benar-benar timbul.",
+    "Lihat nomor kamar sebelum でしたら. Pakai angka sewa dalam balasan. Karena ada kata 広告どおり, lihat kembali iklan untuk mencari biaya layanan umum.",
+    "Baca kata sebelum 込み untuk mengetahui apa yang sudah termasuk. Batasnya ada sebelum まで. Bacalah lanjutan setelah ただし untuk mengetahui cara menghitung kelebihan tagihan."
+  ],
+  "questions": [
+    "Sebelum membayar air, listrik dan gas, berapa jumlah minimum sewa dan biaya layanan umum di iklan A?",
+    "Berapa total sewa dan biaya layanan umum untuk kamar 305?",
+    "Tagihan air, listrik dan gas bulan ini 10.500 yen. Berapa total yang harus dibayar untuk kamar 203?"
+  ],
+  "answers": [
+    "58.000 + 4.000 = 62.000 yen. Itu harga paling rendah untuk kelompok kamar ini. Kamar tertentu bisa lebih mahal.",
+    "61.000 + 4.000 = 65.000 yen. Hanya harga sewanya yang berubah. Biaya layanan umum tetap.",
+    "71.000 + (10.500 − 8.000) = 73.500 yen. Cukup tambahkan selisih 2.500 yen. Biaya layanan umum sudah termasuk."
+  ],
+  "bill": [
+    "Tagihan gabungan air, listrik dan gas per kamar dalam yen",
+    "Hitung ulang",
+    "Masukkan bilangan bulat dari 0 sampai 100.000.",
+    "Totalnya sama.",
+    "lebih murah sebesar",
+    "Air, listrik, gas",
+    "Total bulanan",
+    "Kedua total sama saat tagihan 6.000 yen. Jika tagihan di atas 8.000 yen, kedua total bertambah sama banyak dan B tetap lebih murah 2.000 yen.",
+    "Untuk A, tambahkan seluruh tagihan ke 65.000 yen. Untuk B, tambahkan hanya bagian di atas 8.000 yen ke 71.000 yen.",
+    "Tagihan yang sama berlaku untuk kedua kamar. Ketik angka tanpa titik atau koma."
+  ],
+  "dialog": [
+    "Apakah kamar 305 masih tersedia? Berapa jumlah sewa dan biaya layanan umum tiap bulan?",
+    "Biaya air, listrik atau gas mana yang termasuk dalam sewa? Apakah ada batasnya dan bagaimana kelebihannya ditagih?",
+    "Ganti 305 dengan nomor kamar yang ingin Anda tanyakan."
+  ],
+  "sources": [
+    "Panduan kementerian perumahan Jepang dalam bahasa Indonesia · I16",
+    "Teks asli dalam bahasa Jepang · J16",
+    "Area bersama dan biaya rutin",
+    "Cari pilihan untuk menyertakan biaya layanan umum dalam penyaringan harga.",
+    "Temukan pengecualian di paragraf awal. Asrama ini menetapkan ambang pemakaian sendiri. Angka 8.000 yen hanya dipakai dalam latihan ini."
+  ],
+  "next": [
+    "Tulis pesan dalam bahasa Jepang",
+    "Panduan sewa di Tokyo dalam bahasa Jepang",
+    "Lihat semua kajian",
+    "CatCasa, pengelola platform pencarian hunian sewa, membuat latihan bahasa ini. Sumber digunakan untuk memeriksa istilah. Semua penawaran dalam latihan ini fiktif."
+  ],
+  "hint": "Kalikan 5,8 dengan 10.000. Cara membaca 5.8万円 adalah ごまんはっせんえん.",
+  "tools": [
+    "Lihat saat kedua biaya sama pada grafik",
+    "Pilih kalimat ini"
+  ]
+}

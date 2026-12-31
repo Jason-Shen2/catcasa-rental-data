@@ -9,8 +9,20 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T05:24:00Z</updated>
+  <updated>2026-12-31T10:30:00Z</updated>
   <category term="住宅" />
+  <entry xml:lang="zh-Hant">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/read-rent/zh-hant/</id>
+    <title>看懂日本租屋廣告的共益費、込み、別途，試算每月租金 | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/read-rent/zh-hant/" />
+    <updated>2026-12-31T10:30:00Z</updated>
+    <published>2026-12-31T10:30:00Z</published>
+    <summary>從兩則日文租屋廣告和一封回信找線索，讀懂「5.8万円〜」、共益費是否另計和水電瓦斯費的上限，再用日文問清每月總額。</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="zh-Hant">
     <id>https://jason-shen2.github.io/catcasa-rental-data/room-message/zh-hant/</id>
     <title>海外租屋怎麼聯絡房東？12 種語言的詢問範本 | CatCasa</title>

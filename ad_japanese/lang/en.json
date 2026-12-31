@@ -1,0 +1,87 @@
+{
+  "title": "Read a Japanese rental ad. Does the rent include 共益費?",
+  "headline": "What will room 305 really cost?",
+  "summary": "Read two Japanese rental ads and a reply about room 305. Find the starting price, spot a cap on utilities and ask for a monthly total in Japanese.",
+  "lead": "One ad starts at ¥58,000. The other says ¥71,000. If utilities cost ¥10,500 this month, the room in the second ad costs ¥2,000 less. Which words change the answer?",
+  "line": "Japanese reading practice · 10 minutes",
+  "roles": "These are fictional offers in yen for one full month. Assume the same utility bill for both rooms and no fees beyond the ones shown. Upfront and moving costs are outside the exercise.",
+  "ui": [
+    "Language",
+    "Show readings",
+    "Translation",
+    "Find the clue",
+    "Show the answer",
+    "Check my answers",
+    "Try again",
+    "Correct",
+    "Try another answer",
+    "Choose an answer",
+    "correct",
+    "Skip to the ads",
+    "Plain Japanese text",
+    "Back to the ads"
+  ],
+  "blocks": [
+    "Ad A · several rooms",
+    "The reply about A · room 305",
+    "Ad B · room 203",
+    "Change the bill",
+    "Ask about a real room",
+    "Check the wording"
+  ],
+  "translations": [
+    "Monthly rent from ¥58,000. Add a common service fee of ¥4,000 a month. Pay the actual cost of utilities.",
+    "For room 305 the rent is ¥61,000 per month. The common service fee is as advertised.",
+    "Monthly rent is ¥71,000 including the common service fee. It covers up to ¥8,000 a month in utilities. Any excess is billed separately."
+  ],
+  "notes": [
+    "Read the wave after the amount as kara, “starting at”. The shared fee goes towards things such as lighting and cleaning in the corridors. Here it is separate. Utilities have no fixed price in this ad.",
+    "The reply names the room. Replace the advertised minimum with its actual rent. The last sentence points back to the ¥4,000 in A.",
+    "What does “included” cover? The word before 込み names the fee. まで sets a limit. After ただし, check who pays the amount over the limit."
+  ],
+  "questions": [
+    "What is the lowest rent plus common service fee in A, before utilities?",
+    "How much does room 305 cost before utilities?",
+    "This month’s utilities come to ¥10,500. What will room 203 pay in all?"
+  ],
+  "answers": [
+    "¥58,000 + ¥4,000 = ¥62,000. That is a floor for the group of rooms. A particular room may cost more.",
+    "¥61,000 + ¥4,000 = ¥65,000. The reply changes the rent only.",
+    "¥71,000 + (¥10,500 − ¥8,000) = ¥73,500. Only the excess is added. The common service fee is already included."
+  ],
+  "bill": [
+    "Monthly utilities for either room",
+    "Try a different amount",
+    "Enter a whole yen amount from 0 to 100,000.",
+    "Same total",
+    "costs less by",
+    "Utilities",
+    "Monthly total",
+    "The two rooms tie at ¥6,000 in utilities. Above ¥8,000 both totals rise by the same amount and B stays ¥2,000 cheaper.",
+    "A adds the whole bill to ¥65,000. B adds only the part above ¥8,000 to ¥71,000.",
+    "Set a different utility bill for both rooms. Use digits without punctuation."
+  ],
+  "dialog": [
+    "Is room 305 available? How much are the rent and common service fee together per month?",
+    "Which utilities does the rent include? Is there a limit, and how do you bill any excess?",
+    "Replace 305 with the room number you are asking about."
+  ],
+  "sources": [
+    "Japan’s housing ministry · terms on page 16",
+    "Japanese original · J16",
+    "Shared areas and recurring costs",
+    "Try finding the checkbox for including the fee in a search",
+    "Find the exception in the first paragraph. The residence sets its own usage threshold. The ¥8,000 cap above was invented for this exercise."
+  ],
+  "next": [
+    "Prepare a message in Japanese",
+    "Tokyo rental guide in Japanese",
+    "Browse the studies",
+    "CatCasa publishes this language exercise and runs a rental platform. The sources explain the vocabulary. They do not supply or endorse the sample offers."
+  ],
+  "hint": "5.8万円 reads as ごまんはっせんえん. Multiply 5.8 by 10,000.",
+  "tools": [
+    "See where the two costs meet",
+    "Select this sentence"
+  ]
+}

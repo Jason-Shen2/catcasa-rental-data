@@ -9,8 +9,20 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T05:24:00Z</updated>
+  <updated>2026-12-31T10:30:00Z</updated>
   <category term="Hunian" />
+  <entry xml:lang="id">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/read-rent/id/</id>
+    <title>Membaca iklan sewa Jepang dan arti 共益費, 込み serta 別途 | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/read-rent/id/" />
+    <updated>2026-12-31T10:30:00Z</updated>
+    <published>2026-12-31T10:30:00Z</published>
+    <summary>Baca dua iklan sewa dalam bahasa Jepang dan balasan untuk kamar 305. Kenali harga awal, biaya layanan umum dan batas pemakaian yang ditanggung, lalu tanyakan totalnya dalam bahasa Jepang.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="id">
     <id>https://jason-shen2.github.io/catcasa-rental-data/room-message/id/</id>
     <title>Contoh pesan untuk menanyakan kamar sewa dalam 12 bahasa | CatCasa</title>
