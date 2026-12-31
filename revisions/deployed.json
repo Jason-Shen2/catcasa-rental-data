@@ -1,8 +1,8 @@
 {
   "": {
     "date": "2026-12-31",
-    "revision": "6029b827dac862629647163ec205a95b45c35469",
-    "sha256": "4ac163327a931ca01f4f10b24a735919854426778c39e22b205f03b8b7569071"
+    "revision": "cd80668e5452d51f5c6a6dbaf03fda5a189df96c",
+    "sha256": "d219da745ca3b12407739af75f351da8579800e1b10d6669c336d98ea936a307"
   },
   "berlin-warmmiete.html": {
     "date": "2026-12-19",
@@ -230,64 +230,84 @@
     "sha256": "5706b342bb44eee04c1d27929a80ee251efb83cff49def1a09b5eb2d6fdc5ecd"
   },
   "first-pay/": {
-    "date": "2026-12-30",
-    "revision": "60348261b8ae7217efdfb58fe9bda4a0d12d6e0a",
-    "sha256": "9ce348b7ebd062065b3a64eb46a5099c55adcf7b187f1ad4b9ee66a6feb3e74e"
+    "date": "2026-12-31",
+    "revision": "cd80668e5452d51f5c6a6dbaf03fda5a189df96c",
+    "sha256": "eb57173e986cbaba3fdbab91cf563bd5e821aed9107280f895703a0ebfe8b748"
+  },
+  "first-pay/ar/": {
+    "date": "2026-12-31",
+    "revision": "cd80668e5452d51f5c6a6dbaf03fda5a189df96c",
+    "sha256": "5d06f4312bc1c6fd6eedc4554ec02c6dad6228b760de014e274c3404dcaccc68"
   },
   "first-pay/de/": {
-    "date": "2026-12-30",
-    "revision": "60348261b8ae7217efdfb58fe9bda4a0d12d6e0a",
-    "sha256": "eaf89a769e1e06aba70f7be6ac2ccf0f7640a4a81c59e3a1f8ef0ff2d90e2d06"
+    "date": "2026-12-31",
+    "revision": "cd80668e5452d51f5c6a6dbaf03fda5a189df96c",
+    "sha256": "3a0cd8d504fcea8142ebdca4be6d5a317fae2bb34e3b12540c8ea46b8eb7cf13"
   },
   "first-pay/es/": {
-    "date": "2026-12-30",
-    "revision": "60348261b8ae7217efdfb58fe9bda4a0d12d6e0a",
-    "sha256": "da5f1ea31a2438c54f7f2f2bc26957d40b1b89509af45a1734bf6c6612afb875"
+    "date": "2026-12-31",
+    "revision": "cd80668e5452d51f5c6a6dbaf03fda5a189df96c",
+    "sha256": "a00a6ec3357ff9170184ac44a16eec3e6e60f713c1a159330c42bea968c9372e"
+  },
+  "first-pay/fa/": {
+    "date": "2026-12-31",
+    "revision": "cd80668e5452d51f5c6a6dbaf03fda5a189df96c",
+    "sha256": "f58f904d4182f989aec9e0dec4a54c2e70434147aad4044552368b92f91a4af9"
   },
   "first-pay/fr/": {
-    "date": "2026-12-30",
-    "revision": "60348261b8ae7217efdfb58fe9bda4a0d12d6e0a",
-    "sha256": "b1fd1fc950bd8513c695ba88b2bd4e917e4c7be0d8d488f3c5a81f5df70fecf9"
+    "date": "2026-12-31",
+    "revision": "cd80668e5452d51f5c6a6dbaf03fda5a189df96c",
+    "sha256": "6678e1986590cea5e8f4fe3ee9dc70adbc07002e8a10c7a2616fe012e895593b"
   },
   "first-pay/id/": {
-    "date": "2026-12-30",
-    "revision": "60348261b8ae7217efdfb58fe9bda4a0d12d6e0a",
-    "sha256": "b805323b081d0e402ec404dcee1d5547ebcbc63e3b46a01b1f06992178e8a7c9"
+    "date": "2026-12-31",
+    "revision": "cd80668e5452d51f5c6a6dbaf03fda5a189df96c",
+    "sha256": "c6369067775ad45862a4496f343ba06394be62e267aafe2817d8dbc623c65e1b"
   },
   "first-pay/it/": {
-    "date": "2026-12-30",
-    "revision": "60348261b8ae7217efdfb58fe9bda4a0d12d6e0a",
-    "sha256": "6bf4244def3bda3066ec49454cdf4e7675203be96d25d53b97a5b1c9b8a40aa4"
+    "date": "2026-12-31",
+    "revision": "cd80668e5452d51f5c6a6dbaf03fda5a189df96c",
+    "sha256": "34c219c81da617a10a62ef8db771b7300502e6b99d0f9c72c10986e640c1885b"
   },
   "first-pay/ja/": {
-    "date": "2026-12-30",
-    "revision": "60348261b8ae7217efdfb58fe9bda4a0d12d6e0a",
-    "sha256": "b63d11bf75547490d222e29e19f0ab7dbf5602029382690cddae88ac9879ef4b"
+    "date": "2026-12-31",
+    "revision": "cd80668e5452d51f5c6a6dbaf03fda5a189df96c",
+    "sha256": "c1dbf809d39ae0eb96f681692c86020c971e5cd0935cb014368e051f46b1e707"
   },
   "first-pay/ko/": {
-    "date": "2026-12-30",
-    "revision": "60348261b8ae7217efdfb58fe9bda4a0d12d6e0a",
-    "sha256": "273fc0d807e979656e171518227896f02a5ac075f4389b9a3d07fbd460effbfc"
+    "date": "2026-12-31",
+    "revision": "cd80668e5452d51f5c6a6dbaf03fda5a189df96c",
+    "sha256": "78fe3422298c4c1478117d1fb43ab2e52260668b3f07c736939b467b618f49dd"
   },
   "first-pay/nl/": {
-    "date": "2026-12-30",
-    "revision": "60348261b8ae7217efdfb58fe9bda4a0d12d6e0a",
-    "sha256": "7375814b4fca5fd8f78daf60520af331b866c307eacf9a35a8dfa0ad2630dd11"
+    "date": "2026-12-31",
+    "revision": "cd80668e5452d51f5c6a6dbaf03fda5a189df96c",
+    "sha256": "52de5da2ff23d2c5f48976554de680e21134f72cb4752c5ebe71503a88ea4ecd"
   },
   "first-pay/pt/": {
-    "date": "2026-12-30",
-    "revision": "60348261b8ae7217efdfb58fe9bda4a0d12d6e0a",
-    "sha256": "9bd33c77876a7b68d21c7ee95b30777ed6d05844030cd924b8fe7ac02aa83d74"
+    "date": "2026-12-31",
+    "revision": "cd80668e5452d51f5c6a6dbaf03fda5a189df96c",
+    "sha256": "ef87d3393e3e445a55852745e318fef0bc348e503f9e1860759cb89928b5d77a"
+  },
+  "first-pay/tr/": {
+    "date": "2026-12-31",
+    "revision": "cd80668e5452d51f5c6a6dbaf03fda5a189df96c",
+    "sha256": "7b26de1e914d028cd1bdae44fca9b18d0d23081f8024d0e7ad60c2349d6b8acc"
+  },
+  "first-pay/vi/": {
+    "date": "2026-12-31",
+    "revision": "cd80668e5452d51f5c6a6dbaf03fda5a189df96c",
+    "sha256": "85eb3c25776d78f3890dd02f64bee40e8dd3dde459e3239322267bc61be5ed5e"
   },
   "first-pay/zh-hant/": {
-    "date": "2026-12-30",
-    "revision": "60348261b8ae7217efdfb58fe9bda4a0d12d6e0a",
-    "sha256": "5bab6d2497ed158459f1245a22158216b898cad4932430f32ef0ab3721b62c84"
+    "date": "2026-12-31",
+    "revision": "cd80668e5452d51f5c6a6dbaf03fda5a189df96c",
+    "sha256": "cc51ff67b6f83d254d11af58933a247ece50ab73fd32a1a6d4121d4008e311f3"
   },
   "first-pay/zh/": {
-    "date": "2026-12-30",
-    "revision": "60348261b8ae7217efdfb58fe9bda4a0d12d6e0a",
-    "sha256": "d7864a8ec1403cb885d62187b4e4b3f792f89d01f3eb6aa4d4539aab9f68fe46"
+    "date": "2026-12-31",
+    "revision": "cd80668e5452d51f5c6a6dbaf03fda5a189df96c",
+    "sha256": "e3dc50e4c5c7f7f3ce2e0850f1f9c6353090c589f1b4df4af12e66328cc5e53e"
   },
   "fle-logement/": {
     "date": "2026-12-31",
@@ -441,8 +461,8 @@
   },
   "japan-rent/vi/": {
     "date": "2026-12-31",
-    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
-    "sha256": "def6d3466631cb9360273ecf11ead9c741a8aae294f9ed05f4db095f134d6c04"
+    "revision": "cd80668e5452d51f5c6a6dbaf03fda5a189df96c",
+    "sha256": "6050dfe9162e6a7cac7a2948ceae9ecac4aef3c747f1a4f8d34ada3348d642f3"
   },
   "japan-rent/zh-hant/": {
     "date": "2026-12-31",
