@@ -3,7 +3,6 @@
   // No requests, storage, location parameters, cookies or analytics.
   const form = document.querySelector('#quotes')
   if (!form || !window.Intl || !window.Intl.NumberFormat) return
-  const jump = document.querySelector('#select-area')
   const units = new Intl.NumberFormat(document.documentElement.lang, {
     style:'currency', currency:'EUR', minimumFractionDigits:0, maximumFractionDigits:2
   })
@@ -63,15 +62,109 @@
   form.querySelector('fieldset').disabled=false
   form.querySelector('.tools').hidden=false
   count(false)
-  if(jump) {
-    const go=document.getElementById('go')
-    go.addEventListener('click',()=>{
-      const target=document.getElementById(jump.value)
-      if (!target||!target.classList.contains('area-row'))return
-      location.hash=target.id
-      target.focus()
-    })
-    jump.parentElement.hidden=false
-    if(location.hash && [...jump.options].some(s=>'#'+s.value===location.hash))jump.value=location.hash.slice(1)
+})()
+
+// Keep the jump targets and live filters in the HTML. No additional requests are needed for a row.
+;(() => {
+  const byId = key => document.getElementById(key)
+  const card = byId('local-card')
+  const report = byId('evidence')
+  const select = byId('select-area')
+  const go = byId('go')
+  if (!card || !report || !select || !go) return
+  const rows = new Map(Array.from(document.querySelectorAll('.area-row'), row => [row.id, row]))
+  const original = card.previousElementSibling
+  const buttons = new Map()
+  const base = document.querySelector('link[rel="canonical"]').href
+  const languages = Array.from(document.querySelectorAll('.languages a'), a => [a,a.href])
+  const label = report.dataset
+  const field = byId('area-text')
+  const result = byId('copy-state')
+  const citation = byId('area-citation')
+  const renderText = (template,row) => template.replace(/\{(n|p|hi|some|all|m)\}/g, (_,k) => row.dataset[k])
+  let selected = ''
+  let revision = 0
+  function update(row,explicit) {
+    if (!rows.has(row.id)) return
+    for (const [link,url] of languages) link.href = url + (explicit ? '#' + row.id : '')
+    select.value = row.id
+    if (selected === row.id) return
+    ++revision
+    result.textContent = ''
+    citation.open = false
+    if (buttons.has(selected)) buttons.get(selected).setAttribute('aria-current','false')
+    selected = row.id
+    buttons.get(row.id).setAttribute('aria-current','true')
+    byId('area-title').textContent = row.dataset.heading
+    byId('area-count').textContent = renderText(label.quote,row)
+    byId('area-starts').textContent = renderText(label.subset,row)
+    byId('amount-100').textContent = row.dataset.hundred
+    byId('amount-500').textContent = row.dataset.five
+    byId('area-search').href = row.querySelector('.direct-search').href
+    byId('area-source').href = base + '#' + selected
+    const tiers = Array.from(report.querySelectorAll('dl > div'), block =>
+      block.querySelector('dt').textContent + ' — ' + block.querySelector('dd').textContent)
+    field.textContent = [
+      row.dataset.heading, byId('area-count').textContent, tiers.join(' · '),
+      byId('area-starts').textContent,label.scope,report.querySelector('.area-caution').textContent,
+      byId('area-stamp').textContent,byId('area-source').href
+    ].join('\n')
+    if (row.nextElementSibling !== card) row.after(card)
   }
+  function fromLink() {
+    const target = rows.get(location.hash.slice(1))
+    if (target) update(target,true)
+    else update(original,false)
+  }
+  function choose(row) {
+    update(row,true)
+    if (location.hash!=='#'+row.id) location.hash = row.id
+    row.focus({preventScroll:true})
+    if (row.scrollIntoView) row.scrollIntoView({block:'start',inline:'nearest'})
+  }
+  for (const row of rows.values()) {
+    const jump = row.querySelector('.read-anchor')
+    const amount = jump.querySelector('b')
+    const button = document.createElement('button')
+    button.type = 'button'
+    button.className = 'read-figure'
+    button.setAttribute('aria-label',amount.textContent+' · '+label.label+' · '+row.dataset.heading)
+    button.setAttribute('aria-current','false')
+    button.setAttribute('aria-controls',report.id)
+    button.addEventListener('click',()=>choose(row))
+    jump.replaceWith(button)
+    button.append(amount)
+    buttons.set(row.id,button)
+  }
+  for (const text of document.querySelectorAll('.fixed-figures')) text.remove()
+  byId('area-help').textContent = byId('area-help').dataset.enhanced
+  const copy = byId('area-copy')
+  copy.hidden = false
+  copy.addEventListener('click',async()=>{
+    const tick = ++revision
+    result.textContent = ''
+    try {
+      await navigator.clipboard.writeText(field.textContent)
+      if (revision===tick) result.textContent = label.copied
+    } catch {
+      if (revision!==tick) return
+      citation.open = true
+      result.textContent = label.help
+      const selection = window.getSelection()
+      if (selection) {
+        const range = document.createRange()
+        range.selectNodeContents(field)
+        selection.removeAllRanges()
+        selection.addRange(range)
+      }
+    }
+  })
+  go.addEventListener('click',()=>{
+    const row = rows.get(select.value)
+    if (row) choose(row)
+  })
+  select.parentElement.hidden = false
+  update(original,false)
+  fromLink()
+  window.addEventListener('hashchange',fromLink)
 })()

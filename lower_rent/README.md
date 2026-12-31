@@ -19,6 +19,14 @@ In the fictional quotes in the calculator, A asks for €820 a month and a €65
 - Both sides had to show amounts usable to the cent. The rent had to reach €100 a month and the deposit had to reach €10 and be between 5% and 600% of rent inclusive. The thresholds screen for possible unit errors. They can exclude genuine offers. A missing, zero or excluded deposit did not count as a known deposit in the study. In the separate calculator, a reader may enter a confirmed zero.
 - Of 30,871 starting ads with cheaper alternatives and 83,710 links, 25,829 starting ads and 71,524 links met the amount criteria. The latter involved 17,873 different alternative ads. The two sets of ads overlap. Spacest supplied nearly all of the ads with a usable deposit in the catalogue. This study offers a view of that particular mix of ads and does not estimate rates for the wider market.
 
+## Reuse a single comparison
+
+[Getafe rooms](https://jason-shen2.github.io/catcasa-rental-data/lower-rent/#getafe-room) and [Porto studios](https://jason-shen2.github.io/catcasa-rental-data/lower-rent/pt/#porto-studio) illustrate how the area links work. Pick a percentage to open the breakdown. Link to the row itself or copy the figures and the original observation date. The €500 group is part of the €100 group. A count of comparisons can be larger than the number of starting ads.
+
+The area name opens the rent table. The home type opens the current long-term catalogue with that filter. Today’s catalogue can differ from the snapshot in date, price, deposit coverage and the number of available options. The public links carry only the area, housing type, term and interface language. There’s no need to send a budget or the figures you enter in the calculator.
+
+Each of the 85 rows has a stable fragment in all nine editions. With JavaScript disabled, follow the percentage link to reveal the figures in the table. With JavaScript enabled, the page can also copy a dated citation and keep your row when you switch editions. To test the citations, run `node lower_rent/reader.test.cjs` with jsdom 26 available.
+
 ## Selection and comparison
 
 1. Take ads in the published order for that search area, by ascending price. Use the one-based row position, including ties and ineligible ads, before screening.

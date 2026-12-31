@@ -2,6 +2,7 @@
 import shutil
 from .model import *
 from .counts import hashes
+from .reader import area_row,local_card,reader
 
 def arithmetic(l,t):
     tags=t['labels']
@@ -80,18 +81,19 @@ def geography(l,t):
         subset=sorted((v for v in areas if v['country']==co),key=lambda r:(r['area_label'],r['type']))
         for r in subset:
             key=anchor(r)
-            value=h(types[r['type']])
+            kind=types[r['type']]
+            value=h(kind)
             place=h(r['area_label'])
-            rent=h(price(l,r['area_id']))
-            nav=language(code(l))
             vals=bucket(l,t,r,('paired','higher','share'))
             opts.append(f'<option value="{key}">{place} · {value}</option>')
-            lines.append(f'<tr id="{key}" tabindex="-1" class="area-row"><th scope="row"><a title="{h(t["browse"])}" hreflang="{nav}" href="{rent}">{place}</a></th><td>{value}</td>{vals}</tr>')
+            lines.append(area_row(l,t,r,price(l,r['area_id']),kind,label,vals))
+            if key==anchor(feature(l)):lines.append(local_card(l,t,kind,label))
         selection.append(f'<optgroup label="{h(label)}">'+''.join(opts)+'</optgroup>')
         markup.append(f'<section id="zones-{co}">'+table(label,col[:5],lines,'areas')+
                       f'<a class="return" href="#areas">↑ {h(t["choose"])}</a></section>')
     return f'''<section aria-labelledby="areas"><h2 id="areas">{h(t['localHead'])}</h2>
-      <p>{h(t['areaNote'])}</p><p>{h(t['langNote'])}</p>
+      <p>{h(t['areaNote'])}</p><p>{h(reader[l]['guide'])}</p>
+      <p id="area-help" data-enhanced="{h(reader[l]['how'])}">{h(reader[l]['literal'])}</p>
       <div class="selector" hidden><label for="select-area">{h(t['choose'])}</label><select id="select-area">{''.join(selection)}</select>
       <button id="go" type="button">{h(t['choose'])}</button></div>
       {''.join(markup)}</section>'''

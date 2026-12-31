@@ -2,6 +2,7 @@
 from .model import *
 from .build import build,dataset
 from .counts import hashes
+from .reader import live,fields as columns,reader
 from bs4 import BeautifulSoup
 from urllib.parse import urljoin,urldefrag,urlsplit
 from xml.etree import ElementTree as ET
@@ -14,7 +15,8 @@ def check_pages():
     listed={e.text for e in ET.parse(DOCS/'sitemap.xml').findall('{*}url/{*}loc')}
     assert len(listed)==237
     assert {u for u in listed if u.startswith(uid)}=={origin(l)for l in words}
-    stats=dict(languages=0,rows=0,alternates=0,atom=0,links=0,prices=0)
+    stats=dict(languages=0,rows=0,alternates=0,atom=0,links=0,prices=0,searches=0)
+    targets=set()
     top=parse(DOCS/'index.html')
     assert len(top.select('li[data-topic=lower-rent] [data-code]'))==9
     assert top.select_one('#lower-rent h2 a')['href']=='lower-rent/'
@@ -50,7 +52,26 @@ def check_pages():
             a=page.find(id=anchor(r));cells=a.find_all('td')
             assert a.a['href']==price(l,r['area_id'])and a.a.text==r['area_label']
             assert [c.text for c in cells[1:]]==[count(l,r['paired']),count(l,r['higher']),ratio(l,r['higher'],r['paired'])]
+            search=a.select_one('a.direct-search')
+            assert search['href']==live(l,r) and search['hreflang']==language(code(l))
+            assert search.text==fields['types'][('room','studio','apartment').index(r['type'])]
+            assert all(a['data-'+short]==count(l,r[k])for short,k in columns.items())
+            targets.add(search['href'])
+            assert a.select_one('.read-anchor')['href']=='#'+anchor(r)
+            if anchor(r)!=anchor(feature(l)):
+                plain=a.find_next_sibling('tr')
+                assert 'fixed-figures' in plain.get('class',[])
+                numbers={key:count(l,r[field]) for key,field in columns.items()}
+                assert plain.p.text==reader[l]['quote'].format(**numbers)
+                assert reader[l]['subset'].format(**numbers) in plain.text
             stats['prices']+=1
+            stats['searches']+=1
+        first=feature(l)
+        assert reader[l]['guide'] in page.get_text()
+        assert page.select_one('#local-card').find_previous_sibling('tr')['id']==anchor(first)
+        assert page.select_one('#area-search')['href']==live(l,first)
+        assert page.select_one('#area-source')['href']==origin(l)+'#'+anchor(first)
+        assert page.select_one('#area-text').text.endswith(origin(l)+'#'+anchor(first))
         for sel,entries,cols in [('.nations',countries,['paired','higher','share','starts','some']),('.savings',bands,['paired','higher','share','extra500'])]:
             rows=page.select(sel+' tbody tr')
             assert len(rows)==len(entries)
@@ -64,7 +85,11 @@ def check_pages():
         for item in page.select('[href],[src]'):
             url,part=urldefrag(urljoin(origin(l),item.get('href',item.get('src'))))
             raw=urlsplit(url)
-            assert raw.scheme=='https'and not raw.query and '//' not in raw.path
+            assert raw.scheme=='https' and '//' not in raw.path
+            if raw.query:
+                assert url in targets and not part and (item.get('id')=='area-search' or 'direct-search' in item.get('class',[]))
+                stats['links']+=1
+                continue
             if url.startswith(SITE):
                 f=DOCS/url[len(SITE):]
                 assert (f/'index.html'if f.is_dir()else f).is_file(),f
@@ -74,7 +99,8 @@ def check_pages():
                 if raw.netloc=='catcasa.io':links.add(raw.path)
             stats['links']+=1
     assert stats['atom']==18 and len(links)==273
-    stats['siteUrls']=len(links)
+    assert len(targets)==340 and stats['searches']==765
+    stats['siteUrls']=len(links)+len(targets)
     assert len({feature(l)['area_id']for l in words})==9
     for f,(_,value)in hashes.items():assert hashlib.sha256((out/(f+'.csv')).read_bytes()).hexdigest()==value
     assert json.loads((out/'citation.json').read_bytes())[0]['URL']==uid

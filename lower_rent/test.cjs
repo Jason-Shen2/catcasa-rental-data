@@ -28,7 +28,7 @@ async function test(code){
   assert.equal(all('table').length,9)
   assert.equal(all('[id]').length,new Set(all('[id]').map(n=>n.id)).size)
   for(const a of all('a[href^="#"]'))assert.ok(el(a.hash.slice(1)))
-  for(const a of all('.area-row a'))assert.match(a.href,/^https:\/\/catcasa\.io\/(zh|fr|it|en)\/[a-z0-9-]+\/by-price\/1$/)
+  for(const a of all('.area-row th a'))assert.match(a.href,/^https:\/\/catcasa\.io\/(zh|fr|it|en)\/[a-z0-9-]+\/by-price\/1$/)
   assert.equal(all('fieldset')[0].disabled,true)
   assert.equal(el('select-area').parentElement.hidden,true)
   assert.equal(el('answers').hidden,false)
