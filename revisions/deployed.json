@@ -1,8 +1,8 @@
 {
   "": {
     "date": "2026-12-31",
-    "revision": "e1394966b0efa0aba6bb07617b5d3b159b9955b4",
-    "sha256": "410a484bfa9b9df9da424b07535e33876cdf9226e464c01ab7968b85658b81b0"
+    "revision": "553753c0afe6630eebdec8d0edc5144a2e64418d",
+    "sha256": "a284ab08f589d31bb6a1b01bf597ca02e443c7fe5cf667f7fbc794af9c9e0aa9"
   },
   "berlin-warmmiete.html": {
     "date": "2026-12-19",
@@ -473,6 +473,11 @@
     "date": "2026-12-31",
     "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
     "sha256": "163537e928cad80e21ef9bc038d1fbe3ffa877909b74410f546a9a481ae15995"
+  },
+  "keys-at-eight/": {
+    "date": "2026-12-31",
+    "revision": "553753c0afe6630eebdec8d0edc5144a2e64418d",
+    "sha256": "0d7c20880ff75ed3239d50b2ff7a7e925563d3cdaee59aa965e5256926cc1334"
   },
   "lisboa/": {
     "date": "2026-12-19",
