@@ -1,8 +1,8 @@
 {
   "": {
     "date": "2026-12-31",
-    "revision": "35c1e3f4c76f15907ca0f75589f276989e8992f1",
-    "sha256": "4100bcb64642d1369a094f819028514c747c51f885f081c45959c7e0e086b266"
+    "revision": "e1394966b0efa0aba6bb07617b5d3b159b9955b4",
+    "sha256": "410a484bfa9b9df9da424b07535e33876cdf9226e464c01ab7968b85658b81b0"
   },
   "berlin-warmmiete.html": {
     "date": "2026-12-19",
@@ -861,13 +861,13 @@
   },
   "rent-library/zh-hant/": {
     "date": "2026-12-31",
-    "revision": "35c1e3f4c76f15907ca0f75589f276989e8992f1",
-    "sha256": "01fe00fb538a0794d38dd67975af840e17c869ff27118c8d2f12db19d2d15297"
+    "revision": "2155ed66f13869771724cac5751a8855f81afd6d",
+    "sha256": "65774b5f55b65da993783a768bdc42bd97641421540424846801732d1c8e6bb3"
   },
   "rent-library/zh/": {
     "date": "2026-12-31",
-    "revision": "35c1e3f4c76f15907ca0f75589f276989e8992f1",
-    "sha256": "c0082cb9e26d81c8739767d25c21007aa06645fc1137b9ea5923cffd4efb9ab5"
+    "revision": "2155ed66f13869771724cac5751a8855f81afd6d",
+    "sha256": "e6f19b3e83730f78ecfa83dee1ddcb2d71ece735321f7ff82a96125d6ef8a1d5"
   },
   "room-message/": {
     "date": "2026-12-31",
@@ -948,6 +948,46 @@
     "date": "2026-12-27",
     "revision": "e7f1ccafde17c267a361e2365b775651c357d5d5",
     "sha256": "049b19c6f239edbef6f98550861720f9075e895a8e44289b42eb3731850b690b"
+  },
+  "semester-lab/": {
+    "date": "2026-12-31",
+    "revision": "e1394966b0efa0aba6bb07617b5d3b159b9955b4",
+    "sha256": "480a6a27199c51d81e94570d03148d08cc398e7897e6f36e18c22eea60057f67"
+  },
+  "semester-lab/de/": {
+    "date": "2026-12-31",
+    "revision": "e1394966b0efa0aba6bb07617b5d3b159b9955b4",
+    "sha256": "37c3642a1e1c6c730187d8e055442cafb66ac3ef31c47804497adf51eafa2480"
+  },
+  "semester-lab/es/": {
+    "date": "2026-12-31",
+    "revision": "e1394966b0efa0aba6bb07617b5d3b159b9955b4",
+    "sha256": "2fe64b44f06ffd18458cb7e20fae7bd03444d2c8c2d24a5634cf3b9ace803fa0"
+  },
+  "semester-lab/fr/": {
+    "date": "2026-12-31",
+    "revision": "e1394966b0efa0aba6bb07617b5d3b159b9955b4",
+    "sha256": "4472a3aa555d4672a8235e39d22288417d4c0599daa3c502841a06c133e2bee7"
+  },
+  "semester-lab/it/": {
+    "date": "2026-12-31",
+    "revision": "e1394966b0efa0aba6bb07617b5d3b159b9955b4",
+    "sha256": "b8123fa7a87d70d2466f708335875248879b789ad8f01686f7858f08566bd316"
+  },
+  "semester-lab/ja/": {
+    "date": "2026-12-31",
+    "revision": "e1394966b0efa0aba6bb07617b5d3b159b9955b4",
+    "sha256": "bc07875ba4a04e439346aa586da68f2194ae4384717589802a573becda08cfb8"
+  },
+  "semester-lab/pt/": {
+    "date": "2026-12-31",
+    "revision": "e1394966b0efa0aba6bb07617b5d3b159b9955b4",
+    "sha256": "18a583b8058a68f9d0e756423afe58c2e84d0ff12ecc37f8c630d0f7ff9c06e2"
+  },
+  "semester-lab/zh/": {
+    "date": "2026-12-31",
+    "revision": "e1394966b0efa0aba6bb07617b5d3b159b9955b4",
+    "sha256": "45d34611d923aa52f1fc8cdb1b859fcde77a4c9be7675e7e943832c8ac7b29e2"
   },
   "studio-or-room/": {
     "date": "2026-12-30",
