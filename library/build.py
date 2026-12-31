@@ -49,12 +49,14 @@ def language_menu(tag):
 def publisher(tag,t):
     heading, note, about, help_label = map(e, t['publisher'])
     info = atlas_lang(tag)
+    # The Chinese publisher page has an unprefixed canonical URL.
+    about_path = '/about' if info == 'zh' else '/' + info + '/about'
     code = EDITIONS[tag][-1] if tag!='zh-hant' else 'zh'
     support = 'https://catcasa.io/support' + ('' if code=='zh' else '?lang='+code)
     return f'''<section class="credit" id="publisher" aria-labelledby="publisher-title">
 <h2 id="publisher-title">{heading}</h2>
 <p>{note}</p>
-<p><a href="https://catcasa.io/{info}/about" hreflang="{info}">{about}</a> · <a href="{support}" hreflang="{code}">{help_label}</a></p>
+<p><a href="https://catcasa.io{about_path}" hreflang="{info}">{about}</a> · <a href="{support}" hreflang="{code}">{help_label}</a></p>
 </section>'''
 
 def metadata(tag,t):

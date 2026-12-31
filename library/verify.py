@@ -144,6 +144,10 @@ def validate():
         assert len(tags['script'])==3
         assert {'publisher','publisher-title','japan','distance'}<=info.ids
         assert '29' in t['summary'] and len(t['publisher'])==4
+        about_links=[a for a in tags['a'] if a.get('href','').endswith('/about')]
+        assert not any(a['href']=='https://catcasa.io/zh/about' for a in about_links)
+        if tag in ('zh','zh-hant'):
+            assert any(a['href']=='https://catcasa.io/about' and a.get('hreflang')=='zh' for a in about_links)
         assert [v['href']for v in tags['link']if v.get('rel')=='canonical']==[canonical(tag)]
         alternates={v['hreflang']:v['href']for v in tags['link']if v.get('hreflang')}
         assert alternates=={**{language(k):canonical(k)for k in EDITIONS},'x-default':URL}
