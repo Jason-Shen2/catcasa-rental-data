@@ -1,7 +1,7 @@
 {
   "title": "Rendas por cidade e tipo de alojamento | Dados da CatCasa",
   "headline": "Rendas com fonte para citar",
-  "summary": "Consulte as rendas mensais anunciadas em 194 zonas de pesquisa de oito países. Copie os valores com a fonte ou descarregue as 25 tabelas.",
+  "summary": "Consulte as rendas mensais anunciadas em 194 zonas de pesquisa de oito países. Copie os valores com a fonte ou descarregue as 27 tabelas.",
   "research": "Estudos de arrendamento",
   "language": "Idioma",
   "browse": "Dados",
@@ -48,7 +48,7 @@
   "method": "O Atlas agrupa os anúncios por zona, tipo e moeda. Cada identificador conta uma vez. Só se publicam grupos com pelo menos 10 anúncios. Os quartis resultam da interpolação linear das rendas ordenadas. As datas seguem a hora UTC.",
   "notice": "Uma linha pode representar um grupo, uma combinação de filtros ou um exemplo. Somar linhas ou estudos pode contar o mesmo alojamento várias vezes.",
   "policy": "A CatCasa publica estas tabelas. Consulte as condições de cada fonte antes de reutilizar os dados.",
-  "load": "Os dez estudos e ficheiros estão disponíveis abaixo. Ative o JavaScript para mudar de amostra.",
+  "load": "Os doze estudos e ficheiros estão disponíveis abaixo. Ative o JavaScript para mudar de amostra.",
   "menu": "A data indica quando se observaram as rendas. Expanda a lista de ficheiros para consultar os campos e os códigos de verificação.",
   "switch": "As opções de alojamento dependem dos filtros selecionados.",
   "unsupported": "Idioma da pesquisa · {lang}",
@@ -73,6 +73,14 @@
     "atlas": [
       "Atlas das rendas por zona",
       "Número de anúncios, mediana e quartis de 267 grupos. No Japão, os dados abrangem dois tipos de quarto em Tóquio."
+    ],
+    "minimum": [
+      "Estadia mínima e renda máxima",
+      "Veja quantos anúncios cumprem os dois limites em 119 grupos de sete países europeus. A estadia mínima não garante disponibilidade nas datas pretendidas. Algumas fontes só foram atualizadas em parte."
+    ],
+    "lines": [
+      "Quartos em Milão por linha de metro e orçamento",
+      "Um anúncio presente em várias linhas conta apenas uma vez. As 352 contagens incluem os totais da cidade. A linha não indica o tempo de viagem. Algumas fontes só foram atualizadas em parte."
     ],
     "deposit": [
       "Primeira renda e caução",
@@ -113,5 +121,11 @@
   },
   "anyCountry": "Todos os países",
   "topic": "Tema",
-  "preview": "A ligação abre a amostra escolhida. A pré-visualização mostra o exemplo inicial neste idioma."
+  "preview": "A ligação abre a amostra escolhida. A pré-visualização mostra o exemplo inicial neste idioma.",
+  "references": [
+    "Citar este estudo",
+    "Observação",
+    "Todas as referências",
+    "Os ficheiros usam títulos em inglês. A data de cada ficha corresponde ao dia da observação em UTC. Ao citar um valor, indique a tabela e os filtros."
+  ]
 }

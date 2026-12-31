@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-30T13:05:05Z</updated>
+  <updated>2026-12-30T17:22:40Z</updated>
   <category term="住房" />
+  <entry xml:lang="zh-Hans">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/zh/</id>
+    <title>八国城市租金中位数与房型数据｜CatCasa 租房研究</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/zh/" />
+    <updated>2026-12-30T17:22:40Z</updated>
+    <published>2026-12-29T11:40:00Z</published>
+    <summary>按地区和房型查挂牌月租。覆盖 8 个国家的 194 个找房范围，可复制带出处的数据，也可下载 27 张原表。</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="租金数据" />
+  </entry>
   <entry xml:lang="zh-Hans">
     <id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/zh/</id>
     <title>首薪前的租房垫资计算器 | CatCasa</title>
@@ -65,19 +78,6 @@
       <uri>https://catcasa.io/</uri>
     </author>
     <category term="校历" />
-  </entry>
-  <entry xml:lang="zh-Hans">
-    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/zh/</id>
-    <title>八国城市租金中位数与房型数据｜CatCasa 租房研究</title>
-    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/zh/" />
-    <updated>2026-12-29T11:40:00Z</updated>
-    <published>2026-12-29T11:40:00Z</published>
-    <summary>按地区和房型查挂牌月租。覆盖 8 个国家的 194 个找房范围，可复制带出处的数据，也可下载 25 张原表。</summary>
-    <author>
-      <name>CatCasa</name>
-      <uri>https://catcasa.io/</uri>
-    </author>
-    <category term="租金数据" />
   </entry>
   <entry xml:lang="zh-Hans">
     <id>https://jason-shen2.github.io/catcasa-rental-data/campus-lines/zh/</id>

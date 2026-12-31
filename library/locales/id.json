@@ -1,7 +1,7 @@
 {
   "title": "Data sewa menurut kota dan jenis hunian | CatCasa",
   "headline": "Temukan angka sewa yang bisa dikutip",
-  "summary": "Lihat harga sewa bulanan yang ditawarkan di 194 wilayah pencarian di delapan negara. Salin angka beserta sumbernya atau unduh data dari 25 tabel.",
+  "summary": "Lihat harga sewa bulanan yang ditawarkan di 194 wilayah pencarian di delapan negara. Salin angka beserta sumbernya atau unduh data dari 27 tabel.",
   "research": "Riset sewa",
   "language": "Bahasa",
   "browse": "Koleksi data",
@@ -48,7 +48,7 @@
   "method": "Atlas mengelompokkan ID iklan unik menurut wilayah, jenis hunian dan mata uang. Setiap kelompok berisi sedikitnya 10 iklan. Kuartil dihitung dengan interpolasi linier atas harga yang sudah diurutkan. Semua tanggal menggunakan UTC.",
   "notice": "Satu baris bisa mewakili satu kelompok, gabungan filter atau contoh. Jangan menjumlahkan baris atau kajian untuk menghitung jumlah hunian.",
   "policy": "CatCasa menerbitkan tabel ini. Periksa ketentuan masing-masing sumber sebelum menggunakan kembali datanya.",
-  "load": "Sepuluh kajian beserta berkasnya tersedia di bawah ini. Aktifkan JavaScript untuk memilih sampel lain.",
+  "load": "Dua belas kajian beserta berkasnya tersedia di bawah ini. Aktifkan JavaScript untuk memilih sampel lain.",
   "menu": "Tanggal pertama menunjukkan kapan CatCasa mencatat data sewa. Buka daftar berkas untuk melihat nama kolom dan nilai pemeriksa integritas berkas.",
   "switch": "Mengubah satu filter bisa mengubah pilihan jenis hunian.",
   "unsupported": "Pencarian hunian akan terbuka dalam bahasa {lang}.",
@@ -73,6 +73,14 @@
     "atlas": [
       "Atlas sewa menurut wilayah",
       "Harga sewa bulanan yang ditawarkan dalam 267 kelompok. Tiap baris mencantumkan ukuran sampel, median dan kuartil. Jepang diwakili dua kelompok kamar tidur di Tokyo."
+    ],
+    "minimum": [
+      "Masa sewa minimum dan batas sewa bulanan",
+      "Lihat jumlah iklan yang memenuhi kedua batas dalam 119 kelompok di tujuh negara Eropa. Masa minimum tidak menjamin ketersediaan pada tanggal pilihan Anda. Pembaruan beberapa sumber belum selesai."
+    ],
+    "lines": [
+      "Kamar di Milan menurut jalur metro dan anggaran",
+      "Iklan yang muncul di beberapa jalur hanya dihitung sekali. Terdapat 352 hitungan termasuk jumlah untuk seluruh kota. Jalur tidak menunjukkan waktu tempuh. Pembaruan beberapa sumber belum selesai."
     ],
     "deposit": [
       "Bulan pertama dan uang jaminan",
@@ -113,5 +121,11 @@
   },
   "anyCountry": "Semua negara",
   "topic": "Topik",
-  "preview": "Tautan membuka sampel pilihan Anda. Pratinjau menampilkan contoh awal untuk bahasa ini."
+  "preview": "Tautan membuka sampel pilihan Anda. Pratinjau menampilkan contoh awal untuk bahasa ini.",
+  "references": [
+    "Kutip kajian ini",
+    "Tanggal pengamatan",
+    "Semua referensi",
+    "Judul dalam berkas menggunakan bahasa Inggris. Tanggal pada setiap kartu adalah tanggal pengamatan dalam UTC. Saat mengutip angka, cantumkan nama tabel dan filternya."
+  ]
 }

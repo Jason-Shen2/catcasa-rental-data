@@ -1,0 +1,22 @@
+[
+  {
+    "id": "CatCasa20261226Atlas",
+    "type": "dataset",
+    "title": "Rent Atlas by area",
+    "author": [
+      {
+        "literal": "CatCasa"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "en",
+    "URL": "https://catcasa.io/en/rent-atlas",
+    "note": "Observation on 2026-12-26 UTC. Monthly asking rents for 267 groups. Each row gives the sample size, median and quartiles. Japan covers two bedroom groups in Tokyo."
+  }
+]

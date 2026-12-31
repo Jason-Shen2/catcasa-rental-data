@@ -1,0 +1,242 @@
+[
+  {
+    "id": "CatCasa20261226Atlas",
+    "type": "dataset",
+    "title": "Rent Atlas by area",
+    "author": [
+      {
+        "literal": "CatCasa"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "en",
+    "URL": "https://catcasa.io/en/rent-atlas",
+    "note": "Observation on 2026-12-26 UTC. Monthly asking rents for 267 groups. Each row gives the sample size, median and quartiles. Japan covers two bedroom groups in Tokyo."
+  },
+  {
+    "id": "CatCasa20261230Minimum",
+    "type": "dataset",
+    "title": "Minimum stay and rent ceiling",
+    "author": [
+      {
+        "literal": "CatCasa"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "en",
+    "URL": "https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/",
+    "note": "Observation on 2026-12-30 UTC. For 119 groups in seven European countries, see how many ads meet both limits. A stated minimum cannot confirm your dates. Some source updates were incomplete."
+  },
+  {
+    "id": "CatCasa20261230Lines",
+    "type": "dataset",
+    "title": "Milan rooms by metro line and budget",
+    "author": [
+      {
+        "literal": "CatCasa"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "en",
+    "URL": "https://jason-shen2.github.io/catcasa-rental-data/metro/",
+    "note": "Observation on 2026-12-30 UTC. Count an ad once across your selected lines. The table has 352 counts, including city totals. A line match gives no journey time. Some source updates were incomplete."
+  },
+  {
+    "id": "CatCasa20261228Deposit",
+    "type": "dataset",
+    "title": "First month and deposit",
+    "author": [
+      {
+        "literal": "CatCasa"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "en",
+    "URL": "https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/",
+    "note": "Observation on 2026-12-28 UTC. Compare the monthly rent and deposit from the same ad. The 101 groups cover seven European countries. Other moving costs are excluded."
+  },
+  {
+    "id": "CatCasa20261229Campus",
+    "type": "dataset",
+    "title": "Two lines near campus",
+    "author": [
+      {
+        "literal": "CatCasa"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "en",
+    "URL": "https://jason-shen2.github.io/catcasa-rental-data/campus-lines/",
+    "note": "Observation on 2026-12-29 UTC. Check how many ads two transport filters share around 19 campuses in Milan and Paris. A line tag cannot establish a direct trip."
+  },
+  {
+    "id": "CatCasa20261229Areas",
+    "type": "dataset",
+    "title": "Milan and Paris by area",
+    "author": [
+      {
+        "literal": "CatCasa"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "en",
+    "URL": "https://jason-shen2.github.io/catcasa-rental-data/rent-library/#areas",
+    "note": "Observation on 2026-12-29 UTC. Rent quartiles for 172 groups near campuses, along metro lines and in Paris districts. The study link opens the Bocconi example."
+  },
+  {
+    "id": "CatCasa20261227Rail",
+    "type": "dataset",
+    "title": "Tokyo station walks",
+    "author": [
+      {
+        "literal": "CatCasa"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "en",
+    "URL": "https://jason-shen2.github.io/catcasa-rental-data/tokyo-lines/",
+    "note": "Observation on 2026-12-27 UTC. See how a rent ceiling and a walk to the station change the overlap between two lines. Furnished apartments only. Ads can quote starting rents."
+  },
+  {
+    "id": "CatCasa20261226Studio",
+    "type": "dataset",
+    "title": "A room or a studio?",
+    "author": [
+      {
+        "literal": "CatCasa"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "en",
+    "URL": "https://jason-shen2.github.io/catcasa-rental-data/studio-or-room/",
+    "note": "Observation on 2026-12-26 UTC. Compare private bedrooms and studios in 11 European search areas. Each category has at least 30 ads per area."
+  },
+  {
+    "id": "CatCasa20261226Grants",
+    "type": "dataset",
+    "title": "Erasmus+ and five rent payments",
+    "author": [
+      {
+        "literal": "CatCasa"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "en",
+    "URL": "https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/",
+    "note": "Observation on 2026-12-26 UTC. Compare five monthly rents with eight example funding arrangements. The calculations depend on the sending institution and do not establish eligibility."
+  },
+  {
+    "id": "CatCasa20261218Stay",
+    "type": "dataset",
+    "title": "Tokyo by length of stay",
+    "author": [
+      {
+        "literal": "CatCasa"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "en",
+    "URL": "https://jason-shen2.github.io/catcasa-rental-data/tokyo-stay/",
+    "note": "Observation on 2026-12-18 UTC. Explore standard charges for one to twelve months. Scenarios use the listed fee schedule and exclude individual offers."
+  },
+  {
+    "id": "CatCasa20261217Metro",
+    "type": "dataset",
+    "title": "Milan by campus or metro",
+    "author": [
+      {
+        "literal": "CatCasa"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "en",
+    "URL": "https://jason-shen2.github.io/catcasa-rental-data/milan-campus-after-metro.html",
+    "note": "Observation on 2026-12-17 UTC. Check 65 combinations of campus and line filters for rooms without a price cap. This uses the earlier campus reference points."
+  },
+  {
+    "id": "CatCasa20261217Archive",
+    "type": "dataset",
+    "title": "The original 36 markets",
+    "author": [
+      {
+        "literal": "CatCasa"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "en",
+    "URL": "https://jason-shen2.github.io/catcasa-rental-data/",
+    "note": "Observation on 2026-12-17 UTC. Nine historical tables on asking rents, budget limits and Milan searches. Keep this snapshot separate from the later Rent Atlas."
+  }
+]

@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-30T13:05:05Z</updated>
+  <updated>2026-12-30T17:22:40Z</updated>
   <category term="Habitação" />
+  <entry xml:lang="pt-PT">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/pt/</id>
+    <title>Rendas por cidade e tipo de alojamento | Dados da CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/pt/" />
+    <updated>2026-12-30T17:22:40Z</updated>
+    <published>2026-12-29T11:40:00Z</published>
+    <summary>Consulte as rendas mensais anunciadas em 194 zonas de pesquisa de oito países. Copie os valores com a fonte ou descarregue as 27 tabelas.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Dados sobre rendas" />
+  </entry>
   <entry xml:lang="pt-PT">
     <id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/pt/</id>
     <title>Renda e mudança antes do primeiro salário | CatCasa</title>
@@ -52,19 +65,6 @@
       <uri>https://catcasa.io/</uri>
     </author>
     <category term="Calendários académicos" />
-  </entry>
-  <entry xml:lang="pt-PT">
-    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/pt/</id>
-    <title>Rendas por cidade e tipo de alojamento | Dados da CatCasa</title>
-    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/pt/" />
-    <updated>2026-12-29T11:40:00Z</updated>
-    <published>2026-12-29T11:40:00Z</published>
-    <summary>Consulte as rendas mensais anunciadas em 194 zonas de pesquisa de oito países. Copie os valores com a fonte ou descarregue as 25 tabelas.</summary>
-    <author>
-      <name>CatCasa</name>
-      <uri>https://catcasa.io/</uri>
-    </author>
-    <category term="Dados sobre rendas" />
   </entry>
   <entry xml:lang="pt-PT">
     <id>https://jason-shen2.github.io/catcasa-rental-data/campus-lines/pt/</id>

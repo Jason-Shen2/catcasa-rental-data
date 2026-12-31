@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-30T13:05:05Z</updated>
+  <updated>2026-12-30T17:22:40Z</updated>
   <category term="Housing" />
+  <entry xml:lang="en">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/</id>
+    <title>Rental data by city and home type | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/" />
+    <updated>2026-12-30T17:22:40Z</updated>
+    <published>2026-12-29T11:40:00Z</published>
+    <summary>Check monthly asking rents for 194 search areas in eight countries. Copy a figure with its source or explore 27 downloadable tables.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Rental data" />
+  </entry>
   <entry xml:lang="en">
     <id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/</id>
     <title>Moving costs before your first paycheck | CatCasa</title>
@@ -65,19 +78,6 @@
       <uri>https://catcasa.io/</uri>
     </author>
     <category term="Academic calendars" />
-  </entry>
-  <entry xml:lang="en">
-    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/</id>
-    <title>Rental data by city and home type | CatCasa</title>
-    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/" />
-    <updated>2026-12-29T11:40:00Z</updated>
-    <published>2026-12-29T11:40:00Z</published>
-    <summary>Check monthly asking rents for 194 search areas in eight countries. Copy a figure with its source or explore 25 downloadable tables.</summary>
-    <author>
-      <name>CatCasa</name>
-      <uri>https://catcasa.io/</uri>
-    </author>
-    <category term="Rental data" />
   </entry>
   <entry xml:lang="en">
     <id>https://jason-shen2.github.io/catcasa-rental-data/campus-lines/</id>

@@ -3,7 +3,7 @@
   "@type": "DataCatalog",
   "@id": "https://jason-shen2.github.io/catcasa-rental-data/rent-library/#catalog",
   "name": "Rental data by city and home type | CatCasa",
-  "description": "Check monthly asking rents for 194 search areas in eight countries. Copy a figure with its source or explore 25 downloadable tables.",
+  "description": "Check monthly asking rents for 194 search areas in eight countries. Copy a figure with its source or explore 27 downloadable tables.",
   "url": "https://jason-shen2.github.io/catcasa-rental-data/rent-library/",
   "publisher": {
     "@type": "Organization",
@@ -82,6 +82,108 @@
       ],
       "sameAs": "https://catcasa.io/en/rent-atlas",
       "identifier": "https://catcasa.io/rent-atlas-data/2026-12-26/all.meta.json"
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/#data",
+      "url": "https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/",
+      "name": "Minimum stay and rent ceiling",
+      "description": "For 119 groups in seven European countries, see how many ads meet both limits. A stated minimum cannot confirm your dates. Some source updates were incomplete.",
+      "creator": {
+        "@type": "Organization",
+        "name": "CatCasa",
+        "url": "https://catcasa.io/"
+      },
+      "isAccessibleForFree": true,
+      "temporalCoverage": "2026-12-30",
+      "includedInDataCatalog": {
+        "@id": "https://jason-shen2.github.io/catcasa-rental-data/rent-library/#catalog"
+      },
+      "spatialCoverage": [
+        {
+          "@type": "Country",
+          "name": "Austria",
+          "identifier": "AT"
+        },
+        {
+          "@type": "Country",
+          "name": "Belgium",
+          "identifier": "BE"
+        },
+        {
+          "@type": "Country",
+          "name": "Germany",
+          "identifier": "DE"
+        },
+        {
+          "@type": "Country",
+          "name": "Spain",
+          "identifier": "ES"
+        },
+        {
+          "@type": "Country",
+          "name": "France",
+          "identifier": "FR"
+        },
+        {
+          "@type": "Country",
+          "name": "Italy",
+          "identifier": "IT"
+        },
+        {
+          "@type": "Country",
+          "name": "Portugal",
+          "identifier": "PT"
+        }
+      ],
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/minimum-stay-2026-12-30.csv",
+          "name": "minimum-stay-2026-12-30.csv",
+          "encodingFormat": "text/csv",
+          "contentSize": "162610 bytes",
+          "sha256": "1237942dc94b979c7de67ba12e0cbe6dfac150a07ee0f8632ef8f86111816402"
+        }
+      ],
+      "datePublished": "2026-12-30",
+      "sameAs": "https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/"
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://jason-shen2.github.io/catcasa-rental-data/metro/#milano-20261230",
+      "url": "https://jason-shen2.github.io/catcasa-rental-data/metro/",
+      "name": "Milan rooms by metro line and budget",
+      "description": "Count an ad once across your selected lines. The table has 352 counts, including city totals. A line match gives no journey time. Some source updates were incomplete.",
+      "creator": {
+        "@type": "Organization",
+        "name": "CatCasa",
+        "url": "https://catcasa.io/"
+      },
+      "isAccessibleForFree": true,
+      "temporalCoverage": "2026-12-30",
+      "includedInDataCatalog": {
+        "@id": "https://jason-shen2.github.io/catcasa-rental-data/rent-library/#catalog"
+      },
+      "spatialCoverage": [
+        {
+          "@type": "Country",
+          "name": "Italy",
+          "identifier": "IT"
+        }
+      ],
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://jason-shen2.github.io/catcasa-rental-data/metro/milan-room-lines-2026-12-30.csv",
+          "name": "milan-room-lines-2026-12-30.csv",
+          "encodingFormat": "text/csv",
+          "contentSize": "24686 bytes",
+          "sha256": "9286fe7a7b812cfb5e7e2075e867f5df6cd633586b59eb41ef38d93e7d628564"
+        }
+      ],
+      "datePublished": "2026-12-30",
+      "sameAs": "https://jason-shen2.github.io/catcasa-rental-data/metro/"
     },
     {
       "@type": "Dataset",

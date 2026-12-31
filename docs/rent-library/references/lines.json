@@ -1,0 +1,22 @@
+[
+  {
+    "id": "CatCasa20261230Lines",
+    "type": "dataset",
+    "title": "Milan rooms by metro line and budget",
+    "author": [
+      {
+        "literal": "CatCasa"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "en",
+    "URL": "https://jason-shen2.github.io/catcasa-rental-data/metro/",
+    "note": "Observation on 2026-12-30 UTC. Count an ad once across your selected lines. The table has 352 counts, including city totals. A line match gives no journey time. Some source updates were incomplete."
+  }
+]

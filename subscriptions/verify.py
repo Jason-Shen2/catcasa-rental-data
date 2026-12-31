@@ -30,6 +30,7 @@ def verify():
         raise RuntimeError('Run with assertions enabled')
     original = ET.parse(DOCS/'studies.xml')
     rows = {x.findtext('{*}id'): x for x in original.findall('{*}entry')}
+    assert original.findtext('{*}updated')==max(x.findtext('{*}updated')for x in rows.values())
     expected = set(rows) - {SITE+name for name in HOLD}
     checked = Counter()
     root = DOCS/'index.html'

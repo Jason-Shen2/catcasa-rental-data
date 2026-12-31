@@ -1,7 +1,7 @@
 {
   "title": "Rental data by city and home type | CatCasa",
   "headline": "Find a rent figure you can cite",
-  "summary": "Check monthly asking rents for 194 search areas in eight countries. Copy a figure with its source or explore 25 downloadable tables.",
+  "summary": "Check monthly asking rents for 194 search areas in eight countries. Copy a figure with its source or explore 27 downloadable tables.",
   "research": "Rental research",
   "language": "Language",
   "browse": "Data library",
@@ -48,7 +48,7 @@
   "method": "The Atlas groups distinct ad IDs by area, home type and currency. Each group has at least 10 ads. Quartiles use linear interpolation between sorted amounts. All dates are in UTC.",
   "notice": "A table row may represent a group, a filter combination or an example. Do not add rows or studies to count homes.",
   "policy": "CatCasa publishes these tables. Check the terms of each source before reusing its data.",
-  "load": "All ten studies and their downloads are available below. Enable JavaScript to choose another sample.",
+  "load": "All twelve studies and their downloads are available below. Enable JavaScript to choose another sample.",
   "menu": "The first date is when CatCasa observed the rent data. Open any file list for its column names and checksums.",
   "switch": "A change in one filter can change the available home types.",
   "unsupported": "Rental search opens in {lang}.",
@@ -73,6 +73,14 @@
     "atlas": [
       "Rent Atlas by area",
       "Monthly asking rents for 267 groups. Each row gives the sample size, median and quartiles. Japan covers two bedroom groups in Tokyo."
+    ],
+    "minimum": [
+      "Minimum stay and rent ceiling",
+      "For 119 groups in seven European countries, see how many ads meet both limits. A stated minimum cannot confirm your dates. Some source updates were incomplete."
+    ],
+    "lines": [
+      "Milan rooms by metro line and budget",
+      "Count an ad once across your selected lines. The table has 352 counts, including city totals. A line match gives no journey time. Some source updates were incomplete."
     ],
     "deposit": [
       "First month and deposit",
@@ -113,5 +121,11 @@
   },
   "anyCountry": "All countries",
   "topic": "Topic",
-  "preview": "The link opens your selection. Its preview shows the initial example for this language."
+  "preview": "The link opens your selection. Its preview shows the initial example for this language.",
+  "references": [
+    "Cite this study",
+    "Observed",
+    "All references",
+    "The files use English titles. The date on each card is the observation date in UTC. Include the table name and filters when citing a result."
+  ]
 }

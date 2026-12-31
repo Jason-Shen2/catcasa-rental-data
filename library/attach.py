@@ -2,7 +2,7 @@
 from html import escape as h
 import re
 import xml.etree.ElementTree as ET
-from .model import DOCS, EDITIONS, STAMP, URL, path, canonical, language
+from .model import DOCS, EDITIONS, STAMP, REVISED, URL, path, canonical, language
 from .build import text
 
 def splice(data, old, new):
@@ -23,7 +23,7 @@ def attach():
 <h2><a href="rent-library/">Find a monthly rent and cite its source</a></h2>
 <p>On 26 December the median asking rent for a private bedroom in the Berlin search was €682.50 across 624 ads. The middle half ranged from €610 to €799. Choose an area and home type to get the date, sample size and original table for your comparison.</p>
 <p>The Rent Atlas covers 194 search areas in eight countries. Its Tokyo sample covers private and shared bedrooms. The library also includes studies of deposits, campus transport and study budgets, each with its own observation date.</p>
-<p><a href="rent-library/#tables">Browse 25 CSV files from ten studies</a> · <a href="rent-library/tables.csv" download>Table index with checksums</a> · <a href="rent-library/catalog.jsonld">Data catalog in JSON-LD</a></p>
+<p><a href="rent-library/#tables">Browse 27 CSV files from twelve studies</a> · <a href="rent-library/tables.csv" download>Table index with checksums</a> · <a href="rent-library/#references">Citations for reference managers</a> · <a href="rent-library/catalog.jsonld">Data catalog in JSON-LD</a></p>
 <p>{nav}</p>
 </section>
 '''
@@ -59,12 +59,12 @@ def attach():
 <id>{canonical(k)}</id>
 <title>{h(t['title'])}</title>
 <link rel="alternate" type="text/html" href="{canonical(k)}"/>
-<updated>{STAMP}</updated>
+<updated>{REVISED}</updated>
 <published>{STAMP}</published>
 <summary>{h(t['summary'])}</summary>
 </entry>
 ''')
-        updated=max(STAMP,ET.fromstring(raw).find('{*}updated').text)
+        updated=max(REVISED,ET.fromstring(raw).find('{*}updated').text)
         raw=re.sub(r'<updated>[^<]+</updated>',f'<updated>{updated}</updated>',raw,count=1)
         raw=raw.replace('<entry ',''.join(lines)+'<entry ',1)
     urls={canonical(k) for k in EDITIONS}

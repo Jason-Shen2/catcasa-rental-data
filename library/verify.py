@@ -43,8 +43,8 @@ class Reader(HTMLParser):
 
 def files_ok():
     files=dict((f['url'],f)for _,f in file_rows())
-    assert len(files)==25
-    assert len(GROUPS)==10
+    assert len(files)==27
+    assert len(GROUPS)==12
     rows=list(DictReader((OUT/'tables.csv').read_text(encoding='utf8').splitlines()))
     assert len(rows)==len(files)
     for row in rows:
@@ -65,7 +65,7 @@ def files_ok():
     catalog=json.loads((OUT/'catalog.jsonld').read_bytes())
     assert catalog['@type']=='DataCatalog' and catalog['url']==URL
     assert catalog['@id']==URL+'#catalog'
-    assert len(catalog['dataset'])==10
+    assert len(catalog['dataset'])==12
     seen=set()
     for k,item in zip(GROUPS,catalog['dataset']):
         date,countries,_,origin,suffix=DATA_LABELS[k]
@@ -115,7 +115,13 @@ def validate():
     assert sum(int(r['listing_count']) for r in rows if r['country_code']=='JP')==94
     assert set.union(*(set(d)for d in DISPLAY.values()))<={r['area_id']for r in rows}
     assert sum(int(r['listing_count'])for r in rows)==32527
+    from .references import files as bibliographies, reference
+    from .model import source_catalog, REVISED
     files,datasets=files_ok()
+    refs=dict(bibliographies())
+    assert len(refs)==26
+    assert all((OUT/'references'/n).read_bytes()==body.encode()for n,body in refs.items())
+    assert json.loads(refs['all.json'])==[reference(k)for k in GROUPS]
     titles=set()
     outgoing=set()
     for tag,(iso,_,area,unit,site) in EDITIONS.items():
@@ -134,7 +140,7 @@ def validate():
         assert len(tags['h1'])==len(tags['title'])==1 and tags['html'][0]['lang']==iso
         assert info.notes['title']==t['title']
         titles.add(t['title'])
-        assert len(tags['article'])==10 and set(GROUPS)<=info.ids
+        assert len(tags['article'])==12 and set(GROUPS)<=info.ids
         assert len(tags['script'])==3
         assert [v['href']for v in tags['link']if v.get('rel')=='canonical']==[canonical(tag)]
         alternates={v['hreflang']:v['href']for v in tags['link']if v.get('hreflang')}
@@ -147,7 +153,15 @@ def validate():
         assert entry['@type']=='CollectionPage' and entry['inLanguage']==iso and entry['url']==canonical(tag)
         assert entry['mainEntity']['@id']==catalog['@id']==URL+'#catalog'
         assert {v['@id']for v in catalog['dataset']}==datasets
+        assert entry['dateModified']==REVISED and entry['datePublished']<REVISED
+        assert catalog['dataset']==source_catalog(tag)['dataset']
+        assert len(tags['cite'])==12 and 'references'in info.ids
+        for k,dset in zip(GROUPS,catalog['dataset']):
+            assert [dset['name'],dset['description']]==t['studies'][k]
+            assert dset['url']==reference(k)['URL'] and dset['temporalCoverage']in reference(k)['note']
+            assert dset['name'] and dset['description'] and dset['distribution']
         links={urljoin(canonical(tag),v['href'])for v in tags['a']if v.get('href')}
+        assert {URL+"references/"+n for n in refs}<=links
         assert files<=links and {SOURCE+'.meta.json',SOURCE+'.csv',URL+'catalog.jsonld',URL+'tables.csv'}<=links
         for link in links:
             assert link.startswith((SITE,'https://catcasa.io/')) and not any(v in link for v in ('..','@'))

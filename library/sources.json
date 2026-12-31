@@ -21,6 +21,52 @@
         ]
       }
     ],
+    "minimum": [
+      {
+        "url": "https://jason-shen2.github.io/catcasa-rental-data/minimum-stay/minimum-stay-2026-12-30.csv",
+        "rows": 1666,
+        "bytes": 162610,
+        "sha256": "1237942dc94b979c7de67ba12e0cbe6dfac150a07ee0f8632ef8f86111816402",
+        "columns": [
+          "observed_utc",
+          "country_code",
+          "area_id",
+          "area_label",
+          "listing_type",
+          "monthly_cap_eur",
+          "ads",
+          "minimum_le_1m",
+          "minimum_le_2m",
+          "minimum_le_3m",
+          "minimum_le_4m",
+          "minimum_le_5m",
+          "minimum_le_6m",
+          "minimum_le_7m",
+          "minimum_le_8m",
+          "minimum_le_9m",
+          "minimum_le_10m",
+          "minimum_le_11m",
+          "minimum_le_12m",
+          "minimum_missing"
+        ]
+      }
+    ],
+    "lines": [
+      {
+        "url": "https://jason-shen2.github.io/catcasa-rental-data/metro/milan-room-lines-2026-12-30.csv",
+        "rows": 352,
+        "bytes": 24686,
+        "sha256": "9286fe7a7b812cfb5e7e2075e867f5df6cd633586b59eb41ef38d93e7d628564",
+        "columns": [
+          "start_utc",
+          "end_utc",
+          "max_eur_month",
+          "match_any",
+          "line_count",
+          "room_ads"
+        ]
+      }
+    ],
     "deposit": [
       {
         "url": "https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/pairs.csv",

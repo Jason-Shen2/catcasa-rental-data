@@ -43,7 +43,8 @@ def attach():
 </entry>
 '''
         first = before.index('<entry ')
-        head = re.sub(r'<updated>[^<]*</updated>', f'<updated>{STAMP}</updated>', before[:first],count=1)
+        stamp = max(STAMP,ET.fromstring(before).findtext("{*}updated"))
+        head = re.sub(r'<updated>[^<]*</updated>', f'<updated>{stamp}</updated>', before[:first],count=1)
         after = head+article+before[first:]
         assert [e.text for e in ET.fromstring(after).findall("{*}entry/{*}id")] == urls + old
         feed.write_text(after,encoding="utf8")

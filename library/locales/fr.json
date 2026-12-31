@@ -1,7 +1,7 @@
 {
   "title": "Loyers par ville et par type de logement | Données CatCasa",
   "headline": "Un loyer médian à citer",
-  "summary": "Consultez les loyers affichés dans 194 zones de recherche de huit pays. Copiez les chiffres avec leur source ou téléchargez les 25 tableaux.",
+  "summary": "Consultez les loyers affichés dans 194 zones de recherche de huit pays. Copiez les chiffres avec leur source ou téléchargez les 27 tableaux.",
   "research": "Études sur les loyers",
   "language": "Langue",
   "browse": "Données",
@@ -48,7 +48,7 @@
   "method": "L’Atlas regroupe les annonces par zone, type de logement et devise. Chaque identifiant compte une fois. Il faut au moins 10 annonces par groupe. Les quartiles sont interpolés linéairement entre les loyers classés. Les dates sont en UTC.",
   "notice": "Une ligne peut représenter un groupe, une combinaison de filtres ou un exemple. Additionner les lignes ou les études peut compter plusieurs fois le même logement.",
   "policy": "CatCasa publie ces tableaux. Avant de les réutiliser, consultez les conditions propres à chaque source.",
-  "load": "Les dix études et leurs fichiers sont accessibles ci-dessous. Activez JavaScript pour changer d’échantillon.",
+  "load": "Les douze études et leurs fichiers sont accessibles ci-dessous. Activez JavaScript pour changer d’échantillon.",
   "menu": "La date correspond au relevé des loyers. Dépliez la liste des fichiers pour consulter les colonnes et les empreintes de contrôle.",
   "switch": "Les types de logement disponibles dépendent des filtres.",
   "unsupported": "Langue de la recherche · {lang}",
@@ -73,6 +73,14 @@
     "atlas": [
       "Atlas des loyers par zone",
       "Effectifs, médianes et quartiles pour 267 groupes. Le Japon se limite à deux types de chambres à Tokyo."
+    ],
+    "minimum": [
+      "Durée minimale et loyer maximal",
+      "Pour 119 groupes dans sept pays européens, voyez combien d’annonces respectent les deux limites. La durée minimale ne garantit pas la disponibilité à vos dates. Certaines mises à jour étaient incomplètes."
+    ],
+    "lines": [
+      "Chambres à Milan par ligne de métro et budget",
+      "Une annonce trouvée sur plusieurs lignes compte une seule fois. Les 352 décomptes incluent les totaux de la ville. La ligne ne donne pas le temps de trajet. Certaines mises à jour étaient incomplètes."
     ],
     "deposit": [
       "Premier mois et dépôt de garantie",
@@ -113,5 +121,11 @@
   },
   "anyCountry": "Tous les pays",
   "topic": "Thème",
-  "preview": "Le lien ouvre l’échantillon choisi. L’aperçu affiche l’exemple initial de cette langue."
+  "preview": "Le lien ouvre l’échantillon choisi. L’aperçu affiche l’exemple initial de cette langue.",
+  "references": [
+    "Citer cette étude",
+    "Observation",
+    "Toutes les références",
+    "Les fichiers reprennent les titres en anglais. La date de chaque fiche indique le jour de l’observation en UTC. Pour citer un chiffre, précisez le tableau et les filtres."
+  ]
 }

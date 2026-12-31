@@ -1,0 +1,22 @@
+[
+  {
+    "id": "CatCasa20261226Grants",
+    "type": "dataset",
+    "title": "Erasmus+ and five rent payments",
+    "author": [
+      {
+        "literal": "CatCasa"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "en",
+    "URL": "https://jason-shen2.github.io/catcasa-rental-data/erasmus-rent/",
+    "note": "Observation on 2026-12-26 UTC. Compare five monthly rents with eight example funding arrangements. The calculations depend on the sending institution and do not establish eligibility."
+  }
+]

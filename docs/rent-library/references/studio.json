@@ -1,0 +1,22 @@
+[
+  {
+    "id": "CatCasa20261226Studio",
+    "type": "dataset",
+    "title": "A room or a studio?",
+    "author": [
+      {
+        "literal": "CatCasa"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "en",
+    "URL": "https://jason-shen2.github.io/catcasa-rental-data/studio-or-room/",
+    "note": "Observation on 2026-12-26 UTC. Compare private bedrooms and studios in 11 European search areas. Each category has at least 30 ads per area."
+  }
+]

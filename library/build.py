@@ -5,7 +5,8 @@ import io
 import json
 from exam_dates.model import source_text as exam_copy
 from subscriptions.atom import footer as feed_link, metadata as feed_metadata
-from .model import (HERE, OUT, EDITIONS, DATA_LABELS, FIRST, GROUPS, SITE, URL,
+from . import references
+from .model import (HERE, REVISED, OUT, EDITIONS, DATA_LABELS, FIRST, GROUPS, SITE, URL,
                     DATE, SOURCE, STAMP, landing, language, canonical, path,
                     create_row, atlas, format_num, file_catalog, source_catalog)
 
@@ -51,11 +52,11 @@ def metadata(tag,t):
     page_id=here+'#page'
     graph=[
       {'@type':'CollectionPage','@id':page_id,'url':here,'name':t['title'],
-       'description':t['summary'],'inLanguage':language(tag),'datePublished':STAMP,
+       'description':t['summary'],'inLanguage':language(tag),'datePublished':STAMP,'dateModified':REVISED,
        'mainEntity':{'@id':URL+'#catalog'},'image':here+'rent.png',
        'publisher':{'@type':'Organization','name':'CatCasa','url':'https://catcasa.io/'}},
       {'@type':'DataCatalog','@id':URL+'#catalog','url':URL,'name':t['browse'],
-       'dataset':[{'@id':d+s} for _,_,_,d,s in DATA_LABELS.values()]}
+       'dataset':source_catalog(tag)['dataset']}
     ]
     return as_json({'@context':'https://schema.org','@graph':graph})
 
@@ -79,7 +80,7 @@ def study(key, tag, t):
 <div class="dates"><time datetime="{when}">{when}</time><span>{e(t[topic])}</span></div>
 <div class="study"><p class="region">{regions}</p>
 <h3><a href="{e(landing(key,tag))}">{title} {icon('exit')}</a></h3>
-<p>{description}</p></div>
+<p>{description}</p>{references.panel(key,tag,t)}</div>
 <details class="files"><summary>{e(t['csv'])} · {len(files)}</summary>{content}</details>
 </article>'''
 
@@ -222,6 +223,7 @@ def page(tag,rows):
 <div class="format"><span>{l('index')}</span><a href="{assets}tables.csv" download>CSV</a>
 <a href="{assets}catalog.jsonld" download>JSON-LD</a></div></div>
 <p>{l('menu')} {l('notice')}</p>
+{references.toolbar(tag,t)}
 <div class="tools" id="tools" hidden>
 <label>{l('country')}<select id="places">{options(filter_choices,'')}</select></label>
 <label>{l('topic')}<select id="topics">{options(topics,'')}</select></label>
@@ -242,6 +244,7 @@ def page(tag,rows):
 def publish():
     rows=atlas()
     OUT.mkdir(parents=True,exist_ok=True)
+    references.publish()
     (OUT/'catalog.jsonld').write_text(json.dumps(source_catalog(),ensure_ascii=False,indent=2)+'\n',encoding='utf8')
     (OUT/'tables.csv').write_bytes(file_catalog().encode('utf8'))
     for f in ('library.css','library.js'):

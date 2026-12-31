@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-30T13:05:05Z</updated>
+  <updated>2026-12-30T17:22:40Z</updated>
   <category term="Vivienda" />
+  <entry xml:lang="es">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/es/</id>
+    <title>Alquileres por ciudad y tipo de vivienda | Datos de CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/es/" />
+    <updated>2026-12-30T17:22:40Z</updated>
+    <published>2026-12-29T11:40:00Z</published>
+    <summary>Consulta precios mensuales anunciados en 194 zonas de búsqueda de ocho países. Copia los datos con su fuente o descarga las 27 tablas.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Datos de alquiler" />
+  </entry>
   <entry xml:lang="es">
     <id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/es/</id>
     <title>Alquiler y mudanza antes de la primera nómina | CatCasa</title>
@@ -52,19 +65,6 @@
       <uri>https://catcasa.io/</uri>
     </author>
     <category term="Calendarios académicos" />
-  </entry>
-  <entry xml:lang="es">
-    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/es/</id>
-    <title>Alquileres por ciudad y tipo de vivienda | Datos de CatCasa</title>
-    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/es/" />
-    <updated>2026-12-29T11:40:00Z</updated>
-    <published>2026-12-29T11:40:00Z</published>
-    <summary>Consulta precios mensuales anunciados en 194 zonas de búsqueda de ocho países. Copia los datos con su fuente o descarga las 25 tablas.</summary>
-    <author>
-      <name>CatCasa</name>
-      <uri>https://catcasa.io/</uri>
-    </author>
-    <category term="Datos de alquiler" />
   </entry>
   <entry xml:lang="es">
     <id>https://jason-shen2.github.io/catcasa-rental-data/campus-lines/es/</id>

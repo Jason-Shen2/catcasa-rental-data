@@ -1,0 +1,22 @@
+[
+  {
+    "id": "CatCasa20261228Deposit",
+    "type": "dataset",
+    "title": "First month and deposit",
+    "author": [
+      {
+        "literal": "CatCasa"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "en",
+    "URL": "https://jason-shen2.github.io/catcasa-rental-data/rent-deposit/",
+    "note": "Observation on 2026-12-28 UTC. Compare the monthly rent and deposit from the same ad. The 101 groups cover seven European countries. Other moving costs are excluded."
+  }
+]

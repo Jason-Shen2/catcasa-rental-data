@@ -1,7 +1,7 @@
 {
   "title": "Dati sugli affitti per città e tipo di alloggio | CatCasa",
   "headline": "Quanto chiedono per l’affitto?",
-  "summary": "Consulta i canoni mensili di 194 zone di ricerca in otto Paesi. Copia i dati con la fonte oppure scarica le 25 tabelle.",
+  "summary": "Consulta i canoni mensili di 194 zone di ricerca in otto Paesi. Copia i dati con la fonte oppure scarica le 27 tabelle.",
   "research": "Ricerche sugli affitti",
   "language": "Lingua",
   "browse": "Archivio dati",
@@ -48,7 +48,7 @@
   "method": "L’Atlante raggruppa gli annunci per zona, tipologia e valuta. Conta una volta ciascun identificativo e pubblica gruppi di almeno 10 annunci. I quartili si calcolano per interpolazione lineare sui canoni ordinati. Le date sono in UTC.",
   "notice": "Una riga può indicare un gruppo, una combinazione di filtri o un esempio. Sommando righe o studi si rischia di contare più volte lo stesso alloggio.",
   "policy": "CatCasa pubblica queste tabelle. Prima del riutilizzo consulta le condizioni delle singole fonti.",
-  "load": "Qui sotto trovi i dieci studi e i file. Attiva JavaScript per cambiare campione.",
+  "load": "Qui sotto trovi i dodici studi e i file. Attiva JavaScript per cambiare campione.",
   "menu": "La data indica quando sono stati osservati i canoni. Apri i file di uno studio per vedere campi e codici di verifica.",
   "switch": "Cambiando filtro possono cambiare le tipologie disponibili.",
   "unsupported": "Lingua della ricerca · {lang}",
@@ -73,6 +73,14 @@
     "atlas": [
       "Atlante dei canoni per zona",
       "Numero di annunci, mediana e quartili in 267 gruppi. In Giappone sono incluse solo due tipologie di camera a Tokyo."
+    ],
+    "minimum": [
+      "Durata minima e tetto di spesa",
+      "Per 119 gruppi in sette Paesi europei puoi contare gli annunci che rispettano entrambi i limiti. La durata minima non garantisce la disponibilità nelle date scelte. Alcune fonti erano aggiornate solo in parte."
+    ],
+    "lines": [
+      "Stanze a Milano per linea della metro e budget",
+      "Un annuncio che compare su più linee si conta una volta sola. I 352 conteggi includono i totali della città. La linea non indica il tempo di viaggio. Alcune fonti erano aggiornate solo in parte."
     ],
     "deposit": [
       "Primo mese e deposito",
@@ -113,5 +121,11 @@
   },
   "anyCountry": "Tutti i Paesi",
   "topic": "Argomento",
-  "preview": "Il link apre il campione scelto. Nell’anteprima compare l’esempio iniziale della lingua selezionata."
+  "preview": "Il link apre il campione scelto. Nell’anteprima compare l’esempio iniziale della lingua selezionata.",
+  "references": [
+    "Cita lo studio",
+    "Rilevazione",
+    "Bibliografia completa",
+    "I file riportano i titoli in inglese. La data su ogni scheda indica il giorno della rilevazione in UTC. Per citare un dato, specifica la tabella e i filtri."
+  ]
 }

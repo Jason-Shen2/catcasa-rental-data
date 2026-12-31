@@ -1,7 +1,7 @@
 {
   "title": "Huurprijzen per stad en woningtype | Cijfers van CatCasa",
   "headline": "Huurcijfers met bronvermelding",
-  "summary": "Bekijk de gevraagde maandhuur in 194 zoekgebieden in acht landen. Kopieer de cijfers met bron of download de 25 tabellen.",
+  "summary": "Bekijk de gevraagde maandhuur in 194 zoekgebieden in acht landen. Kopieer de cijfers met bron of download de 27 tabellen.",
   "research": "Huuronderzoek",
   "language": "Taal",
   "browse": "Databibliotheek",
@@ -48,7 +48,7 @@
   "method": "De atlas groepeert op gebied, woningtype en valuta. Elke advertentiecode telt één keer. Een groep bevat minstens 10 advertenties. De kwartielen volgen uit lineaire interpolatie van de gesorteerde huurprijzen. Alle datums in UTC.",
   "notice": "Een rij kan een groep, een combinatie van filters of een voorbeeld zijn. Wie rijen of onderzoeken bij elkaar optelt, kan woningen dubbel tellen.",
   "policy": "CatCasa publiceert deze tabellen. Bekijk voor hergebruik de voorwaarden van elke bron.",
-  "load": "Alle tien onderzoeken en downloads staan hieronder. Zet JavaScript aan om een andere steekproef te kiezen.",
+  "load": "Alle twaalf onderzoeken en downloads staan hieronder. Zet JavaScript aan om een andere steekproef te kiezen.",
   "menu": "De datum geeft aan wanneer de huurprijzen zijn verzameld. Open de bestandenlijst voor kolomnamen en controlesommen.",
   "switch": "De beschikbare woningtypen kunnen veranderen als je een filter wijzigt.",
   "unsupported": "Taal van de woningzoeker · {lang}",
@@ -73,6 +73,14 @@
     "atlas": [
       "Huuratlas per gebied",
       "Aantallen, mediaan en kwartielen voor 267 groepen. De cijfers voor Japan beslaan twee kamertypen in Tokio."
+    ],
+    "minimum": [
+      "Minimale huurduur en maximale huurprijs",
+      "Bekijk voor 119 groepen in zeven Europese landen hoeveel advertenties aan beide eisen voldoen. De minimale duur zegt niets over de beschikbaarheid op jouw data. Sommige bronnen waren maar deels bijgewerkt."
+    ],
+    "lines": [
+      "Kamers in Milaan per metrolijn en budget",
+      "Een advertentie die bij meerdere lijnen past, telt één keer mee. De 352 tellingen omvatten ook de totalen voor de stad. De lijn zegt niets over de reistijd. Sommige bronnen waren maar deels bijgewerkt."
     ],
     "deposit": [
       "Eerste maand en borg",
@@ -113,5 +121,11 @@
   },
   "anyCountry": "Alle landen",
   "topic": "Onderwerp",
-  "preview": "De link opent je selectie. De afbeelding toont de standaardkeuze voor deze taal."
+  "preview": "De link opent je selectie. De afbeelding toont de standaardkeuze voor deze taal.",
+  "references": [
+    "Dit onderzoek citeren",
+    "Peildatum",
+    "Alle bronvermeldingen",
+    "De bestanden gebruiken Engelse titels. De datum op elke kaart is de peildatum in UTC. Vermeld ook de tabel en de filters als je een cijfer citeert."
+  ]
 }

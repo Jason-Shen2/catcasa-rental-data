@@ -1,7 +1,7 @@
 {
   "title": "Mietdaten nach Stadt und Wohnform | CatCasa",
   "headline": "Mietpreise mit Quellenangabe",
-  "summary": "Vergleichen Sie monatliche Angebotsmieten in 194 Suchgebieten in acht Ländern. Kopieren Sie die Zahlen mit Quelle oder laden Sie die 25 Tabellen herunter.",
+  "summary": "Vergleichen Sie monatliche Angebotsmieten in 194 Suchgebieten in acht Ländern. Kopieren Sie die Zahlen mit Quelle oder laden Sie die 27 Tabellen herunter.",
   "research": "Mietforschung",
   "language": "Sprache",
   "browse": "Datensammlung",
@@ -48,7 +48,7 @@
   "method": "Der Atlas gruppiert nach Suchgebiet, Wohnform und Währung. Jede Anzeigen-ID zählt einmal. Jede Gruppe umfasst mindestens 10 Anzeigen. Die Quartile werden aus den sortierten Mieten linear interpoliert. Datumsangaben in UTC.",
   "notice": "Eine Zeile kann eine Gruppe, eine Filterkombination oder ein Beispiel enthalten. Beim Addieren über Zeilen und Studien hinweg können Wohnungen mehrfach gezählt werden.",
   "policy": "CatCasa veröffentlicht diese Tabellen. Prüfen Sie vor der Weiterverwendung die Bedingungen der jeweiligen Quelle.",
-  "load": "Alle zehn Studien und Downloads finden Sie unten. Für die Auswahl einer anderen Stichprobe ist JavaScript erforderlich.",
+  "load": "Alle zwölf Studien und Downloads finden Sie unten. Für die Auswahl einer anderen Stichprobe ist JavaScript erforderlich.",
   "menu": "Das Datum gibt den Zeitpunkt der Mietenerhebung an. Klappen Sie die Dateiliste für Spaltennamen und Prüfsummen auf.",
   "switch": "Die verfügbaren Wohnformen hängen von den Filtern ab.",
   "unsupported": "Sprache der Wohnungssuche · {lang}",
@@ -73,6 +73,14 @@
     "atlas": [
       "Mietatlas nach Suchgebiet",
       "Anzahl der Anzeigen, Median und Quartile für 267 Gruppen. Aus Japan sind zwei Zimmerkategorien in Tokio enthalten."
+    ],
+    "minimum": [
+      "Mindestmietdauer und Mietobergrenze",
+      "Für 119 Gruppen in sieben europäischen Ländern lässt sich ablesen, wie viele Anzeigen beide Bedingungen erfüllen. Die Mindestmietdauer sagt nichts über freie Termine aus. Einige Quellen waren nur teilweise aktualisiert."
+    ],
+    "lines": [
+      "Zimmer in Mailand nach Metrolinie und Budget",
+      "Treffer auf mehreren Linien zählen nur einmal. Die 352 Werte enthalten auch die Summen für das Stadtgebiet. Aus der Linie folgt keine Fahrzeit. Einige Quellen waren nur teilweise aktualisiert."
     ],
     "deposit": [
       "Erste Miete und Kaution",
@@ -113,5 +121,11 @@
   },
   "anyCountry": "Alle Länder",
   "topic": "Thema",
-  "preview": "Der Link öffnet die Auswahl. Die Vorschau zeigt das Ausgangsbeispiel dieser Sprachversion."
+  "preview": "Der Link öffnet die Auswahl. Die Vorschau zeigt das Ausgangsbeispiel dieser Sprachversion.",
+  "references": [
+    "Diese Studie zitieren",
+    "Erhebung",
+    "Alle Literaturangaben",
+    "Die Dateien enthalten englische Titel. Das Datum auf jeder Karte gibt den Erhebungstag in UTC an. Nennen Sie zu jeder Zahl auch die Tabelle und die Filter."
+  ]
 }

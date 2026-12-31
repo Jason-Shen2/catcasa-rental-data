@@ -1,0 +1,22 @@
+[
+  {
+    "id": "CatCasa20261227Rail",
+    "type": "dataset",
+    "title": "Tokyo station walks",
+    "author": [
+      {
+        "literal": "CatCasa"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "en",
+    "URL": "https://jason-shen2.github.io/catcasa-rental-data/tokyo-lines/",
+    "note": "Observation on 2026-12-27 UTC. See how a rent ceiling and a walk to the station change the overlap between two lines. Furnished apartments only. Ads can quote starting rents."
+  }
+]

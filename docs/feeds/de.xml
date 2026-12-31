@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-30T13:05:05Z</updated>
+  <updated>2026-12-30T17:22:40Z</updated>
   <category term="Wohnen" />
+  <entry xml:lang="de">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/de/</id>
+    <title>Mietdaten nach Stadt und Wohnform | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/de/" />
+    <updated>2026-12-30T17:22:40Z</updated>
+    <published>2026-12-29T11:40:00Z</published>
+    <summary>Vergleichen Sie monatliche Angebotsmieten in 194 Suchgebieten in acht Ländern. Kopieren Sie die Zahlen mit Quelle oder laden Sie die 27 Tabellen herunter.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Mietdaten" />
+  </entry>
   <entry xml:lang="de">
     <id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/de/</id>
     <title>Miete und Kaution vor dem ersten Gehalt | CatCasa</title>
@@ -52,19 +65,6 @@
       <uri>https://catcasa.io/</uri>
     </author>
     <category term="Semestertermine" />
-  </entry>
-  <entry xml:lang="de">
-    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/de/</id>
-    <title>Mietdaten nach Stadt und Wohnform | CatCasa</title>
-    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/de/" />
-    <updated>2026-12-29T11:40:00Z</updated>
-    <published>2026-12-29T11:40:00Z</published>
-    <summary>Vergleichen Sie monatliche Angebotsmieten in 194 Suchgebieten in acht Ländern. Kopieren Sie die Zahlen mit Quelle oder laden Sie die 25 Tabellen herunter.</summary>
-    <author>
-      <name>CatCasa</name>
-      <uri>https://catcasa.io/</uri>
-    </author>
-    <category term="Mietdaten" />
   </entry>
   <entry xml:lang="de">
     <id>https://jason-shen2.github.io/catcasa-rental-data/campus-lines/de/</id>

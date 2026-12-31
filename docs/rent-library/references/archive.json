@@ -1,0 +1,22 @@
+[
+  {
+    "id": "CatCasa20261217Archive",
+    "type": "dataset",
+    "title": "The original 36 markets",
+    "author": [
+      {
+        "literal": "CatCasa"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "language": "en",
+    "URL": "https://jason-shen2.github.io/catcasa-rental-data/",
+    "note": "Observation on 2026-12-17 UTC. Nine historical tables on asking rents, budget limits and Milan searches. Keep this snapshot separate from the later Rent Atlas."
+  }
+]
