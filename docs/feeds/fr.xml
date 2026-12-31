@@ -9,8 +9,20 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T17:02:54Z</updated>
+  <updated>2026-12-31T17:12:04Z</updated>
   <category term="Logement" />
+  <entry xml:lang="fr">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/fr/</id>
+    <title>Prix des chambres près de 19 sites universitaires en Europe | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/fr/" />
+    <updated>2026-12-31T17:12:04Z</updated>
+    <published>2026-12-31T17:12:04Z</published>
+    <summary>Sur 14 sites avec assez d’annonces, le loyer médian d’une chambre individuelle était plus bas dans la couronne de 2 à 4 km que dans un rayon de 2 km pour 8 sites, plus élevé pour 5 et identique pour un.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="fr">
     <id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/fr/</id>
     <title>Loyer au Japon après les charges · Comparer sept villes | CatCasa</title>

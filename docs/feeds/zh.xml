@@ -9,8 +9,20 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T17:02:54Z</updated>
+  <updated>2026-12-31T17:12:04Z</updated>
   <category term="住房" />
+  <entry xml:lang="zh-Hans">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/zh/</id>
+    <title>欧洲 19 个大学地点周边的单间月租对照 | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/zh/" />
+    <updated>2026-12-31T17:12:04Z</updated>
+    <published>2026-12-31T17:12:04Z</published>
+    <summary>在样本足够的 14 个大学地点中，有 8 个在 2 至 4 公里范围的单间月租中位数低于 2 公里内，5 个更高，1 个持平。</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="zh-Hans">
     <id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/zh/</id>
     <title>日本租房每月留出水电费后，还能租哪些房？ | CatCasa</title>

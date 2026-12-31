@@ -1,0 +1,1544 @@
+{
+  "captured": [
+    "2026-12-31T11:30:10.605Z",
+    "2026-12-31T11:30:52.446Z"
+  ],
+  "currency": "EUR",
+  "unit": "month",
+  "thresholds": [
+    500,
+    600,
+    700,
+    800,
+    900,
+    1000
+  ],
+  "searchObserved": "2026-12-31T11:39:10+00:00",
+  "centres": [
+    {
+      "id": "vera",
+      "cc": "ES",
+      "place": "València",
+      "site": "UPV · Campus de Vera",
+      "lat": 39.482369,
+      "lng": -0.343578,
+      "source": "https://calum.upv.es/contacto/",
+      "rings": {
+        "inner": {
+          "ads": 456,
+          "points": 90,
+          "maxAtPoint": 37,
+          "median": 487.5,
+          "pointMedian": 467.5,
+          "available": [
+            [
+              263,
+              74
+            ],
+            [
+              371,
+              86
+            ],
+            [
+              428,
+              88
+            ],
+            [
+              432,
+              88
+            ],
+            [
+              439,
+              89
+            ],
+            [
+              455,
+              89
+            ]
+          ]
+        },
+        "outer": {
+          "ads": 593,
+          "points": 134,
+          "maxAtPoint": 38,
+          "median": 490,
+          "pointMedian": 492.5,
+          "available": [
+            [
+              315,
+              91
+            ],
+            [
+              432,
+              105
+            ],
+            [
+              505,
+              125
+            ],
+            [
+              537,
+              132
+            ],
+            [
+              550,
+              133
+            ],
+            [
+              580,
+              134
+            ]
+          ]
+        }
+      },
+      "sensitivity": [
+        500,
+        485
+      ],
+      "search": [
+        [
+          "valencia",
+          500
+        ]
+      ]
+    },
+    {
+      "id": "madrid",
+      "cc": "ES",
+      "place": "Madrid",
+      "site": "UCM · Ciencias Químicas",
+      "lat": 40.450194,
+      "lng": -3.725361,
+      "source": "https://www.ucm.es/jici3/localizacion",
+      "rings": {
+        "inner": {
+          "ads": 301,
+          "points": 43,
+          "maxAtPoint": 42,
+          "median": 790,
+          "pointMedian": 802.5,
+          "available": [
+            [
+              0,
+              0
+            ],
+            [
+              11,
+              8
+            ],
+            [
+              92,
+              21
+            ],
+            [
+              168,
+              31
+            ],
+            [
+              228,
+              37
+            ],
+            [
+              268,
+              39
+            ]
+          ]
+        },
+        "outer": {
+          "ads": 1101,
+          "points": 167,
+          "maxAtPoint": 91,
+          "median": 750,
+          "pointMedian": 770,
+          "available": [
+            [
+              20,
+              6
+            ],
+            [
+              109,
+              33
+            ],
+            [
+              446,
+              88
+            ],
+            [
+              672,
+              119
+            ],
+            [
+              808,
+              136
+            ],
+            [
+              927,
+              155
+            ]
+          ]
+        }
+      },
+      "sensitivity": [
+        790,
+        775.75
+      ],
+      "search": [
+        [
+          "madrid",
+          500
+        ]
+      ]
+    },
+    {
+      "id": "getafe",
+      "cc": "ES",
+      "place": "Getafe",
+      "site": "UC3M · Campus de Getafe",
+      "lat": 40.318611,
+      "lng": -3.726833,
+      "source": "https://www.uc3m.es/conocenos/como-llegar/campus-getafe",
+      "rings": {
+        "wide": {
+          "ads": 246,
+          "points": 47,
+          "maxAtPoint": 63,
+          "median": 560,
+          "pointMedian": 500,
+          "available": [
+            [
+              83,
+              26
+            ],
+            [
+              135,
+              40
+            ],
+            [
+              187,
+              44
+            ],
+            [
+              235,
+              45
+            ],
+            [
+              239,
+              46
+            ],
+            [
+              242,
+              47
+            ]
+          ]
+        }
+      },
+      "sensitivity": [],
+      "search": [
+        [
+          "getafe",
+          500
+        ],
+        [
+          "madrid",
+          500
+        ]
+      ]
+    },
+    {
+      "id": "ub",
+      "cc": "ES",
+      "place": "Barcelona",
+      "site": "UB · Edifici Històric",
+      "lat": 41.3866,
+      "lng": 2.1639,
+      "source": "https://museuvirtual.ub.edu/objecte/arqub-004/",
+      "coordinate": "https://www.wikidata.org/wiki/Q8772074",
+      "revision": 2487250666,
+      "rings": {
+        "inner": {
+          "ads": 1285,
+          "points": 184,
+          "maxAtPoint": 41,
+          "median": 780,
+          "pointMedian": 790,
+          "available": [
+            [
+              17,
+              13
+            ],
+            [
+              111,
+              47
+            ],
+            [
+              417,
+              105
+            ],
+            [
+              757,
+              126
+            ],
+            [
+              955,
+              142
+            ],
+            [
+              1060,
+              154
+            ]
+          ]
+        },
+        "outer": {
+          "ads": 598,
+          "points": 107,
+          "maxAtPoint": 55,
+          "median": 798.5,
+          "pointMedian": 790,
+          "available": [
+            [
+              7,
+              7
+            ],
+            [
+              53,
+              28
+            ],
+            [
+              187,
+              57
+            ],
+            [
+              306,
+              77
+            ],
+            [
+              399,
+              89
+            ],
+            [
+              480,
+              97
+            ]
+          ]
+        }
+      },
+      "sensitivity": [
+        773,
+        782
+      ],
+      "search": [
+        [
+          "barcelona",
+          500
+        ],
+        [
+          "barcellona",
+          600
+        ]
+      ]
+    },
+    {
+      "id": "roger",
+      "cc": "ES",
+      "place": "Barcelona",
+      "site": "UPF · Roger de Llúria",
+      "lat": 41.388904,
+      "lng": 2.191536,
+      "source": "https://www.upf.edu/es/web/campus/roger-de-lluria",
+      "coordinate": "https://www.wikidata.org/wiki/Q115851598",
+      "revision": 2533625538,
+      "rings": {
+        "inner": {
+          "ads": 547,
+          "points": 77,
+          "maxAtPoint": 41,
+          "median": 750,
+          "pointMedian": 785,
+          "available": [
+            [
+              7,
+              4
+            ],
+            [
+              68,
+              20
+            ],
+            [
+              214,
+              43
+            ],
+            [
+              333,
+              56
+            ],
+            [
+              415,
+              63
+            ],
+            [
+              471,
+              68
+            ]
+          ]
+        },
+        "outer": {
+          "ads": 988,
+          "points": 156,
+          "maxAtPoint": 32,
+          "median": 790,
+          "pointMedian": 790,
+          "available": [
+            [
+              14,
+              13
+            ],
+            [
+              76,
+              47
+            ],
+            [
+              305,
+              94
+            ],
+            [
+              566,
+              108
+            ],
+            [
+              710,
+              119
+            ],
+            [
+              809,
+              133
+            ]
+          ]
+        }
+      },
+      "sensitivity": [
+        750,
+        773
+      ],
+      "search": [
+        [
+          "barcelona",
+          500
+        ],
+        [
+          "barcellona",
+          600
+        ]
+      ]
+    },
+    {
+      "id": "seville",
+      "cc": "ES",
+      "place": "Sevilla",
+      "site": "US · Real Fábrica de Tabacos",
+      "lat": 37.38069,
+      "lng": -5.990833,
+      "source": "https://www.us.es/actualidad-de-la-us/la-fabrica-de-tabacos-de-sevilla-historia-de-un-edificio-unico",
+      "coordinate": "https://www.wikidata.org/wiki/Q2542555",
+      "revision": 2567590569,
+      "rings": {
+        "inner": {
+          "ads": 83,
+          "points": 23,
+          "maxAtPoint": 10,
+          "median": 545,
+          "pointMedian": 545,
+          "available": [
+            [
+              24,
+              8
+            ],
+            [
+              67,
+              20
+            ],
+            [
+              70,
+              21
+            ],
+            [
+              73,
+              22
+            ],
+            [
+              75,
+              23
+            ],
+            [
+              78,
+              23
+            ]
+          ]
+        },
+        "outer": {
+          "ads": 173,
+          "points": 39,
+          "maxAtPoint": 21,
+          "median": 525,
+          "pointMedian": 532.5,
+          "available": [
+            [
+              76,
+              19
+            ],
+            [
+              153,
+              35
+            ],
+            [
+              170,
+              38
+            ],
+            [
+              172,
+              38
+            ],
+            [
+              173,
+              39
+            ],
+            [
+              173,
+              39
+            ]
+          ]
+        }
+      },
+      "sensitivity": [
+        550,
+        550
+      ],
+      "search": [
+        [
+          "seville",
+          500
+        ]
+      ]
+    },
+    {
+      "id": "tecnico",
+      "cc": "PT",
+      "place": "Lisboa",
+      "site": "Técnico · Alameda",
+      "lat": 38.737494,
+      "lng": -9.137339,
+      "source": "https://engopt2026.tecnico.ulisboa.pt/venue.html",
+      "rings": {
+        "inner": {
+          "ads": 1901,
+          "points": 193,
+          "maxAtPoint": 62,
+          "median": 575,
+          "pointMedian": 583,
+          "available": [
+            [
+              558,
+              115
+            ],
+            [
+              1251,
+              170
+            ],
+            [
+              1702,
+              185
+            ],
+            [
+              1850,
+              191
+            ],
+            [
+              1887,
+              192
+            ],
+            [
+              1898,
+              192
+            ]
+          ]
+        },
+        "outer": {
+          "ads": 824,
+          "points": 96,
+          "maxAtPoint": 72,
+          "median": 575,
+          "pointMedian": 595,
+          "available": [
+            [
+              191,
+              40
+            ],
+            [
+              497,
+              70
+            ],
+            [
+              675,
+              85
+            ],
+            [
+              757,
+              91
+            ],
+            [
+              789,
+              93
+            ],
+            [
+              799,
+              94
+            ]
+          ]
+        }
+      },
+      "sensitivity": [
+        575,
+        575
+      ],
+      "search": [
+        [
+          "lisbon",
+          500
+        ]
+      ]
+    },
+    {
+      "id": "porto",
+      "cc": "PT",
+      "place": "Porto",
+      "site": "FEUP · Asprela",
+      "lat": 41.17819,
+      "lng": -8.597688,
+      "source": "https://gdnicdsst2024.fe.up.pt/venue/",
+      "rings": {
+        "inner": {
+          "ads": 84,
+          "points": 16,
+          "maxAtPoint": 19,
+          "median": 465,
+          "pointMedian": 490,
+          "available": [
+            [
+              67,
+              13
+            ],
+            [
+              80,
+              14
+            ],
+            [
+              84,
+              16
+            ],
+            [
+              84,
+              16
+            ],
+            [
+              84,
+              16
+            ],
+            [
+              84,
+              16
+            ]
+          ]
+        },
+        "outer": {
+          "ads": 124,
+          "points": 22,
+          "maxAtPoint": 17,
+          "median": 508,
+          "pointMedian": 509,
+          "available": [
+            [
+              54,
+              18
+            ],
+            [
+              106,
+              20
+            ],
+            [
+              123,
+              22
+            ],
+            [
+              124,
+              22
+            ],
+            [
+              124,
+              22
+            ],
+            [
+              124,
+              22
+            ]
+          ]
+        }
+      },
+      "sensitivity": [
+        450,
+        470
+      ],
+      "search": [
+        [
+          "porto",
+          500
+        ],
+        [
+          "rio-tinto",
+          500
+        ]
+      ]
+    },
+    {
+      "id": "science",
+      "cc": "PT",
+      "place": "Porto",
+      "site": "FCUP · DCC Campo Alegre",
+      "lat": 41.153194,
+      "lng": -8.641139,
+      "source": "https://www.dcc.fc.up.pt/pt/c/localizacao",
+      "rings": {
+        "inner": {
+          "ads": 96,
+          "points": 18,
+          "maxAtPoint": 15,
+          "median": 505,
+          "pointMedian": 504.75,
+          "available": [
+            [
+              45,
+              16
+            ],
+            [
+              84,
+              18
+            ],
+            [
+              95,
+              18
+            ],
+            [
+              96,
+              18
+            ],
+            [
+              96,
+              18
+            ],
+            [
+              96,
+              18
+            ]
+          ]
+        },
+        "outer": {
+          "ads": 55,
+          "points": 12,
+          "maxAtPoint": 17,
+          "median": 500,
+          "pointMedian": 511.5,
+          "available": [
+            [
+              28,
+              9
+            ],
+            [
+              48,
+              9
+            ],
+            [
+              55,
+              12
+            ],
+            [
+              55,
+              12
+            ],
+            [
+              55,
+              12
+            ],
+            [
+              55,
+              12
+            ]
+          ]
+        }
+      },
+      "sensitivity": [
+        500,
+        505
+      ],
+      "search": [
+        [
+          "porto",
+          500
+        ]
+      ]
+    },
+    {
+      "id": "solbosch",
+      "cc": "BE",
+      "place": "Bruxelles",
+      "site": "ULB · Solbosch D",
+      "lat": 50.811931,
+      "lng": 4.384572,
+      "source": "https://acte.ulb.be/index.php/fr/contact/nous-trouver",
+      "rings": {
+        "wide": {
+          "ads": 57,
+          "points": 10,
+          "maxAtPoint": 13,
+          "median": 1002,
+          "pointMedian": 948.5,
+          "available": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              16,
+              6
+            ],
+            [
+              27,
+              10
+            ]
+          ]
+        }
+      },
+      "sensitivity": [],
+      "search": [
+        [
+          "ixelles",
+          900
+        ],
+        [
+          "bruxelles",
+          800
+        ],
+        [
+          "uccle",
+          800
+        ]
+      ]
+    },
+    {
+      "id": "lille",
+      "cc": "FR",
+      "place": "Villeneuve-d’Ascq",
+      "site": "Université de Lille · Cité scientifique",
+      "lat": 50.612315,
+      "lng": 3.141328,
+      "source": "https://sciences-technologies.univ-lille.fr/venir-sur-le-campus/",
+      "rings": {
+        "wide": {
+          "ads": 33,
+          "points": 15,
+          "maxAtPoint": 4,
+          "median": 450,
+          "pointMedian": 450,
+          "available": [
+            [
+              28,
+              13
+            ],
+            [
+              33,
+              15
+            ],
+            [
+              33,
+              15
+            ],
+            [
+              33,
+              15
+            ],
+            [
+              33,
+              15
+            ],
+            [
+              33,
+              15
+            ]
+          ]
+        }
+      },
+      "sensitivity": [],
+      "search": [
+        [
+          "lille",
+          500
+        ]
+      ]
+    },
+    {
+      "id": "lyon",
+      "cc": "FR",
+      "place": "Lyon",
+      "site": "Lyon 2 · Berges du Rhône, GSN",
+      "lat": 45.750909,
+      "lng": 4.836783,
+      "source": "https://www.univ-lyon2.fr/vie-des-campus/gsn-berges-du-rhone",
+      "rings": {
+        "inner": {
+          "ads": 93,
+          "points": 65,
+          "maxAtPoint": 5,
+          "median": 625,
+          "pointMedian": 607.5,
+          "available": [
+            [
+              10,
+              7
+            ],
+            [
+              37,
+              29
+            ],
+            [
+              74,
+              53
+            ],
+            [
+              89,
+              63
+            ],
+            [
+              92,
+              65
+            ],
+            [
+              93,
+              65
+            ]
+          ]
+        },
+        "outer": {
+          "ads": 197,
+          "points": 126,
+          "maxAtPoint": 8,
+          "median": 545,
+          "pointMedian": 545,
+          "available": [
+            [
+              59,
+              39
+            ],
+            [
+              145,
+              103
+            ],
+            [
+              182,
+              122
+            ],
+            [
+              192,
+              126
+            ],
+            [
+              197,
+              126
+            ],
+            [
+              197,
+              126
+            ]
+          ]
+        }
+      },
+      "sensitivity": [
+        630,
+        610
+      ],
+      "search": [
+        [
+          "lyon",
+          500
+        ],
+        [
+          "villeurbanne",
+          500
+        ],
+        [
+          "venissieux",
+          500
+        ]
+      ]
+    },
+    {
+      "id": "berlin",
+      "cc": "DE",
+      "place": "Berlin",
+      "site": "TU Berlin · Charlottenburg",
+      "lat": 52.511944,
+      "lng": 13.326389,
+      "source": "https://www.tu.berlin/studienberatung/beratung-information/studieren-mit-beeintraechtigungen/zugaenglichkeit-und-erreichbarkeit/h-hauptgebaeude-der-tu-berlin",
+      "coordinate": "https://www.wikidata.org/wiki/Q51985",
+      "revision": 2579516430,
+      "rings": {
+        "inner": {
+          "ads": 30,
+          "points": 10,
+          "maxAtPoint": 6,
+          "median": 744.5,
+          "pointMedian": 697.5,
+          "available": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              13,
+              7
+            ],
+            [
+              21,
+              9
+            ],
+            [
+              26,
+              10
+            ],
+            [
+              29,
+              10
+            ]
+          ]
+        },
+        "outer": {
+          "ads": 78,
+          "points": 26,
+          "maxAtPoint": 11,
+          "median": 665,
+          "pointMedian": 640,
+          "available": [
+            [
+              2,
+              2
+            ],
+            [
+              21,
+              14
+            ],
+            [
+              48,
+              21
+            ],
+            [
+              62,
+              24
+            ],
+            [
+              70,
+              24
+            ],
+            [
+              76,
+              26
+            ]
+          ]
+        }
+      },
+      "sensitivity": [
+        744.5,
+        700
+      ],
+      "search": [
+        [
+          "berlin",
+          500
+        ]
+      ]
+    },
+    {
+      "id": "lmu",
+      "cc": "DE",
+      "place": "München",
+      "site": "LMU · Hauptgebäude",
+      "lat": 48.150678,
+      "lng": 11.579936,
+      "source": "https://www.jura.lmu.de/de/fakultaet/anreise-und-lageplan/",
+      "coordinate": "https://www.wikidata.org/wiki/Q1589473",
+      "revision": 2550105491,
+      "rings": {
+        "wide": {
+          "ads": 39,
+          "points": 16,
+          "maxAtPoint": 13,
+          "median": 990,
+          "pointMedian": 892.5,
+          "available": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              15,
+              10
+            ],
+            [
+              35,
+              15
+            ]
+          ]
+        }
+      },
+      "sensitivity": [],
+      "search": [
+        [
+          "munich",
+          700
+        ]
+      ]
+    },
+    {
+      "id": "westend",
+      "cc": "DE",
+      "place": "Frankfurt am Main",
+      "site": "Goethe · IG-Farben-Haus",
+      "lat": 50.125556,
+      "lng": 8.6675,
+      "source": "https://cgc.uni-frankfurt.de/veranstaltungsorte/goethe-uni-campus-westend-ig-farben-haus",
+      "coordinate": "https://www.wikidata.org/wiki/Q663140",
+      "revision": 2591246393,
+      "rings": {
+        "wide": {
+          "ads": 154,
+          "points": 22,
+          "maxAtPoint": 20,
+          "median": 899,
+          "pointMedian": 899,
+          "available": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              19,
+              6
+            ],
+            [
+              120,
+              18
+            ],
+            [
+              136,
+              20
+            ]
+          ]
+        }
+      },
+      "sensitivity": [],
+      "search": [
+        [
+          "frankfurt-am-main",
+          600
+        ]
+      ]
+    },
+    {
+      "id": "milano",
+      "cc": "IT",
+      "place": "Milano",
+      "site": "Politecnico · Leonardo",
+      "lat": 45.478031,
+      "lng": 9.227319,
+      "source": "https://www.polimi.it/en/il-politecnico/governance/strutture/poli-territoriali/milano-leonardo",
+      "coordinate": "https://www.wikidata.org/wiki/Q392904",
+      "revision": 2590808063,
+      "rings": {
+        "inner": {
+          "ads": 375,
+          "points": 128,
+          "maxAtPoint": 29,
+          "median": 790,
+          "pointMedian": 782.5,
+          "available": [
+            [
+              7,
+              5
+            ],
+            [
+              27,
+              13
+            ],
+            [
+              99,
+              48
+            ],
+            [
+              246,
+              97
+            ],
+            [
+              337,
+              121
+            ],
+            [
+              366,
+              127
+            ]
+          ]
+        },
+        "outer": {
+          "ads": 462,
+          "points": 160,
+          "maxAtPoint": 29,
+          "median": 785,
+          "pointMedian": 747.5,
+          "available": [
+            [
+              26,
+              17
+            ],
+            [
+              69,
+              37
+            ],
+            [
+              154,
+              76
+            ],
+            [
+              277,
+              105
+            ],
+            [
+              357,
+              124
+            ],
+            [
+              413,
+              142
+            ]
+          ]
+        }
+      },
+      "sensitivity": [
+        790,
+        787.5
+      ],
+      "search": [
+        [
+          "milan",
+          500
+        ]
+      ]
+    },
+    {
+      "id": "poggi",
+      "cc": "IT",
+      "place": "Bologna",
+      "site": "Università di Bologna · Palazzo Poggi",
+      "lat": 44.496599,
+      "lng": 11.351678,
+      "source": "https://sma.unibo.it/it/il-sistema-museale/museo-di-palazzo-poggi/museo-di-palazzo-poggi",
+      "coordinate": "https://www.wikidata.org/wiki/Q2949875",
+      "revision": 2549989207,
+      "rings": {
+        "inner": {
+          "ads": 284,
+          "points": 63,
+          "maxAtPoint": 68,
+          "median": 650,
+          "pointMedian": 670,
+          "available": [
+            [
+              9,
+              6
+            ],
+            [
+              61,
+              17
+            ],
+            [
+              193,
+              47
+            ],
+            [
+              259,
+              58
+            ],
+            [
+              279,
+              60
+            ],
+            [
+              279,
+              60
+            ]
+          ]
+        },
+        "outer": {
+          "ads": 63,
+          "points": 23,
+          "maxAtPoint": 7,
+          "median": 730,
+          "pointMedian": 720,
+          "available": [
+            [
+              3,
+              2
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              25,
+              14
+            ],
+            [
+              57,
+              22
+            ],
+            [
+              63,
+              23
+            ],
+            [
+              63,
+              23
+            ]
+          ]
+        }
+      },
+      "sensitivity": [
+        690,
+        650
+      ],
+      "search": [
+        [
+          "bologna",
+          500
+        ]
+      ]
+    },
+    {
+      "id": "padova",
+      "cc": "IT",
+      "place": "Padova",
+      "site": "Università di Padova · Palazzo del Bo",
+      "lat": 45.40684,
+      "lng": 11.87754,
+      "source": "https://www.unipd.it/palazzo-bo-teatro-anatomico",
+      "coordinate": "https://www.wikidata.org/wiki/Q3360829",
+      "revision": 2565299055,
+      "rings": {
+        "inner": {
+          "ads": 230,
+          "points": 39,
+          "maxAtPoint": 33,
+          "median": 580,
+          "pointMedian": 600,
+          "available": [
+            [
+              28,
+              14
+            ],
+            [
+              153,
+              31
+            ],
+            [
+              197,
+              38
+            ],
+            [
+              228,
+              39
+            ],
+            [
+              228,
+              39
+            ],
+            [
+              229,
+              39
+            ]
+          ]
+        },
+        "outer": {
+          "ads": 111,
+          "points": 26,
+          "maxAtPoint": 15,
+          "median": 560,
+          "pointMedian": 568.75,
+          "available": [
+            [
+              18,
+              10
+            ],
+            [
+              89,
+              25
+            ],
+            [
+              109,
+              26
+            ],
+            [
+              111,
+              26
+            ],
+            [
+              111,
+              26
+            ],
+            [
+              111,
+              26
+            ]
+          ]
+        }
+      },
+      "sensitivity": [
+        590,
+        580
+      ],
+      "search": [
+        [
+          "padua",
+          500
+        ]
+      ]
+    },
+    {
+      "id": "roma",
+      "cc": "IT",
+      "place": "Roma",
+      "site": "Sapienza · Città Universitaria",
+      "lat": 41.903333,
+      "lng": 12.515833,
+      "source": "https://www.uniroma1.it/en/pagina/where-am-i",
+      "coordinate": "https://www.wikidata.org/wiki/Q209344",
+      "revision": 2589807194,
+      "rings": {
+        "inner": {
+          "ads": 68,
+          "points": 19,
+          "maxAtPoint": 9,
+          "median": 830,
+          "pointMedian": 825,
+          "available": [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              28,
+              11
+            ],
+            [
+              50,
+              14
+            ],
+            [
+              58,
+              16
+            ]
+          ]
+        },
+        "outer": {
+          "ads": 91,
+          "points": 24,
+          "maxAtPoint": 16,
+          "median": 620,
+          "pointMedian": 770,
+          "available": [
+            [
+              3,
+              2
+            ],
+            [
+              42,
+              6
+            ],
+            [
+              53,
+              9
+            ],
+            [
+              75,
+              21
+            ],
+            [
+              81,
+              21
+            ],
+            [
+              87,
+              23
+            ]
+          ]
+        }
+      },
+      "sensitivity": [
+        850,
+        822.5
+      ],
+      "search": [
+        [
+          "rome",
+          500
+        ]
+      ]
+    }
+  ]
+}

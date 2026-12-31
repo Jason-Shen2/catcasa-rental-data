@@ -9,8 +9,20 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T17:02:54Z</updated>
+  <updated>2026-12-31T17:12:04Z</updated>
   <category term="Abitare" />
+  <entry xml:lang="it">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/it/</id>
+    <title>Affitti delle singole vicino a 19 sedi universitarie europee | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/it/" />
+    <updated>2026-12-31T17:12:04Z</updated>
+    <published>2026-12-31T17:12:04Z</published>
+    <summary>Su 14 sedi con dati sufficienti, in 8 il canone mensile mediano di una singola era più basso nella fascia fra 2 e 4 km rispetto ai primi 2 km. In 5 era più alto e in una era uguale.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="it">
     <id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/it/</id>
     <title>Quanto resta per l’affitto in Giappone dopo le bollette? | CatCasa</title>

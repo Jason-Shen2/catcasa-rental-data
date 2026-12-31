@@ -122,6 +122,11 @@ def targets(places):
         # English and Italian exist everywhere. Gaeta has two languages.
         r['versions']=['en','it']+([] if k=='gaeta' else ['fr','zh'])
         r['versions'].extend(l for l,keys in LOCAL.items() if k in keys)
+    from campus_rooms.model import LIST as campus_points
+    for point in campus_points:
+        for key, _ in point['search']:
+            areas[key].setdefault('campusRooms',point['id'])
+    areas['barcellona']['campusRooms']='roger'
     return areas
 
 def covers(areas):
@@ -136,6 +141,7 @@ def covers(areas):
     by_topic['room-message']=list(areas)
     assert all(areas[k]['c']=='JP' for k in JAPAN)
     by_topic['japan-rent']=list(JAPAN)
+    by_topic['campus-rooms']=[k for k,a in areas.items() if 'campusRooms' in a]
     by_topic['mietvergleich']=[]
     by_topic['read-rent']=[]
     assert 'lyon' in areas

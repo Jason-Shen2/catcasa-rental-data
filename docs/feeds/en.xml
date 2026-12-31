@@ -9,8 +9,20 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T17:02:54Z</updated>
+  <updated>2026-12-31T17:12:04Z</updated>
   <category term="Housing" />
+  <entry xml:lang="en">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/</id>
+    <title>Monthly room rents near 19 European university sites | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/" />
+    <updated>2026-12-31T17:12:04Z</updated>
+    <published>2026-12-31T17:12:04Z</published>
+    <summary>Near 8 of 14 university sites with enough ads, the median monthly rent for a private room was lower 2–4 km away than within 2 km. At 5 it was higher. At one it was the same.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="en">
     <id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/</id>
     <title>Rent in Japan after bills · Seven cities compared | CatCasa</title>

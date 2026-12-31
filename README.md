@@ -4,6 +4,10 @@
 
 CatCasa publishes studies of asking rents, deposits and commuting options in seven European countries and Japan. The directory covers 206 search areas. Each study has its own date, eligibility rules and sample. One ad can describe a room in a building that has several ads.
 
+## Does a room get cheaper farther from campus?
+
+[Compare rooms around 19 university sites](https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/) in seven languages. In 14 places we could compare two distances. The median asking rent was lower in the outer band at eight sites. With equal weight for each advertised map point, that figure fell to seven. See the [worked cases and methods](campus_rooms/README.md), download the [33-row table](docs/campus-rooms/campus-rooms.csv) or [check the differences](campus_rooms/compare.py).
+
 ## What if rent leaves too little for bills?
 
 [Check a monthly budget in Japan](https://jason-shen2.github.io/catcasa-rental-data/japan-rent/) in 18 languages. In Fukuoka on 31 December 2026, 81 of 105 furnished apartment ads from XROSS HOUSE started at ¥80,000 a month or less. Keeping ¥10,000 aside would leave ¥70,000 for rent and 34 ads. The allowance is an example. [Review the seven search areas and the sampling rules](japan_rent/README.md).

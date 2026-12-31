@@ -9,8 +9,20 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T17:02:54Z</updated>
+  <updated>2026-12-31T17:12:04Z</updated>
   <category term="Habitação" />
+  <entry xml:lang="pt-PT">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/pt/</id>
+    <title>Rendas de quartos perto de 19 polos universitários europeus | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/pt/" />
+    <updated>2026-12-31T17:12:04Z</updated>
+    <published>2026-12-31T17:12:04Z</published>
+    <summary>Em 8 dos 14 polos com amostra suficiente, a mediana da renda mensal de um quarto individual era inferior na faixa dos 2 aos 4 km face aos primeiros 2 km. Em 5 era superior e num era igual.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="pt-PT">
     <id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/pt/</id>
     <title>Arrendar no Japão · Quanto sobra para a renda depois das contas? | CatCasa</title>

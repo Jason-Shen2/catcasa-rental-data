@@ -466,6 +466,13 @@ def home():
 <p><a href="tokyo-lines/#compare">Compare 23 train lines →</a> · <a hreflang="ja" lang="ja" href="tokyo-lines/ja/">家賃・駅徒歩で沿線を比較 →</a> · <a hreflang="zh-Hans" lang="zh-Hans" href="tokyo-lines/zh/">东京租房线路对比 →</a></p>
 <p class="rd-note">The sample covers 955 furnished apartment ads from XROSS HOUSE in CatCasa’s Tokyo area. Of these, 695 had station data. Prices use the minimum advertised rent before fees.</p>
 </section>
+<section class="block" id="campus-rooms">
+<p class="kicker"><strong>Rooms near 19 university sites</strong><time datetime="2026-12-31">31 Dec 2026 · UTC</time></p>
+<h2><a href="campus-rooms/">How much does a room cost a little farther from campus?</a></h2>
+<p>At <a href="campus-rooms/#lyon">Lyon 2, Berges du Rhône</a>, the median monthly asking rent fell from €625 within 2 km to €545 in the 2–4 km band. Around <a href="campus-rooms/#poggi">Bologna’s Palazzo Poggi</a>, it rose from €650 to €730. Try your monthly limit and see how many ads and map locations fit it.</p>
+<p><a href="campus-rooms/#compare">Compare rents →</a> · <a hreflang="fr" lang="fr" href="campus-rooms/fr/">Chambres près des campus</a> · <a hreflang="it" lang="it" href="campus-rooms/it/">Stanze vicino all’università</a> · <a hreflang="de" lang="de" href="campus-rooms/de/">Zimmer in Uninähe</a> · <a hreflang="es" lang="es" href="campus-rooms/es/">Habitaciones cerca del campus</a> · <a hreflang="pt-PT" lang="pt-PT" href="campus-rooms/pt/">Quartos perto da universidade</a> · <a hreflang="zh-Hans" lang="zh-Hans" href="campus-rooms/zh/">校区周边单间比价</a></p>
+<p class="rd-note">Spacest ads on CatCasa, 31 December 2026. Distances are straight lines from a named point at each university. Several ads may share a map location. Check the route and the total bill for the dates you need.</p>
+</section>
 <section class="block" id="rent-fit">
 <p class="kicker"><strong>Seven countries</strong><time datetime="2026-12-26">26 Dec 2026 · UTC</time></p>
 <h2><a href="rent-fit/">Where does €700 cover the median rent for a room?</a></h2>
@@ -856,11 +863,15 @@ if __name__ == "__main__":
     from japan_rent.attach import attach as attach_japan
     build_japan()
     japan_studies = attach_japan()
+    from campus_rooms.build import build as build_campus
+    from campus_rooms.attach import attach as attach_campus
+    build_campus()
+    campus_rents = attach_campus()
     from subscriptions.atom import publish as publish_feeds
     from research_index.build import attach as attach_directory
     publish_feeds()
     attach_directory()
     from revisions.sitemap import apply as apply_reviewed_dates
     apply_reviewed_dates()
-    total = len(PAGES) + len(deposits.PROFILES) + len(comparison_pages) + len(library_pages) + len(date_pages) + len(length_pages) + len(first_pay) + len(room_messages) + len(fr_activities) + len(japanese_lesson) + len(japan_studies)
+    total = len(PAGES) + len(deposits.PROFILES) + len(comparison_pages) + len(library_pages) + len(date_pages) + len(length_pages) + len(first_pay) + len(room_messages) + len(fr_activities) + len(japanese_lesson) + len(japan_studies) + len(campus_rents)
     print(f"Wrote {total} HTML pages and sitemap.xml.")

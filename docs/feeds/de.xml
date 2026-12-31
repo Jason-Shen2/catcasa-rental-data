@@ -9,8 +9,20 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T17:02:54Z</updated>
+  <updated>2026-12-31T17:12:04Z</updated>
   <category term="Wohnen" />
+  <entry xml:lang="de">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/de/</id>
+    <title>Zimmermieten rund um 19 Hochschulstandorte in Europa | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/de/" />
+    <updated>2026-12-31T17:12:04Z</updated>
+    <published>2026-12-31T17:12:04Z</published>
+    <summary>An 8 von 14 Standorten mit genügend Anzeigen lag die mittlere Monatsmiete für ein eigenes Zimmer im Ring von 2 bis 4 km niedriger als im Umkreis von 2 km. An 5 war sie höher, an einem gleich.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="de">
     <id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/de/</id>
     <title>Miete in Japan nach Abzug der Nebenkosten | CatCasa</title>

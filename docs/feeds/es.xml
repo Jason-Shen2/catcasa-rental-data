@@ -9,8 +9,20 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T17:02:54Z</updated>
+  <updated>2026-12-31T17:12:04Z</updated>
   <category term="Vivienda" />
+  <entry xml:lang="es">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/es/</id>
+    <title>Alquiler de habitaciones cerca de 19 sedes universitarias europeas | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/es/" />
+    <updated>2026-12-31T17:12:04Z</updated>
+    <published>2026-12-31T17:12:04Z</published>
+    <summary>En 8 de las 14 sedes con muestra suficiente, la mediana del alquiler mensual de una habitación individual fue menor entre 2 y 4 km que dentro de los 2 km. En 5 fue mayor y en una fue igual.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="es">
     <id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/es/</id>
     <title>Alquilar en Japón · ¿Cuánto queda para la renta tras pagar los suministros? | CatCasa</title>

@@ -5,7 +5,63 @@
 <link href="https://jason-shen2.github.io/catcasa-rental-data/studies.xml" rel="self" type="application/atom+xml"/>
 <link href="https://jason-shen2.github.io/catcasa-rental-data/" rel="alternate" type="text/html"/>
 <author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
-<updated>2026-12-31T17:02:54Z</updated>
+<updated>2026-12-31T17:12:04Z</updated>
+<entry xml:lang="en">
+<id>https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/</id>
+<title>Monthly room rents near 19 European university sites | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/"/>
+<updated>2026-12-31T17:12:04Z</updated>
+<published>2026-12-31T17:12:04Z</published>
+<summary>Near 8 of 14 university sites with enough ads, the median monthly rent for a private room was lower 2–4 km away than within 2 km. At 5 it was higher. At one it was the same.</summary>
+</entry>
+<entry xml:lang="de">
+<id>https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/de/</id>
+<title>Zimmermieten rund um 19 Hochschulstandorte in Europa | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/de/"/>
+<updated>2026-12-31T17:12:04Z</updated>
+<published>2026-12-31T17:12:04Z</published>
+<summary>An 8 von 14 Standorten mit genügend Anzeigen lag die mittlere Monatsmiete für ein eigenes Zimmer im Ring von 2 bis 4 km niedriger als im Umkreis von 2 km. An 5 war sie höher, an einem gleich.</summary>
+</entry>
+<entry xml:lang="es">
+<id>https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/es/</id>
+<title>Alquiler de habitaciones cerca de 19 sedes universitarias europeas | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/es/"/>
+<updated>2026-12-31T17:12:04Z</updated>
+<published>2026-12-31T17:12:04Z</published>
+<summary>En 8 de las 14 sedes con muestra suficiente, la mediana del alquiler mensual de una habitación individual fue menor entre 2 y 4 km que dentro de los 2 km. En 5 fue mayor y en una fue igual.</summary>
+</entry>
+<entry xml:lang="fr">
+<id>https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/fr/</id>
+<title>Prix des chambres près de 19 sites universitaires en Europe | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/fr/"/>
+<updated>2026-12-31T17:12:04Z</updated>
+<published>2026-12-31T17:12:04Z</published>
+<summary>Sur 14 sites avec assez d’annonces, le loyer médian d’une chambre individuelle était plus bas dans la couronne de 2 à 4 km que dans un rayon de 2 km pour 8 sites, plus élevé pour 5 et identique pour un.</summary>
+</entry>
+<entry xml:lang="it">
+<id>https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/it/</id>
+<title>Affitti delle singole vicino a 19 sedi universitarie europee | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/it/"/>
+<updated>2026-12-31T17:12:04Z</updated>
+<published>2026-12-31T17:12:04Z</published>
+<summary>Su 14 sedi con dati sufficienti, in 8 il canone mensile mediano di una singola era più basso nella fascia fra 2 e 4 km rispetto ai primi 2 km. In 5 era più alto e in una era uguale.</summary>
+</entry>
+<entry xml:lang="pt-PT">
+<id>https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/pt/</id>
+<title>Rendas de quartos perto de 19 polos universitários europeus | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/pt/"/>
+<updated>2026-12-31T17:12:04Z</updated>
+<published>2026-12-31T17:12:04Z</published>
+<summary>Em 8 dos 14 polos com amostra suficiente, a mediana da renda mensal de um quarto individual era inferior na faixa dos 2 aos 4 km face aos primeiros 2 km. Em 5 era superior e num era igual.</summary>
+</entry>
+<entry xml:lang="zh-Hans">
+<id>https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/zh/</id>
+<title>欧洲 19 个大学地点周边的单间月租对照 | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/zh/"/>
+<updated>2026-12-31T17:12:04Z</updated>
+<published>2026-12-31T17:12:04Z</published>
+<summary>在样本足够的 14 个大学地点中，有 8 个在 2 至 4 公里范围的单间月租中位数低于 2 公里内，5 个更高，1 个持平。</summary>
+</entry>
 <entry xml:lang="en">
 <id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/</id>
 <title>Rent in Japan after bills · Seven cities compared | CatCasa</title>
