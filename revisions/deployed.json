@@ -1,8 +1,8 @@
 {
   "": {
-    "date": "2026-12-30",
-    "revision": "60348261b8ae7217efdfb58fe9bda4a0d12d6e0a",
-    "sha256": "337e67868761613d511837bd766fa4d9d034e8e8f7f1d94462578bec4e6d936c"
+    "date": "2026-12-31",
+    "revision": "419d676f5dbd99b3e2d2a9d210b1633cd96a64d6",
+    "sha256": "52276a5414e6132aeafaa955a3b5a1cd4d119afdbaf63410747db313e7fffa35"
   },
   "berlin-warmmiete.html": {
     "date": "2026-12-19",
@@ -630,64 +630,64 @@
     "sha256": "af8ee52415171705072d1218d873e4801ff392c4ce28125d1322afae978062fb"
   },
   "rent-library/": {
-    "date": "2026-12-29",
-    "revision": "691b2a0f3a19c8f1a8cd9c7c8178cc60a645b2e8",
-    "sha256": "0c5ae5d21fd1c7140844ef93b97c24db463ce02587a2e791b33ee5bfa3eeeed1"
+    "date": "2026-12-31",
+    "revision": "419d676f5dbd99b3e2d2a9d210b1633cd96a64d6",
+    "sha256": "d9159260496c7323e17bf9bace15bac80836ed380aa02bff6248da15da1b602c"
   },
   "rent-library/de/": {
-    "date": "2026-12-29",
-    "revision": "691b2a0f3a19c8f1a8cd9c7c8178cc60a645b2e8",
-    "sha256": "d1116844aee670e3f7d53af65ea7de10d9cc550e7730f5409580db41c15463eb"
+    "date": "2026-12-31",
+    "revision": "419d676f5dbd99b3e2d2a9d210b1633cd96a64d6",
+    "sha256": "fe1509ad4718ba6acf8e0f35a713475924a3a7d130ee542c2c0433afc45390dd"
   },
   "rent-library/es/": {
-    "date": "2026-12-29",
-    "revision": "691b2a0f3a19c8f1a8cd9c7c8178cc60a645b2e8",
-    "sha256": "425a46bc8e3e9314572aac03f89de155199f6a4641cb77918938a555a098d0a4"
+    "date": "2026-12-31",
+    "revision": "419d676f5dbd99b3e2d2a9d210b1633cd96a64d6",
+    "sha256": "28cd10c64bed75be247e4577e27a228cb79bae63dd66c2b06848515dae802bea"
   },
   "rent-library/fr/": {
-    "date": "2026-12-29",
-    "revision": "691b2a0f3a19c8f1a8cd9c7c8178cc60a645b2e8",
-    "sha256": "1ff4540331e2b7bd61e8eaadaad6ac2f58b0396b178026744b2e4323b4cf54fd"
+    "date": "2026-12-31",
+    "revision": "419d676f5dbd99b3e2d2a9d210b1633cd96a64d6",
+    "sha256": "14f2ac25fa50fa3809b407baafb3c6af1ebe799242d8b9c742d43be896396560"
   },
   "rent-library/id/": {
-    "date": "2026-12-29",
-    "revision": "691b2a0f3a19c8f1a8cd9c7c8178cc60a645b2e8",
-    "sha256": "16275d65978e188007f768a29b03b54e335361212c76b7df69388838ea67e721"
+    "date": "2026-12-31",
+    "revision": "419d676f5dbd99b3e2d2a9d210b1633cd96a64d6",
+    "sha256": "b4d92e13a0e90d1ac0cc971c79be0f43153e67e124922393ddbb7af0daa4b1a3"
   },
   "rent-library/it/": {
-    "date": "2026-12-29",
-    "revision": "691b2a0f3a19c8f1a8cd9c7c8178cc60a645b2e8",
-    "sha256": "b3b5ebbdfbd6dd228b5d0f39519f9d3982a3dd2155c96f0370cb2e1d9098f657"
+    "date": "2026-12-31",
+    "revision": "419d676f5dbd99b3e2d2a9d210b1633cd96a64d6",
+    "sha256": "fc260c3cc15cce7a271ab9d7906d18459c689e3dd8612b78582d8dcef545d22d"
   },
   "rent-library/ja/": {
-    "date": "2026-12-29",
-    "revision": "691b2a0f3a19c8f1a8cd9c7c8178cc60a645b2e8",
-    "sha256": "bb8fe1df769b18a64a2ddc63d12da2ad73d4e9450d3641e6c9fdf88553f50c92"
+    "date": "2026-12-31",
+    "revision": "419d676f5dbd99b3e2d2a9d210b1633cd96a64d6",
+    "sha256": "3ff1e894870358d59ab57482013e4ca01433eb0678a28243b3a5bd516100ba36"
   },
   "rent-library/ko/": {
-    "date": "2026-12-29",
-    "revision": "691b2a0f3a19c8f1a8cd9c7c8178cc60a645b2e8",
-    "sha256": "248d0bb65286b4fe7a8fc3d754360b6cc46d41e293df1f351f3c88ccc4803fa6"
+    "date": "2026-12-31",
+    "revision": "419d676f5dbd99b3e2d2a9d210b1633cd96a64d6",
+    "sha256": "d8f57d3237076efe4d28d2e20b2b6097c300d54b6e060595ee40debd072df1d5"
   },
   "rent-library/nl/": {
-    "date": "2026-12-29",
-    "revision": "691b2a0f3a19c8f1a8cd9c7c8178cc60a645b2e8",
-    "sha256": "a3eea2b22a4998edf990dfca4361b8d5d4993a1e699dcfd7ae05c16a416e9073"
+    "date": "2026-12-31",
+    "revision": "419d676f5dbd99b3e2d2a9d210b1633cd96a64d6",
+    "sha256": "9b2663ab29ec6900fe704acbb8635e4c573b2428205c03f06ba652d46b564960"
   },
   "rent-library/pt/": {
-    "date": "2026-12-29",
-    "revision": "691b2a0f3a19c8f1a8cd9c7c8178cc60a645b2e8",
-    "sha256": "8e060a00e33209b053a9d77c13fc90e7ff81b00f74d0f5a7a593317d484428b6"
+    "date": "2026-12-31",
+    "revision": "419d676f5dbd99b3e2d2a9d210b1633cd96a64d6",
+    "sha256": "91d623e2a1e8eaec40b7f18bb08972e2b77b837f7085f669d6680fafb55e179a"
   },
   "rent-library/zh-hant/": {
-    "date": "2026-12-29",
-    "revision": "691b2a0f3a19c8f1a8cd9c7c8178cc60a645b2e8",
-    "sha256": "1da9a4ffbaeae423d781503d0e03981c5621f6380bfd47f7164de06f94c01959"
+    "date": "2026-12-31",
+    "revision": "419d676f5dbd99b3e2d2a9d210b1633cd96a64d6",
+    "sha256": "5a954ee935e30fcbc502acc5e45706f1de33953622ec4db2cc3ffb8c06bc7528"
   },
   "rent-library/zh/": {
-    "date": "2026-12-29",
-    "revision": "691b2a0f3a19c8f1a8cd9c7c8178cc60a645b2e8",
-    "sha256": "509276d39fda6c1bdc0ae7203cb122dd75f5419926c930b968c5c9445cc99297"
+    "date": "2026-12-31",
+    "revision": "419d676f5dbd99b3e2d2a9d210b1633cd96a64d6",
+    "sha256": "c484245ec28fd8583279c9bbc9cce2c2fa5b774976927b75614a9613a7ba95e5"
   },
   "semester-gaps/": {
     "date": "2026-12-27",
