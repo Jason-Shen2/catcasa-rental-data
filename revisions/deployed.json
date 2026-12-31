@@ -1,8 +1,8 @@
 {
   "": {
     "date": "2026-12-31",
-    "revision": "031649a12cb569844e23d25584f59a5834f9cd95",
-    "sha256": "1948335fa169c9f49a350441b07e61d17e41262fef19cea51a1b6aaa69b82284"
+    "revision": "90b8fb8c876fe799e38dd9a8a8264454630ebb09",
+    "sha256": "0d83f05b244db7af369826540b3d549ef0ceddcf7ebd5218508e4f9aceb5d80e"
   },
   "berlin-warmmiete.html": {
     "date": "2026-12-19",
@@ -553,6 +553,36 @@
     "date": "2026-12-19",
     "revision": "5bdda9a1c20b5c44fd66f4afe8de23a96f8dcc4e",
     "sha256": "23bddd71d0019e90d34a31b8ddfef0faaf3a275da46266a2e4af59f36f089e35"
+  },
+  "read-rent/": {
+    "date": "2026-12-31",
+    "revision": "90b8fb8c876fe799e38dd9a8a8264454630ebb09",
+    "sha256": "70e2fd4e3b41903441f325b5b86f729c2eed3f5380f2c7a278ef52838be16b4e"
+  },
+  "read-rent/id/": {
+    "date": "2026-12-31",
+    "revision": "90b8fb8c876fe799e38dd9a8a8264454630ebb09",
+    "sha256": "14ba66d5174e47dd9f7ef4b01dcf44592b0f4233c7ff3cd0c8ab8a4cbbc03bc6"
+  },
+  "read-rent/ja/": {
+    "date": "2026-12-31",
+    "revision": "90b8fb8c876fe799e38dd9a8a8264454630ebb09",
+    "sha256": "4b8b88302a83a731c1c0b8e5aa0968e4a736770af8599ac503dde4dba687804c"
+  },
+  "read-rent/ko/": {
+    "date": "2026-12-31",
+    "revision": "90b8fb8c876fe799e38dd9a8a8264454630ebb09",
+    "sha256": "3dfa02c3fb4093261e1bf411371bf08d0cf00fda1799da5ef3dc14eeb055f276"
+  },
+  "read-rent/zh-hant/": {
+    "date": "2026-12-31",
+    "revision": "90b8fb8c876fe799e38dd9a8a8264454630ebb09",
+    "sha256": "85764d37ba1c5a5a5aac6e9ee19138ee652e12f0e51cd5b7cb04c963333ef882"
+  },
+  "read-rent/zh/": {
+    "date": "2026-12-31",
+    "revision": "90b8fb8c876fe799e38dd9a8a8264454630ebb09",
+    "sha256": "cdc73f9e2b37b302ab980f344462bed93d8842e4eee0df105db7e9b4b18a3cbf"
   },
   "rent-decisions/": {
     "date": "2026-12-19",
