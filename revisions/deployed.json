@@ -1,8 +1,8 @@
 {
   "": {
     "date": "2026-12-31",
-    "revision": "90b8fb8c876fe799e38dd9a8a8264454630ebb09",
-    "sha256": "0d83f05b244db7af369826540b3d549ef0ceddcf7ebd5218508e4f9aceb5d80e"
+    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
+    "sha256": "2f7bbb72971e7af7afa4686cfbda7ca5bb75609216babc02ca8ff63444df315f"
   },
   "berlin-warmmiete.html": {
     "date": "2026-12-19",
@@ -328,6 +328,96 @@
     "date": "2026-12-28",
     "revision": "3b4196ef6d6a9b408183dcdbbe005b58da7d038d",
     "sha256": "bd09ec9824f9e385c53a7bf77b8d85b7f57a99a164507bfba6d7206faceaba2f"
+  },
+  "japan-rent/": {
+    "date": "2026-12-31",
+    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
+    "sha256": "9721c2766e5673763544addd3faf6106a870930e598deb372eb840084b9179be"
+  },
+  "japan-rent/de/": {
+    "date": "2026-12-31",
+    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
+    "sha256": "f4c1514ccf6cf49904d73e333c38489ebe9e24b8fe7e1954530923fbc9a19449"
+  },
+  "japan-rent/es/": {
+    "date": "2026-12-31",
+    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
+    "sha256": "ce4ed1629f6544230f0ed3fb194b6843da6d68f0ccf18e6524f3f71d4074d55d"
+  },
+  "japan-rent/fr/": {
+    "date": "2026-12-31",
+    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
+    "sha256": "6ed2bca2aedbc65c562fa48874bb01cec2dc7fbc81c30a1b9d78094523d8da6a"
+  },
+  "japan-rent/hi/": {
+    "date": "2026-12-31",
+    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
+    "sha256": "22f6c0c7ef480e104ca9b8b0aed497fcf214574d503c37aa406f1232170c2eb1"
+  },
+  "japan-rent/id/": {
+    "date": "2026-12-31",
+    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
+    "sha256": "7da168758882fc8247cda86d00f607679b6839427520ee4b7dfde702d8921bb3"
+  },
+  "japan-rent/it/": {
+    "date": "2026-12-31",
+    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
+    "sha256": "5954eb8752bf1d0e28de700cae80f4d720807ff226b535b64f779349d86cec32"
+  },
+  "japan-rent/ja/": {
+    "date": "2026-12-31",
+    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
+    "sha256": "c13455cdc00517e9c04d258530ced1a1a0e8d26eed3c6983f08b7994ae10005a"
+  },
+  "japan-rent/ko/": {
+    "date": "2026-12-31",
+    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
+    "sha256": "9834074964c421d963556e33856a6d1dd86d41b5b787801df1a5adc1048e1265"
+  },
+  "japan-rent/my/": {
+    "date": "2026-12-31",
+    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
+    "sha256": "ce615a2d6651954b9c27e8782696c63d6f0cc074a1b489b6e115a05bd6986695"
+  },
+  "japan-rent/ne/": {
+    "date": "2026-12-31",
+    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
+    "sha256": "c0aa3d62b838c80d52740480f33bd2d1b6643cb453ef0d8414738a033809e16a"
+  },
+  "japan-rent/nl/": {
+    "date": "2026-12-31",
+    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
+    "sha256": "0347df4197566f06faa7403c8d566d7763032de63cbaa20dfc9b0734972b024e"
+  },
+  "japan-rent/pt/": {
+    "date": "2026-12-31",
+    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
+    "sha256": "0ec34c807d01f3c45fde4a917196a9c95ed3f2a6eb2b98a84f7766df4dc725cf"
+  },
+  "japan-rent/si/": {
+    "date": "2026-12-31",
+    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
+    "sha256": "8b9f52025752b4d89b31c1ac5259ffc1f85a400544871c092268bb14c7b2ac59"
+  },
+  "japan-rent/ta/": {
+    "date": "2026-12-31",
+    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
+    "sha256": "476e68c31ab19a84596b4221a7b1a8ef2f6be310046ed1bf9b78b21b873a3291"
+  },
+  "japan-rent/vi/": {
+    "date": "2026-12-31",
+    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
+    "sha256": "def6d3466631cb9360273ecf11ead9c741a8aae294f9ed05f4db095f134d6c04"
+  },
+  "japan-rent/zh-hant/": {
+    "date": "2026-12-31",
+    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
+    "sha256": "87b29c7918e1182e451f8360c9217353d62298a28addc775c6d1a1720e8c45a2"
+  },
+  "japan-rent/zh/": {
+    "date": "2026-12-31",
+    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
+    "sha256": "163537e928cad80e21ef9bc038d1fbe3ffa877909b74410f546a9a481ae15995"
   },
   "lisboa/": {
     "date": "2026-12-19",
@@ -726,63 +816,63 @@
   },
   "room-message/": {
     "date": "2026-12-31",
-    "revision": "c359ad6fc599a0f84b2aba25705503d6d4817b43",
-    "sha256": "cc6502f1a6c6b0d7693177d57a2645bc8382d55ba686eea2f4e9bb0739c1f5e4"
+    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
+    "sha256": "fd48cfa6ee5736e772686736c1564b098d8ee778daa5da9180bbc2dcba9b5ff8"
   },
   "room-message/de/": {
     "date": "2026-12-31",
-    "revision": "c359ad6fc599a0f84b2aba25705503d6d4817b43",
-    "sha256": "b6e0252d6b1fb3b8c39039d148c283ec7ddb1a7bb99ac7af8207bef4a2362c4a"
+    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
+    "sha256": "f557d185a1f77f4bffad5327e88f8fe377d6bbeaa41fbc636fbb1ba3a0988011"
   },
   "room-message/es/": {
     "date": "2026-12-31",
-    "revision": "c359ad6fc599a0f84b2aba25705503d6d4817b43",
-    "sha256": "0278ead4a9227aa376297a8a1e6092647fb12e02977c616b68966b71ab118129"
+    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
+    "sha256": "c2243ef18007524b2106a4d538c21882fbc54b775f50243ed47e4b8a19fd7c9b"
   },
   "room-message/fr/": {
     "date": "2026-12-31",
-    "revision": "031649a12cb569844e23d25584f59a5834f9cd95",
-    "sha256": "c313a8534c76c7c23a477b24f3ce594b23f2d716db416b59bfc0bfcb3912a1cb"
+    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
+    "sha256": "32f4a0fb7fe44db88e405766b493a53f7aca79e25b96a04fdcc10c739cbc34ea"
   },
   "room-message/id/": {
     "date": "2026-12-31",
-    "revision": "c359ad6fc599a0f84b2aba25705503d6d4817b43",
-    "sha256": "3a9db738e949fc0c21f6fe04e08b6e8bc22ed9477565a1b40f03564eea3c249e"
+    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
+    "sha256": "1fa391f6d992c192d59f7349654d3d99b231b08b9c17b3c26ce6a1d9857ccb7f"
   },
   "room-message/it/": {
     "date": "2026-12-31",
-    "revision": "c359ad6fc599a0f84b2aba25705503d6d4817b43",
-    "sha256": "ec6df4bd6b8ef9a68598f268dd80dc6ba8bfc61685ac0f4e3a1d3df09f65d4b5"
+    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
+    "sha256": "36db2140eee0dad5fb25a5ae3795a92e3c5dda6e842f3fb06067db53f6fedf51"
   },
   "room-message/ja/": {
     "date": "2026-12-31",
-    "revision": "c359ad6fc599a0f84b2aba25705503d6d4817b43",
-    "sha256": "7111a4a3e7643dea63f44cc34d369c9fa3e06214c341255fb255add104690468"
+    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
+    "sha256": "c46f98ee3ffadf1351c3f6fa85cab2d60d14f0046deb7a3ab80ee32deccdd20a"
   },
   "room-message/ko/": {
     "date": "2026-12-31",
-    "revision": "c359ad6fc599a0f84b2aba25705503d6d4817b43",
-    "sha256": "cf3c1522e6ca62408a720c2096cb40f46d5f36229ad101eb8bd33fc6790312a3"
+    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
+    "sha256": "8371c7af2bb83893047e4644fa795cfb8d29e8553268b1a5cd15a73ec33cd81e"
   },
   "room-message/nl/": {
     "date": "2026-12-31",
-    "revision": "c359ad6fc599a0f84b2aba25705503d6d4817b43",
-    "sha256": "b88384e026b5f4ffb60e5de5d9f7b6847faa7d311cc3f470e06bcf89a6052223"
+    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
+    "sha256": "41f9098bd9b8866ded9e67ec8e29ddb8ac22e614b87952da3701c58608b7510e"
   },
   "room-message/pt/": {
     "date": "2026-12-31",
-    "revision": "c359ad6fc599a0f84b2aba25705503d6d4817b43",
-    "sha256": "5df3be1d7a4d5200a0a0c1b155277687622956291274ddaa15ad138143e43e9e"
+    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
+    "sha256": "bd5f97cc580c5accf418f43d18f9b16cc84617b88a99335863450e229e96e195"
   },
   "room-message/zh-hant/": {
     "date": "2026-12-31",
-    "revision": "c359ad6fc599a0f84b2aba25705503d6d4817b43",
-    "sha256": "02e9e115d162f30390d2cf19a06de34003e42360e952a205b7b52805dff59be4"
+    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
+    "sha256": "c63cc45666350a0948fbc674f37b066890597cbd500be207d249c11d02add977"
   },
   "room-message/zh/": {
     "date": "2026-12-31",
-    "revision": "c359ad6fc599a0f84b2aba25705503d6d4817b43",
-    "sha256": "c81d1b481ce08e6c51cdf7dbc589eef1a9bac53b76a4ea9593ba662ded0f1774"
+    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
+    "sha256": "fbb7f6f4db8b28955fae3ef4383eeee6b44bd0c91946434bda93af413107f4a8"
   },
   "semester-gaps/": {
     "date": "2026-12-27",
