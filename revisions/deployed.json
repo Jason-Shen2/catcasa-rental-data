@@ -1,8 +1,8 @@
 {
   "": {
     "date": "2026-12-31",
-    "revision": "c359ad6fc599a0f84b2aba25705503d6d4817b43",
-    "sha256": "b477d73076b09de1887766a54a771515a4f1f1c17984e217d5c80ce6f7717018"
+    "revision": "031649a12cb569844e23d25584f59a5834f9cd95",
+    "sha256": "1948335fa169c9f49a350441b07e61d17e41262fef19cea51a1b6aaa69b82284"
   },
   "berlin-warmmiete.html": {
     "date": "2026-12-19",
@@ -253,6 +253,11 @@
     "date": "2026-12-30",
     "revision": "60348261b8ae7217efdfb58fe9bda4a0d12d6e0a",
     "sha256": "d7864a8ec1403cb885d62187b4e4b3f792f89d01f3eb6aa4d4539aab9f68fe46"
+  },
+  "fle-logement/": {
+    "date": "2026-12-31",
+    "revision": "031649a12cb569844e23d25584f59a5834f9cd95",
+    "sha256": "826cb75670a5b4cf69d809eb3e77afb5264185b9e7e00db78aad371ecdef2893"
   },
   "florence-padua-rome.html": {
     "date": "2026-12-19",
@@ -706,8 +711,8 @@
   },
   "room-message/fr/": {
     "date": "2026-12-31",
-    "revision": "c359ad6fc599a0f84b2aba25705503d6d4817b43",
-    "sha256": "3b55264d93daaf87b595e4b6f72f85704f3a541224b715b5d55cb19d0090b4de"
+    "revision": "031649a12cb569844e23d25584f59a5834f9cd95",
+    "sha256": "c313a8534c76c7c23a477b24f3ce594b23f2d716db416b59bfc0bfcb3912a1cb"
   },
   "room-message/id/": {
     "date": "2026-12-31",
