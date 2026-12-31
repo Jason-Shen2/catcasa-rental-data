@@ -1,8 +1,8 @@
 {
   "": {
     "date": "2026-12-31",
-    "revision": "419d676f5dbd99b3e2d2a9d210b1633cd96a64d6",
-    "sha256": "52276a5414e6132aeafaa955a3b5a1cd4d119afdbaf63410747db313e7fffa35"
+    "revision": "c359ad6fc599a0f84b2aba25705503d6d4817b43",
+    "sha256": "b477d73076b09de1887766a54a771515a4f1f1c17984e217d5c80ce6f7717018"
   },
   "berlin-warmmiete.html": {
     "date": "2026-12-19",
@@ -688,6 +688,66 @@
     "date": "2026-12-31",
     "revision": "419d676f5dbd99b3e2d2a9d210b1633cd96a64d6",
     "sha256": "c484245ec28fd8583279c9bbc9cce2c2fa5b774976927b75614a9613a7ba95e5"
+  },
+  "room-message/": {
+    "date": "2026-12-31",
+    "revision": "c359ad6fc599a0f84b2aba25705503d6d4817b43",
+    "sha256": "cc6502f1a6c6b0d7693177d57a2645bc8382d55ba686eea2f4e9bb0739c1f5e4"
+  },
+  "room-message/de/": {
+    "date": "2026-12-31",
+    "revision": "c359ad6fc599a0f84b2aba25705503d6d4817b43",
+    "sha256": "b6e0252d6b1fb3b8c39039d148c283ec7ddb1a7bb99ac7af8207bef4a2362c4a"
+  },
+  "room-message/es/": {
+    "date": "2026-12-31",
+    "revision": "c359ad6fc599a0f84b2aba25705503d6d4817b43",
+    "sha256": "0278ead4a9227aa376297a8a1e6092647fb12e02977c616b68966b71ab118129"
+  },
+  "room-message/fr/": {
+    "date": "2026-12-31",
+    "revision": "c359ad6fc599a0f84b2aba25705503d6d4817b43",
+    "sha256": "3b55264d93daaf87b595e4b6f72f85704f3a541224b715b5d55cb19d0090b4de"
+  },
+  "room-message/id/": {
+    "date": "2026-12-31",
+    "revision": "c359ad6fc599a0f84b2aba25705503d6d4817b43",
+    "sha256": "3a9db738e949fc0c21f6fe04e08b6e8bc22ed9477565a1b40f03564eea3c249e"
+  },
+  "room-message/it/": {
+    "date": "2026-12-31",
+    "revision": "c359ad6fc599a0f84b2aba25705503d6d4817b43",
+    "sha256": "ec6df4bd6b8ef9a68598f268dd80dc6ba8bfc61685ac0f4e3a1d3df09f65d4b5"
+  },
+  "room-message/ja/": {
+    "date": "2026-12-31",
+    "revision": "c359ad6fc599a0f84b2aba25705503d6d4817b43",
+    "sha256": "7111a4a3e7643dea63f44cc34d369c9fa3e06214c341255fb255add104690468"
+  },
+  "room-message/ko/": {
+    "date": "2026-12-31",
+    "revision": "c359ad6fc599a0f84b2aba25705503d6d4817b43",
+    "sha256": "cf3c1522e6ca62408a720c2096cb40f46d5f36229ad101eb8bd33fc6790312a3"
+  },
+  "room-message/nl/": {
+    "date": "2026-12-31",
+    "revision": "c359ad6fc599a0f84b2aba25705503d6d4817b43",
+    "sha256": "b88384e026b5f4ffb60e5de5d9f7b6847faa7d311cc3f470e06bcf89a6052223"
+  },
+  "room-message/pt/": {
+    "date": "2026-12-31",
+    "revision": "c359ad6fc599a0f84b2aba25705503d6d4817b43",
+    "sha256": "5df3be1d7a4d5200a0a0c1b155277687622956291274ddaa15ad138143e43e9e"
+  },
+  "room-message/zh-hant/": {
+    "date": "2026-12-31",
+    "revision": "c359ad6fc599a0f84b2aba25705503d6d4817b43",
+    "sha256": "02e9e115d162f30390d2cf19a06de34003e42360e952a205b7b52805dff59be4"
+  },
+  "room-message/zh/": {
+    "date": "2026-12-31",
+    "revision": "c359ad6fc599a0f84b2aba25705503d6d4817b43",
+    "sha256": "c81d1b481ce08e6c51cdf7dbc589eef1a9bac53b76a4ea9593ba662ded0f1774"
   },
   "semester-gaps/": {
     "date": "2026-12-27",
