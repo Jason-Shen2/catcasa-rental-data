@@ -7,7 +7,7 @@ from exam_dates.model import source_text as exam_copy
 from subscriptions.atom import footer as feed_link, metadata as feed_metadata
 from . import references
 from .model import (HERE, REVISED, OUT, EDITIONS, DATA_LABELS, FIRST, GROUPS, SITE, URL,
-                    DATE, SOURCE, STAMP, landing, language, canonical, path,
+                    DATE, SOURCE, STAMP, landing, language, canonical, path, atlas_lang, PUBLISHER, distance_edition,
                     create_row, atlas, format_num, file_catalog, source_catalog)
 
 FALLBACK_NAMES = {'id':'Inggris','zh-hant':'简体中文','es':'inglés','pt':'inglês',
@@ -46,6 +46,17 @@ def language_menu(tag):
                    f'href="{canonical(t)}"'+(' aria-current="page"' if tag==t else '')+
                    f'>{e(v[1])}</a>' for t,v in EDITIONS.items())
 
+def publisher(tag,t):
+    heading, note, about, help_label = map(e, t['publisher'])
+    info = atlas_lang(tag)
+    code = EDITIONS[tag][-1] if tag!='zh-hant' else 'zh'
+    support = 'https://catcasa.io/support' + ('' if code=='zh' else '?lang='+code)
+    return f'''<section class="credit" id="publisher" aria-labelledby="publisher-title">
+<h2 id="publisher-title">{heading}</h2>
+<p>{note}</p>
+<p><a href="https://catcasa.io/{info}/about" hreflang="{info}">{about}</a> · <a href="{support}" hreflang="{code}">{help_label}</a></p>
+</section>'''
+
 def metadata(tag,t):
     # The data descriptions use one permanent identifier per study, shared by all translations.
     here=canonical(tag)
@@ -54,8 +65,8 @@ def metadata(tag,t):
       {'@type':'CollectionPage','@id':page_id,'url':here,'name':t['title'],
        'description':t['summary'],'inLanguage':language(tag),'datePublished':STAMP,'dateModified':REVISED,
        'mainEntity':{'@id':URL+'#catalog'},'image':here+'rent.png',
-       'publisher':{'@type':'Organization','name':'CatCasa','url':'https://catcasa.io/'}},
-      {'@type':'DataCatalog','@id':URL+'#catalog','url':URL,'name':t['browse'],
+       'publisher':PUBLISHER},
+      {'@type':'DataCatalog','@id':URL+'#catalog','url':URL,'name':t['browse'],'publisher':PUBLISHER,
        'dataset':source_catalog(tag)['dataset']}
     ]
     return as_json({'@context':'https://schema.org','@graph':graph})
@@ -73,6 +84,9 @@ def file_row(f, tag, t):
 def study(key, tag, t):
     when, codes, topic, _, _ = DATA_LABELS[key]
     title, description = map(e,t['studies'][key])
+    if key=='distance' and distance_edition(tag)!=tag:
+        target=distance_edition(tag)
+        title+=' · <span lang="'+language(target)+'">'+e(EDITIONS[target][1])+'</span>'
     files=GROUPS[key]
     regions=' · '.join(e(t['countries'][code]) for code in codes)
     content='\n'.join(file_row(f,tag,t) for f in files)
@@ -157,9 +171,9 @@ def page(tag,rows):
 <meta property="og:image:alt" content="{e(quote(r,t))}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#faf9f4">
-<link rel="stylesheet" href="{assets}library.css">
+<link rel="stylesheet" href="{assets}library.css?v=2">
 <script type="application/ld+json">{metadata(tag,t)}</script>
-<script src="{assets}library.js" defer></script>
+<script src="{assets}library.js?v=2" defer></script>
 </head>
 <body>
 <a class="skip" href="#tables">{l('browseData')}</a>
@@ -233,6 +247,7 @@ def page(tag,rows):
 <p id="none" hidden>{l('noResults')}</p>
 {papers}
 </section>
+{publisher(tag,t)}
 </main>
 <footer><div class="wrap bar"><a class="brand" href="{SITE}">{icon('mark')}CatCasa</a>
 <p>{l('policy')}</p>{feed_link(tag)}<a href="#reader">{l('select')} ↑</a></div></footer>

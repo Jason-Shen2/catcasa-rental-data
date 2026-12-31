@@ -216,4 +216,8 @@ footer p {max-width:56ch;color:var(--muted)}
 .reference summary {min-height:2.75rem;text-decoration:underline;text-underline-offset:.25em}
 .reference p {margin:.1rem 0;overflow-wrap:anywhere}
 .study {min-width:0}
+#publisher {margin-top:2.5rem;padding:1.8rem 0 1rem;border-top:1px solid var(--ink)}
+#publisher h2 {margin-top:0;font-size:1.65rem}
+#publisher p {max-width:73ch}
+#publisher a {display:inline-block;min-height:2.75rem;padding:.5rem 0}
 @media print {#references,.reference {display:none}}

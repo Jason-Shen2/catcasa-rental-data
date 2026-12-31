@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T17:12:04Z</updated>
+  <updated>2026-12-31T17:20:41Z</updated>
   <category term="Abitare" />
+  <entry xml:lang="it">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/it/</id>
+    <title>Dati sugli affitti per città e tipo di alloggio | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/it/" />
+    <updated>2026-12-31T17:20:41Z</updated>
+    <published>2026-12-29T11:40:00Z</published>
+    <summary>Consulta i canoni mensili di 194 zone di ricerca in otto Paesi. Copia i dati con la fonte oppure scarica le 29 tabelle.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Dati sugli affitti" />
+  </entry>
   <entry xml:lang="it">
     <id>https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/it/</id>
     <title>Affitti delle singole vicino a 19 sedi universitarie europee | CatCasa</title>
@@ -46,19 +59,6 @@
       <name>CatCasa</name>
       <uri>https://catcasa.io/</uri>
     </author>
-  </entry>
-  <entry xml:lang="it">
-    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/it/</id>
-    <title>Dati sugli affitti per città e tipo di alloggio | CatCasa</title>
-    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/it/" />
-    <updated>2026-12-30T17:22:40Z</updated>
-    <published>2026-12-29T11:40:00Z</published>
-    <summary>Consulta i canoni mensili di 194 zone di ricerca in otto Paesi. Copia i dati con la fonte oppure scarica le 27 tabelle.</summary>
-    <author>
-      <name>CatCasa</name>
-      <uri>https://catcasa.io/</uri>
-    </author>
-    <category term="Dati sugli affitti" />
   </entry>
   <entry xml:lang="it">
     <id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/it/</id>

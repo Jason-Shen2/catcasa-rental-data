@@ -93,6 +93,13 @@ def page(filename, title, description, body, language="en", schema=None):
               "description": description, "publisher": ORG, "datePublished": DATE, **schema}
     if filename in campus_revision.TARGETS or filename == "index.html":
         schema["dateModified"] = max(schema.get("dateModified", ""), campus_revision.EDITED)
+    if filename in ('index.html','methods.html'):
+        from library.model import PUBLISHER
+        schema["publisher"] = PUBLISHER
+        if filename=="index.html":
+            schema["creator"] = PUBLISHER
+        else:
+            schema["dateModified"] = "2026-12-31"
     _, studies, explore, methods, data, _, date = WORDS[language]
     def link(path, label):
         current = ' aria-current="page"' if path == target else ""

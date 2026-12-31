@@ -1,5 +1,68 @@
 {
   "files": {
+    "japan": [
+      {
+        "url": "https://jason-shen2.github.io/catcasa-rental-data/japan-rent/starting-rents.csv",
+        "rows": 9,
+        "bytes": 1045,
+        "sha256": "8a33377281601ef8c2e1fed02660860bef0f25447244713da0831200e62a5e05",
+        "columns": [
+          "observation_utc",
+          "country",
+          "operator",
+          "city_filter",
+          "category",
+          "listings",
+          "median_starting_rent_jpy_per_month",
+          "at_most_50000_jpy",
+          "at_most_60000_jpy",
+          "at_most_70000_jpy",
+          "at_most_80000_jpy",
+          "at_most_90000_jpy",
+          "at_most_100000_jpy"
+        ]
+      }
+    ],
+    "distance": [
+      {
+        "url": "https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/campus-rooms.csv",
+        "rows": 33,
+        "bytes": 8334,
+        "sha256": "906100e8cef61272146255606c807f9b6f21c8957d0ec050084c9cf3e33ad264",
+        "columns": [
+          "country",
+          "place",
+          "reference",
+          "latitude",
+          "longitude",
+          "university_url",
+          "coordinate_url",
+          "wikidata_rev",
+          "band",
+          "min_km",
+          "max_km",
+          "ads",
+          "pins_4dp",
+          "most_ads_per_pin",
+          "median_eur",
+          "median_of_pin_medians_eur",
+          "within_1_8_median_eur",
+          "within_2_2_median_eur",
+          "ads_le_500",
+          "pins_le_500",
+          "ads_le_600",
+          "pins_le_600",
+          "ads_le_700",
+          "pins_le_700",
+          "ads_le_800",
+          "pins_le_800",
+          "ads_le_900",
+          "pins_le_900",
+          "ads_le_1000",
+          "pins_le_1000"
+        ]
+      }
+    ],
     "atlas": [
       {
         "url": "https://catcasa.io/rent-atlas-data/2026-12-26/all.csv",

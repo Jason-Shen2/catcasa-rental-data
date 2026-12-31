@@ -1,7 +1,7 @@
 {
   "title": "Data sewa menurut kota dan jenis hunian | CatCasa",
   "headline": "Temukan angka sewa yang bisa dikutip",
-  "summary": "Lihat harga sewa bulanan yang ditawarkan di 194 wilayah pencarian di delapan negara. Salin angka beserta sumbernya atau unduh data dari 27 tabel.",
+  "summary": "Lihat harga sewa bulanan yang ditawarkan di 194 wilayah pencarian di delapan negara. Salin angka beserta sumbernya atau unduh data dari 29 tabel.",
   "research": "Riset sewa",
   "language": "Bahasa",
   "browse": "Koleksi data",
@@ -48,7 +48,7 @@
   "method": "Atlas mengelompokkan ID iklan unik menurut wilayah, jenis hunian dan mata uang. Setiap kelompok berisi sedikitnya 10 iklan. Kuartil dihitung dengan interpolasi linier atas harga yang sudah diurutkan. Semua tanggal menggunakan UTC.",
   "notice": "Satu baris bisa mewakili satu kelompok, gabungan filter atau contoh. Jangan menjumlahkan baris atau kajian untuk menghitung jumlah hunian.",
   "policy": "CatCasa menerbitkan tabel ini. Periksa ketentuan masing-masing sumber sebelum menggunakan kembali datanya.",
-  "load": "Dua belas kajian beserta berkasnya tersedia di bawah ini. Aktifkan JavaScript untuk memilih sampel lain.",
+  "load": "Empat belas kajian beserta berkasnya tersedia di bawah ini. Aktifkan JavaScript untuk memilih sampel lain.",
   "menu": "Tanggal pertama menunjukkan kapan CatCasa mencatat data sewa. Buka daftar berkas untuk melihat nama kolom dan nilai pemeriksa integritas berkas.",
   "switch": "Mengubah satu filter bisa mengubah pilihan jenis hunian.",
   "unsupported": "Pencarian hunian akan terbuka dalam bahasa {lang}.",
@@ -70,6 +70,14 @@
     "apartment": "Apartemen dengan kamar tidur terpisah"
   },
   "studies": {
+    "japan": [
+      "Harga sewa mulai dari berapa di tujuh wilayah Jepang?",
+      "Di Tokyo, harga awal semua 955 apartemen berperabot di atas 50.000 yen per bulan. Sebanyak 76 iklan yang masuk anggaran adalah kamar pribadi atau kamar bersama. Untuk Tokyo, Atlas 26 Desember hanya mencakup dua jenis kamar itu."
+    ],
+    "distance": [
+      "Sewa kamar di sekitar 19 titik kampus",
+      "Dari 14 perbandingan, 8 menunjukkan median harga sewa yang lebih rendah di lingkar luar. Di sekitar gedung GSN Universitas Lyon 2, mediannya 625 euro di lingkar dalam dan 545 euro di lingkar luar. Jarak diukur dengan garis lurus. Periksa rute secara terpisah."
+    ],
     "atlas": [
       "Atlas sewa menurut wilayah",
       "Harga sewa bulanan yang ditawarkan dalam 267 kelompok. Tiap baris mencantumkan ukuran sampel, median dan kuartil. Jepang diwakili dua kelompok kamar tidur di Tokyo."
@@ -127,5 +135,11 @@
     "Tanggal pengamatan",
     "Semua referensi",
     "Judul dalam berkas menggunakan bahasa Inggris. Tanggal pada setiap kartu adalah tanggal pengamatan dalam UTC. Saat mengutip angka, cantumkan nama tabel dan filternya."
+  ],
+  "publisher": [
+    "Penerbit dan koreksi",
+    "CatCasa mengelola layanan pencarian hunian sewa dan menerbitkan kumpulan data ini. AI membantu penulisan, penerjemahan, dan pemrograman. Untuk melaporkan kesalahan, cantumkan judul studi, tanggal pengamatan, nama tabel, dan kolom. Jangan kirim dokumen identitas atau alamat rumah.",
+    "Tentang CatCasa (bahasa Inggris)",
+    "Hubungi kami (bahasa Inggris)"
   ]
 }

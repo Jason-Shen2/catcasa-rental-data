@@ -1,7 +1,7 @@
 {
   "title": "Mietdaten nach Stadt und Wohnform | CatCasa",
   "headline": "Mietpreise mit Quellenangabe",
-  "summary": "Vergleichen Sie monatliche Angebotsmieten in 194 Suchgebieten in acht Ländern. Kopieren Sie die Zahlen mit Quelle oder laden Sie die 27 Tabellen herunter.",
+  "summary": "Vergleichen Sie monatliche Angebotsmieten in 194 Suchgebieten in acht Ländern. Kopieren Sie die Zahlen mit Quelle oder laden Sie die 29 Tabellen herunter.",
   "research": "Mietforschung",
   "language": "Sprache",
   "browse": "Datensammlung",
@@ -48,7 +48,7 @@
   "method": "Der Atlas gruppiert nach Suchgebiet, Wohnform und Währung. Jede Anzeigen-ID zählt einmal. Jede Gruppe umfasst mindestens 10 Anzeigen. Die Quartile werden aus den sortierten Mieten linear interpoliert. Datumsangaben in UTC.",
   "notice": "Eine Zeile kann eine Gruppe, eine Filterkombination oder ein Beispiel enthalten. Beim Addieren über Zeilen und Studien hinweg können Wohnungen mehrfach gezählt werden.",
   "policy": "CatCasa veröffentlicht diese Tabellen. Prüfen Sie vor der Weiterverwendung die Bedingungen der jeweiligen Quelle.",
-  "load": "Alle zwölf Studien und Downloads finden Sie unten. Für die Auswahl einer anderen Stichprobe ist JavaScript erforderlich.",
+  "load": "Alle vierzehn Studien und Downloads finden Sie unten. Für die Auswahl einer anderen Stichprobe ist JavaScript erforderlich.",
   "menu": "Das Datum gibt den Zeitpunkt der Mietenerhebung an. Klappen Sie die Dateiliste für Spaltennamen und Prüfsummen auf.",
   "switch": "Die verfügbaren Wohnformen hängen von den Filtern ab.",
   "unsupported": "Sprache der Wohnungssuche · {lang}",
@@ -70,6 +70,14 @@
     "apartment": "Wohnung mit separatem Schlafzimmer"
   },
   "studies": {
+    "japan": [
+      "Einstiegsmieten in sieben Suchgebieten in Japan",
+      "In Tokio lag die monatliche Einstiegsmiete bei allen 955 möblierten Wohnungen über 50.000 Yen. Die 76 Inserate bis zu dieser Grenze betrafen Einzel- oder Mehrbettzimmer. Der Atlas vom 26. Dezember erfasst für Tokio nur diese beiden Zimmerarten."
+    ],
+    "distance": [
+      "Zimmermieten an 19 Hochschulstandorten",
+      "In 8 von 14 Vergleichen war der Median der Angebotsmieten im äußeren Ring niedriger. Am Gebäude GSN der Universität Lyon 2 sank er von 625 auf 545 €. Für die Einteilung zählt die Luftlinie. Den Weg zum Campus bitte separat prüfen."
+    ],
     "atlas": [
       "Mietatlas nach Suchgebiet",
       "Anzahl der Anzeigen, Median und Quartile für 267 Gruppen. Aus Japan sind zwei Zimmerkategorien in Tokio enthalten."
@@ -127,5 +135,11 @@
     "Erhebung",
     "Alle Literaturangaben",
     "Die Dateien enthalten englische Titel. Das Datum auf jeder Karte gibt den Erhebungstag in UTC an. Nennen Sie zu jeder Zahl auch die Tabelle und die Filter."
+  ],
+  "publisher": [
+    "Herausgeber und Korrekturen",
+    "CatCasa betreibt eine Wohnungssuche und veröffentlicht diese Sammlung. Texte, Übersetzungen und Programmcode entstanden mit KI-Unterstützung. Nennen Sie bei einer Fehlermeldung bitte Studie, Erhebungsdatum, Tabelle und Spalte. Senden Sie keine Ausweiskopien oder Privatadressen.",
+    "Über CatCasa",
+    "Kontakt auf Englisch"
   ]
 }

@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T17:02:54Z</updated>
+  <updated>2026-12-31T17:20:41Z</updated>
   <category term="Wonen" />
+  <entry xml:lang="nl">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/nl/</id>
+    <title>Huurprijzen per stad en woningtype | Cijfers van CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/nl/" />
+    <updated>2026-12-31T17:20:41Z</updated>
+    <published>2026-12-29T11:40:00Z</published>
+    <summary>Bekijk de gevraagde maandhuur in 194 zoekgebieden in acht landen. Kopieer de cijfers met bron of download de 29 tabellen.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Huurprijzen" />
+  </entry>
   <entry xml:lang="nl">
     <id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/nl/</id>
     <title>Huren in Japan met ruimte voor de vaste lasten | CatCasa</title>
@@ -34,19 +47,6 @@
       <name>CatCasa</name>
       <uri>https://catcasa.io/</uri>
     </author>
-  </entry>
-  <entry xml:lang="nl">
-    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/nl/</id>
-    <title>Huurprijzen per stad en woningtype | Cijfers van CatCasa</title>
-    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/nl/" />
-    <updated>2026-12-30T17:22:40Z</updated>
-    <published>2026-12-29T11:40:00Z</published>
-    <summary>Bekijk de gevraagde maandhuur in 194 zoekgebieden in acht landen. Kopieer de cijfers met bron of download de 27 tabellen.</summary>
-    <author>
-      <name>CatCasa</name>
-      <uri>https://catcasa.io/</uri>
-    </author>
-    <category term="Huurprijzen" />
   </entry>
   <entry xml:lang="nl">
     <id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/nl/</id>

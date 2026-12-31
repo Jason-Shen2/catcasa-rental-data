@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T17:12:04Z</updated>
+  <updated>2026-12-31T17:20:41Z</updated>
   <category term="Logement" />
+  <entry xml:lang="fr">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/fr/</id>
+    <title>Loyers par ville et par type de logement | Données CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/fr/" />
+    <updated>2026-12-31T17:20:41Z</updated>
+    <published>2026-12-29T11:40:00Z</published>
+    <summary>Consultez les loyers affichés dans 194 zones de recherche de huit pays. Copiez les chiffres avec leur source ou téléchargez les 29 tableaux.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Données sur les loyers" />
+  </entry>
   <entry xml:lang="fr">
     <id>https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/fr/</id>
     <title>Prix des chambres près de 19 sites universitaires en Europe | CatCasa</title>
@@ -58,19 +71,6 @@
       <name>CatCasa</name>
       <uri>https://catcasa.io/</uri>
     </author>
-  </entry>
-  <entry xml:lang="fr">
-    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/fr/</id>
-    <title>Loyers par ville et par type de logement | Données CatCasa</title>
-    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/fr/" />
-    <updated>2026-12-30T17:22:40Z</updated>
-    <published>2026-12-29T11:40:00Z</published>
-    <summary>Consultez les loyers affichés dans 194 zones de recherche de huit pays. Copiez les chiffres avec leur source ou téléchargez les 27 tableaux.</summary>
-    <author>
-      <name>CatCasa</name>
-      <uri>https://catcasa.io/</uri>
-    </author>
-    <category term="Données sur les loyers" />
   </entry>
   <entry xml:lang="fr">
     <id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/fr/</id>

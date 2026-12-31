@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T17:02:54Z</updated>
+  <updated>2026-12-31T17:20:41Z</updated>
   <category term="주거" />
+  <entry xml:lang="ko">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/ko/</id>
+    <title>도시와 주거 유형별 월세 자료 | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/ko/" />
+    <updated>2026-12-31T17:20:41Z</updated>
+    <published>2026-12-29T11:40:00Z</published>
+    <summary>8개국 194개 검색 지역의 월세를 확인하세요. 통계와 출처를 함께 복사하거나 원본 표 29개를 내려받을 수 있습니다.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="임대료 자료" />
+  </entry>
   <entry xml:lang="ko">
     <id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/ko/</id>
     <title>일본 자취방 예산 계산기 · 7개 도시 월세 비교 | CatCasa</title>
@@ -46,19 +59,6 @@
       <name>CatCasa</name>
       <uri>https://catcasa.io/</uri>
     </author>
-  </entry>
-  <entry xml:lang="ko">
-    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/ko/</id>
-    <title>도시와 주거 유형별 월세 자료 | CatCasa</title>
-    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/ko/" />
-    <updated>2026-12-30T17:22:40Z</updated>
-    <published>2026-12-29T11:40:00Z</published>
-    <summary>8개국 194개 검색 지역의 월세를 확인하세요. 통계와 출처를 함께 복사하거나 원본 표 27개를 내려받을 수 있습니다.</summary>
-    <author>
-      <name>CatCasa</name>
-      <uri>https://catcasa.io/</uri>
-    </author>
-    <category term="임대료 자료" />
   </entry>
   <entry xml:lang="ko">
     <id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/ko/</id>

@@ -1,7 +1,7 @@
 {
   "title": "Loyers par ville et par type de logement | Données CatCasa",
   "headline": "Un loyer médian à citer",
-  "summary": "Consultez les loyers affichés dans 194 zones de recherche de huit pays. Copiez les chiffres avec leur source ou téléchargez les 27 tableaux.",
+  "summary": "Consultez les loyers affichés dans 194 zones de recherche de huit pays. Copiez les chiffres avec leur source ou téléchargez les 29 tableaux.",
   "research": "Études sur les loyers",
   "language": "Langue",
   "browse": "Données",
@@ -48,7 +48,7 @@
   "method": "L’Atlas regroupe les annonces par zone, type de logement et devise. Chaque identifiant compte une fois. Il faut au moins 10 annonces par groupe. Les quartiles sont interpolés linéairement entre les loyers classés. Les dates sont en UTC.",
   "notice": "Une ligne peut représenter un groupe, une combinaison de filtres ou un exemple. Additionner les lignes ou les études peut compter plusieurs fois le même logement.",
   "policy": "CatCasa publie ces tableaux. Avant de les réutiliser, consultez les conditions propres à chaque source.",
-  "load": "Les douze études et leurs fichiers sont accessibles ci-dessous. Activez JavaScript pour changer d’échantillon.",
+  "load": "Les quatorze études et leurs fichiers sont accessibles ci-dessous. Activez JavaScript pour changer d’échantillon.",
   "menu": "La date correspond au relevé des loyers. Dépliez la liste des fichiers pour consulter les colonnes et les empreintes de contrôle.",
   "switch": "Les types de logement disponibles dépendent des filtres.",
   "unsupported": "Langue de la recherche · {lang}",
@@ -70,6 +70,14 @@
     "apartment": "Appartement avec chambre séparée"
   },
   "studies": {
+    "japan": [
+      "Loyers de départ dans sept secteurs au Japon",
+      "À Tokyo, aucun des 955 appartements meublés ne démarrait à 50 000 yens par mois ou moins. Les 76 annonces sous ce plafond concernaient des chambres individuelles ou partagées. À Tokyo, l’Atlas du 26 décembre se limite à ces deux catégories."
+    ],
+    "distance": [
+      "Loyers des chambres autour de 19 sites universitaires",
+      "Dans 8 des 14 comparaisons, le loyer médian affiché était plus bas dans la couronne extérieure. Autour du bâtiment GSN de Lyon 2, il passait de 625 à 545 €. Les distances sont mesurées à vol d’oiseau. Vérifiez le trajet séparément."
+    ],
     "atlas": [
       "Atlas des loyers par zone",
       "Effectifs, médianes et quartiles pour 267 groupes. Le Japon se limite à deux types de chambres à Tokyo."
@@ -127,5 +135,11 @@
     "Observation",
     "Toutes les références",
     "Les fichiers reprennent les titres en anglais. La date de chaque fiche indique le jour de l’observation en UTC. Pour citer un chiffre, précisez le tableau et les filtres."
+  ],
+  "publisher": [
+    "Publication et corrections",
+    "CatCasa gère un moteur de recherche de logements et publie ce répertoire. L’IA a servi à la rédaction, à la traduction et au développement. Pour signaler une erreur, indiquez l’étude, la date du relevé, le tableau et la colonne. Évitez les adresses personnelles et les pièces d’identité.",
+    "À propos de CatCasa",
+    "Contacter l’assistance"
   ]
 }

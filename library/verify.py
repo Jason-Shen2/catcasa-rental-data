@@ -43,8 +43,8 @@ class Reader(HTMLParser):
 
 def files_ok():
     files=dict((f['url'],f)for _,f in file_rows())
-    assert len(files)==27
-    assert len(GROUPS)==12
+    assert len(files)==29
+    assert len(GROUPS)==14
     rows=list(DictReader((OUT/'tables.csv').read_text(encoding='utf8').splitlines()))
     assert len(rows)==len(files)
     for row in rows:
@@ -65,7 +65,7 @@ def files_ok():
     catalog=json.loads((OUT/'catalog.jsonld').read_bytes())
     assert catalog['@type']=='DataCatalog' and catalog['url']==URL
     assert catalog['@id']==URL+'#catalog'
-    assert len(catalog['dataset'])==12
+    assert len(catalog['dataset'])==14
     seen=set()
     for k,item in zip(GROUPS,catalog['dataset']):
         date,countries,_,origin,suffix=DATA_LABELS[k]
@@ -119,7 +119,7 @@ def validate():
     from .model import source_catalog, REVISED
     files,datasets=files_ok()
     refs=dict(bibliographies())
-    assert len(refs)==26
+    assert len(refs)==30
     assert all((OUT/'references'/n).read_bytes()==body.encode()for n,body in refs.items())
     assert json.loads(refs['all.json'])==[reference(k)for k in GROUPS]
     titles=set()
@@ -140,8 +140,10 @@ def validate():
         assert len(tags['h1'])==len(tags['title'])==1 and tags['html'][0]['lang']==iso
         assert info.notes['title']==t['title']
         titles.add(t['title'])
-        assert len(tags['article'])==12 and set(GROUPS)<=info.ids
+        assert len(tags['article'])==14 and set(GROUPS)<=info.ids
         assert len(tags['script'])==3
+        assert {'publisher','publisher-title','japan','distance'}<=info.ids
+        assert '29' in t['summary'] and len(t['publisher'])==4
         assert [v['href']for v in tags['link']if v.get('rel')=='canonical']==[canonical(tag)]
         alternates={v['hreflang']:v['href']for v in tags['link']if v.get('hreflang')}
         assert alternates=={**{language(k):canonical(k)for k in EDITIONS},'x-default':URL}
@@ -155,7 +157,7 @@ def validate():
         assert {v['@id']for v in catalog['dataset']}==datasets
         assert entry['dateModified']==REVISED and entry['datePublished']<REVISED
         assert catalog['dataset']==source_catalog(tag)['dataset']
-        assert len(tags['cite'])==12 and 'references'in info.ids
+        assert len(tags['cite'])==14 and 'references'in info.ids
         for k,dset in zip(GROUPS,catalog['dataset']):
             assert [dset['name'],dset['description']]==t['studies'][k]
             assert dset['url']==reference(k)['URL'] and dset['temporalCoverage']in reference(k)['note']

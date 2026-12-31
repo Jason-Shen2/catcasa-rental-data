@@ -1,7 +1,7 @@
 {
   "title": "Alquileres por ciudad y tipo de vivienda | Datos de CatCasa",
   "headline": "Cifras del alquiler para citar",
-  "summary": "Consulta precios mensuales anunciados en 194 zonas de búsqueda de ocho países. Copia los datos con su fuente o descarga las 27 tablas.",
+  "summary": "Consulta precios mensuales anunciados en 194 zonas de búsqueda de ocho países. Copia los datos con su fuente o descarga las 29 tablas.",
   "research": "Estudios de alquiler",
   "language": "Idioma",
   "browse": "Datos",
@@ -48,7 +48,7 @@
   "method": "El Atlas agrupa por zona, tipo de vivienda y moneda. Cada identificador de anuncio cuenta una vez. Solo se publican grupos de al menos 10 anuncios. Los cuartiles se obtienen por interpolación lineal de los importes ordenados. Las fechas se expresan en UTC.",
   "notice": "Una fila puede representar un grupo, una combinación de filtros o un ejemplo. Sumar filas o estudios puede contar una vivienda varias veces.",
   "policy": "CatCasa publica estas tablas. Antes de reutilizarlas, consulta las condiciones de cada fuente.",
-  "load": "Más abajo encontrarás los doce estudios y sus archivos. Activa JavaScript para cambiar de muestra.",
+  "load": "Más abajo encontrarás los catorce estudios y sus archivos. Activa JavaScript para cambiar de muestra.",
   "menu": "La fecha corresponde a la observación de los alquileres. Despliega los archivos para ver los campos y las sumas de verificación.",
   "switch": "Los tipos de vivienda disponibles pueden cambiar al modificar los filtros.",
   "unsupported": "Idioma del buscador · {lang}",
@@ -70,6 +70,14 @@
     "apartment": "Piso con dormitorio independiente"
   },
   "studies": {
+    "japan": [
+      "Precios de partida del alquiler en siete zonas de Japón",
+      "En Tokio, el precio inicial de los 955 pisos amueblados superaba los 50.000 yenes mensuales. Los 76 anuncios dentro del presupuesto eran de habitaciones individuales o compartidas. En Tokio, el Atlas del 26 de diciembre solo incluye esas dos categorías."
+    ],
+    "distance": [
+      "Habitaciones cerca de 19 sedes universitarias",
+      "En 8 de las 14 comparaciones, la mediana del alquiler anunciado fue menor en la franja exterior. En torno al edificio GSN de Lyon 2, pasó de 625 a 545 €. Las franjas se trazaron en línea recta. Comprueba el trayecto por separado."
+    ],
     "atlas": [
       "Atlas del alquiler por zona",
       "Número de anuncios, mediana y cuartiles de 267 grupos. Los datos de Japón abarcan dos tipos de habitación en Tokio."
@@ -127,5 +135,11 @@
     "Observación",
     "Todas las referencias",
     "Los archivos incluyen los títulos en inglés. La fecha de cada ficha corresponde al día de la observación en UTC. Al citar una cifra, indica la tabla y los filtros."
+  ],
+  "publisher": [
+    "Publicación y correcciones",
+    "CatCasa gestiona un buscador de alquileres y publica este catálogo. Se usó IA para redactar, traducir y programar. Para comunicar un error, indica el estudio, la fecha de observación, la tabla y la columna. Omite los documentos personales y tu dirección.",
+    "Acerca de CatCasa",
+    "Contacto en inglés"
   ]
 }

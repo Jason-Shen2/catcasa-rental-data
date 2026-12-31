@@ -3,15 +3,117 @@
   "@type": "DataCatalog",
   "@id": "https://jason-shen2.github.io/catcasa-rental-data/rent-library/#catalog",
   "name": "Rental data by city and home type | CatCasa",
-  "description": "Check monthly asking rents for 194 search areas in eight countries. Copy a figure with its source or explore 27 downloadable tables.",
+  "description": "Check monthly asking rents for 194 search areas in eight countries. Copy a figure with its source or explore 29 downloadable tables.",
   "url": "https://jason-shen2.github.io/catcasa-rental-data/rent-library/",
   "publisher": {
     "@type": "Organization",
+    "@id": "https://catcasa.io/#organization",
     "name": "CatCasa",
     "url": "https://catcasa.io/"
   },
   "inLanguage": "en",
   "dataset": [
+    {
+      "@type": "Dataset",
+      "@id": "https://jason-shen2.github.io/catcasa-rental-data/japan-rent/#dataset",
+      "url": "https://jason-shen2.github.io/catcasa-rental-data/japan-rent/",
+      "name": "Starting rents in seven Japanese markets",
+      "description": "Among 955 furnished apartment ads in the Tokyo search, no starting rent was at or below JPY 50,000 a month. The 76 ads within that limit were for private or shared bedrooms. The 26 December Atlas covers only bedrooms in Tokyo.",
+      "creator": {
+        "@type": "Organization",
+        "@id": "https://catcasa.io/#organization",
+        "name": "CatCasa",
+        "url": "https://catcasa.io/"
+      },
+      "isAccessibleForFree": true,
+      "temporalCoverage": "2026-12-31",
+      "includedInDataCatalog": {
+        "@id": "https://jason-shen2.github.io/catcasa-rental-data/rent-library/#catalog"
+      },
+      "spatialCoverage": [
+        {
+          "@type": "Country",
+          "name": "Japan",
+          "identifier": "JP"
+        }
+      ],
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://jason-shen2.github.io/catcasa-rental-data/japan-rent/starting-rents.csv",
+          "name": "starting-rents.csv",
+          "encodingFormat": "text/csv",
+          "contentSize": "1045 bytes",
+          "sha256": "8a33377281601ef8c2e1fed02660860bef0f25447244713da0831200e62a5e05"
+        }
+      ],
+      "identifier": "https://jason-shen2.github.io/catcasa-rental-data/japan-rent/#dataset",
+      "datePublished": "2026-12-31",
+      "sameAs": "https://jason-shen2.github.io/catcasa-rental-data/japan-rent/"
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/#data",
+      "url": "https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/",
+      "name": "Room rents around 19 university sites",
+      "description": "The outer band had a lower median asking rent in eight of 14 comparisons. Around Lyon 2 at GSN the median went from EUR 625 to EUR 545. The bands use straight-line distance. Check the route separately.",
+      "creator": {
+        "@type": "Organization",
+        "@id": "https://catcasa.io/#organization",
+        "name": "CatCasa",
+        "url": "https://catcasa.io/"
+      },
+      "isAccessibleForFree": true,
+      "temporalCoverage": "2026-12-31",
+      "includedInDataCatalog": {
+        "@id": "https://jason-shen2.github.io/catcasa-rental-data/rent-library/#catalog"
+      },
+      "spatialCoverage": [
+        {
+          "@type": "Country",
+          "name": "Belgium",
+          "identifier": "BE"
+        },
+        {
+          "@type": "Country",
+          "name": "Germany",
+          "identifier": "DE"
+        },
+        {
+          "@type": "Country",
+          "name": "Spain",
+          "identifier": "ES"
+        },
+        {
+          "@type": "Country",
+          "name": "France",
+          "identifier": "FR"
+        },
+        {
+          "@type": "Country",
+          "name": "Italy",
+          "identifier": "IT"
+        },
+        {
+          "@type": "Country",
+          "name": "Portugal",
+          "identifier": "PT"
+        }
+      ],
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/campus-rooms.csv",
+          "name": "campus-rooms.csv",
+          "encodingFormat": "text/csv",
+          "contentSize": "8334 bytes",
+          "sha256": "906100e8cef61272146255606c807f9b6f21c8957d0ec050084c9cf3e33ad264"
+        }
+      ],
+      "identifier": "https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/campus-rooms.json",
+      "datePublished": "2026-12-31",
+      "sameAs": "https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/"
+    },
     {
       "@type": "Dataset",
       "@id": "https://catcasa.io/en/rent-atlas#dataset",
@@ -20,6 +122,7 @@
       "description": "Monthly asking rents for 267 groups. Each row gives the sample size, median and quartiles. Japan covers two bedroom groups in Tokyo.",
       "creator": {
         "@type": "Organization",
+        "@id": "https://catcasa.io/#organization",
         "name": "CatCasa",
         "url": "https://catcasa.io/"
       },
@@ -91,6 +194,7 @@
       "description": "For 119 groups in seven European countries, see how many ads meet both limits. A stated minimum cannot confirm your dates. Some source updates were incomplete.",
       "creator": {
         "@type": "Organization",
+        "@id": "https://catcasa.io/#organization",
         "name": "CatCasa",
         "url": "https://catcasa.io/"
       },
@@ -157,6 +261,7 @@
       "description": "Count an ad once across your selected lines. The table has 352 counts, including city totals. A line match gives no journey time. Some source updates were incomplete.",
       "creator": {
         "@type": "Organization",
+        "@id": "https://catcasa.io/#organization",
         "name": "CatCasa",
         "url": "https://catcasa.io/"
       },
@@ -193,6 +298,7 @@
       "description": "Compare the monthly rent and deposit from the same ad. The 101 groups cover seven European countries. Other moving costs are excluded.",
       "creator": {
         "@type": "Organization",
+        "@id": "https://catcasa.io/#organization",
         "name": "CatCasa",
         "url": "https://catcasa.io/"
       },
@@ -266,6 +372,7 @@
       "description": "Check how many ads two transport filters share around 19 campuses in Milan and Paris. A line tag cannot establish a direct trip.",
       "creator": {
         "@type": "Organization",
+        "@id": "https://catcasa.io/#organization",
         "name": "CatCasa",
         "url": "https://catcasa.io/"
       },
@@ -322,6 +429,7 @@
       "description": "Rent quartiles for 172 groups near campuses, along metro lines and in Paris districts. The study link opens the Bocconi example.",
       "creator": {
         "@type": "Organization",
+        "@id": "https://catcasa.io/#organization",
         "name": "CatCasa",
         "url": "https://catcasa.io/"
       },
@@ -361,6 +469,7 @@
       "description": "See how a rent ceiling and a walk to the station change the overlap between two lines. Furnished apartments only. Ads can quote starting rents.",
       "creator": {
         "@type": "Organization",
+        "@id": "https://catcasa.io/#organization",
         "name": "CatCasa",
         "url": "https://catcasa.io/"
       },
@@ -396,6 +505,7 @@
       "description": "Compare private bedrooms and studios in 11 European search areas. Each category has at least 30 ads per area.",
       "creator": {
         "@type": "Organization",
+        "@id": "https://catcasa.io/#organization",
         "name": "CatCasa",
         "url": "https://catcasa.io/"
       },
@@ -451,6 +561,7 @@
       "description": "Compare five monthly rents with eight example funding arrangements. The calculations depend on the sending institution and do not establish eligibility.",
       "creator": {
         "@type": "Organization",
+        "@id": "https://catcasa.io/#organization",
         "name": "CatCasa",
         "url": "https://catcasa.io/"
       },
@@ -532,6 +643,7 @@
       "description": "Explore standard charges for one to twelve months. Scenarios use the listed fee schedule and exclude individual offers.",
       "creator": {
         "@type": "Organization",
+        "@id": "https://catcasa.io/#organization",
         "name": "CatCasa",
         "url": "https://catcasa.io/"
       },
@@ -583,6 +695,7 @@
       "description": "Check 65 combinations of campus and line filters for rooms without a price cap. This uses the earlier campus reference points.",
       "creator": {
         "@type": "Organization",
+        "@id": "https://catcasa.io/#organization",
         "name": "CatCasa",
         "url": "https://catcasa.io/"
       },
@@ -618,6 +731,7 @@
       "description": "Nine historical tables on asking rents, budget limits and Milan searches. Keep this snapshot separate from the later Rent Atlas.",
       "creator": {
         "@type": "Organization",
+        "@id": "https://catcasa.io/#organization",
         "name": "CatCasa",
         "url": "https://catcasa.io/"
       },

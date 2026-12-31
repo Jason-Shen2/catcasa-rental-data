@@ -2,7 +2,7 @@
 from html import escape as h
 from pathlib import Path
 import json, re
-from library.model import DOCS, SITE, EDITIONS, language, path
+from library.model import DOCS, SITE, EDITIONS, language, path, PUBLISHER
 from subscriptions.atom import metadata, footer, XML
 from .attach import STAMP, attach
 
@@ -129,12 +129,20 @@ def build_one(k,d):
         '@id':url+'#lesson','url':url,'name':d['title'],'description':d['summary'],
         'inLanguage':[lang,'ja'] if k!='ja' else 'ja','timeRequired':'PT10M',
         'learningResourceType':'Reading exercise','teaches':'賃貸広告の読み方','isAccessibleForFree':True,
-        'author':{'@type':'Organization','name':'CatCasa','url':'https://catcasa.io/'},
+        'author':PUBLISHER,'publisher':PUBLISHER,
         'datePublished':STAMP, 'citation':citations, 'image':SRC+k+'.png',
     }
     meta=json.dumps(page_data,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')
     cards='\n'.join(screen(k,d,i) for i in range(3))
     lines=''.join(dialogue(d,i,v) for i,v in enumerate(ASK))
+    publisher = {
+        'en': ('CatCasa used AI to help write, translate and build this exercise.', 'Publisher and corrections'),
+        'zh': ('本练习由 CatCasa 发布，撰写、翻译和编程使用了 AI 辅助。', '发布者和纠错方式'),
+        'zh-hant': ('這份練習由 CatCasa 發布，撰寫、翻譯和程式設計使用了 AI 輔助。', '發布者與更正方式'),
+        'ja': ('CatCasaはこの練習の執筆、翻訳、プログラム作成にAIを使用しました。', '発行元と訂正の連絡先'),
+        'ko': ('CatCasa는 이 학습 자료의 집필과 번역, 코드 작성에 AI를 활용했습니다.', '발행처와 오류 신고'),
+        'id': ('CatCasa menggunakan AI untuk membantu penulisan, penerjemahan, dan pemrograman latihan ini.', 'Penerbit dan koreksi'),
+    }[k]
     message=SITE+'room-message/'+path(k)+'#area=tokyo'
     return f'''<!doctype html>
 <html lang="{lang}">
@@ -181,7 +189,8 @@ def build_one(k,d):
 <section id="ask"><header><span class="num" aria-hidden="true">05</span><h2>{h(d['blocks'][4])}</h2></header>
 <p>{h(d['dialog'][2])}</p><div class="two">{lines}</div>
 <a class="follow" href="{message}">{h(n[0])} ↗</a></section>
-<section id="sources"><h2>{h(d['blocks'][5])}</h2>{refs}<p>{h(n[3])}</p></section>
+<section id="sources"><h2>{h(d['blocks'][5])}</h2>{refs}<p>{h(n[3])}</p>
+<p>{h(publisher[0])} <a href="{SITE}rent-library/{path(k)}#publisher">{h(publisher[1])}</a></p></section>
 </main>
 <footer><a href="#ad-1">{h(u[13])} ↑</a><a href="{RENTAL}">{h(n[1])}</a><a href="{SITE}#studies">{h(n[2])}</a>{footer(k)}</footer>
 </body></html>

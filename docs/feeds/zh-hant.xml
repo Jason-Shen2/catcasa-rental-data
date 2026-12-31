@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T17:02:54Z</updated>
+  <updated>2026-12-31T17:20:41Z</updated>
   <category term="住宅" />
+  <entry xml:lang="zh-Hant">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/zh-hant/</id>
+    <title>八國各地租屋行情與房型資料｜CatCasa 租屋研究</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/zh-hant/" />
+    <updated>2026-12-31T17:20:41Z</updated>
+    <published>2026-12-29T11:40:00Z</published>
+    <summary>依地區與房型查看刊登租金，涵蓋 8 國、194 個搜尋範圍。可連同來源複製數據，或下載 29 份原始統計表。</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="租金資料" />
+  </entry>
   <entry xml:lang="zh-Hant">
     <id>https://jason-shen2.github.io/catcasa-rental-data/japan-rent/zh-hant/</id>
     <title>日本租屋預算怎麼抓？七座城市的月租與雜費試算 | CatCasa</title>
@@ -46,19 +59,6 @@
       <name>CatCasa</name>
       <uri>https://catcasa.io/</uri>
     </author>
-  </entry>
-  <entry xml:lang="zh-Hant">
-    <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/zh-hant/</id>
-    <title>八國各地租屋行情與房型資料｜CatCasa 租屋研究</title>
-    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/rent-library/zh-hant/" />
-    <updated>2026-12-30T17:22:40Z</updated>
-    <published>2026-12-29T11:40:00Z</published>
-    <summary>依地區與房型查看刊登租金，涵蓋 8 國、194 個搜尋範圍。可連同來源複製數據，或下載 27 份原始統計表。</summary>
-    <author>
-      <name>CatCasa</name>
-      <uri>https://catcasa.io/</uri>
-    </author>
-    <category term="租金資料" />
   </entry>
   <entry xml:lang="zh-Hant">
     <id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/zh-hant/</id>

@@ -1,7 +1,7 @@
 {
   "title": "Rendas por cidade e tipo de alojamento | Dados da CatCasa",
   "headline": "Rendas com fonte para citar",
-  "summary": "Consulte as rendas mensais anunciadas em 194 zonas de pesquisa de oito países. Copie os valores com a fonte ou descarregue as 27 tabelas.",
+  "summary": "Consulte as rendas mensais anunciadas em 194 zonas de pesquisa de oito países. Copie os valores com a fonte ou descarregue as 29 tabelas.",
   "research": "Estudos de arrendamento",
   "language": "Idioma",
   "browse": "Dados",
@@ -48,7 +48,7 @@
   "method": "O Atlas agrupa os anúncios por zona, tipo e moeda. Cada identificador conta uma vez. Só se publicam grupos com pelo menos 10 anúncios. Os quartis resultam da interpolação linear das rendas ordenadas. As datas seguem a hora UTC.",
   "notice": "Uma linha pode representar um grupo, uma combinação de filtros ou um exemplo. Somar linhas ou estudos pode contar o mesmo alojamento várias vezes.",
   "policy": "A CatCasa publica estas tabelas. Consulte as condições de cada fonte antes de reutilizar os dados.",
-  "load": "Os doze estudos e ficheiros estão disponíveis abaixo. Ative o JavaScript para mudar de amostra.",
+  "load": "Os catorze estudos e ficheiros estão disponíveis abaixo. Ative o JavaScript para mudar de amostra.",
   "menu": "A data indica quando se observaram as rendas. Expanda a lista de ficheiros para consultar os campos e os códigos de verificação.",
   "switch": "As opções de alojamento dependem dos filtros selecionados.",
   "unsupported": "Idioma da pesquisa · {lang}",
@@ -70,6 +70,14 @@
     "apartment": "Apartamento com quarto separado"
   },
   "studies": {
+    "japan": [
+      "Rendas mínimas anunciadas em sete zonas no Japão",
+      "Em Tóquio, a renda mensal inicial dos 955 apartamentos mobilados ultrapassava os 50 000 ienes. Os 76 anúncios até esse valor eram de quartos individuais ou partilhados. Em Tóquio, o Atlas de 26 de dezembro só inclui estas duas categorias."
+    ],
+    "distance": [
+      "Rendas de quartos perto de 19 locais universitários",
+      "Em 8 de 14 comparações, a renda mediana anunciada foi mais baixa na zona exterior. Junto ao edifício GSN da Universidade Lyon 2, passou de 625 € para 545 €. Medimos as distâncias em linha reta. Confirme o percurso à parte."
+    ],
     "atlas": [
       "Atlas das rendas por zona",
       "Número de anúncios, mediana e quartis de 267 grupos. No Japão, os dados abrangem dois tipos de quarto em Tóquio."
@@ -127,5 +135,11 @@
     "Observação",
     "Todas as referências",
     "Os ficheiros usam títulos em inglês. A data de cada ficha corresponde ao dia da observação em UTC. Ao citar um valor, indique a tabela e os filtros."
+  ],
+  "publisher": [
+    "Publicação e correções",
+    "A CatCasa gere um motor de pesquisa de alojamento e publica este catálogo. A redação, a tradução e a programação tiveram apoio de IA. Para comunicar um erro, indique o estudo, a data da recolha, a tabela e a coluna. Não envie documentos pessoais nem a sua morada.",
+    "Sobre a CatCasa",
+    "Contacto em inglês"
   ]
 }

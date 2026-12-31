@@ -1,7 +1,7 @@
 {
   "title": "Dati sugli affitti per città e tipo di alloggio | CatCasa",
   "headline": "Quanto chiedono per l’affitto?",
-  "summary": "Consulta i canoni mensili di 194 zone di ricerca in otto Paesi. Copia i dati con la fonte oppure scarica le 27 tabelle.",
+  "summary": "Consulta i canoni mensili di 194 zone di ricerca in otto Paesi. Copia i dati con la fonte oppure scarica le 29 tabelle.",
   "research": "Ricerche sugli affitti",
   "language": "Lingua",
   "browse": "Archivio dati",
@@ -48,7 +48,7 @@
   "method": "L’Atlante raggruppa gli annunci per zona, tipologia e valuta. Conta una volta ciascun identificativo e pubblica gruppi di almeno 10 annunci. I quartili si calcolano per interpolazione lineare sui canoni ordinati. Le date sono in UTC.",
   "notice": "Una riga può indicare un gruppo, una combinazione di filtri o un esempio. Sommando righe o studi si rischia di contare più volte lo stesso alloggio.",
   "policy": "CatCasa pubblica queste tabelle. Prima del riutilizzo consulta le condizioni delle singole fonti.",
-  "load": "Qui sotto trovi i dodici studi e i file. Attiva JavaScript per cambiare campione.",
+  "load": "Qui sotto trovi i quattordici studi e i file. Attiva JavaScript per cambiare campione.",
   "menu": "La data indica quando sono stati osservati i canoni. Apri i file di uno studio per vedere campi e codici di verifica.",
   "switch": "Cambiando filtro possono cambiare le tipologie disponibili.",
   "unsupported": "Lingua della ricerca · {lang}",
@@ -70,6 +70,14 @@
     "apartment": "Appartamento con camere da letto"
   },
   "studies": {
+    "japan": [
+      "Canoni di partenza in sette zone del Giappone",
+      "A Tokyo il canone di partenza dei 955 appartamenti arredati superava i 50.000 yen mensili. I 76 annunci entro quella soglia riguardavano camere singole o condivise. Per Tokyo l’Atlante del 26 dicembre include solo queste due categorie."
+    ],
+    "distance": [
+      "Affitto di una camera vicino a 19 sedi universitarie",
+      "In 8 confronti su 14 la mediana dei canoni richiesti era più bassa nella fascia esterna. Intorno all’edificio GSN di Lione 2 scendeva da 625 a 545 €. Le distanze sono in linea d’aria. Verifica il tragitto a parte."
+    ],
     "atlas": [
       "Atlante dei canoni per zona",
       "Numero di annunci, mediana e quartili in 267 gruppi. In Giappone sono incluse solo due tipologie di camera a Tokyo."
@@ -127,5 +135,11 @@
     "Rilevazione",
     "Bibliografia completa",
     "I file riportano i titoli in inglese. La data su ogni scheda indica il giorno della rilevazione in UTC. Per citare un dato, specifica la tabella e i filtri."
+  ],
+  "publisher": [
+    "Pubblicazione e correzioni",
+    "CatCasa gestisce un motore di ricerca per gli affitti e pubblica questa raccolta. L’IA ha aiutato nella stesura, nella traduzione e nello sviluppo del codice. Per segnalare un errore, indica studio, data di rilevazione, tabella e colonna. Evita documenti personali e indirizzi di casa.",
+    "Informazioni su CatCasa",
+    "Contatta l’assistenza"
   ]
 }

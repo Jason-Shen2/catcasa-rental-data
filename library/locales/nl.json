@@ -1,7 +1,7 @@
 {
   "title": "Huurprijzen per stad en woningtype | Cijfers van CatCasa",
   "headline": "Huurcijfers met bronvermelding",
-  "summary": "Bekijk de gevraagde maandhuur in 194 zoekgebieden in acht landen. Kopieer de cijfers met bron of download de 27 tabellen.",
+  "summary": "Bekijk de gevraagde maandhuur in 194 zoekgebieden in acht landen. Kopieer de cijfers met bron of download de 29 tabellen.",
   "research": "Huuronderzoek",
   "language": "Taal",
   "browse": "Databibliotheek",
@@ -48,7 +48,7 @@
   "method": "De atlas groepeert op gebied, woningtype en valuta. Elke advertentiecode telt één keer. Een groep bevat minstens 10 advertenties. De kwartielen volgen uit lineaire interpolatie van de gesorteerde huurprijzen. Alle datums in UTC.",
   "notice": "Een rij kan een groep, een combinatie van filters of een voorbeeld zijn. Wie rijen of onderzoeken bij elkaar optelt, kan woningen dubbel tellen.",
   "policy": "CatCasa publiceert deze tabellen. Bekijk voor hergebruik de voorwaarden van elke bron.",
-  "load": "Alle twaalf onderzoeken en downloads staan hieronder. Zet JavaScript aan om een andere steekproef te kiezen.",
+  "load": "Alle veertien onderzoeken en downloads staan hieronder. Zet JavaScript aan om een andere steekproef te kiezen.",
   "menu": "De datum geeft aan wanneer de huurprijzen zijn verzameld. Open de bestandenlijst voor kolomnamen en controlesommen.",
   "switch": "De beschikbare woningtypen kunnen veranderen als je een filter wijzigt.",
   "unsupported": "Taal van de woningzoeker · {lang}",
@@ -70,6 +70,14 @@
     "apartment": "Appartement met aparte slaapkamer"
   },
   "studies": {
+    "japan": [
+      "Vanafprijzen in zeven Japanse zoekgebieden",
+      "In Tokio lag de vanafprijs van alle 955 gemeubileerde appartementen boven 50.000 yen per maand. De 76 advertenties binnen dat budget gingen over privékamers en gedeelde kamers. In Tokio bestrijkt de atlas van 26 december alleen die twee kamertypes."
+    ],
+    "distance": [
+      "Kamerhuur rond 19 universiteitslocaties",
+      "Bij 8 van de 14 vergelijkingen lag de mediane vraaghuur in de buitenste ring lager. Rond gebouw GSN van Lyon 2 daalde die van € 625 naar € 545. De afstand is hemelsbreed gemeten. Controleer de route apart."
+    ],
     "atlas": [
       "Huuratlas per gebied",
       "Aantallen, mediaan en kwartielen voor 267 groepen. De cijfers voor Japan beslaan twee kamertypen in Tokio."
@@ -127,5 +135,11 @@
     "Peildatum",
     "Alle bronvermeldingen",
     "De bestanden gebruiken Engelse titels. De datum op elke kaart is de peildatum in UTC. Vermeld ook de tabel en de filters als je een cijfer citeert."
+  ],
+  "publisher": [
+    "Uitgever en correcties",
+    "CatCasa beheert een zoekmachine voor huurwoningen en publiceert deze verzameling. Voor het schrijven, vertalen en programmeren is AI gebruikt. Vermeld bij een fout de studie, peildatum, tabel en kolom. Stuur geen identiteitsbewijs of huisadres mee.",
+    "Over CatCasa (Engels)",
+    "Contact (Engels)"
   ]
 }

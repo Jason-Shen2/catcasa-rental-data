@@ -13,6 +13,7 @@
   const menu = $('languages');
   const languages = [...menu.querySelectorAll('a[data-base]')];
   const studies = [...document.querySelectorAll('article[data-topic]')];
+  const sections = new Set(['#publisher','#tables','#references','#reader',...studies.map(s => '#'+s.id)]);
   const message = (template, fields) => template.replace(/\{(\w+)\}/g, (_, k) => fields[k]);
   const key = item => [item.country, item.area, item.unit].join('/');
   const byKey = new Map(data.map(item => [key(item),item]));
@@ -66,7 +67,11 @@
     $('download').href = 'data:text/csv;charset=utf-8,' +
       encodeURIComponent(config.header + '\r\n' + row.line + '\r\n');
     $('download').download = 'catcasa-2026-12-26-' + row.area + '-' + row.unit + '.csv';
-    languages.forEach(a => { a.href = a.dataset.base + fragment(); });
+    linksTo(fragment());
+  }
+
+  function linksTo(section) {
+    languages.forEach(a => { a.href = a.dataset.base + section; });
   }
 
   function change(event) {
@@ -87,8 +92,16 @@
       if (!found) status.textContent = labels.update;
     } else if (!hash) {
       show(initial);
-    } else if (studies.some(paper => '#' + paper.id === hash && paper.hidden)) {
-      reset();
+    } else if (sections.has(hash)) {
+      const target = $(hash.slice(1));
+      if (target.hidden) {
+        reset();
+        if (target.scrollIntoView) target.scrollIntoView({block:'start'});
+      }
+      linksTo(hash);
+    } else {
+      // Carry over only known fragments. Leave unrecognized input on this page.
+      linksTo(fragment());
     }
   }
 

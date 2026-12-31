@@ -12,12 +12,13 @@ OUT=DOCS/'rent-library'
 HOST='https://catcasa.io'
 SITE='https://jason-shen2.github.io/catcasa-rental-data/'
 URL=SITE+'rent-library/'
+PUBLISHER={'@type':'Organization','@id':HOST+'/#organization','name':'CatCasa','url':HOST+'/'}
 SOURCE=HOST+'/rent-atlas-data/2026-12-26/all'
 PROJECT='https://github.com/Jason-Shen2/catcasa-rental-data'
 DATE='2026-12-26'
 OBS=DATE+'T14:03:51.896Z'
 STAMP='2026-12-29T11:40:00Z'
-REVISED='2026-12-30T17:22:40Z'
+REVISED='2026-12-31T17:20:41Z'
 FROZEN=json.loads((HERE/'sources.json').read_bytes())
 GROUPS=FROZEN['files']
 TYPES=('room','shared-room','studio','apartment')
@@ -39,6 +40,8 @@ EDITIONS={
 }
 FIRST=dict(AT='vienna',BE='bruxelles',DE='berlin',ES='madrid',FR='paris',IT='milan',JP='tokyo',PT='lisbon')
 DATA_LABELS={
+ 'japan': ('2026-12-31',('JP',),'price',SITE+'japan-rent/','#dataset'),
+ 'distance': ('2026-12-31',('BE','DE','ES','FR','IT','PT'),'price',SITE+'campus-rooms/','#data'),
  'atlas': ('2026-12-26',COUNTRIES,'price',HOST+'/en/rent-atlas','#dataset'),
  'minimum': ('2026-12-30',('AT','BE','DE','ES','FR','IT','PT'),'price',SITE+'minimum-stay/','#data'),
  'lines': ('2026-12-30',('IT',),'transit',SITE+'metro/','#milano-20261230'),
@@ -57,9 +60,16 @@ def path(tag):return '' if tag=='en'else tag+'/'
 def canonical(tag):return URL+path(tag)
 def language(tag):return EDITIONS[tag][0]
 def atlas_lang(tag):return tag if tag in ('zh','it','en','fr','es','pt','de','ja')else 'zh' if tag=='zh-hant'else 'en'
+def distance_edition(tag):
+    if tag=='zh-hant':
+        return 'zh'
+    return tag if tag in ('zh','it','es','de','fr','pt') else 'en'
+
 def landing(name,tag):
     base=DATA_LABELS[name][3]
-    if name=='minimum':return base+path(tag)
+    if name in ('minimum','japan'):return base+path(tag)
+    if name=='distance':
+        return base+path(distance_edition(tag))
     if name=='lines' and tag in ('zh','it'):return base+tag+'.html'
     if name=='atlas':return HOST+'/'+atlas_lang(tag)+'/rent-atlas'
     if name=='areas':return HOST+'/'+EDITIONS[tag][-1]+'/milan/near-bocconi#zone-rents'
@@ -157,7 +167,7 @@ def signature(table):
         assert sha(raw)==table['sha256'] and len(raw)==table['bytes']
     assert table['rows']>0 and len(table['columns'])==len(set(table['columns']))
 def file_rows():
-    assert GROUPS.keys()==DATA_LABELS.keys()and len(GROUPS)==12
+    assert GROUPS.keys()==DATA_LABELS.keys()and len(GROUPS)==14
     seen=set()
     for key,files in GROUPS.items():
         for f in files:
@@ -165,10 +175,10 @@ def file_rows():
             assert f['url']not in seen
             seen.add(f['url'])
             yield key,f
-    assert len(seen)==27
+    assert len(seen)==29
 def source_catalog(tag='en'):
     text=json.loads((HERE/'locales'/f'{tag}.json').read_bytes())
-    org={'@type':'Organization','name':'CatCasa','url':HOST+'/'}
+    org=PUBLISHER
     catalog={'@context':'https://schema.org','@type':'DataCatalog','@id':URL+'#catalog',
              'name':text['title'],'description':text['summary'],'url':URL,'publisher':org,
              'inLanguage':language(tag),'dataset':[]}
@@ -181,6 +191,9 @@ def source_catalog(tag='en'):
               'spatialCoverage':[{'@type':'Country','name':text['countries'][code],'identifier':code}for code in countries],
               'distribution':[{'@type':'DataDownload','contentUrl':f['url'],'name':f['url'].split('/')[-1],
                 'encodingFormat':'text/csv','contentSize':str(f['bytes'])+' bytes','sha256':f['sha256']}for f in files]}
+        if name in ('japan','distance'):
+            item['identifier']=(origin+'campus-rooms.json' if name=='distance' else origin+suffix)
+            item['datePublished']='2026-12-31'
         if name in ('lines','minimum'):item['datePublished']='2026-12-30'
         if name!='areas':item['sameAs']=origin
         if name=='atlas':item['identifier']=SOURCE+'.meta.json'

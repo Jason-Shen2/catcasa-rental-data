@@ -73,7 +73,7 @@ The regular undergraduate calendar at Temple University Japan has nine nights be
 
 [Choose a rent figure](https://jason-shen2.github.io/catcasa-rental-data/rent-library/) · [查月租和出处](https://jason-shen2.github.io/catcasa-rental-data/rent-library/zh/) · [CSV index](https://jason-shen2.github.io/catcasa-rental-data/rent-library/tables.csv) · [JSON-LD catalog](https://jason-shen2.github.io/catcasa-rental-data/rent-library/catalog.jsonld)
 
-The [library](library/README.md) brings together 27 CSV tables from twelve studies. [Download references](https://jason-shen2.github.io/catcasa-rental-data/rent-library/#references) for a single dataset or the full collection in BibTeX and CSL JSON. Pick an area and a home type to cite one of 267 Rent Atlas groups from 26 December 2026 or download its row. Each of the 12 language editions shows the date, sample size, currency, quartiles and original data source. The Tokyo sample covers two bedroom groups. Other studies on budgets, deposits and transport have their own observation dates.
+The [library](library/README.md) brings together 29 CSV tables from fourteen studies. [Download references](https://jason-shen2.github.io/catcasa-rental-data/rent-library/#references) for a single dataset or the full collection in BibTeX and CSL JSON. Pick an area and a home type to cite one of 267 Rent Atlas groups from 26 December 2026 or download its row. Each of the 12 language editions shows the date, sample size, currency, quartiles and original data source. The Tokyo sample covers two bedroom groups. Other studies on budgets, deposits and transport have their own observation dates.
 
 ## Which second line adds more rentals near campus?
 

@@ -23,7 +23,7 @@ def bib(r):
 
 def files():
     rows={k:reference(k) for k in GROUPS}
-    assert len(rows)==len({v['id']for v in rows.values()})==12
+    assert len(rows)==len({v['id']for v in rows.values()})==14
     assert len({v['URL']for v in rows.values()})==len(rows)
     sets={k:[row] for k,row in rows.items()}
     sets['all']=list(rows.values())
