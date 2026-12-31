@@ -501,48 +501,48 @@
   },
   "lower-rent/": {
     "date": "2026-12-31",
-    "revision": "069dbcd221acdbcadf544c0c1e0fc540b327da41",
-    "sha256": "5d34455aaf5701ab9456b40c5cbd30b934ba8445a704447f01f0a0c5d9eca617"
+    "revision": "dca86b9bfa058d42c8e8953c510b9c6766be3865",
+    "sha256": "04c139365342aa5a891e4660ada9e9e265134d58e5e1cf519cd3b31326c6d9db"
   },
   "lower-rent/de/": {
     "date": "2026-12-31",
-    "revision": "069dbcd221acdbcadf544c0c1e0fc540b327da41",
-    "sha256": "592177422690ea21474540c6318b31863b074e41acd176b5b57fd2edf93d5c02"
+    "revision": "dca86b9bfa058d42c8e8953c510b9c6766be3865",
+    "sha256": "26572a740cacfc824ec0c067d7c7d037e02562122bcb463ef31ea07f369ce126"
   },
   "lower-rent/es/": {
     "date": "2026-12-31",
-    "revision": "069dbcd221acdbcadf544c0c1e0fc540b327da41",
-    "sha256": "32d7fe3a3f646b9e0aa4f5240f6e9e37f7a4721faba36ebb3269b88c622e5a75"
+    "revision": "dca86b9bfa058d42c8e8953c510b9c6766be3865",
+    "sha256": "c9805aa71be8cfbe21469588b02f65890ba4c93a65fb68c0b0dca90f0317c83f"
   },
   "lower-rent/fr/": {
     "date": "2026-12-31",
-    "revision": "069dbcd221acdbcadf544c0c1e0fc540b327da41",
-    "sha256": "a7e91f7bd93e48e0482fb4f4edf1fa884e2a9eee2c1532acbbecc1708e254044"
+    "revision": "dca86b9bfa058d42c8e8953c510b9c6766be3865",
+    "sha256": "642c1e490c388595dea1850c8c00e596c0018e02fbb3795bb6fb37af80d39d69"
   },
   "lower-rent/it/": {
     "date": "2026-12-31",
-    "revision": "069dbcd221acdbcadf544c0c1e0fc540b327da41",
-    "sha256": "dae9618ae77ae03089ad7ff68f0b8061e9e7d7b4e4ff3cb0395338aca8d53f28"
+    "revision": "dca86b9bfa058d42c8e8953c510b9c6766be3865",
+    "sha256": "5f26958cc9230a6818ab483ee4959ac49455a5fabf6a1ae1724329e5871fbfb4"
   },
   "lower-rent/ja/": {
     "date": "2026-12-31",
-    "revision": "069dbcd221acdbcadf544c0c1e0fc540b327da41",
-    "sha256": "842f7cabc0ca9626e005d584d234ca2b6df00065af32e0252155dd3742b840e7"
+    "revision": "dca86b9bfa058d42c8e8953c510b9c6766be3865",
+    "sha256": "3c98df2137b4750b986ef71611cafd4f769f227a9eea4130496fcf6c4da3b997"
   },
   "lower-rent/nl/": {
     "date": "2026-12-31",
-    "revision": "069dbcd221acdbcadf544c0c1e0fc540b327da41",
-    "sha256": "27e206f01df5211cd7daf36ab5a1584031d358e844b6c9a97c939c8dd27c3f4c"
+    "revision": "dca86b9bfa058d42c8e8953c510b9c6766be3865",
+    "sha256": "4bbfe2e5e2e4e3f845608dbe9991879c2cf839b05801d8ca0d7c6cf1bf1ef401"
   },
   "lower-rent/pt/": {
     "date": "2026-12-31",
-    "revision": "069dbcd221acdbcadf544c0c1e0fc540b327da41",
-    "sha256": "30f1529ad76a80ed686216da1469083f5d30f676f3aa087430f9cb39b20a8566"
+    "revision": "dca86b9bfa058d42c8e8953c510b9c6766be3865",
+    "sha256": "f202aa081cac3ac79bbe5d6fa48e7f42bb768c8ed9c192ebe9ca6cb496008d86"
   },
   "lower-rent/zh/": {
     "date": "2026-12-31",
-    "revision": "069dbcd221acdbcadf544c0c1e0fc540b327da41",
-    "sha256": "7a6674c8fca0f1beca98b4f6b59076746dee46da0a921776901ffc0e5bcbc1de"
+    "revision": "dca86b9bfa058d42c8e8953c510b9c6766be3865",
+    "sha256": "707ab574e61446dd42bb00b0f31022735632ad6377889ce76cd625232545497b"
   },
   "madrid-roma.html": {
     "date": "2026-12-19",
