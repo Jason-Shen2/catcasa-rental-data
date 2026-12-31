@@ -14,7 +14,9 @@ const cases = {
   es:[2050,'04-01',1770,2050,300],fr:[2180,'04-01',2160,2480,80],
   ja:[205000,'03-01',205000,234000,0],id:[2270,'03-03',2270,2540,20],
   it:[2450,'03-03',2450,2650,0],ko:[5980000,'03-03',5980000,6220000,180000],
-  nl:[3070,'03-03',3070,3070,170],pt:[2150,'04-01',2150,2400,500]
+  nl:[3070,'03-03',3070,3070,170],pt:[2150,'04-01',2150,2400,500],
+  fa:[2300,'04-01',2300,2660,100],ar:[925,'10-01',920,1050,25],
+  tr:[1375,'02-05',1375,1575,75],vi:[233600,'03-25',233600,251600,8600]
 }
 const labels = ['deposit','bridge','rent','move','next','extra','pay','employer','old','credit']
 for (const n of ['1.000','-1','1,000','1e2','1 000','0.001','0x10','+1','0.','1200000000000','Infinity','a','二']) {
@@ -78,7 +80,8 @@ async function main(){
     }
     const peak=()=>el('result-peak').textContent
     const printed=()=>['peak','before','late','gap'].map(id=>el('result-'+id).textContent)
-    const integer=(s)=>Number(s.replaceAll(/[^0-9]/g,''))
+    const integer=(s)=>Number(s.replace(/[٠-٩]/g,c=>String('٠١٢٣٤٥٦٧٨٩'.indexOf(c)))
+      .replace(/[۰-۹]/g,c=>String('۰۱۲۳۴۵۶۷۸۹'.indexOf(c))).replaceAll(/[^0-9]/g,''))
     assert.ok(el('schedule').hidden && !el('daily').hidden && !el('results').hidden)
     const [p,when,b,l,g]=cases[k]
     const unit=ed.identity[3]

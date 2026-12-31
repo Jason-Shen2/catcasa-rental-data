@@ -54,9 +54,10 @@ KINDS = {
 }
 TO_TAG = {language(k):k for k in EDITIONS}
 TO_TAG['pt'] = 'pt'
-# These translations are in the combined feed. There is one publication so far
-# in each language, and there is no dedicated subscription for them.
+# These translations are in the combined feed until a dedicated subscription exists.
 COMBINED_ONLY = {'japan-rent/'+k+'/':k for k in ('vi','ne','hi','my','si','ta')}
+
+COMBINED_ONLY.update({'first-pay/'+k+'/':k for k in ('fa','ar','tr','vi')})
 
 def slots(entry):
     """Read the permanent ID. Never derive a new article URL from a feed title."""

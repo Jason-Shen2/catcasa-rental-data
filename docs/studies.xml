@@ -5,7 +5,7 @@
 <link href="https://jason-shen2.github.io/catcasa-rental-data/studies.xml" rel="self" type="application/atom+xml"/>
 <link href="https://jason-shen2.github.io/catcasa-rental-data/" rel="alternate" type="text/html"/>
 <author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
-<updated>2026-12-31T17:12:04Z</updated>
+<updated>2026-12-31T17:17:36Z</updated>
 <entry xml:lang="en">
 <id>https://jason-shen2.github.io/catcasa-rental-data/campus-rooms/</id>
 <title>Monthly room rents near 19 European university sites | CatCasa</title>
@@ -357,6 +357,42 @@
 <updated>2026-12-31T05:24:00Z</updated>
 <published>2026-12-31T05:24:00Z</published>
 <summary>Buat pesan pertama untuk menanyakan luas kamar pribadi, tagihan bulanan dan biaya awal. Pilih satu dari 12 bahasa lalu periksa artinya dalam bahasa Indonesia.</summary>
+</entry>
+<entry xml:lang="fa">
+<id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/fa/</id>
+<title>هزینهٔ اجاره و اسباب‌کشی تا اولین حقوق | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/first-pay/fa/"/>
+<updated>2026-12-31T17:17:36Z</updated>
+<published>2026-12-31T17:17:36Z</published>
+<summary>در یک مثال فرضی، اگر حقوق صبح روز قبل از اجاره در دسترس باشد، به جای ۲٬۳۰۰ یورو با ۱٬۹۲۰ یورو کارتان راه می‌افتد. تاریخ پرداخت اجاره، اولین حقوق و کمک‌هزینهٔ جابجایی را در مرورگرتان مقایسه کنید.</summary>
+<author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
+</entry>
+<entry xml:lang="ar">
+<id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/ar/</id>
+<title>حاسبة الإيجار ودفعة الحجز قبل أول راتب أو منحة | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/first-pay/ar/"/>
+<updated>2026-12-31T17:17:36Z</updated>
+<published>2026-12-31T17:17:36Z</published>
+<summary>في مثال إيجار قدره ٤١٠ يورو، تُدفع ٧٠ يورو أولًا ثم ٣٤٠ يورو فقط. جرّب أثر تغيير تاريخ المنحة وموعد الإيجار التالي على المبلغ المطلوب في البداية.</summary>
+<author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
+</entry>
+<entry xml:lang="tr">
+<id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/tr/</id>
+<title>İlk maaştan önce kira ve yurt giderleri | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/first-pay/tr/"/>
+<updated>2026-12-31T17:17:36Z</updated>
+<published>2026-12-31T17:17:36Z</published>
+<summary>Rezervasyon ücreti ile ilk yurt ücreti aynı gün ödenecekse başlangıç bütçenizi nasıl hesaplarsınız? Örnekte yardımın gecikmesi nakit ihtiyacını 1.375 avrodan 1.575 avroya çıkarıyor.</summary>
+<author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
+</entry>
+<entry xml:lang="vi">
+<id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/vi/</id>
+<title>Tính tiền thuê nhà ở Nhật trước kỳ lương đầu tiên | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/first-pay/vi/"/>
+<updated>2026-12-31T17:17:36Z</updated>
+<published>2026-12-31T17:17:36Z</published>
+<summary>Trên hợp đồng thuê nhà ở Nhật, hai tháng tiền thuê có thể đến hạn cùng ngày. Xem ví dụ cần 233.600 yên khi ký và thử đổi ngày nhận hỗ trợ chuyển nhà.</summary>
+<author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
 </entry>
 <entry xml:lang="en">
 <id>https://jason-shen2.github.io/catcasa-rental-data/first-pay/</id>

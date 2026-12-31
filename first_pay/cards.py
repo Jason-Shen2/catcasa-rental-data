@@ -1,5 +1,5 @@
 """Localized, text-measured social charts. Requires Swift on macOS only for regeneration."""
-from .model import DATA, HERE, OUT, TAGS, example, money
+from .model import DATA, HERE, OUT, TAGS, example, money, RTL, VISITING, publication
 import json, subprocess, tempfile
 from pathlib import Path
 
@@ -8,7 +8,7 @@ def panels():
         data = DATA[key]
         r = example(key)
         assert 0 < r["peak"] <= r["late"]
-        yield dict(key=key, font={"zh":1,"zh-hant":2,"ja":8,"ko":9}.get(key,0),
+        yield dict(key=key, rtl=key in RTL, stamp=("catcasa.io" if key in VISITING else "catcasa.io   /   "+publication(key)[:10].replace("-","·")), font={"zh":1,"zh-hant":2,"ja":8,"ko":9}.get(key,0),
                    labels=[data["brand"],data["h1"],data["peak"],money(key,r["peak"]),
                            data["late"],money(key,r["late"]),data["case"]],
                    ratio=r["peak"]/r["late"])

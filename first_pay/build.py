@@ -2,9 +2,40 @@
 from html import escape as h
 import json
 from .model import (
-    HERE, OUT, BASE, SITE, REPO, TAGS, UNITS, ITEMS, DATA, STAMP,
-    address, language, part, example, money, comparison,
+    HERE, OUT, BASE, SITE, REPO, TAGS, UNITS, ITEMS, DATA,
+    address, language, part, example, money, comparison, VISITING, RTL, publication,
 )
+
+HOST_QUESTION = {
+    "fa": ("de", "متن آلمانی برای مسئول اقامت",
+           "Wann müssen die Kaution und die Reinigungsgebühr jeweils bei Ihnen eingehen? Ist die erste Miete separat fällig? Könnten Sie mir bitte die Beträge mit den jeweiligen Zahlungsterminen bestätigen?"),
+    "ar": ("fr", "صيغة فرنسية لمراسلة السكن",
+           "L’avance versée à la réservation a-t-elle bien été déduite du premier loyer ? Quel solde reste à payer ? Pourriez-vous me confirmer séparément le montant du dépôt de garantie et la date limite de chaque paiement ?"),
+    "tr": ("de", "Yurt yönetimine Almanca mesaj",
+           "Ist die Buchungsgebühr im Gesamtbetrag für den ersten Monat enthalten? Könnten Sie mir bitte für die Kaution und die Buchungsgebühr jeweils den Betrag und den Zahlungstermin nennen?"),
+    "vi": ("ja", "Tin nhắn tiếng Nhật gửi công ty quản lý",
+           "初回の請求に含まれる家賃は何月何日から何月何日までの分でしょうか。支払期限と、前払いした期間が終わった後の次回の家賃の引き落とし日も教えていただけますか。"),
+}
+
+NEXT = {
+    'fa': ("https://catcasa.io/en/bonn", "en", "راهنمای اجارهٔ خصوصی در بن به انگلیسی"),
+    'ar': ("https://catcasa.io/en/lyon", "en", "دليل الإيجار الخاص في ليون بالإنجليزية"),
+    'tr': ("https://catcasa.io/en/vienna", "en", "Viyana’da özel kiralık konut rehberi (İngilizce)"),
+    'vi': (SITE+"japan-rent/vi/", "vi", "So sánh giá khởi điểm ở 7 khu vực tại Nhật, ngoài Saitama"),
+}
+
+def local_link(k):
+    if k not in NEXT:
+        return ""
+    url,lang,label = NEXT[k]
+    return f'<a href="{url}" hreflang="{lang}">{h(label)} ↗</a>'
+
+def message(k, t):
+    if k not in HOST_QUESTION:
+        return ""
+    lang, label, msg = HOST_QUESTION[k]
+    return f'''<h3>{h(label)}</h3><p id="translation" lang="{lang}" dir="ltr">{h(msg)}</p>
+<div class="buttons"><button type="button" hidden id="copy-local" aria-describedby="translation">{t["copy"]} · {h(DATA[lang]["identity"][1])}</button><span id="copied-local" role="status" hidden>{t["copied"]}</span></div>'''
 
 def markup(k):
     t = DATA[k]
@@ -14,7 +45,7 @@ def markup(k):
         "@context": "https://schema.org",
         "@type": "WebPage", "url": url, "@id": url+"#page",
         "name": t["title"], "description": t["intro"], "inLanguage": language(k),
-        "datePublished": STAMP[:10],
+        "datePublished": publication(k)[:10],
         "image": {"@type":"ImageObject", "url":image,"width":1200,"height":630},
         "publisher": {"@type":"Organization","name":"CatCasa","url":"https://catcasa.io/"},
         "citation": t["href"],
@@ -36,8 +67,11 @@ def head(k):
     cdn = "../" if k != "en" else "./"
     image = BASE+k+".png"
     alt = h(v["case"]+" · "+v["peak"]+" "+money(k,example(k)["peak"])+" · "+v["late"]+" "+money(k,example(k)["late"]))
+    direction = ' dir="rtl"' if k in RTL else ''
+    subscription = ('' if k in VISITING else
+        f'<link rel="alternate" type="application/atom+xml" href="{SITE}feeds/{k}.xml" title="{t["feed"]}">')
     return f'''<!doctype html>
-<html lang="{language(k)}">
+<html lang="{language(k)}"{direction}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -48,7 +82,7 @@ def head(k):
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="{url}">
 {alternates}<link rel="alternate" hreflang="x-default" href="{BASE}">
-<link rel="alternate" type="application/atom+xml" href="{SITE}feeds/{k}.xml" title="{t["feed"]}">
+{subscription}
 <link rel="alternate" type="application/atom+xml" href="{SITE}studies.xml" title="CatCasa">
 <meta property="og:type" content="article"><meta property="og:site_name" content="CatCasa">
 <meta property="og:url" content="{url}"><meta property="og:locale" content="{v["identity"][2].replace('-','_')}">
@@ -58,9 +92,9 @@ def head(k):
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{t["title"]}">
 <meta name="twitter:description" content="{t["intro"]}"><meta name="twitter:image" content="{image}">
 <meta name="twitter:image:alt" content="{alt}">
-<link rel="stylesheet" href="{cdn}calendar.css?v=1">
+<link rel="stylesheet" href="{cdn}calendar.css?v=2">
 <script type="application/ld+json">{markup(k)}</script>
-<script src="{cdn}calendar.js?v=1" defer></script>
+<script src="{cdn}calendar.js?v=2" defer></script>
 </head>
 '''
 
@@ -161,6 +195,8 @@ def render(k):
     def lang(a):
         active = ' aria-current="page"' if k==a else ''
         return f'<a href="{address(a)}" lang="{language(a)}" hreflang="{language(a)}"{active}>{h(DATA[a]["identity"][1])}</a>'
+    library = SITE + "rent-library/" + ("" if k in VISITING else part(k))
+    updates = SITE + ("studies.xml" if k in VISITING else f"feeds/{k}.xml")
     return head(k)+f'''<body>
 <header><div class="bound top">
 <a href="{SITE}" class="wordmark"><span aria-hidden="true">⌂</span> CatCasa</a>
@@ -200,6 +236,7 @@ def render(k):
 <aside class="question">
 <h2>{t["question"]}</h2><p id="question">{t["ask"]}</p>
 <div class="buttons"><button type="button" hidden id="copy">{t["copy"]}</button><span id="copied" role="status" hidden>{t["copied"]}</span></div>
+{message(k,t)}
 </aside></div>
 <section class="ruled end">
 <h2>{t["how"]}</h2>
@@ -208,12 +245,12 @@ def render(k):
 </section>
 <nav class="ruled resources" aria-label="{t['more']}">
 <h2>{t["more"]}</h2>
-<a class="cta" href="{comparison(k)}">{t['guide']} ↗</a>
-<a href="{SITE}rent-library/{part(k)}">{t['other']} →</a></nav>
+<a class="cta" href="{comparison(k)}">{t['guide']} ↗</a>{local_link(k)}
+<a href="{library}">{t['other']} →</a></nav>
 </main>
 <footer><div class="bound">
-<span>© CatCasa · <time datetime="{STAMP[:10]}">{STAMP[:10]}</time></span>
-<a href="{SITE}feeds/{k}.xml" type="application/atom+xml">{t['feed']}</a>
+<span>© CatCasa · <time datetime="{publication(k)[:10]}">{publication(k)[:10]}</time></span>
+<a href="{updates}" type="application/atom+xml">{t['feed']}</a>
 <a href="{REPO}">GitHub ↗</a>
 </div></footer>
 </body>

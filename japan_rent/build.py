@@ -168,12 +168,19 @@ def page(tag):
 <section class="method" id="dataset">
 <h2>{esc(t['source'])}</h2><p>{esc(facts(tag))}</p>
 <p>{esc(t['fees'])} <a hreflang="{sl}" href="{url}">XROSS HOUSE · {sl.upper()} ↗</a></p>
-<p><a hreflang="en" lang="en" href="{JASSO}">Study in Japan · Accommodation ↗</a></p>
+<p><a hreflang="en" lang="en" href="{JASSO}">Study in Japan · Accommodation ↗</a></p>{first_pay(tag)}
 </section></article>
 </main>
 <footer><a class="brand" href="{SITE}#studies">CatCasa Rental Data</a><a href="{HOST}/{atlas}/rent-atlas/japan" hreflang="{atlas}">Rent Atlas · JP · {atlas.upper()} ↗</a></footer>
 </body></html>
 '''
+
+def first_pay(tag):
+    if tag!='vi':
+        return ''
+    return (f'<p><a href="{SITE}first-pay/vi/" hreflang="vi">Tính tiền cần có trước kỳ lương đầu tiên</a>. '
+            'Ví dụ tại Saitama minh họa cách ghi hai tháng tiền thuê trả cùng ngày khi ký hợp đồng tư nhân. '
+            'Các số tiền trong ví dụ là giả định và tách riêng với bảng giá ở trên.</p>')
 
 def build():
     validate()

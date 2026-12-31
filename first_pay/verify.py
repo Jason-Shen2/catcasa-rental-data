@@ -6,8 +6,8 @@ import json
 import re
 from urllib.parse import urljoin
 from xml.etree import ElementTree as ET
-from .build import render, markup
-from .model import DATA,TAGS,ITEMS,UNITS,SITE,HERE,DOCS,OUT,BASE,STAMP,part,language,address,comparison,money,example
+from .build import render, markup, NEXT, HOST_QUESTION
+from .model import DATA,TAGS,ITEMS,UNITS,SITE,HERE,DOCS,OUT,BASE,VISITING,RTL,publication,part,language,address,comparison,money,example
 
 EXPECTED = {
   "en":(2280,"03-03",2280,2530,130),"zh":(2100,"03-17",2100,2440,100),
@@ -15,6 +15,8 @@ EXPECTED = {
   "es":(2050,"04-01",1770,2050,300),"fr":(2180,"04-01",2160,2480,80),
   "ja":(205000,"03-01",205000,234000,0),"id":(2270,"03-03",2270,2540,20),
   "it":(2450,"03-03",2450,2650,0),"ko":(5980000,"03-03",5980000,6220000,180000),
+  "fa":(2300,"04-01",2300,2660,100),"ar":(925,"10-01",920,1050,25),
+  "tr":(1375,"02-05",1375,1575,75),"vi":(233600,"03-25",233600,251600,8600),
   "nl":(3070,"03-03",3070,3070,170),"pt":(2150,"04-01",2150,2400,500),
 }
 class Page(HTMLParser):
@@ -78,17 +80,30 @@ def verify():
         total+=len(r['days'])
         html=(OUT/part(k)/'index.html').read_text()
         assert html==render(k)+'\n'
-        assert '<html lang="'+language(k)+'">' in html
+        direction = ' dir="rtl"' if k in RTL else ''
+        assert '<html lang="'+language(k)+'"'+direction+'>' in html
         assert not re.search(r'undefined|[>\"=]null[<\"]|noindex|localhost|127\.0\.0\.1|/Users/|@example\.',html)
         page=Page(html,address(k))
         assert page.h1==1 and v['h1'] in page.text and v['walk'] in page.text
         assert [x['href'] for x in page.links if x.get('rel')=='canonical']==[address(k)]
-        assert {x["hreflang"]:x['href'] for x in page.links if x.get("hreflang")}==urls
-        assert sum(x.get('hreflang') is not None for x in page.links)==2*len(TAGS)+1
-        assert {x['href'] for x in page.links if x.get('type')=='application/atom+xml'}=={SITE+'studies.xml', SITE+'feeds/'+k+'.xml'}
+        coded = [x for x in page.links if x.get("hreflang")]
+        if k in VISITING:
+            url,lang,label=NEXT[k]
+            assert label+" ↗" in page.text and HOST_QUESTION[k][2] in page.text
+            coded.remove({"href":url,"hreflang":lang})
+            if url.startswith(SITE):
+                assert (DOCS/url[len(SITE):]/'index.html').is_file()
+        for head in (False,True):
+            group=[x for x in coded if (x.get('rel')=='alternate')==head]
+            assert len(group)==len(TAGS)+int(head)
+            assert {x["hreflang"]:x['href'] for x in group}==({**urls} if head else {language(i):address(i) for i in TAGS})
+        feeds = {SITE+'studies.xml'}
+        if k not in VISITING:
+            feeds.add(SITE+'feeds/'+k+'.xml')
+        assert {x['href'] for x in page.links if x.get('type')=='application/atom+xml'}==feeds
         assert v['href'].startswith("https://")
-        assert {v['href'],comparison(k),SITE+'rent-library/'+part(k)}<={x['href'] for x in page.links}
-        assert page.scripts==[BASE+"calendar.js?v=1"]
+        assert {v['href'],comparison(k),SITE+'rent-library/'+('' if k in VISITING else part(k))}<={x['href'] for x in page.links}
+        assert page.scripts==[BASE+"calendar.js?v=2"]
         obj=json.loads(markup(k))
         assert obj['citation']==v['href'] and obj['url']==page.meta["og:url"]==address(k)
         assert obj['description']==v['intro']==page.meta['description']
@@ -100,11 +115,15 @@ def verify():
         for name in ('peak','late','gap','before'):
             assert f'id="result-{name}">{money(k,r[name])}</strong>' in html
         assert address(k) in sitemap and ('href="first-pay/'+part(k)+'"') in site
-        for feed in (combined, ET.parse(DOCS/'feeds'/(k+'.xml'))):
+        assert obj['datePublished']==publication(k)[:10]
+        channels = [combined]
+        if k not in VISITING:
+            channels.append(ET.parse(DOCS/'feeds'/(k+'.xml')))
+        for feed in channels:
             entries=[e for e in feed.findall('{*}entry') if e.findtext('{*}id')==address(k)]
             assert len(entries)==1
             e=entries[0]
-            assert e.findtext('{*}published')==e.findtext('{*}updated')==STAMP
+            assert e.findtext('{*}published')==e.findtext('{*}updated')==publication(k)
             assert e.findtext('{*}summary')==v['news']
             assert e.find('{*}link').attrib['href']==address(k)
     assert len(unique)==len(TAGS)

@@ -8,10 +8,18 @@ DOCS = HERE.parent / "docs"
 OUT = DOCS / "first-pay"
 SITE = "https://jason-shen2.github.io/catcasa-rental-data/"
 BASE = SITE + "first-pay/"
-TAGS = ("en", "zh", "zh-hant", "it", "fr", "es", "pt", "de", "ja", "nl", "ko", "id")
+BASE_TAGS = ("en", "zh", "zh-hant", "it", "fr", "es", "pt", "de", "ja", "nl", "ko", "id")
+VISITING = ("fa", "ar", "tr", "vi")
+RTL = ("fa", "ar")
+TAGS = BASE_TAGS + VISITING
 UNITS = "EUR GBP USD CNY JPY KRW TWD IDR SGD HKD CHF CAD AUD NZD INR MYR PHP PLN NOK SEK DKK CZK BRL MXN THB".split()
 ITEMS = ("deposit", "bridge", "rent", "move", "next", "extra", "pay", "employer", "old", "credit")
 STAMP = "2026-12-30T13:05:05Z"
+EXTENSION = "2026-12-31T17:17:36Z"
+
+def publication(key):
+    return EXTENSION if key in VISITING else STAMP
+
 REPO = "https://github.com/Jason-Shen2/catcasa-rental-data/tree/main/first_pay"
 DATA = {key: json.loads((HERE / "editions" / (key + ".json")).read_bytes()) for key in TAGS}
 
@@ -25,13 +33,18 @@ def address(key):
     return BASE + part(key)
 
 def comparison(key):
+    if key in VISITING:
+        key = "en"
     ui = {"zh-hant": "zh", "nl": "en", "ko": "en", "id": "en"}.get(key, key)
     return "https://catcasa.io" + ("" if ui == "zh" else "/" + ui) + "/guides/rent-comparison"
 
 def money(key, amount):
     unit = DATA[key]["identity"][3]
-    comma = DATA[key]["identity"][2].split("-")[0] in {"es", "pt", "fr", "de", "it", "nl", "id"}
+    comma = DATA[key]["identity"][2].split("-")[0] in {"es", "pt", "fr", "de", "it", "nl", "id", "vi", "tr"}
     sep = ("\u202f" if key in ("fr", "pt") else ".") if comma else ","
+    if key in RTL:
+        digits = "۰۱۲۳۴۵۶۷۸۹" if key=="fa" else "٠١٢٣٤٥٦٧٨٩"
+        return unit+" "+f"{amount:,}".translate(str.maketrans("0123456789,", digits+"٬"))
     return unit + " " + f"{amount:,}".replace(",", sep)
 
 def timeline(entries):

@@ -6,6 +6,7 @@ from collections import defaultdict
 from pathlib import Path
 
 from exam_dates.model import CASES
+from first_pay.model import DATA as PAY_COPY
 from japan_rent.model import NAMES as JAPAN, LABELS as JAPAN_COPY, lead as japan_lead
 from library.model import DOCS, EDITIONS, SITE, area_label, atlas, language
 from library.build import text
@@ -176,8 +177,13 @@ def editions():
                 summary = (locale(tag)['gaps'] if key=='semester-gaps' else entry.findtext(ATOM+'summary'))
             tools[key][tag] = (path,title,summary)
     for path,tag in COMBINED_ONLY.items():
-        assert path=='japan-rent/'+tag+'/' and (DOCS/path/'index.html').is_file()
-        tools['japan-rent'][tag]=(path,JAPAN_COPY[tag]['title'],japan_lead(tag))
+        assert (DOCS/path/'index.html').is_file()
+        if path=='first-pay/'+tag+'/':
+            tools['first-pay'][tag]=(path,PAY_COPY[tag]['title'],PAY_COPY[tag]['news'])
+        else:
+            assert path=='japan-rent/'+tag+'/'
+            tools['japan-rent'][tag]=(path,JAPAN_COPY[tag]['title'],japan_lead(tag))
+    assert set(tools['first-pay'])==set(PAY_COPY)
     assert set(tools['japan-rent'])==set(JAPAN_COPY)
     return tools
 

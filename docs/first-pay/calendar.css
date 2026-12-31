@@ -154,7 +154,28 @@ footer span{margin-right:auto}
 .recap p{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px;font-size:1rem;font-variant-numeric:tabular-nums}
 .bad{font-weight:650;color:var(--error);margin:16px 0}
 #cash-print{display:none}
+/* Keep ISO dates, signs and currency codes in reading order on RTL pages. */
+:lang(fa),:lang(ar){letter-spacing:normal}
+[dir=rtl] :is(h1,h2,h3,.eyebrow){line-height:1.54;letter-spacing:normal}
+[dir=rtl] :is(.hero h1+p,.fine,.micro,.question p,article p,.sr,.entry .label){line-height:1.85}
+[dir=rtl] :is(input,select,#when,time,.wordmark,#cash-label,.recap strong,.summary strong,tbody th,tbody td:last-child,td b){direction:ltr;unicode-bidi:isolate}
+[dir=rtl] :is(.summary strong,.wordmark,th,td){text-align:right}
+[dir=rtl] :is(th:last-child,td:last-child,td b){text-align:left}
+[dir=rtl] details nav{left:0;right:auto}
+[dir=rtl] .hero svg{margin-right:0;margin-left:3%}
+[dir=rtl] .peak th{box-shadow:inset -4px 0 0 #ad562c}
+[dir=rtl] :is(.resources h2,footer span){margin-right:0;margin-left:auto}
+.question h3{margin:1.6em 0 .5em}
+#translation{line-height:1.65}
+@media(max-width:790px){
+ [dir=rtl] .hero svg{margin:0}
+ [dir=rtl] td b{text-align:right}
+}
+@media(max-width:580px){
+ [dir=rtl] details nav{left:4vw}
+}
 @media print{
+ [dir=rtl] .peak th{box-shadow:none}
  #cash-print{display:block}
  @page{margin:14mm}
  :root{--paper:#fff;--ink:#111;--ink2:#222;--rule:#aaa}

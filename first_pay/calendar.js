@@ -8,7 +8,11 @@
 
   // Quantities are integers in the smallest accepted unit, up to 12 whole digits.
   function parseAmount(value, code) {
+    // Accept the two common Arabic digit sets, but never delete grouping
+    // separators, signs or other characters that might disguise an error.
     const entry = value.trim()
+      .replace(/[٠-٩۰-۹]/gu, ch => String(ch.charCodeAt(0) % 16))
+      .replace(/٫/gu, '.')
     if (!entry) return 0
     if (!/^[0-9]{1,12}(?:[.,][0-9]{1,2})?$/.test(entry)) return null
     const [digits, fraction] = entry.split(/[.,]/)
@@ -110,6 +114,7 @@
     const summary = calculate(entries, available)
     const factor = scale(current)
     const fmt = new Intl.NumberFormat(messages.locale, {
+      numberingSystem:({'fa-IR':'arabext','ar-EG':'arab'})[messages.locale],
       useGrouping:true, maximumFractionDigits:factor === 1 ? 0 : 2
     })
     const money = q => current+' '+fmt.format(q / factor)
@@ -175,22 +180,27 @@
   byId('blank').addEventListener('click', () => clearOrReset(false))
   byId('print').addEventListener('click', () => window.print())
   if (navigator.clipboard && navigator.clipboard.writeText) {
-    const copy = byId('copy')
-    copy.hidden = false
-    copy.addEventListener('click', async () => {
-      // Only the published question, never an amount, address or date.
-      try {
-        await navigator.clipboard.writeText(byId('question').textContent)
-        byId('copied').hidden = false
-      } catch {
-        const range = document.createRange()
-        range.selectNodeContents(byId('question'))
-        const selection = window.getSelection()
-        selection.removeAllRanges()
-        selection.addRange(range)
-        byId('copied').hidden = true
-      }
-    })
+    for (const [button, content, status] of [
+      ['copy','question','copied'], ['copy-local','translation','copied-local']
+    ]) {
+      const copy = byId(button)
+      if (!copy) continue
+      copy.hidden = false
+      copy.addEventListener('click', async () => {
+        // Only the published question, never an amount, address or date.
+        try {
+          await navigator.clipboard.writeText(byId(content).textContent)
+          byId(status).hidden = false
+        } catch {
+          const range = document.createRange()
+          range.selectNodeContents(byId(content))
+          const selection = window.getSelection()
+          selection.removeAllRanges()
+          selection.addRange(range)
+          byId(status).hidden = true
+        }
+      })
+    }
   }
   // A history traversal can restore edited fields. Label restored data accurately.
   function refresh() {
