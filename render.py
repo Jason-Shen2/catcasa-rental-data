@@ -848,11 +848,13 @@ if __name__ == "__main__":
     from room_message.attach import attach as attach_room
     publish_room()
     room_messages = attach_room()
+    from fle_logement.attach import attach as attach_fle
+    fr_activities = attach_fle()
     from subscriptions.atom import publish as publish_feeds
     from research_index.build import attach as attach_directory
     publish_feeds()
     attach_directory()
     from revisions.sitemap import apply as apply_reviewed_dates
     apply_reviewed_dates()
-    total = len(PAGES) + len(deposits.PROFILES) + len(comparison_pages) + len(library_pages) + len(date_pages) + len(length_pages) + len(first_pay) + len(room_messages)
+    total = len(PAGES) + len(deposits.PROFILES) + len(comparison_pages) + len(library_pages) + len(date_pages) + len(length_pages) + len(first_pay) + len(room_messages) + len(fr_activities)
     print(f"Wrote {total} HTML pages and sitemap.xml.")

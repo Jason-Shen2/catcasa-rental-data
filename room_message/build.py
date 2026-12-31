@@ -140,6 +140,12 @@ def transcript(k,d,target):
 <div class="more"><a id="next-area" href="{a['guide']}">{h(d['guideLabel'])} ↗</a>
 <a href="{a['compare']}">{h(d['compareLabel'])} ↗</a></div>'''
 
+def practice_link(k):
+    if k != 'fr':
+        return ''
+    return ('<p><a lang="fr" href="../../fle-logement/">S’entraîner en français avec une annonce à Lyon</a>'
+            ' · Jeu de rôle A2–B1, fiche à imprimer et corrigé.</p>\n')
+
 def build(k):
     d=DATA[k]
     target=d['links']['target']
@@ -152,7 +158,7 @@ def build(k):
 <noscript><p>{h(d['noJS'])}</p></noscript>
 <div id="composer">{controls(k,d,target)}{draft(k,d,target)}</div>
 {transcript(k,d,target)}
-</main>
+{practice_link(k)}</main>
 <footer><a href="{SITE}rent-library/{part(k)}">{h(d['library'])}</a>{footer(k)}<a href="https://catcasa.io/">CatCasa</a></footer>
 <script type="application/json" id="phrases-data">{js(data)}</script>
 <script defer src="{'../' if k!='en' else ''}room.js"></script></body></html>

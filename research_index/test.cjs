@@ -30,11 +30,15 @@ const meta=JSON.parse(el('meta').textContent)
 const links=new Set(),examples=new Map()
 const stats={areas:option('city').length-1,languages:option('lang').length-1,rows:rows.length}
 const canonical=u=>new URL(u,site).href.split(/[?#]/)[0]
-assert.deepEqual(stats,{areas:201,languages:12,rows:66})
+assert.deepEqual(stats,{areas:201,languages:12,rows:67})
 assert.equal(el('filters').hidden,true)
-assert.equal(show().length,66)
+assert.equal(show().length,67)
 assert.equal(all(el('list'),'li[data-kind=film] [data-code]').length,24)
-assert.equal(all(el('list'),'li[data-kind=tool] [data-code]').length,118)
+assert.equal(all(el('list'),'li[data-kind=tool] [data-code]').length,119)
+const lesson=rows.filter(n=>key(n)==='fle-logement')
+assert.equal(lesson.length,1)
+assert.equal(lesson[0].dataset.cities,'lyon')
+assert.equal(lesson[0].dataset.langs,'fr')
 for(const n of rows){
   const urls=all(n,'[data-code]')
   assert.ok(urls.length>0)
@@ -163,7 +167,7 @@ assert.equal(show().length,0)
 assert.equal(el('share').hidden,true)
 assert.doesNotMatch(w.location.href+el('url').value,/private|unknown/)
 el('clear').click()
-assert.equal(show().length,66)
+assert.equal(show().length,67)
 assert.equal(w.document.activeElement,el('city'))
 for (const query of ['payroll','首薪','umzug','gaji','월급']) {
   active('keywords',query,'input')
@@ -213,6 +217,12 @@ if(!process.argv.includes('--directory-only')) {
        assert.equal(get('area').hidden,false)
        assert.ok(get('area').href.endsWith('/'+area))
      }
+     if (kind==='fle-logement'){
+       assert.equal(href,site+'fle-logement/')
+       assert.equal(area,'lyon')
+       assert.equal(doc.document.documentElement.lang,'fr')
+       assert.equal(get('check').parentElement.hidden,false)
+     }
      if (kind==='rent-library')check('area-select',area)
      if (kind==='rent-deposit'||kind==='erasmus-rent'){
         check('area',area);check('unit',params.get('unit'))
@@ -228,7 +238,7 @@ if(!process.argv.includes('--directory-only')) {
    } finally {doc.close()}
  }
  stats.activated=verified
- if(!process.argv.includes('--fast'))assert.equal(verified,105)
+ if(!process.argv.includes('--fast'))assert.equal(verified,106)
 }
 assert.deepEqual(errors,[])
 console.log(JSON.stringify(stats,null,2))

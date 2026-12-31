@@ -1,0 +1,97 @@
+* { box-sizing:border-box }
+:root { --ink:#172f43; --teal:#075453; --faint:#aebfbe; --paper:#fcfbf6; --slate:#405262; --red:#943c1c; --mint:#e5f1ed; font-size:100%; color:var(--ink); background:var(--paper) }
+body { margin:0 auto; padding:0 clamp(1rem,4.4vw,4rem); max-width:72rem; font:1.075rem/1.58 system-ui, sans-serif; overflow-wrap:anywhere }
+[hidden] { display:none !important }
+a { color:var(--teal); text-underline-offset:.21em; text-decoration-thickness:.08em }
+a:hover { text-decoration-thickness:.16em }
+:focus-visible { outline:3px solid #a14212; outline-offset:4px }
+.skip { position:fixed; left:1rem; top:-8rem; padding:12px; background:white; z-index:3 }
+.skip:focus { top:.5rem }
+header,.end,nav,.actions { display:flex; flex-wrap:wrap; align-items:center; gap:.5rem 1.35rem; font-size:.93rem }
+header { border-bottom:2px solid var(--ink); padding:1.25rem 0 }
+header span { color:var(--slate); border-left:1px solid var(--faint); padding-left:1.25rem }
+header nav { margin-left:auto }
+.brand { color:var(--ink); font:700 1.5rem/1.4 Georgia,serif; text-decoration:none }
+h1,h2 { font-family:Georgia,'Times New Roman',serif; line-height:1.04; text-wrap:balance; margin:.2em 0 .55em }
+h1 { font-size:clamp(2.6rem, 6.45vw,5.25rem); letter-spacing:-.045em; font-weight:500 }
+h1 em { color:var(--teal) }
+h2 { font-size:clamp(1.85rem,4vw,2.8rem); font-weight:500; letter-spacing:-.027em }
+p { margin:.72em 0 1em }
+.small { color:var(--slate); font-size:.91rem }
+.intro { max-width:36rem; font-size:clamp(1.06rem,2.25vw,1.24rem) }
+.tag,.step p { color:var(--teal); font-size:.81rem; letter-spacing:.085em; font-weight:750; text-transform:uppercase }
+.tag { margin:0 0 1rem }
+#atelier { display:grid; grid-template-columns:minmax(0,1.65fr) minmax(16rem,1fr); gap:clamp(1rem,5vw,4.75rem); align-items:center; padding:clamp(2rem,5vw,5rem) 0 }
+aside { background:#fcf5db; border:1px solid #ceb68b; padding:1.45rem clamp(1rem,2.8vw,2.15rem) }
+aside .tag { padding-bottom:.7rem; margin-bottom:0; border-bottom:1px dashed #ad9264; color:var(--red) }
+aside strong { color:var(--red); font-weight:750 }
+aside svg { display:block; margin:.3rem auto; width:75%; max-width:14rem; height:auto }
+aside h2 { font-size:clamp(1.65rem,3.1vw,2.05rem); margin:0 0 .28em }
+aside p:last-child { margin-bottom:.2rem }
+.pdf,button { display:inline-flex; flex-wrap:wrap; justify-content:center; align-items:baseline; gap:.3rem .85rem; cursor:pointer; border:0; background:var(--teal); color:white; padding:.82rem 1.2rem; font:650 1rem/1.35 system-ui, sans-serif; text-decoration:none; border-radius:.25rem }
+.pdf { margin:.55rem 0 .2rem }
+.pdf:hover,button:not(.plain):hover { background:#093d42 }
+.pdf span { color:#d4efe7; font-size:.9rem; font-weight:450 }
+section { border-top:1px solid var(--ink); padding:clamp(1.8rem,4.2vw,3.7rem) 0; display:grid; grid-template-columns:minmax(8.2rem,1fr) minmax(0,4.2fr); gap:1rem }
+.step span { font:italic 3.3rem/1 Georgia,serif; color:var(--red) }
+.step p { margin:1rem 0 0 }
+.copy { max-width:43rem }
+blockquote { background:var(--mint); border-left:4px solid var(--teal); margin:1.5rem 0; padding:1.2rem 1.35rem; font:1.27rem/1.45 Georgia,serif }
+blockquote p { margin:0 }
+blockquote footer { color:var(--teal); font:600 .92rem/1.5 system-ui,sans-serif; margin-top:.4rem }
+fieldset { min-width:0; padding:0 0 1rem; margin:1.2rem 0; border:0; border-bottom:1px solid var(--faint) }
+legend,label[for="draft"] { display:block; font-weight:660; padding:0 }
+.choices { display:flex; flex-wrap:wrap; gap:.15rem 1.65rem; margin-top:.35rem }
+.choices label { cursor:pointer; display:flex; align-items:center; gap:.48rem; min-height:44px }
+input[type="radio"] { margin:0; width:1.2rem; height:1.2rem; accent-color:var(--teal) }
+.result,.feedback { font-size:.98rem; color:var(--red); font-weight:580; margin:.5rem 0 0 }
+.result:empty,.feedback:empty { display:none }
+.result,[data-result="ok"] { color:var(--teal) }
+.plain { padding:.8rem 0; color:var(--teal); background:none; text-decoration:underline; text-underline-offset:.21rem }
+.actions { justify-content:space-between; margin:.75rem 0 }
+summary { color:var(--teal); font-weight:680; cursor:pointer; padding:.9rem .55rem }
+details { border-bottom:1px solid var(--faint) }
+details[open] { padding-bottom:.55rem }
+details[open] summary { background:var(--mint) }
+dt { font-weight:670; margin-top:.9rem }
+dd { margin:0 0 .5rem }
+label[for="draft"] { margin-top:1.4rem }
+textarea,input[type="text"] { color:var(--ink); background:white; border:1px solid var(--slate); border-radius:.2rem; font:inherit }
+textarea { padding:.9rem; resize:vertical; width:100%; min-height:8.5rem }
+.amount { display:grid; grid-template-columns:1fr auto; gap:.5rem; align-items:center; padding:.7rem 0; border-bottom:1px solid var(--faint) }
+.amount input { width:6.4rem; font-variant-numeric:tabular-nums; text-align:right; line-height:1.8; min-height:44px; padding:.3rem .5rem }
+.amount .feedback { grid-column:1/-1; margin:0 }
+.end { justify-content:space-between; padding:1.5rem 0 2.5rem; border-top:2px solid var(--ink) }
+:target { scroll-margin-top:1rem }
+@media(max-width:47rem) {
+  #atelier,section { grid-template-columns:1fr }
+  header { gap:.55rem 1rem; padding:.9rem 0 }
+  header span { border:0; padding:0 }
+  nav { flex-basis:100% }
+  aside { max-width:28rem }
+  aside svg { width:9rem; margin:.4rem 0 }
+  .step { display:flex; gap:1rem; align-items:center }
+  .step span { font-size:2.3rem }
+  .step p { margin:0 }
+  .step br { display:none }
+  .step br::after { content:' ' }
+  .actions { gap:.35rem .9rem }
+  .choices { gap:0 1.05rem }
+}
+@media(max-width:26rem) {
+  .amount { grid-template-columns:1fr }
+  .step br { display:block }
+  body { font-size:1rem }
+  h1 { font-size:clamp(2.1rem,9.7vw,2.55rem) }
+}
+@media print {
+  body { background:white; color:#162738; padding:0; font-size:11pt }
+  .actions,header,.end,.pdf,.skip,svg { display:none }
+  #atelier,section { display:block; padding:1rem 0; break-inside:avoid }
+  h1 { font-size:27pt }
+  h2 { font-size:18pt }
+  a { color:inherit }
+  .step { display:none }
+  textarea { height:9rem }
+  blockquote { margin:1rem 0 }
+}

@@ -132,6 +132,8 @@ def covers(areas):
     # The selected area sets the initial message language and a direct local rental guide.
     by_topic['room-message']=list(areas)
     by_topic['mietvergleich']=[]
+    assert 'lyon' in areas
+    by_topic['fle-logement']=['lyon']
     return by_topic
 
 def locale(tag):
