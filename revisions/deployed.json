@@ -1,8 +1,8 @@
 {
   "": {
     "date": "2027-01-01",
-    "revision": "6955a1b178b7dd73ebb171e15385e873542ae7de",
-    "sha256": "d84d790da1d9baf590b3d1aab6c45ee5ab2aaad139a53153b90afe7fd3d676b7"
+    "revision": "ee06e7ca0457c45c5241dd6acd5133d8254c4b3f",
+    "sha256": "aebd5bbc1e536e8e7c0f180b8c2260896c9ed2a92b8b11de22c67bc2f60808f4"
   },
   "berlin-warmmiete.html": {
     "date": "2026-12-19",
@@ -478,6 +478,66 @@
     "date": "2026-12-31",
     "revision": "553753c0afe6630eebdec8d0edc5144a2e64418d",
     "sha256": "0d7c20880ff75ed3239d50b2ff7a7e925563d3cdaee59aa965e5256926cc1334"
+  },
+  "lease-dates/": {
+    "date": "2027-01-01",
+    "revision": "ee06e7ca0457c45c5241dd6acd5133d8254c4b3f",
+    "sha256": "e60a5adb58414dffc1b5b8d624fd6060c3852059819cdb27ec62ddda54cd58c3"
+  },
+  "lease-dates/de/": {
+    "date": "2027-01-01",
+    "revision": "ee06e7ca0457c45c5241dd6acd5133d8254c4b3f",
+    "sha256": "ecc6830627c888f4e3e117b3c6667b23b71d51b4c07b4e2e0fe4f6cbb6ad7851"
+  },
+  "lease-dates/es/": {
+    "date": "2027-01-01",
+    "revision": "ee06e7ca0457c45c5241dd6acd5133d8254c4b3f",
+    "sha256": "5935aa5080b1b08c4195abd30ed136fe14cb7572883def91fb5ccd141a036f8c"
+  },
+  "lease-dates/fr/": {
+    "date": "2027-01-01",
+    "revision": "ee06e7ca0457c45c5241dd6acd5133d8254c4b3f",
+    "sha256": "5b0778b3c6a519d7163e24737737fcec8f2bbbb652a66751166020b093a200a8"
+  },
+  "lease-dates/id/": {
+    "date": "2027-01-01",
+    "revision": "ee06e7ca0457c45c5241dd6acd5133d8254c4b3f",
+    "sha256": "813ff892c04eea87aee37da2875cbbb82e0548a36d694a7b8e8c77d50d79cb2c"
+  },
+  "lease-dates/it/": {
+    "date": "2027-01-01",
+    "revision": "ee06e7ca0457c45c5241dd6acd5133d8254c4b3f",
+    "sha256": "6e8313f1604e04691be7c16c017f1b627bfcc4fd696a89f8811db9da1a6c1b3a"
+  },
+  "lease-dates/ja/": {
+    "date": "2027-01-01",
+    "revision": "ee06e7ca0457c45c5241dd6acd5133d8254c4b3f",
+    "sha256": "c5786821b42cb6351459820921a9b69366e60ef7c77d29d38035eb96fc312cf2"
+  },
+  "lease-dates/ko/": {
+    "date": "2027-01-01",
+    "revision": "ee06e7ca0457c45c5241dd6acd5133d8254c4b3f",
+    "sha256": "522c20fd524b6d99f0ce306a7c6899ec63b90f2f70a5a51ebf674dd5c4ac4f03"
+  },
+  "lease-dates/nl/": {
+    "date": "2027-01-01",
+    "revision": "ee06e7ca0457c45c5241dd6acd5133d8254c4b3f",
+    "sha256": "8f0d1bde5df4224f0e65e961a3d8a2b3e12239751393a24cd4292ba4534a864a"
+  },
+  "lease-dates/pt/": {
+    "date": "2027-01-01",
+    "revision": "ee06e7ca0457c45c5241dd6acd5133d8254c4b3f",
+    "sha256": "d8363f9f4307c71b408b13a87e49b5a92702b1effbdd020b578d47efda71f641"
+  },
+  "lease-dates/zh-hant/": {
+    "date": "2027-01-01",
+    "revision": "ee06e7ca0457c45c5241dd6acd5133d8254c4b3f",
+    "sha256": "c96601ff2733c13672baddfaaf14c558bb0705086432eea716b571aadcc085e8"
+  },
+  "lease-dates/zh/": {
+    "date": "2027-01-01",
+    "revision": "ee06e7ca0457c45c5241dd6acd5133d8254c4b3f",
+    "sha256": "eeaab6c73040256eccbcf3a5c7184ab73c6413977fc3010db554bb99b2619e04"
   },
   "lisboa/": {
     "date": "2026-12-19",
@@ -971,13 +1031,13 @@
   },
   "room-message/de/": {
     "date": "2027-01-01",
-    "revision": "89dd039efd0a3722487f507a4985f4e0ca2d9079",
-    "sha256": "499e59ece31a8f72eac303ab01f7a3c92d3942cb8a7f6599a9fa9ab14f4c22c9"
+    "revision": "ee06e7ca0457c45c5241dd6acd5133d8254c4b3f",
+    "sha256": "86a440c0650cc2cd8784a1ddeeb8b88610d1e031d559aa1509477f9000472916"
   },
   "room-message/es/": {
     "date": "2027-01-01",
-    "revision": "89dd039efd0a3722487f507a4985f4e0ca2d9079",
-    "sha256": "adab798552a2c94dc47009cd10c9d4085393cfe8394a3e225a68666989481b77"
+    "revision": "ee06e7ca0457c45c5241dd6acd5133d8254c4b3f",
+    "sha256": "d58868ab3d11c694a4bf05077953afb8d3b065ece62bb59993590d31212ce34b"
   },
   "room-message/fr/": {
     "date": "2027-01-01",
@@ -1011,8 +1071,8 @@
   },
   "room-message/pt/": {
     "date": "2027-01-01",
-    "revision": "89dd039efd0a3722487f507a4985f4e0ca2d9079",
-    "sha256": "aa0ab8bdac9841f9554c13736d8d3c8899a5771b6bb268d6f8615101fe440331"
+    "revision": "ee06e7ca0457c45c5241dd6acd5133d8254c4b3f",
+    "sha256": "98f3bb2767ce7ca80e6ab531ba6d498ed254ceda4158f8c0345b9bd2174be7b1"
   },
   "room-message/zh-hant/": {
     "date": "2027-01-01",
