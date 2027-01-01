@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T03:20:00Z</updated>
+  <updated>2027-01-01T06:18:40Z</updated>
   <category term="住宅" />
+  <entry xml:lang="zh-Hant">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/zh-hant/</id>
+    <title>比較便宜的房子，能住滿一學期嗎？ | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/lease-dates/zh-hant/" />
+    <updated>2027-01-01T06:18:40Z</updated>
+    <published>2027-01-01T06:18:40Z</published>
+    <summary>查詢歐洲七國 70 個租屋地區。選擇 2027 年春季的入住日，看看月租較低的房源是否符合你的租期。</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="租金資料" />
+  </entry>
   <entry xml:lang="zh-Hant">
     <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/zh-hant/</id>
     <title>大學考試前租約到期怎麼辦？續租晚數與費用試算</title>

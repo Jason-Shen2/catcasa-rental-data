@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T03:20:00Z</updated>
+  <updated>2027-01-01T06:18:40Z</updated>
   <category term="Habitação" />
+  <entry xml:lang="pt-PT">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/pt/</id>
+    <title>A renda mais baixa cobre o semestre inteiro? | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/lease-dates/pt/" />
+    <updated>2027-01-01T06:18:40Z</updated>
+    <published>2027-01-01T06:18:40Z</published>
+    <summary>Compare 70 zonas de sete países europeus. Experimente três datas de entrada na primavera de 2027 e veja se as opções com renda mais baixa permitem ficar até ao fim.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Dados sobre rendas" />
+  </entry>
   <entry xml:lang="pt-PT">
     <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/pt/</id>
     <title>Renda e exames, de quantas noites extra precisas?</title>

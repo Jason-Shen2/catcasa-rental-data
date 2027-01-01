@@ -37,9 +37,9 @@ for tag,items in EXONYMS.items():
     items.update({k:n.get(tag,n['en']) for k,n in JAPAN.items() if k!='tokyo'})
 # Only paths that have a landing page in the corresponding language.
 LOCAL = {
-    'de': 'berlin dresden dusseldorf frankfurt-am-main hamburg munich paris vienna'.split(),
-    'es': 'alicante barcelona bilbao madrid seville valencia'.split(),
-    'pt': ['aveiro','lisbon','porto'], 'ja':list(JAPAN),
+    'de': 'berlin dresden dusseldorf frankfurt-am-main hamburg munich paris vienna bonn cologne essen graz kassel leipzig mannheim nurnberg offenbach-am-main potsdam stadtbergen stuttgart'.split(),
+    'es': 'alicante barcelona bilbao madrid seville valencia alcala-de-henares almeria burjassot cartagena castello-de-la-plana fuenlabrada getafe granada malaga pamplona reus valladolid zaragoza'.split(),
+    'pt': 'aveiro lisbon porto albufeira almada amadora braga cascais coimbra faro lagos matosinhos rio-tinto setubal tavira vila-nova-de-gaia'.split(), 'ja':list(JAPAN),
 }
 ISO_TO_KEY = {language(k): k for k in EDITIONS}
 PRIORITY = ('room', 'studio', 'apartment')
@@ -109,6 +109,10 @@ def targets(places):
         areas[r['city_filter']]['exam'] = r['id']
     for k,v in istat(places).items():
         areas[k]['istat'] = v
+    from calendar_dates.audit import read as calendar_data
+    for k,c in calendar_data()[1].items():
+        assert areas[k]['c']==c
+        areas[k]['leaseDates']=True
     for r in csvfile('lower-rent/by-area.csv'):
         data = areas[r['area_id']]
         data['lowerRent'] = typ([data.get('lowerRent',r['type']),r['type']])
@@ -149,7 +153,7 @@ def targets(places):
 
 def covers(areas):
     fields = {'minimum-stay':'minimum','rent-library':'u', 'term-budget':'u', 'exam-rent':'exam',
-              'italy-stays':'istat','rent-deposit':'deposit', 'lower-rent':'lowerRent', 'studio-or-room':'both',
+              'italy-stays':'istat','rent-deposit':'deposit', 'lower-rent':'lowerRent', 'lease-dates':'leaseDates', 'studio-or-room':'both',
               'campus-lines':'lines', 'semester-gaps':'gap', 'tokyo-lines':'rail',
               'rent-fit':'grant','erasmus-rent':'grant'}
     by_topic = {key:[k for k,r in areas.items() if field in r] for key,field in fields.items()}

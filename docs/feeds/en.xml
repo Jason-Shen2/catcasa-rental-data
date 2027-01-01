@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T04:13:00Z</updated>
+  <updated>2027-01-01T06:18:40Z</updated>
   <category term="Housing" />
+  <entry xml:lang="en">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/</id>
+    <title>Will a cheaper rental cover the full semester? | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/lease-dates/" />
+    <updated>2027-01-01T06:18:40Z</updated>
+    <published>2027-01-01T06:18:40Z</published>
+    <summary>Compare 70 rental areas in seven European countries. Test three spring 2027 start dates and see when a lower monthly rent comes with a date conflict.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Rental data" />
+  </entry>
   <entry xml:lang="en">
     <id>https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/</id>
     <title>Does your student room cover every night?</title>

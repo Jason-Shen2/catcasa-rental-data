@@ -4,6 +4,10 @@
 
 CatCasa publishes studies of asking rents, deposits and commuting options in seven European countries and Japan. The directory covers 206 search areas. Each study has its own date, eligibility rules and sample. One ad can describe a room in a building that has several ads.
 
+## Can a lower rent cover the whole semester?
+
+[Choose a spring 2027 move-in date](https://jason-shen2.github.io/catcasa-rental-data/lease-dates/) for 70 rental areas. For five months from 1 March, 13,783 starting listings passed the date checks and linked to a lower rent. In 3,508 cases the first alternative conflicted with the dates but a later option passed. The [counts and method](calendar_dates/README.md) describe a 1 January snapshot with partial updates since 26 December. Confirm current availability with the provider.
+
 ## How much rent fits within a room and board budget?
 
 [Change the figures](https://jason-shen2.github.io/catcasa-rental-data/room-board/) · [Four worked cases](docs/room-board/examples.csv) · [Assumptions and sources](room_board/README.md)

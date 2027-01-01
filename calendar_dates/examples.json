@@ -1,0 +1,62 @@
+{
+  "en": [
+    "munich",
+    "What a six-month minimum changes in Munich",
+    "For a 1 March start, {clear} of {size} Munich listings showed no conflict for five months. Extending the stay to six months brought in {six} more and lost none. Ask if you would owe the extra month even if your last class ends in July."
+  ],
+  "zh": [
+    "milan",
+    "米兰找房，第一条起租太晚还值得往下看吗？",
+    "3 月 1 日起住五个月，米兰有 {paired} 条挂牌通过日期检查且带低月租备选。{later} 条的第一条备选时间不合，后面的备选中却有匹配项。另有 {none} 条的所有备选都不合适。先问清是否肯按你的日期交房，再比较租金。"
+  ],
+  "zh-hant": [
+    "vienna",
+    "在維也納，多租一個月會多出選擇嗎？",
+    "3 月 1 日起住五個月，維也納 {size} 筆刊登資料中有 {late} 筆的起租日太晚。改成六個月，兩種租期都沒看到衝突的有 {both} 筆，只有六個月合適的則是 {six} 筆。若能晚一點搬入，可以再查 4 月的結果。"
+  ],
+  "it": [
+    "bologna",
+    "Bologna, quanto pesa il sesto mese?",
+    "Con ingresso il 1° marzo, {both} annunci bolognesi non indicavano conflitti per entrambe le durate. Altri {six} superavano la verifica solo per sei mesi e {five} solo per cinque. Se l’esame finale è a luglio, chiedi il prezzo per lasciare la camera il 1° agosto anziché il 1° settembre."
+  ],
+  "fr": [
+    "paris",
+    "À Paris, que vérifier avant de décaler son départ ?",
+    "Pour cinq mois à partir du 1er mars, {late} des {size} annonces parisiennes permettaient une entrée trop tardive. Prolonger la fin du séjour d’un mois n’ajoutait qu’une annonce compatible. Si vous arrivez en avril, changez d’abord la date d’entrée."
+  ],
+  "es": [
+    "barcelona",
+    "Barcelona y Barcellona aparecen por separado",
+    "Para cinco meses desde el 1 de marzo, {paired} anuncios del filtro Barcelona pasaban la verificación y ofrecían una renta inferior. En {later} casos la primera alternativa fallaba, pero alguna posterior encajaba. Consulta Barcellona aparte y comprueba la dirección antes de contar dos opciones distintas."
+  ],
+  "pt": [
+    "lisbon",
+    "Lisboa, quando vale a pena abrir outro anúncio?",
+    "Com entrada a 1 de março por cinco meses, {paired} anúncios em Lisboa passaram a verificação e tinham opções de renda inferior. A primeira servia em {first} casos. Noutros {later}, só uma ligação posterior mostrava datas compatíveis. Pergunte se a entrega das chaves coincide com o início do pagamento."
+  ],
+  "de": [
+    "berlin",
+    "Berlin, welche Angebote kommen erst im sechsten Monat hinzu?",
+    "Bei Einzug am 1. März zeigten {both} Berliner Inserate für beide Mietzeiten keinen Konflikt. Weitere {six} kamen erst ab sechs Monaten infrage. Wer im Juli abreist, sollte vorab klären, ob für August die volle Miete anfällt."
+  ],
+  "ja": [
+    "paris",
+    "パリで3月から借りるなら、次の候補も確認",
+    "3月1日から5か月間で日程に問題が見当たらず、家賃が安い候補のリンクもある掲載情報はパリで{paired}件。そのうち{later}件では最初の候補が合わず、2件目以降で日程が合いました。家賃と一緒に入居可能日も比べてください。"
+  ],
+  "nl": [
+    "bruxelles",
+    "Wat vertelt het filter Bruxelles over een semester?",
+    "Van de {size} advertenties voor Bruxelles vielen er {short} af door de minimumduur en daarna nog {late} door een te late start voor vijf maanden vanaf 1 maart. Bij slechts {clear} advertentie was geen conflict zichtbaar. Dat is te weinig om iets te zeggen over de Brusselse huurmarkt."
+  ],
+  "ko": [
+    "madrid",
+    "마드리드에서 입주일을 먼저 확인해야 하는 이유",
+    "3월 1일부터 5개월 동안 거주하는 조건으로 마드리드 매물 {size}건을 살펴봤습니다. 최소 계약 기간을 충족해도 입주 가능일이 늦은 매물이 {late}건이었습니다. 입국일을 조정할 수 있다면 4월 1일 입주 조건도 비교해 보세요."
+  ],
+  "id": [
+    "porto",
+    "Apakah tawaran pertama di Porto cocok untuk lima bulan?",
+    "Untuk masa sewa lima bulan mulai 1 Maret, ada {paired} iklan di Porto yang lolos pemeriksaan tanggal dan punya pilihan lebih murah. Tautan pertama cocok pada {first} iklan. Pada {later} iklan, baru tautan berikutnya yang sesuai. Tanyakan tanggal serah terima kunci sebelum memilih."
+  ]
+}

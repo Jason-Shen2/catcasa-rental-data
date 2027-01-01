@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T04:13:00Z</updated>
+  <updated>2027-01-01T06:18:40Z</updated>
   <category term="住房" />
+  <entry xml:lang="zh-Hans">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/zh/</id>
+    <title>便宜的房子，能住满一学期吗？ | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/lease-dates/zh/" />
+    <updated>2027-01-01T06:18:40Z</updated>
+    <published>2027-01-01T06:18:40Z</published>
+    <summary>查欧洲七国 70 个租房地区。选一个 2027 年春季的入住日，看看月租更低的备选在哪些日期会有冲突。</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="租金数据" />
+  </entry>
   <entry xml:lang="zh-Hans">
     <id>https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/zh/</id>
     <title>宿舍住到哪一天？算算交换期间有几晚要另找住处</title>

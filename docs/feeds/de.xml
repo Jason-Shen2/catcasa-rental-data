@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T04:13:00Z</updated>
+  <updated>2027-01-01T06:18:40Z</updated>
   <category term="Wohnen" />
+  <entry xml:lang="de">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/de/</id>
+    <title>Gilt die günstigere Miete für das ganze Semester? | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/lease-dates/de/" />
+    <updated>2027-01-01T06:18:40Z</updated>
+    <published>2027-01-01T06:18:40Z</published>
+    <summary>Vergleiche 70 Gebiete in sieben europäischen Ländern. Prüfe für drei Einzugstermine im Frühjahr 2027, wann ein günstigeres Angebot die gesamte Mietzeit abdeckt.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Mietdaten" />
+  </entry>
   <entry xml:lang="de">
     <id>https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/de/</id>
     <title>Reicht der Wohnheimvertrag für den ganzen Aufenthalt?</title>

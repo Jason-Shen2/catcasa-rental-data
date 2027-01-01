@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T03:20:00Z</updated>
+  <updated>2027-01-01T06:18:40Z</updated>
   <category term="주거" />
+  <entry xml:lang="ko">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/ko/</id>
+    <title>월세가 더 싼 집에서 학기 말까지 살 수 있을까? | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/lease-dates/ko/" />
+    <updated>2027-01-01T06:18:40Z</updated>
+    <published>2027-01-01T06:18:40Z</published>
+    <summary>유럽 7개국 70개 지역의 임대 조건을 비교하세요. 2027년 봄 입주일 세 가지 중 하나를 골라 월세가 낮은 매물의 계약 기간이 맞는지 확인할 수 있습니다.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="임대료 자료" />
+  </entry>
   <entry xml:lang="ko">
     <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/ko/</id>
     <title>계약 만료일이 시험보다 빠르다면? 추가 숙박비 계산기</title>

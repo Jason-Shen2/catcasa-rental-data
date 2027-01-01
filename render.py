@@ -909,11 +909,15 @@ if __name__ == "__main__":
     from room_board.attach import attach as attach_board
     build_board()
     board_pages = attach_board()
+    from calendar_dates.build import build as build_lease_dates
+    from calendar_dates.attach import attach as attach_lease_dates
+    build_lease_dates()
+    lease_dates = attach_lease_dates()
     from subscriptions.atom import publish as publish_feeds
     from research_index.build import attach as attach_directory
     publish_feeds()
     attach_directory()
     from revisions.sitemap import apply as apply_reviewed_dates
     apply_reviewed_dates()
-    total = len(PAGES) + len(deposits.PROFILES) + len(comparison_pages) + len(library_pages) + len(date_pages) + len(length_pages) + len(first_pay) + len(room_messages) + len(fr_activities) + len(japanese_lesson) + len(japan_studies) + len(campus_rents) + len(new_lessons) + len(listening_lesson) + len(comparisons) + len(board_pages)
+    total = len(PAGES) + len(deposits.PROFILES) + len(comparison_pages) + len(library_pages) + len(date_pages) + len(length_pages) + len(first_pay) + len(room_messages) + len(fr_activities) + len(japanese_lesson) + len(japan_studies) + len(campus_rents) + len(new_lessons) + len(listening_lesson) + len(comparisons) + len(board_pages) + len(lease_dates)
     print(f"Wrote {total} HTML pages and sitemap.xml.")

@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T04:13:00Z</updated>
+  <updated>2027-01-01T06:18:40Z</updated>
   <category term="Wonen" />
+  <entry xml:lang="nl">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/nl/</id>
+    <title>Past de goedkopere huur bij je hele semester? | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/lease-dates/nl/" />
+    <updated>2027-01-01T06:18:40Z</updated>
+    <published>2027-01-01T06:18:40Z</published>
+    <summary>Vergelijk 70 gebieden in zeven Europese landen. Probeer drie begindata in het voorjaar van 2027 en kijk of een lagere maandhuur ook de hele periode dekt.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Huurprijzen" />
+  </entry>
   <entry xml:lang="nl">
     <id>https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/nl/</id>
     <title>Heb je elke nacht een slaapplaats?</title>

@@ -199,7 +199,7 @@ async function test(tag) {
   stats.questions=stats.questions.size;
   assert.equal(stats.positions,12*208);
   assert.equal(stats.presetMessages,4*144);
-  assert.equal(stats.guideURLs,854);
+  assert.equal(stats.guideURLs,892);
   assert.equal(stats.questions,144);
   console.log(JSON.stringify(stats,null,2));
 })().catch(err=>{console.error(err);process.exitCode=1;});

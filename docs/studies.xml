@@ -5,7 +5,103 @@
 <link href="https://jason-shen2.github.io/catcasa-rental-data/studies.xml" rel="self" type="application/atom+xml"/>
 <link href="https://jason-shen2.github.io/catcasa-rental-data/" rel="alternate" type="text/html"/>
 <author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
-<updated>2027-01-01T04:13:00Z</updated>
+<updated>2027-01-01T06:18:40Z</updated>
+<entry xml:lang="en">
+<id>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/</id>
+<title>Will a cheaper rental cover the full semester? | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/lease-dates/"/>
+<updated>2027-01-01T06:18:40Z</updated>
+<published>2027-01-01T06:18:40Z</published>
+<summary>Compare 70 rental areas in seven European countries. Test three spring 2027 start dates and see when a lower monthly rent comes with a date conflict.</summary>
+</entry>
+<entry xml:lang="zh-Hans">
+<id>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/zh/</id>
+<title>便宜的房子，能住满一学期吗？ | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/lease-dates/zh/"/>
+<updated>2027-01-01T06:18:40Z</updated>
+<published>2027-01-01T06:18:40Z</published>
+<summary>查欧洲七国 70 个租房地区。选一个 2027 年春季的入住日，看看月租更低的备选在哪些日期会有冲突。</summary>
+</entry>
+<entry xml:lang="zh-Hant">
+<id>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/zh-hant/</id>
+<title>比較便宜的房子，能住滿一學期嗎？ | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/lease-dates/zh-hant/"/>
+<updated>2027-01-01T06:18:40Z</updated>
+<published>2027-01-01T06:18:40Z</published>
+<summary>查詢歐洲七國 70 個租屋地區。選擇 2027 年春季的入住日，看看月租較低的房源是否符合你的租期。</summary>
+</entry>
+<entry xml:lang="it">
+<id>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/it/</id>
+<title>L’affitto più basso copre tutto il semestre? | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/lease-dates/it/"/>
+<updated>2027-01-01T06:18:40Z</updated>
+<published>2027-01-01T06:18:40Z</published>
+<summary>Confronta 70 zone in sette paesi europei. Scegli fra tre date di ingresso nella primavera 2027 e verifica quando un annuncio più economico presenta un problema di date.</summary>
+</entry>
+<entry xml:lang="fr">
+<id>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/fr/</id>
+<title>Le logement moins cher couvre-t-il tout le semestre ? | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/lease-dates/fr/"/>
+<updated>2027-01-01T06:18:40Z</updated>
+<published>2027-01-01T06:18:40Z</published>
+<summary>Comparez 70 secteurs dans sept pays d’Europe. Testez trois dates d’entrée au printemps 2027 pour repérer les loyers plus bas qui ne couvrent pas tout le séjour.</summary>
+</entry>
+<entry xml:lang="es">
+<id>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/es/</id>
+<title>¿El alquiler más barato cubre todo el semestre? | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/lease-dates/es/"/>
+<updated>2027-01-01T06:18:40Z</updated>
+<published>2027-01-01T06:18:40Z</published>
+<summary>Compara 70 zonas de siete países europeos. Prueba tres fechas de entrada en la primavera de 2027 y comprueba si las opciones con menor renta mensual encajan con tu estancia.</summary>
+</entry>
+<entry xml:lang="pt-PT">
+<id>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/pt/</id>
+<title>A renda mais baixa cobre o semestre inteiro? | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/lease-dates/pt/"/>
+<updated>2027-01-01T06:18:40Z</updated>
+<published>2027-01-01T06:18:40Z</published>
+<summary>Compare 70 zonas de sete países europeus. Experimente três datas de entrada na primavera de 2027 e veja se as opções com renda mais baixa permitem ficar até ao fim.</summary>
+</entry>
+<entry xml:lang="de">
+<id>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/de/</id>
+<title>Gilt die günstigere Miete für das ganze Semester? | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/lease-dates/de/"/>
+<updated>2027-01-01T06:18:40Z</updated>
+<published>2027-01-01T06:18:40Z</published>
+<summary>Vergleiche 70 Gebiete in sieben europäischen Ländern. Prüfe für drei Einzugstermine im Frühjahr 2027, wann ein günstigeres Angebot die gesamte Mietzeit abdeckt.</summary>
+</entry>
+<entry xml:lang="nl">
+<id>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/nl/</id>
+<title>Past de goedkopere huur bij je hele semester? | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/lease-dates/nl/"/>
+<updated>2027-01-01T06:18:40Z</updated>
+<published>2027-01-01T06:18:40Z</published>
+<summary>Vergelijk 70 gebieden in zeven Europese landen. Probeer drie begindata in het voorjaar van 2027 en kijk of een lagere maandhuur ook de hele periode dekt.</summary>
+</entry>
+<entry xml:lang="ja">
+<id>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/ja/</id>
+<title>家賃が安い部屋に学期末まで住める？ | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/lease-dates/ja/"/>
+<updated>2027-01-01T06:18:40Z</updated>
+<published>2027-01-01T06:18:40Z</published>
+<summary>欧州7か国の70エリアを比較。2027年春の入居日を3通りから選び、家賃が安い候補で希望の期間を通して住めるか、掲載条件を確かめられます。</summary>
+</entry>
+<entry xml:lang="ko">
+<id>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/ko/</id>
+<title>월세가 더 싼 집에서 학기 말까지 살 수 있을까? | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/lease-dates/ko/"/>
+<updated>2027-01-01T06:18:40Z</updated>
+<published>2027-01-01T06:18:40Z</published>
+<summary>유럽 7개국 70개 지역의 임대 조건을 비교하세요. 2027년 봄 입주일 세 가지 중 하나를 골라 월세가 낮은 매물의 계약 기간이 맞는지 확인할 수 있습니다.</summary>
+</entry>
+<entry xml:lang="id">
+<id>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/id/</id>
+<title>Bisakah menyewa tempat yang lebih murah hingga akhir semester? | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/lease-dates/id/"/>
+<updated>2027-01-01T06:18:40Z</updated>
+<published>2027-01-01T06:18:40Z</published>
+<summary>Bandingkan 70 wilayah di tujuh negara Eropa. Pilih satu dari tiga tanggal masuk pada musim semi 2027 dan cek apakah pilihan dengan sewa bulanan lebih rendah cocok untuk seluruh masa tinggal.</summary>
+</entry>
 <entry xml:lang="en">
 <id>https://jason-shen2.github.io/catcasa-rental-data/room-board/</id>
 <title>Room and board vs off-campus rent calculator | CatCasa</title>

@@ -30,11 +30,11 @@ const meta=JSON.parse(el('meta').textContent)
 const links=new Set(),examples=new Map()
 const stats={areas:option('city').length-1,languages:option('lang').length-1,rows:rows.length}
 const canonical=u=>new URL(u,site).href.split(/[?#]/)[0]
-assert.deepEqual(stats,{areas:208,languages:12,rows:74})
+assert.deepEqual(stats,{areas:208,languages:12,rows:75})
 assert.equal(el('filters').hidden,true)
-assert.equal(show().length,74)
+assert.equal(show().length,75)
 assert.equal(all(el('list'),'li[data-kind=film] [data-code]').length,24)
-assert.equal(all(el('list'),'li[data-kind=tool] [data-code]').length,182)
+assert.equal(all(el('list'),'li[data-kind=tool] [data-code]').length,194)
 const plannedGaps=all(el('list'),'li[data-topic="semester-gaps"]')
 assert.equal(plannedGaps.length,1)
 assert.deepEqual(plannedGaps[0].dataset.cities.split(' ').sort(),['bruxelles','dresden','leuven','lille','lisbon','madrid','munich','padua','vienna'])
@@ -43,6 +43,10 @@ const residence=rows.filter(n=>key(n)==='room-board')
 assert.equal(residence.length,1)
 assert.deepEqual(residence[0].dataset.cities.split(' ').sort(),['tokyo','valencia'])
 assert.equal(residence[0].dataset.langs.split(' ').length,9)
+const leaseDates=rows.filter(n=>key(n)==='lease-dates')
+assert.equal(leaseDates.length,1)
+assert.equal(leaseDates[0].dataset.cities.split(' ').length,70)
+assert.equal(leaseDates[0].dataset.langs.split(' ').length,12)
 const pairedRows=rows.filter(n=>key(n)==='lower-rent')
 assert.equal(pairedRows.length,1)
 assert.equal(pairedRows[0].dataset.cities.split(' ').length,67)
@@ -154,6 +158,7 @@ for(const tag of languages){
           case 'minimum-stay':assert.equal(u.hash,'#compare/'+area+'.'+r.minimum);break
           case 'exam-rent': assert.equal(u.hash.slice(1),r.exam);break
           case 'room-board':assert.equal(u.hash,'#'+area);break
+          case 'lease-dates':assert.equal(u.hash,'#'+area+'/3/5');break
           case 'lower-rent':assert.equal(u.hash,'#'+area+'-'+r.lowerRent);break
           case 'rent-deposit':assert.equal(q.get('area'),area);assert.equal(q.get('unit'),r.deposit);break
           case 'italy-stays':assert.equal(q.get('a'),r.istat);assert.notEqual(q.get('b'),r.istat);break
@@ -178,7 +183,7 @@ for(const tag of languages){
   }
 }
 stats.empty=empty;stats.combos=combos;stats.selected=chosen;stats.scenarios=variants;stats.routes=links.size
-if(!process.argv.includes('--fast'))assert.equal(links.size,854)
+if(!process.argv.includes('--fast'))assert.equal(links.size,892)
 for(const [hash,area,tag] of [['#studies/sao-joao-da-madeira/zh-hant','sao-joao-da-madeira','zh-hant'],
  ['#studies/bruxelles/fr','bruxelles','fr'],['#studies/all/ja','','ja'],
  ['#studies/tokyo/all','tokyo',''],['#studies/constructor/toString','',''],
@@ -214,7 +219,7 @@ assert.equal(show().length,0)
 assert.equal(el('share').hidden,true)
 assert.doesNotMatch(w.location.href+el('url').value,/private|unknown/)
 el('clear').click()
-assert.equal(show().length,74)
+assert.equal(show().length,75)
 assert.equal(w.document.activeElement,el('city'))
 for (const query of ['payroll','首薪','umzug','gaji','월급']) {
   active('keywords',query,'input')
@@ -311,6 +316,10 @@ if(!process.argv.includes('--directory-only')) {
        assert.equal(get('check').parentElement.hidden,false)
      }
      if (kind==='room-board'){check('scenario',area);assert.ok(get(area).tagName==='ARTICLE')}
+     if (kind==='lease-dates') {
+       check('where',area);check('start','3');check('months','5')
+       assert.ok(get('guide').href.endsWith('/'+area))
+     }
      if (kind==='lower-rent') {check('select-area',url.hash.slice(1));assert.ok(get(url.hash.slice(1)).classList.contains('area-row'))}
      if (kind==='rent-library')check('area-select',area)
      if (kind==='rent-deposit'||kind==='erasmus-rent'){
@@ -327,7 +336,7 @@ if(!process.argv.includes('--directory-only')) {
    } finally {doc.close()}
  }
  stats.activated=verified
- if(!process.argv.includes('--fast'))assert.equal(verified,159)
+ if(!process.argv.includes('--fast'))assert.equal(verified,171)
 }
 assert.deepEqual(errors,[])
 console.log(JSON.stringify(stats,null,2))

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://jason-shen2.github.io/catcasa-rental-data/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/</loc></url>
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/methods.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/explore.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/workbook.html</loc><lastmod>2026-12-19</lastmod></url>
@@ -181,9 +181,9 @@
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/room-message/zh-hant/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/room-message/it/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/room-message/fr/</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://jason-shen2.github.io/catcasa-rental-data/room-message/es/</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://jason-shen2.github.io/catcasa-rental-data/room-message/pt/</loc><lastmod>2027-01-01</lastmod></url>
-<url><loc>https://jason-shen2.github.io/catcasa-rental-data/room-message/de/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/room-message/es/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/room-message/pt/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/room-message/de/</loc></url>
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/room-message/ja/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/room-message/nl/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/room-message/ko/</loc><lastmod>2027-01-01</lastmod></url>
@@ -247,4 +247,16 @@
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/room-board/de/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/room-board/nl/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/room-board/ja/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/zh/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/zh-hant/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/it/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/fr/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/es/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/pt/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/de/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/nl/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/ja/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/ko/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/id/</loc></url>
 </urlset>
