@@ -6,7 +6,7 @@ Select a place and open an example. For instance, choose Madrid, then open the d
 
 The collection spans 208 search areas in eight countries. The rent table has 194 areas, the deposit study has 78, and the exam tool has 24 academic calendars. Some locations have only a few resources. Each home type and area keeps its own sample key.
 
-* The [room access planner](../semester_gaps/README.md) opens a case for Leuven, Dresden, Brussels or Munich. A missed key appointment can leave you paying for both your room and another bed.
+* The [room access planner](../semester_gaps/README.md) opens a case for Leuven, Dresden, Brussels, Munich, Lille, Vienna, Lisbon, Madrid or Padua. A missed key appointment can leave you paying for both your room and another bed.
 * The [student worksheet](../semester_lab/README.md) opens a specific exercise in nine search areas. Madrid and Barcelona share a comparison. The Brussels entry uses the local directory key `bruxelles`.
 * [Rooms near campus](../campus_rooms/README.md) opens at one of 19 reference points for 23 named search areas. Choose a different campus or cap in the tool. The two distance bands can cross city boundaries.
 * [Monthly rent in Japan](../japan_rent/README.md) opens with the selected area. The amounts are examples for you to edit. The directory has 12 interface languages and the Japan card links directly to its 18 translations.

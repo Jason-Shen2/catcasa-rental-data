@@ -460,11 +460,11 @@ def home():
 <p class="rd-note">Based on 32,506 long-term ads in 194 search areas on 26 December 2026. Currency conversions use European Central Bank reference rates from 24 December. Allow separately for bills, fees and deposits.</p>
 </section>
 <section class="block" id="semester-gaps">
-<p class="kicker"><strong>Belgium and Germany</strong><time datetime="2027-01-01">1 Jan 2027 · UTC</time></p>
+<p class="kicker"><strong>Exchange stays in nine cities</strong><time datetime="2027-01-01">1 Jan 2027 · UTC</time></p>
 <h2><a href="semester-gaps/">Will you have your room keys when you need them?</a></h2>
 <p>For a Stuvo contract starting on Friday 5 February 2027 in Leuven, an arrival on 1 February can mean four nights elsewhere. Miss both Friday key slots and wait until Monday, and that becomes seven nights under the same contract.</p>
-<p><a href="semester-gaps/#plan">Check dates and costs →</a> · <a hreflang="fr" lang="fr" href="semester-gaps/fr/">Mes nuits à prévoir →</a> · <a hreflang="de" lang="de" href="semester-gaps/de/">Einzug und Auszug prüfen →</a> · <a hreflang="zh-Hans" lang="zh-Hans" href="semester-gaps/zh/">交换生住宿日期核对 →</a> · <a hreflang="nl" lang="nl" href="semester-gaps/nl/#leuven-friday">Sleutel afhalen in Leuven →</a></p>
-<p class="rd-note">Eight examples in Brussels, Leuven, Munich and Dresden compare key collection, checkout and exam dates. Travel dates and temporary rates are illustrative. Eligibility varies by provider.</p>
+<p><a href="semester-gaps/#plan">Check dates and costs →</a> · <a hreflang="fr" lang="fr" href="semester-gaps/fr/#lille-welcome">Arrivée à Lille →</a> · <a hreflang="de" lang="de" href="semester-gaps/de/#vienna-presemester">Früher nach Wien →</a> · <a hreflang="zh-Hans" lang="zh-Hans" href="semester-gaps/zh/#lille-welcome">里尔交换住宿日期 →</a> · <a hreflang="nl" lang="nl" href="semester-gaps/nl/#leuven-friday">Sleutel afhalen in Leuven →</a></p>
+<p class="rd-note">Compare an early handover in <a href="semester-gaps/#lille-welcome">Lille</a> with two arrival deadlines at <a href="semester-gaps/#vienna-kickoff">WU Vienna</a>. The 14 examples include temporary stays on both sides of a rental in Lisbon. Travel dates and temporary rates are illustrative. Eligibility varies by provider.</p>
 </section>
 <section class="block" id="tokyo-lines">
 <p class="kicker"><strong>Tokyo</strong><time datetime="2026-12-27">27 Dec 2026 · UTC</time></p>

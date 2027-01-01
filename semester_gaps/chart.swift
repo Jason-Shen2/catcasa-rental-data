@@ -97,7 +97,7 @@ struct Canvas {
 let folder = URL(fileURLWithPath: CommandLine.arguments[1])
 let source = try String(contentsOf:folder.appendingPathComponent("semester-dates.csv"), encoding:.utf8)
 let rows = source.split(separator:"\n").dropFirst().map { $0.split(separator:",",omittingEmptySubsequences:false).map(String.init) }
-precondition(rows.count == 8)
+precondition(rows.count == 14 && Set(rows.map { $0[0] }).count == rows.count)
 let row = rows[0]
 precondition(row[0] == "brussels-june" && row[5]=="2027-06-25" && row[3]=="2027-06-26" && row[6]=="published")
 precondition(row[7]=="153" && row[8]=="152" && row[10]=="1" && row[11]=="1")

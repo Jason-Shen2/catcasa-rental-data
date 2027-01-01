@@ -26,7 +26,31 @@
   const range = (a,b) => stamp(a)+' → '+stamp(b)
   const current = () => config.cases.find(s=>s.id===el('school').value)
   const defaults = s => [...s.dates,String(config.night),String(config.fee)]
-  function render() {
+  // Compare a different key date while keeping the original departure and any final stay.
+  const offer=el('early-offer')
+  const iso=n=>new Date(n*ms).toISOString().slice(0,10)
+  function preview(a,c,rate,fee,early,total) {
+    const proposed=el('proposed'),premium=el('premium')
+    proposed.min=iso(a)
+    proposed.max=iso(c-1)
+    const first=day(proposed.value)
+    const extra=cost(premium.value)
+    const invalidDate=!(a<=first&&first<c),invalidMoney=!Number.isFinite(extra)
+    proposed.setAttribute('aria-invalid',String(invalidDate))
+    premium.setAttribute('aria-invalid',String(invalidMoney))
+    const invalid=invalidDate||invalidMoney
+    el('quote-error').hidden=!invalid
+    el('quote-result').hidden=invalid
+    if(invalid)return
+    const saved=(early-(first-a))*rate+(first===a ? fee : 0)
+    const remaining=total-saved
+    el('remaining').textContent=money(remaining)
+    el('break-even').textContent=money(saved)
+    el('final-cost').textContent=money(remaining+extra)
+    el('difference-label').textContent=extra<saved ? texts.less : extra>saved ? texts.more : texts.equal
+    el('difference').textContent=money(Math.abs(saved-extra))
+  }
+  function render(align=false) {
     const study = current()
     const base = defaults(study)
     const data = ids.map(key=>el(key).value)
@@ -43,12 +67,26 @@
     el('outcome').hidden=errors.some(Boolean)
     el('error').hidden=!el('outcome').hidden
     el('print').disabled=el('outcome').hidden
+    if (offer) {
+      if (el('outcome').hidden) offer.hidden=true
+      el('city-line').hidden=false
+      el('city-name').textContent=study.market.name
+      el('city-href').href=study.market.href
+      el('city-href').hreflang=study.market.lang
+    }
     if (el('outcome').hidden) return
     const early=Math.max(0,Math.min(b,c)-a)
     const late=Math.max(0,b-Math.max(a,d))
     const all=b-a, covered=all-early-late
     const gaps=early+late, bookings=Number(early>0)+Number(late>0)
     const total=gaps*rate+bookings*fee
+    if (offer) offer.hidden=!(early && covered)
+    if (offer && !offer.hidden) {
+      const proposed=el('proposed')
+      // Keep a manually entered quote stable on price edits.
+      if (align && !(a<=day(proposed.value)&&day(proposed.value)<c)) proposed.value=iso(a)
+      preview(a,c,rate,fee,early,total)
+    }
     for (const [key,v] of Object.entries({all,early,covered,late,gaps})) el(key).textContent=v
     el('price').textContent=money(total)
     el('bill').textContent=gaps+' × '+money(rate)+' + '+bookings+' × '+money(fee)
@@ -65,7 +103,11 @@
     el('school').value=study.id
     const vals=defaults(study)
     ids.forEach((key,i)=>{el(key).value=vals[i]})
-    render()
+    if (offer) {
+      el('proposed').value=study.earlier
+      el('premium').value='0'
+    }
+    render(true)
     document.querySelectorAll('nav a[hreflang]').forEach(a=>{a.hash=study.id})
   }
   function use(study) {
@@ -74,7 +116,8 @@
   }
   const initial = () => config.cases.find(s=>s.id===location.hash.slice(1))
   select(initial()||config.cases[0])
-  ids.forEach(key=>el(key).addEventListener('input',render))
+  ids.forEach(key=>el(key).addEventListener('input',()=>render(stamps.includes(key))))
+  if (offer) for (const id of ['proposed','premium']) el(id).addEventListener('input',()=>render())
   el('reset').addEventListener('click',()=>select(current()))
   el('school').addEventListener('change',()=>use(current()))
   el('print').addEventListener('click',()=>window.print())

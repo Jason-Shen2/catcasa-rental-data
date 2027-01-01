@@ -123,6 +123,11 @@ def targets(places):
     areas['bruxelles']['gap'] = 'brussels-june'
     areas['leuven']['gap'] = 'leuven-friday'
     areas['dresden']['gap'] = 'dresden-two-stays'
+    areas['lille']['gap'] = 'lille-welcome'
+    areas['vienna']['gap'] = 'vienna-kickoff'
+    areas['madrid']['gap'] = 'madrid-spring'
+    areas['lisbon']['gap'] = 'lisbon-assessment'
+    areas['padua']['gap'] = 'padua-welcome'
     areas['tokyo']['rail'] = True
     # The sending institution is an example. Never link to a domestic Erasmus+ trip.
     valid = {(r['area_id'],r['type'],r['profile']) for r in csvfile('erasmus-rent/comparisons.csv')}

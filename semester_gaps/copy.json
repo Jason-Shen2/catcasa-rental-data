@@ -1,17 +1,17 @@
 {
   "title": [
-    "Student housing dates in Leuven, Brussels, Munich and Dresden | CatCasa",
-    "Logement étudiant à Louvain, Bruxelles, Munich et Dresde | CatCasa",
-    "Wohnheim und Prüfungen in Löwen, Brüssel, München und Dresden | CatCasa",
-    "鲁汶、布鲁塞尔、慕尼黑与德累斯顿交换生住宿日期计算器 | CatCasa",
-    "Kot en examens in Leuven, Brussel, München en Dresden | CatCasa"
+    "Student housing dates and early check-in costs in Europe | CatCasa",
+    "Logement étudiant en Europe · coût d’une arrivée anticipée | CatCasa",
+    "Studium in Europa · Einzug und Kosten vor Semesterstart | CatCasa",
+    "欧洲交换生租房日期计算器 · 提前入住和临时住宿费用 | CatCasa",
+    "Studentenkamer in Europa · wat kost vroeger aankomen? | CatCasa"
   ],
   "summary": [
-    "When do you need a second room? Compare Friday and Monday key collection in Leuven, then check your own stay against university dates in Belgium and Germany.",
-    "Combien de nuits réserver en plus ? Comparez deux dates de remise des clés à Louvain et calculez les nuits à prévoir en Belgique ou en Allemagne.",
-    "Wie viele Nächte musst du zusätzlich buchen? Vergleiche zwei Schlüsseltermine in Leuven und prüfe deine eigenen Reisedaten für Belgien und Deutschland.",
-    "鲁汶周五取钥匙和下周一取相差几晚？用比利时和德国四城八个案例，对照迎新、考试与退房日期，计算要另找住处的晚数和临时住宿费用。",
-    "Wanneer krijg je de sleutel van je kot? Tel de nachten vóór en na je huurperiode. Vergelijk twee afhaalmomenten in Leuven en je eigen reisdata."
+    "Arriving before your room is ready? Compare temporary stays with an early check-in quote in 14 examples, including Lille, Vienna, Padua, Madrid and Lisbon.",
+    "Votre chambre sera-t-elle libre à temps ? Comparez les nuits à réserver et le prix d’une entrée anticipée à Lille, Vienne, Padoue, Madrid ou Lisbonne.",
+    "Wie viel kostet ein früherer Einzug im Vergleich zur Zwischenunterkunft? Rechne mit 14 Beispielen aus neun Städten, etwa Wien, München oder Dresden.",
+    "里尔迎新比上课早一周，维也纳两种报到安排相差 18 天。用九城 14 个算例核对租期、计租和拿钥匙的日期，比较提前入住与另订临时住宿的花费。",
+    "Een kot dat pas na de onthaaldagen vrijkomt? Vergelijk 14 voorbeelden in negen steden, waaronder Leuven, Brussel en Rijsel. Reken met je eigen huurdata."
   ],
   "short": [
     "Exchange housing planner",
@@ -63,11 +63,11 @@
     "Bekijk de bronnen"
   ],
   "period": [
-    "Belgium & Germany · 2026/27",
-    "Belgique et Allemagne · 2026/27",
-    "Belgien und Deutschland · 2026/27",
-    "比利时和德国 · 2026/27",
-    "België en Duitsland · 2026/27"
+    "9 cities in Europe · 2026/27",
+    "9 villes d’Europe · 2026/27",
+    "9 Städte in Europa · 2026/27",
+    "欧洲九城 · 2026/27",
+    "9 Europese steden · 2026/27"
   ],
   "dates": [
     "Your dates",
@@ -322,11 +322,11 @@
     "Hier vind je huurgidsen voor langere verblijven. De links geven geen zekerheid over een vrije kamer voor losse nachten."
   ],
   "cases": [
-    "Eight stays to check",
-    "Huit séjours à vérifier",
-    "Acht Beispiele zum Nachrechnen",
-    "四座城市的八种住宿安排",
-    "Acht situaties om na te rekenen"
+    "14 stays in nine cities",
+    "14 séjours dans neuf villes",
+    "14 Beispiele aus neun Städten",
+    "九城 14 种住宿安排",
+    "14 voorbeelden in negen steden"
   ],
   "download": [
     "Download dates and assumptions (CSV)",
@@ -406,11 +406,11 @@
     "Wanneer kan ik echt op kot?"
   ],
   "teaser": [
-    "In Leuven a Friday key appointment can save three hotel nights, even with exactly the same rent. In Dresden, leave room for both welcome week and exams. Select a case to see the assumptions.",
-    "À Louvain, récupérer les clés le vendredi peut éviter trois nuits d’hôtel à loyer égal. À Dresde, prévoyez la semaine d’accueil et les examens. Chaque lien mène aux hypothèses du calcul.",
-    "In Leuven kann die Schlüsselübergabe am Freitag bei gleicher Miete drei Hotelnächte sparen. In Dresden zählen die Begrüßungswoche und die Prüfungen. Wähle ein Beispiel für die Annahmen.",
-    "同一间鲁汶宿舍，周五取到钥匙就能少订三晚临时住处。德累斯顿的例子则要同时算迎新和考试。点开各例可核对假设与校方资料。",
-    "Wie in Leuven op vrijdag de sleutel afhaalt, kan voor dezelfde huur drie hotelnachten uitsparen. Tel in Dresden ook de onthaalweek en de examens mee. Klik door voor de aannames."
+    "Leave Leuven without the Friday keys and you may need three more nights. In Lille, rent could start a week before classes. Pick a row to see what is fixed and what to check with the landlord.",
+    "À Louvain, manquer la remise des clés du vendredi peut ajouter trois nuits ailleurs. À Lille, le loyer peut commencer une semaine avant les cours. Chaque ligne distingue les dates publiées des hypothèses.",
+    "Wer in Leuven am Freitag keinen Schlüssel bekommt, braucht womöglich drei weitere Nächte. In Lille könnte die Miete schon eine Woche vor den Kursen beginnen. Wähle eine Zeile und prüfe die Annahmen.",
+    "鲁汶错过周五取钥匙可能要多住 3 晚。里尔的例子里，房租从开课前一周就开始算。点开每一行，查看哪些日期有校方依据，哪些需要问房东。",
+    "Mis je in Leuven de sleuteloverdracht op vrijdag, dan heb je misschien drie nachten extra nodig. In Rijsel kan de huur al een week vóór de lessen starten. Elke rij toont de bron en de aannames."
   ],
   "access": [
     "First night with keys",
@@ -446,5 +446,96 @@
     "Weitere Hochschultermine prüfen",
     "其他学校的考试日期",
     "Bekijk andere academische kalenders"
+  ],
+  "bring": [
+    "Would earlier keys cost less?",
+    "Et si je récupère les clés plus tôt ?",
+    "Lohnt sich ein früherer Einzug?",
+    "提前拿钥匙会省钱吗？",
+    "Is vroeger intrekken goedkoper?"
+  ],
+  "proposed": [
+    "Earlier move-in date",
+    "Entrée anticipée",
+    "Früherer Einzug",
+    "拟提前到哪天入住",
+    "Vroegere intrekdatum"
+  ],
+  "premium": [
+    "Full extra charge (€)",
+    "Supplément total (€)",
+    "Gesamter Aufpreis (€)",
+    "提前入住总加价（欧元）",
+    "Totale meerprijs (€)"
+  ],
+  "quoteHint": [
+    "Try a date between arrival and the current first night. Include all extra rent and fees once. Keep any refundable deposit separate.",
+    "Choisissez une date entre l’arrivée et la première nuit prévue dans la chambre. Indiquez le supplément de loyer et les frais en une fois, hors dépôt remboursable.",
+    "Wähle einen Tag ab der Anreise und vor dem bisherigen Einzug. Trage alle zusätzlichen Mietkosten und Gebühren zusammen ein. Lass die rückzahlbare Kaution weg.",
+    "选抵达日或之后、原入住日之前的一天。加价请填新增房租与手续费合计，另计可退押金。",
+    "Kies je aankomstdag of een latere datum vóór de huidige intrekdatum. Tel extra huur en kosten samen. Laat de terugbetaalbare waarborg apart."
+  ],
+  "quoteBad": [
+    "Check the earlier date and enter a charge from €0 to €9,999.99 with up to two decimals.",
+    "Vérifiez la date et indiquez un supplément de 0 à 9 999,99 € avec deux décimales au maximum.",
+    "Prüfe das Datum und gib 0 bis 9.999,99 € mit höchstens zwei Nachkommastellen ein.",
+    "请检查拟入住日期。加价范围为 0 至 9,999.99 欧元，最多两位小数。",
+    "Controleer de datum en vul € 0 tot € 9.999,99 in met maximaal twee decimalen."
+  ],
+  "remain": [
+    "Temporary accommodation still needed",
+    "Hébergement restant",
+    "Verbleibende Zwischenmiete",
+    "仍需另付临时住宿",
+    "Resterend tijdelijk verblijf"
+  ],
+  "cutoff": [
+    "Break-even extra charge",
+    "Supplément à coût égal",
+    "Aufpreis bei gleichen Kosten",
+    "两种方案花费相同的加价",
+    "Meerprijs bij gelijke kosten"
+  ],
+  "totalOffer": [
+    "Temporary stays plus extra charge",
+    "Hébergement et supplément",
+    "Zwischenunterkunft plus Aufpreis",
+    "剩余临时住宿加上加价",
+    "Tijdelijk verblijf plus meerprijs"
+  ],
+  "less": [
+    "Less to pay",
+    "Économie",
+    "Ersparnis",
+    "少付",
+    "Besparing"
+  ],
+  "more": [
+    "More to pay",
+    "Surcoût",
+    "Mehrkosten",
+    "多付",
+    "Meerkosten"
+  ],
+  "equal": [
+    "Same total cost",
+    "Même coût total",
+    "Gleiche Kosten",
+    "花费相同",
+    "Dezelfde kosten"
+  ],
+  "explain": [
+    "A booking fee disappears only when a whole stay disappears. Confirm the quote and key time before changing a booking.",
+    "Les frais de réservation disparaissent seulement si tout un séjour disparaît. Vérifiez le devis et l’heure de remise des clés avant toute modification.",
+    "Die Buchungsgebühr entfällt nur, wenn eine ganze Buchung wegfällt. Bestätige vor einer Umbuchung den Preis und die Uhrzeit der Übergabe.",
+    "只有整笔住宿都不需要时，才会省下这笔预订费。改订前核实加价和拿钥匙的时间。",
+    "Boekingskosten vallen alleen weg als de hele boeking vervalt. Bevestig eerst de prijs en het uur van de sleuteloverdracht."
+  ],
+  "see": [
+    "Semester housing",
+    "Logement au semestre",
+    "Zimmer fürs Semester",
+    "整学期找房",
+    "Een kamer voor het semester"
   ]
 }

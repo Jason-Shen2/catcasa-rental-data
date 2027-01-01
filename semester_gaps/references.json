@@ -16,7 +16,18 @@
     "dresdenTerms": "https://www.studentenwerk-dresden.de/wohnen/faq-9.html",
     "dresdenCalendar": "https://www.htw-dresden.de/fileadmin/HTW/Studium/2_im_Studium/Studierendenservice/Dokumente/Studienjahresablaufplan_2026-27.pdf#page=1",
     "dresdenWelcome": "https://www.htw-dresden.de/international/wege-an-die-htw-dresden/austauschstudium",
-    "dresdenSheet": "https://www.htw-dresden.de/en/international/coming-to-htw-dresden/exchange-programmes/fact-sheet"
+    "dresdenSheet": "https://www.htw-dresden.de/en/international/coming-to-htw-dresden/exchange-programmes/fact-sheet",
+    "lilleHousing": "https://sciencespo-lille.eu/vie-du-campus/vivre-a-lille/",
+    "lilleSpring": "https://sciencespo-lille.eu/wp-content/uploads/2026/07/2026-2027-Sciences-Po-Lille-International-Students-Calendar.pdf#page=1",
+    "lilleSun": "https://sir.sysu.edu.cn/article/77",
+    "viennaHousing": "https://www.wu.ac.at/en/programs/international-and-exchange-students/incoming-exchange-students/exchange-semester/your-semester-at-wu-from-start-to-finish/accommodation",
+    "viennaDates": "https://www.wu.ac.at/studium/internationale-und-exchange-studierende/incoming-exchange-studierende/exchange-semester/your-semester-at-wu-from-start-to-finish/dates-and-deadlines",
+    "madridHome": "https://www.uc3m.es/studies/international-exchage-students-in-uc3m/bachelor-degrees/Accommodation",
+    "madridDates": "https://www.uc3m.es/uc3m/media/uc3m/doc/archivo/key-dates-incoming-26_27/key-dates-incoming-26_27.pdf#page=1",
+    "lisbonHome": "https://www.iseg.ulisboa.pt/internacional/en/accommodation-2/",
+    "lisbonDates": "https://www.iseg.ulisboa.pt/internacional/wp-content/uploads/sites/10/2026/02/FACT-SHEET-2026-2027.pdf#page=5",
+    "paduaHome": "https://www.unipd.it/en/alloggi-studenti-internazionali",
+    "paduaWelcome": "https://www.unipd.it/en/buddy4yourope"
   },
   "editions": {
     "fr": {
@@ -147,6 +158,83 @@
       "Infoblatt zum Austausch",
       "交换生资料页",
       "Infoblad uitwisseling"
+    ],
+    "lilleHousing": [
+      "Find a room in Lille",
+      "Se loger à Lille",
+      "Wohnen in Lille",
+      "里尔住房渠道",
+      "Wonen in Rijsel"
+    ],
+    "lilleSpring": [
+      "Spring calendar · p. 1",
+      "Calendrier du printemps · p. 1",
+      "Frühjahrstermine · S. 1",
+      "春季校历 · 第 1 页",
+      "Voorjaarskalender · p. 1"
+    ],
+    "lilleSun": [
+      "Sun Yat-sen exchange notice",
+      "Avis de mobilité de Sun Yat-sen",
+      "Austauschhinweis der Sun Yat-sen-Universität",
+      "中山大学国际关系学院交换通知",
+      "Uitwisseling via Sun Yat-sen University"
+    ],
+    "viennaHousing": [
+      "WU · Viennabase dates",
+      "WU · dates Viennabase",
+      "WU · Einzug bei Viennabase",
+      "WU · Viennabase 起止日",
+      "WU · data van Viennabase"
+    ],
+    "viennaDates": [
+      "WU · arrival deadlines",
+      "WU · dates limites d’arrivée",
+      "WU · späteste Anreise",
+      "WU · 抵达期限",
+      "WU · uiterste aankomstdagen"
+    ],
+    "madridHome": [
+      "UC3M · where to live",
+      "UC3M · où se loger",
+      "UC3M · Wohnheime",
+      "UC3M · 住宿选择",
+      "UC3M · huisvesting"
+    ],
+    "madridDates": [
+      "UC3M · exchange calendar",
+      "UC3M · calendrier des échanges",
+      "UC3M · Austauschkalender",
+      "UC3M · 交换校历",
+      "UC3M · uitwisselingskalender"
+    ],
+    "lisbonHome": [
+      "ISEG · finding housing",
+      "ISEG · trouver un logement",
+      "ISEG · Wohnungssuche",
+      "ISEG · 住宿说明",
+      "ISEG · woonruimte zoeken"
+    ],
+    "lisbonDates": [
+      "ISEG · PDF p. 5, 22 MB",
+      "ISEG · PDF p. 5, 22 Mo",
+      "ISEG · PDF S. 5, 22 MB",
+      "ISEG · PDF 第 5 页，22 MB",
+      "ISEG · pdf p. 5, 22 MB"
+    ],
+    "paduaHome": [
+      "Padua housing office",
+      "Service logement de Padoue",
+      "Wohnraumberatung Padua",
+      "帕多瓦住房服务",
+      "Huisvestingsdienst Padua"
+    ],
+    "paduaWelcome": [
+      "UniPD · Welcome Week",
+      "UniPD · semaine d’accueil",
+      "UniPD · Einführungswoche",
+      "UniPD · 迎新周",
+      "UniPD · onthaalweek"
     ]
   },
   "languages": {
@@ -158,6 +246,17 @@
     "dresdenTerms": "de",
     "dresdenCalendar": "de",
     "dresdenWelcome": "de",
-    "dresdenSheet": "en"
+    "dresdenSheet": "en",
+    "lilleHousing": "fr",
+    "lilleSpring": "en",
+    "lilleSun": "zh",
+    "viennaHousing": "en",
+    "viennaDates": "en",
+    "madridHome": "en",
+    "madridDates": "en",
+    "lisbonHome": "en",
+    "lisbonDates": "en",
+    "paduaHome": "en",
+    "paduaWelcome": "en"
   }
 }

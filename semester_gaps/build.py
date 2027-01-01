@@ -156,17 +156,30 @@ def build(k):
 <h4>{esc(t['ask'])} · {case['askLang'].upper()}</h4>
 <blockquote lang="{case['askLang']}">{esc(case['ask'])}</blockquote>
 <div class="refs">{links}</div>
-<div class="pick"><button type="button" hidden data-example="{id}">{esc(t['jump'])} ↑</button><a href="{url}#{id}">{esc(t['copy'])}</a></div></div>
+<div class="pick">{market(case['market'],True)}<button type="button" hidden data-example="{id}">{esc(t['jump'])} ↑</button><a href="{url}#{id}">{esc(t['copy'])}</a></div></div>
 </article>'''
-    data={'labels':{key:t[key] for key in ('outside','sample','changed','clear','bad')},'night':DEFAULT_RATE,'fee':DEFAULT_FEE,
-          'cases':[{'id':v['id'],'title':v['title'][k],'label':v['label'][k],'dates':v['dates']} for v in CASES]}
-    def market(code,name):
-        locale='en' if k==4 or (k==2 and code in ('bruxelles','leuven')) else slug
-        return f'<a href="{SITE}/{locale}/{code}" hreflang="{locale if locale!="zh" else "zh-Hans"}">{name}{" (EN)" if locale!=slug else ""}</a>'
-    eu=('Brussels','Bruxelles','Brüssel','布鲁塞尔','Brussel')[k]
-    de=('Munich','Munich','München','慕尼黑','München')[k]
-    leuven=('Leuven','Louvain (Leuven)','Leuven','鲁汶','Leuven')[k]
-    dresden=('Dresden','Dresde','Dresden','德累斯顿','Dresden')[k]
+    cities={
+        'bruxelles':('Brussels','Bruxelles','Brüssel','布鲁塞尔','Brussel'),
+        'munich':('Munich','Munich','München','慕尼黑','München'),
+        'leuven':('Leuven','Louvain (Leuven)','Leuven','鲁汶','Leuven'),
+        'dresden':('Dresden','Dresde','Dresden','德累斯顿','Dresden'),
+        'lille':('Lille','Lille','Lille','里尔','Rijsel (Lille)'),
+        'vienna':('Vienna','Vienne','Wien','维也纳','Wenen'),
+        'madrid':('Madrid','Madrid','Madrid','马德里','Madrid'),
+        'lisbon':('Lisbon','Lisbonne','Lissabon','里斯本','Lissabon'),
+        'padua':('Padua','Padoue','Padua','帕多瓦','Padua')
+    }
+    def destination(code):
+        locale='en' if k==4 or (k==2 and code not in ('vienna','munich','dresden')) else slug
+        return dict(href=f'{SITE}/{locale}/{code}',name=cities[code][k]+(' (EN)' if locale!=slug else ''),
+                    lang='zh-Hans' if locale=='zh' else locale)
+    def market(code,action=False):
+        dest=destination(code)
+        return f'<a href="{esc(dest["href"])}" hreflang="{dest["lang"]}">{esc(t["see"]+" · " if action else "")}{esc(dest["name"])}</a>'
+    data={'labels':{key:t[key] for key in ('outside','sample','changed','clear','bad','more','less','equal')},
+          'night':DEFAULT_RATE,'fee':DEFAULT_FEE,
+          'cases':[{'id':v['id'],'title':v['title'][k],'label':v['label'][k],'dates':v['dates'],
+                    'market':destination(v['market']),'earlier':v.get('earlier',v['dates'][0])} for v in CASES]}
     labels=('early','covered','late')
     result=gap(first['dates'])
     bars=''.join(f'<i style="width:{100*result[key]/result["all"]:.4f}%"></i>' for key in labels)
@@ -230,6 +243,24 @@ def build(k):
 <p id="early-gap" hidden></p><p id="late-gap">{window(['2027-06-25','2027-06-26'],k)}</p></div>
 <p id="warning" hidden></p>
 </div></div>
+<section id="early-offer" aria-labelledby="offer-heading" hidden>
+<h3 id="offer-heading">{esc(t['bring'])}</h3>
+<p class="hint" id="quote-hint">{esc(t['quoteHint'])}</p>
+<div class="pair">
+<label for="proposed">{esc(t['proposed'])}<input type="date" id="proposed" autocomplete="off" aria-describedby="quote-hint quote-error"></label>
+<label for="premium">{esc(t['premium'])}<input type="text" id="premium" value="0" inputmode="decimal" maxlength="10" autocomplete="off" aria-describedby="quote-hint quote-error"></label>
+</div>
+<p id="quote-error" role="alert" hidden>{esc(t['quoteBad'])}</p>
+<div id="quote-result" role="status" aria-atomic="true">
+<dl class="intervals">
+<div><dt>{esc(t['remain'])}</dt><dd id="remaining"></dd></div>
+<div><dt>{esc(t['cutoff'])}</dt><dd id="break-even"></dd></div>
+<div><dt>{esc(t['totalOffer'])}</dt><dd id="final-cost"></dd></div>
+<div><dt id="difference-label"></dt><dd id="difference"></dd></div>
+</dl></div>
+<p class="hint">{esc(t['explain'])}</p>
+</section>
+<div class="next-city" hidden id="city-line"><a id="city-href" href="{destination(first['market'])['href']}">{esc(t['see'])} · <span id="city-name"></span> ↗</a></div>
 <a id="data-link" href="#brussels-june">{esc(t['read'])} ↓</a>
 <p class="hint">{esc(t['endnote'])}</p>
 </div>
@@ -246,7 +277,7 @@ def build(k):
 <p class="credit"><b>{esc(t['cite'])}</b><br>CatCasa, <cite>{esc(t['short'])}</cite>, <time datetime="{DATE}">{esc(t['date'])}</time>. <a href="{url}">{url}</a></p></div>
 </section>
 <section id="next"><h2>{esc(t['links'])}</h2><p>{esc(t['cityHint'])}</p>
-<div class="refs">{market('bruxelles',eu)}{market('leuven',leuven)}{market('munich',de)}{market('dresden',dresden)}
+<div class="refs">{''.join(market(code) for code in cities)}
 <a href="{SITE}{'/en' if k==4 else '/'+slug if k!=3 else ''}/guides/rent-comparison">{esc(t['budget'])}{' (EN)' if k==4 else ''}</a>
 <a href="{HOME}exam-rent/{part}">{esc(t['exam'])}</a></div></section>
 </main>
@@ -257,9 +288,9 @@ def build(k):
 '''
 
 def publish():
-    assert len({case['id'] for case in CASES})==8
+    assert len({case['id'] for case in CASES})==14
     assert all(len(v)==len(LANGS) for v in COPY.values())
-    assert [gap(c['dates'])['gaps'] for c in CASES]==[1,1,2,3,4,7,35,28]
+    assert [gap(c['dates'])['gaps'] for c in CASES]==[1,1,2,3,4,7,35,28,8,8,26,5,10,8]
     OUT.mkdir(exist_ok=True,parents=True)
     for k,slug in enumerate(SLUGS):
         path=OUT/slug

@@ -4,9 +4,17 @@
 
 The published spring exchange room at [UCLouvain Saint-Louis Bruxelles](https://uclouvain.be/en/sites/st-louis-bruxelles/le-logement-sur-le-campus) ends at 16:00 on Friday 25 June 2027. The campus [exam period](https://uclouvain.be/fr/system/files/uclouvain_assetmanager/groups/cms-editors-st-louis/slb-/-sitecampus/srib/Factsheet%2026-27%20AN.pdf#page=2) lasts through Saturday 26 June. A student who takes an exam that Saturday and leaves the same day needs a plan for Friday night. A student who leaves on Friday may still need a place to store luggage.
 
+## How much extra for earlier keys?
+
+In [Lille](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/fr/#lille-welcome), [the welcome meeting](https://sciencespo-lille.eu/wp-content/uploads/2026/07/2026-2027-Sciences-Po-Lille-International-Students-Calendar.pdf) is a week before regular classes. With the example arrival on 3 January, collecting keys on the 4th instead of the 11th cuts the stay elsewhere from eight nights to one. At €60 per night plus €10 per booking, this leaves €420 for an earlier handover before the two options cost the same. If access starts on the 3rd, the whole booking disappears and the threshold rises to €490.
+
+Enter the total surcharge for earlier access, including any additional rent. The calculator preserves any extra stay after check-out. It assumes you can replace the first booking at the same nightly rate, with no cancellation penalty. Include unrecoverable fees in the surcharge. Keep refundable deposits separate.
+
+In Vienna, [WU arrival deadlines](https://www.wu.ac.at/studium/internationale-und-exchange-studierende/incoming-exchange-studierende/exchange-semester/your-semester-at-wu-from-start-to-finish/dates-and-deadlines) depend on participation in a pre-semester programme. The March and June choices belong to the Viennabase section of [the housing page](https://www.wu.ac.at/en/programs/international-and-exchange-students/incoming-exchange-students/exchange-semester/your-semester-at-wu-from-start-to-finish/accommodation). Confirm your room, contract and actual handover before booking travel.
+
 ## Which dates are fixed?
 
-CatCasa compared publicly available university material on 27 December 2026 and added Leuven and Dresden on 1 January 2027. The [references](references.json) link to the underlying pages and PDFs. Check the signed agreement, key appointments, travel arrangements and your own exam timetable. The examples assume a room was offered. Neither the tool nor the calendar confirms your place or the right to extend it.
+CatCasa compared publicly available university material on 27 December 2026 and added Leuven, Dresden, Lille, Vienna, Madrid, Lisbon and Padua on 1 January 2027. The [references](references.json) link to the underlying pages and PDFs. Check the signed agreement, key appointments, travel arrangements and your own exam timetable. The examples assume a room was offered. Neither the tool nor the calendar confirms your place or the right to extend it.
 
 | 2026–27 example | Hypothetical stay, check-out excluded | Access used in the example | Nights outside this room |
 |---|---|---|---|
@@ -18,6 +26,12 @@ CatCasa compared publicly available university material on 27 December 2026 and 
 | [Leuven, missed collection](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/#leuven-monday) | 1 Feb to 27 Jun | 8 Feb to 10 Jul | 1–7 Feb |
 | [Leuven, private sublet](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/#leuven-sublet) | 1 Feb to 27 Jun | **Assumed** 1 Feb to 23 May | 23 May to 26 Jun |
 | [Dresden, private room](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/#dresden-two-stays) | 8 Mar to 25 Jul | **Assumed** 15 Mar to 4 Jul | 8–14 Mar and 4–24 Jul |
+| [Lille, private room](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/#lille-welcome) | 3 Jan to 1 Jun | **Assumed** 11 Jan to 1 Jun | 3–10 Jan |
+| [Vienna, regular](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/#vienna-kickoff) | 21 Feb to 28 Jun | Viennabase option 1 Mar to 30 Jun | 21–28 Feb |
+| [Vienna, pre-semester programme](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/#vienna-presemester) | 3 Feb to 28 Jun | Viennabase option 1 Mar to 30 Jun | 3–28 Feb |
+| [Madrid, private room](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/#madrid-spring) | 21 Jan to 29 May | **Assumed** 26 Jan to 29 May | 21–25 Jan |
+| [Lisbon, private room](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/#lisbon-assessment) | 21 Jan to 6 Jun | **Assumed** 25 Jan to 31 May | 21–24 Jan and 31 May to 5 Jun |
+| [Padua, private room](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/#padua-welcome) | 21 Feb to 1 Jul | **Assumed** 1 Mar to 1 Jul | 21–28 Feb |
 
 LMU publishes months for the exchange offer. Changing the assumed handover from 1 August to 31 July adds one night. TUM has separate eligibility and key collection rules. Neither travel window in Munich is an official exam schedule. The dates in the Munich rows illustrate the effect of different contracts for the same trip.
 

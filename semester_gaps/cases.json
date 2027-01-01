@@ -43,7 +43,8 @@
       "Kom je op 24 januari aan en vertrek je na een examen op 26 juni, dan kun je 152 van de 153 nachten op kot slapen. Enkel voor 25 juni heb je een ander adres nodig. Vertrek je op 25 juni, dan valt die extra nacht weg."
     ],
     "ask": "Si ma dernière épreuve a lieu le 26 juin, puis-je passer la nuit du 25 au 26 sur place ? Sinon, où puis-je déposer mes bagages après 16 h ?",
-    "askLang": "fr"
+    "askLang": "fr",
+    "market": "bruxelles"
   },
   {
     "id": "brussels-january",
@@ -88,7 +89,8 @@
       "Bij aankomst op 6 september en vertrek op 23 januari ontbreekt er één nacht. Heb je op 22 januari in de namiddag nog examen en neem je de avondtrein, vraag dan waar je na 13 uur je koffers kunt achterlaten."
     ],
     "ask": "Je rends les clés le 22 janvier à 13 h. Est-il possible de déposer ma valise jusqu’à la fin de mon examen ?",
-    "askLang": "fr"
+    "askLang": "fr",
+    "market": "bruxelles"
   },
   {
     "id": "munich-lmu",
@@ -134,7 +136,8 @@
       "Stel dat je van 29 maart tot 3 augustus in München bent en de kamer van 1 maart tot 1 augustus kunt gebruiken. Dan heb je voor 1 en 2 augustus een slaapplaats nodig. Moet je op 31 juli vertrekken, dan zijn het drie nachten. LMU vermeldt maanden. Vul de echte sleuteldata in."
     ],
     "ask": "An welchem Tag muss ich die Schlüssel abgeben? Kann ich in der Nacht vom 31. Juli auf den 1. August noch im Zimmer bleiben?",
-    "askLang": "de"
+    "askLang": "de",
+    "market": "munich"
   },
   {
     "id": "munich-tum",
@@ -179,7 +182,8 @@
       "Blijf ook hier van 29 maart tot 3 augustus. Kun je op 1 april binnen, dan moet je nog een bed vinden voor 29, 30 en 31 maart. TUM geeft in het weekend en op feestdagen geen sleutels af. Vraag om een afspraak en controleer hoeveel huur je na je vertrek nog verschuldigd bent."
     ],
     "ask": "Wann kann ich den Schlüssel tatsächlich abholen, und welche Zahlungen bleiben nach meiner geplanten Abreise noch offen?",
-    "askLang": "de"
+    "askLang": "de",
+    "market": "munich"
   },
   {
     "campus": "KU Leuven · Leuven",
@@ -230,7 +234,8 @@
       "2 月 1 日到，周五取到钥匙，另找住处的是 1 日至 4 日这四晚。即使在考试期结束次日 6 月 27 日离开，这批房间仍按 2 月 5 日至 7 月 10 日整期计租。",
       "Kom je op 1 februari aan en haal je vrijdag de sleutel af, zoek dan een bed voor de nachten van 1 tot en met 4 februari. Ook bij vertrek op 27 juni, de dag na de examenperiode, betaal je de volledige huur van 5 februari tot 10 juli."
     ],
-    "ask": "Ik heb een kamer vanaf 5 februari. Kan ik die vrijdag vóór de facultaire ontvangst mijn sleutel ophalen? Waar moet ik me melden?"
+    "ask": "Ik heb een kamer vanaf 5 februari. Kan ik die vrijdag vóór de facultaire ontvangst mijn sleutel ophalen? Waar moet ik me melden?",
+    "market": "leuven"
   },
   {
     "campus": "KU Leuven · Leuven",
@@ -281,7 +286,8 @@
       "仍是 2 月 1 日到、6 月 27 日走。要安排的七晚中，5、6、7 日已在计租期内。若能续同一笔预订，每晚 €60，多三晚就多 €180。另开订单还要再算一次订房费。",
       "Je komt nog steeds op 1 februari aan en vertrekt op 27 juni. Van de zeven te regelen nachten vallen 5, 6 en 7 februari al in je huurperiode. Dezelfde boeking met drie nachten van € 60 verlengen kost € 180 extra. Een aparte boeking kost opnieuw boekingskosten."
     ],
-    "ask": "Mijn contract start op vrijdag 5 februari, maar ik mis beide afhaalmomenten. Hoe laat kan ik op maandag 8 februari terecht? Is er een andere sleutelregeling?"
+    "ask": "Mijn contract start op vrijdag 5 februari, maar ik mis beide afhaalmomenten. Hoe laat kan ik op maandag 8 februari terecht? Is er een andere sleutelregeling?",
+    "market": "leuven"
   },
   {
     "id": "leuven-sublet",
@@ -327,7 +333,8 @@
       "6 月 27 日离开，5 月 23 日晚至 6 月 26 日晚共 35 晚。先问能否按五周续租，再和临时住宿比价。前面两种 Stuvo 宿舍安排已经覆盖这 35 晚。",
       "Vertrek je op 27 juni, dan ontbreken de 35 nachten van 23 mei tot en met 26 juni. Vraag eerst wat vijf weken verlengen kost. In beide Stuvo-voorbeelden kun je die nachten al op kot blijven."
     ],
-    "ask": "Mijn laatste examen kan op 26 juni vallen. Kan ik de kamer tot 27 juni houden en wat betaal ik in totaal voor die vijf extra weken?"
+    "ask": "Mijn laatste examen kan op 26 juni vallen. Kan ik de kamer tot 27 juni houden en wat betaal ik in totaal voor die vijf extra weken?",
+    "market": "leuven"
   },
   {
     "id": "dresden-two-stays",
@@ -374,6 +381,289 @@
       "3 月 8 日到，7 月 25 日走，3 月缺七晚，7 月缺 21 晚，两笔预订分别计费。德累斯顿学生服务机构对外国项目学生的宿舍合同有至少四个月的要求，可单独询问整段住宿。",
       "Van 8 maart tot 25 juli ontbreken zeven nachten in maart en 21 in juli. Reken twee keer boekingskosten. Het Studentenwerk Dresden hanteert voor buitenlandse programmastudenten in zijn residenties minstens vier maanden. Vraag ook een prijs voor de hele periode."
     ],
-    "ask": "Kann ich schon am 8. März einziehen und den Schlüssel am 25. Juli zurückgeben? Falls nur eine Verlängerung möglich ist, was kostet der Zeitraum vom 4. bis 25. Juli?"
+    "ask": "Kann ich schon am 8. März einziehen und den Schlüssel am 25. Juli zurückgeben? Falls nur eine Verlängerung möglich ist, was kostet der Zeitraum vom 4. bis 25. Juli?",
+    "market": "dresden"
+  },
+  {
+    "id": "lille-welcome",
+    "campus": "Sciences Po Lille",
+    "dates": [
+      "2027-01-03",
+      "2027-06-01",
+      "2027-01-11",
+      "2027-06-01"
+    ],
+    "billed": [
+      "2027-01-04",
+      "2027-06-01"
+    ],
+    "basis": "assumed",
+    "sources": [
+      "lilleHousing",
+      "lilleSpring",
+      "lilleSun"
+    ],
+    "label": [
+      "Private room · hypothetical handover",
+      "Chambre privée · remise des clés fictive",
+      "Privatzimmer · angenommene Übergabe",
+      "私人租房 · 假设交接日",
+      "Privékot · fictieve sleuteloverdracht"
+    ],
+    "title": [
+      "Lille · a week before classes",
+      "Lille · une semaine avant les cours",
+      "Lille · die Woche vor Vorlesungsbeginn",
+      "里尔 · 迎新比上课早一周",
+      "Rijsel · de week vóór de lessen"
+    ],
+    "facts": [
+      "At Sciences Po Lille, the spring welcome meeting is on 4 January 2027. Introductory sessions run until 8 January and classes start on 11 January. Sun Yat-sen University’s School of International Relations lists housing among the costs its exchange students cover.",
+      "À Sciences Po Lille, la réunion d’accueil du 4 janvier 2027 précède les cours du 11 janvier. Le séminaire d’introduction se termine le 8. La faculté de relations internationales de l’université Sun Yat-sen rappelle à ses étudiants en échange que le logement reste à leur charge.",
+      "An der Sciences Po Lille findet die Begrüßung am 4. Januar 2027 statt. Das Einführungsseminar läuft bis zum 8. Januar. Die Lehrveranstaltungen beginnen am 11. Januar. Für den Austausch der Fakultät für Internationale Beziehungen der Sun Yat-sen-Universität tragen die Studierenden die Wohnkosten selbst.",
+      "里尔政治学院春季交换生迎新会在 2027 年 1 月 4 日，导入课程持续到 8 日，11 日正式上课。中山大学国际关系学院的项目通知将住房列在交换生自理的开支中。",
+      "Sciences Po Lille verwelkomt de uitwisselingsstudenten op 4 januari 2027. Het introductieseminarie loopt tot 8 januari. De lessen starten op 11 januari. De faculteit Internationale Betrekkingen van Sun Yat-sen University vermeldt dat haar uitwisselingsstudenten zelf hun verblijf betalen."
+    ],
+    "example": [
+      "Arrive on Sunday 3 January. If rent starts on the 4th but the keys arrive on the 11th, eight nights need covering, seven of them already billed. Getting the keys on the 4th leaves one night. At the example rates the cost falls from €490 to €70. The private handover and billing dates are examples.",
+      "Vous arrivez le dimanche 3 janvier. Imaginez un loyer dû dès le 4 et des clés remises le 11. Sur les huit nuits à réserver ailleurs, sept tombent pendant la période facturée. Obtenir les clés le 4 laisserait une seule nuit à réserver. Avec les tarifs fictifs, on passe de 490 € à 70 €.",
+      "Du reist am Sonntag, dem 3. Januar, an. Angenommen, die Miete läuft ab dem 4., den Schlüssel gibt es erst am 11. Januar. Von acht Nächten in einer anderen Unterkunft zahlst du für sieben bereits Miete. Bei Übergabe am 4. bleibt eine Nacht. Die Beispielkosten sinken von 490 € auf 70 €.",
+      "假设 1 月 3 日周日抵达，4 日开始计租，11 日才能拿到钥匙。需要另订 8 晚，其中 7 晚已在计租期内。如果能在 4 日拿钥匙，只需另订 3 日一晚。按示例价，临时住宿从 490 欧元降到 70 欧元。两种交接日和计租日都由案例设定。",
+      "Je komt aan op zondag 3 januari. Stel dat je vanaf 4 januari huur betaalt en pas op 11 januari de sleutel krijgt. Van de acht nachten elders vallen er zeven in de betaalde huurperiode. Krijg je de sleutel op de 4de, dan blijft er één nacht over. In het rekenvoorbeeld daalt de prijs van € 490 naar € 70."
+    ],
+    "askLang": "fr",
+    "ask": "J’arrive à Lille le dimanche 3 janvier. Puis-je récupérer les clés et dormir dans la chambre dès le 4 ? Si la remise des clés a lieu le 11, à partir de quel jour le loyer sera-t-il facturé ?",
+    "earlier": "2027-01-04",
+    "market": "lille"
+  },
+  {
+    "id": "vienna-kickoff",
+    "campus": "WU Wien · Viennabase",
+    "dates": [
+      "2027-02-21",
+      "2027-06-28",
+      "2027-03-01",
+      "2027-06-30"
+    ],
+    "basis": "published",
+    "sources": [
+      "viennaHousing",
+      "viennaDates"
+    ],
+    "label": [
+      "WU · regular arrival",
+      "WU · arrivée ordinaire",
+      "WU · reguläre Anreise",
+      "WU · 未报预备课程",
+      "WU · gewone aankomst"
+    ],
+    "title": [
+      "Vienna · a Sunday arrival",
+      "Vienne · une arrivée le dimanche",
+      "Wien · Anreise am Sonntag",
+      "维也纳 · 周日抵达",
+      "Wenen · aankomst op zondag"
+    ],
+    "facts": [
+      "WU exchange students outside the pre-semester programmes must arrive by 21 February 2027. Both kickoff days, 22 and 23 February, are mandatory for this group. Viennabase lists 1 March as a move-in option. A request for another date needs an answer.",
+      "À la WU, les étudiants en échange sans programme préparatoire doivent arriver au plus tard le 21 février 2027 et assister aux deux journées des 22 et 23 février. Viennabase propose une entrée le 1er mars. Toute autre date demandée reste à confirmer.",
+      "Wer für kein Vorsemesterprogramm der WU angemeldet ist, muss bis 21. Februar 2027 anreisen und am 22. und 23. Februar am Kickoff teilnehmen. Bei Viennabase steht der 1. März als Einzugstermin zur Wahl. Lass dir einen abweichenden Termin bestätigen.",
+      "未报学期前项目的 WU 交换生最迟应于 2027 年 2 月 21 日抵达，并参加 22 日和 23 日两天的迎新。Viennabase 的可选入住日包括 3 月 1 日。申请表上可以提出其他日期，仍需对方确认。",
+      "Wie aan de WU geen voorbereidend programma volgt, moet uiterlijk op 21 februari 2027 aankomen. De startdagen van 22 en 23 februari zijn allebei verplicht. Bij Viennabase kun je 1 maart als startdatum kiezen. Een andere datum moet je laten bevestigen."
+    ],
+    "example": [
+      "Plan for eight nights from Sunday 21 February up to 1 March. The Sunday arrival matters even if the provider can move the start date. Check who can hand over the keys that day. The example assumes access through 29 June and departure on 28 June.",
+      "Prévoyez huit nuits du dimanche 21 février au 1er mars. Si le gestionnaire accepte d’avancer l’entrée, qui pourra donner les clés le dimanche ? L’exemple suppose un départ le 28 juin et une chambre disponible jusqu’au 30 juin au matin.",
+      "Vom Sonntag, dem 21. Februar, bis zum 1. März fehlen acht Nächte. Wer kann dir sonntags den Schlüssel geben, falls ein früherer Einzug möglich ist? Im Beispiel reist du am 28. Juni ab und könntest das Zimmer bis zur Rückgabe am 30. Juni nutzen.",
+      "周日 2 月 21 日抵达，3 月 1 日入住，中间要另订 8 晚。即使对方同意提前起租，也要问清周日谁能交钥匙。示例按 6 月 28 日离开、房间可用至 30 日交还计算。",
+      "Van zondag 21 februari tot 1 maart ontbreken acht nachten. Als je huur vroeger mag starten, wie kan je dan op zondag de sleutel geven? In dit voorbeeld vertrek je op 28 juni en lever je de kamer uiterlijk op 30 juni weer op."
+    ],
+    "askLang": "de",
+    "ask": "Ich komme am Sonntag, dem 21. Februar, an. Ist an diesem Tag eine Schlüsselübergabe möglich? Falls ja, wie viel kostet der frühere Einzug insgesamt?",
+    "market": "vienna"
+  },
+  {
+    "id": "vienna-presemester",
+    "campus": "WU Wien · Viennabase",
+    "dates": [
+      "2027-02-03",
+      "2027-06-28",
+      "2027-03-01",
+      "2027-06-30"
+    ],
+    "basis": "published",
+    "sources": [
+      "viennaHousing",
+      "viennaDates"
+    ],
+    "label": [
+      "WU · pre-semester programme",
+      "WU · programme préparatoire",
+      "WU · Vorsemesterprogramm",
+      "WU · 已报预备课程",
+      "WU · voorbereidend programma"
+    ],
+    "title": [
+      "Vienna · compare a February start",
+      "Vienne · chiffrer une entrée en février",
+      "Wien · Einzug schon im Februar?",
+      "维也纳 · 是否提前整月起租",
+      "Wenen · al in februari huren?"
+    ],
+    "facts": [
+      "For WU students registered for a pre-semester programme, 3 February 2027 is the latest arrival. Attend both kickoff days on 4 and 5 February. WU lists 1 February and 1 March as distinct Viennabase move-in options.",
+      "À la WU, les inscrits à un programme préparatoire doivent arriver au plus tard le 3 février 2027 et assister aux journées des 4 et 5 février. Pour Viennabase, la WU propose entre autres le 1er février et le 1er mars comme dates d’entrée.",
+      "Mit Vorsemesterprogramm musst du laut WU bis 3. Februar 2027 anreisen. Der Kickoff am 4. und 5. Februar ist an beiden Tagen Pflicht. Die WU nennt für Viennabase sowohl den 1. Februar als auch den 1. März als Einzugstermine.",
+      "WU 要求报名预备项目的学生最迟于 2027 年 2 月 3 日抵达，4 日和 5 日两天都要参加迎新。校方列出的 Viennabase 入住选项包括 2 月 1 日和 3 月 1 日。",
+      "Voor een voorbereidend programma aan de WU kom je uiterlijk op 3 februari 2027 aan. Op 4 en 5 februari ben je verplicht aanwezig. De WU vermeldt zowel 1 februari als 1 maart als mogelijke ingangsdatum bij Viennabase."
+    ],
+    "example": [
+      "Keeping the March start leaves 26 nights to book. At the sample rate that is €1,570, or €1,080 more than the eight-night case. Ask for the total on both contracts through 30 June. A February start helps only if you can collect the keys on arrival.",
+      "Avec une entrée en mars, il reste 26 nuits à réserver. Au tarif fictif, elles coûtent 1 570 €, soit 1 080 € de plus que les huit nuits de l’autre exemple. Demandez deux devis jusqu’au 30 juin et vérifiez la remise des clés le 3 février.",
+      "Bei Einzug im März fehlen 26 Nächte. Das kostet im Beispiel 1.570 € und damit 1.080 € mehr als die acht Nächte im anderen Fall. Bitte um beide Gesamtpreise bis 30. Juni und kläre, ob du am 3. Februar den Schlüssel abholen kannst.",
+      "如果继续选择 3 月 1 日入住，要另订 26 晚。按假设价格合计 1,570 欧元，比 8 晚的案例多 1,080 欧元。请对方分别报出两种起租日到 6 月 30 日的总价，再确认 2 月 3 日能否取钥匙。",
+      "Met een start in maart heb je 26 nachten elders nodig. Dat kost in het voorbeeld € 1.570, of € 1.080 meer dan bij acht nachten. Vraag de totaalprijs voor beide contracten tot 30 juni en check of je op 3 februari de sleutel kunt ophalen."
+    ],
+    "askLang": "de",
+    "ask": "Wie hoch ist jeweils der Gesamtpreis bis 30. Juni bei Mietbeginn am 1. Februar oder 1. März? Kann ich beim Februarvertrag den Schlüssel erst am 3. Februar abholen?",
+    "market": "vienna"
+  },
+  {
+    "id": "madrid-spring",
+    "campus": "Universidad Carlos III de Madrid",
+    "dates": [
+      "2027-01-21",
+      "2027-05-29",
+      "2027-01-26",
+      "2027-05-29"
+    ],
+    "basis": "assumed",
+    "sources": [
+      "madridHome",
+      "madridDates"
+    ],
+    "label": [
+      "UC3M · hypothetical private room",
+      "UC3M · chambre privée fictive",
+      "UC3M · angenommenes Privatzimmer",
+      "UC3M · 私人租房假设",
+      "UC3M · fictieve privékamer"
+    ],
+    "title": [
+      "Madrid · stay through the exams",
+      "Madrid · rester pour les examens",
+      "Madrid · bis zur Prüfung bleiben",
+      "马德里 · 留到线下考试结束",
+      "Madrid · blijven tot de examens"
+    ],
+    "facts": [
+      "UC3M welcomes spring exchange students on 22 January 2027. Classes run from 26 January to 7 May. Exams take place in person from 11 to 28 May, with no early spring sitting. The June resits have their own dates.",
+      "L’UC3M accueille les étudiants en échange le 22 janvier 2027. Les cours vont du 26 janvier au 7 mai. Les examens du 11 au 28 mai se passent sur place, sans session anticipée au printemps. Les rattrapages ont lieu en juin.",
+      "Die UC3M begrüßt Austauschstudierende am 22. Januar 2027. Der Unterricht läuft vom 26. Januar bis 7. Mai. Die Präsenzprüfungen vom 11. bis 28. Mai lassen sich im Frühjahrssemester nicht vorziehen. Im Juni folgen Nachprüfungen.",
+      "UC3M 春季交换迎新在 2027 年 1 月 22 日。1 月 26 日至 5 月 7 日上课，5 月 11 日至 28 日线下考试。校方不安排春季提前考试，6 月另有补考期。",
+      "De UC3M verwelkomt uitwisselingsstudenten op 22 januari 2027. De lessen lopen van 26 januari tot 7 mei. Van 11 tot 28 mei leg je de examens ter plaatse af. In het voorjaar kun je ze niet vervroegen. De herexamens volgen in juni."
+    ],
+    "example": [
+      "Arriving the night before the welcome event and moving in on 26 January leaves five nights. Suppose your last exam is on 28 May. Moving check-out from 29 May to 8 May would add 21 nights and a second booking fee. Check your own exam date and campus.",
+      "Une arrivée la veille de l’accueil et une entrée le 26 janvier laissent cinq nuits à trouver. Si vous passez un examen le 28 mai, rendre les clés le 8 au lieu du 29 mai ajoute 21 nuits et des frais de réservation supplémentaires. Vérifiez votre calendrier et le campus.",
+      "Wer am Abend vor der Begrüßung anreist und am 26. Januar einzieht, braucht fünf Nächte. Liegt die letzte Prüfung am 28. Mai, kommen bei Rückgabe am 8. statt am 29. Mai weitere 21 Nächte und eine zweite Buchungsgebühr dazu. Prüfe Prüfungstag und Campus.",
+      "假设迎新前一天抵达，26 日拿钥匙，先要安排 5 晚。如果最后一门考在 5 月 28 日，按停课次日 5 月 8 日退房，比 29 日退房又多 21 晚和一笔预订费。按个人考场和校区核实。",
+      "Kom je de avond vóór de onthaaldag aan en verhuis je op 26 januari, dan ontbreken vijf nachten. Stel dat je op 28 mei nog examen hebt. Op 8 mei in plaats van op 29 mei uitchecken kost dan 21 extra nachten en een tweede boeking. Controleer je eigen rooster en campus."
+    ],
+    "askLang": "es",
+    "ask": "Mi último examen podría ser el 28 de mayo. ¿Puedo entregar las llaves el día 29? ¿Cambiaría el importe total si termino antes?",
+    "market": "madrid"
+  },
+  {
+    "id": "lisbon-assessment",
+    "campus": "ISEG · Universidade de Lisboa",
+    "dates": [
+      "2027-01-21",
+      "2027-06-06",
+      "2027-01-25",
+      "2027-05-31"
+    ],
+    "basis": "assumed",
+    "sources": [
+      "lisbonHome",
+      "lisbonDates"
+    ],
+    "label": [
+      "ISEG · hypothetical private dates",
+      "ISEG · dates de location fictives",
+      "ISEG · angenommene Mietdaten",
+      "ISEG · 假设的校外租期",
+      "ISEG · fictieve huurdata"
+    ],
+    "title": [
+      "Lisbon · two bookings to budget for",
+      "Lisbonne · deux réservations",
+      "Lissabon · zwei Buchungen einplanen",
+      "里斯本 · 分两次订房",
+      "Lissabon · twee boekingen"
+    ],
+    "facts": [
+      "ISEG lists 22 January 2027 for Welcome Day, 25 January for the start of classes and 5 May to 5 June for assessment. The school has no housing on campus. Check your individual dates before agreeing to a private rental.",
+      "À l’ISEG, la journée d’accueil est prévue le 22 janvier 2027, les premiers cours le 25 janvier et les évaluations du 5 mai au 5 juin. L’école ne propose pas de logement sur le campus. Vérifiez vos dates avant de louer dans le privé.",
+      "An der ISEG ist der Begrüßungstag am 22. Januar 2027. Die Lehre beginnt am 25. Januar, der Prüfungszeitraum reicht vom 5. Mai bis 5. Juni. Die Hochschule hat keine Unterkünfte auf dem Campus. Kläre deine Termine vor einer privaten Buchung.",
+      "ISEG 列出的迎新日是 2027 年 1 月 22 日，25 日开课，考核期从 5 月 5 日到 6 月 5 日。学院没有校内住宿，签校外租约前先确认个人考核安排。",
+      "ISEG plant de onthaaldag op 22 januari 2027. De lessen beginnen op 25 januari. De evaluatieperiode loopt van 5 mei tot 5 juni. ISEG biedt geen kamers op de campus aan. Controleer je eigen data vóór je een privékamer huurt."
+    ],
+    "example": [
+      "Try a room available on the first day of class with the keys due back on 31 May. Arriving on 21 January and leaving on 6 June leaves four nights at the start and six at the end. These are two bookings. At €10 per booking, the fees alone come to €20.",
+      "Imaginez une entrée le premier jour de cours et une remise des clés le 31 mai. Pour un séjour du 21 janvier au 6 juin, il manque quatre nuits en janvier et six à la fin. À 10 € par réservation, les deux séjours coûtent déjà 20 € de frais.",
+      "Angenommen, du ziehst am ersten Unterrichtstag ein und gibst die Schlüssel am 31. Mai ab. Vom 21. Januar bis 6. Juni fehlen vorn vier und hinten sechs Nächte. Bei 10 € je Buchung entstehen allein 20 € an Gebühren.",
+      "假设开课当天入住，5 月 31 日退房。如果 1 月 21 日抵达，6 月 6 日离开，开始要补 4 晚，末尾还要补 6 晚。两段不能连订，按每次 10 欧元计算，光固定费用就有 20 欧元。",
+      "Stel dat je op de eerste lesdag intrekt en op 31 mei je sleutel afgeeft. Bij een verblijf van 21 januari tot 6 juni ontbreken de eerste vier en de laatste zes nachten. Je boekt twee keer. Met € 10 per boeking zijn de vaste kosten samen € 20."
+    ],
+    "askLang": "pt",
+    "ask": "Se entregar a chave a 6 de junho em vez de 31 de maio, quanto pago pelos seis dias adicionais? É possível entrar a 21 de janeiro?",
+    "market": "lisbon"
+  },
+  {
+    "id": "padua-welcome",
+    "campus": "Università degli Studi di Padova",
+    "dates": [
+      "2027-02-21",
+      "2027-07-01",
+      "2027-03-01",
+      "2027-07-01"
+    ],
+    "basis": "assumed",
+    "sources": [
+      "paduaHome",
+      "paduaWelcome"
+    ],
+    "label": [
+      "UniPD · hypothetical private room",
+      "UniPD · chambre privée fictive",
+      "UniPD · angenommenes Privatzimmer",
+      "UniPD · 校外租房假设",
+      "UniPD · fictieve privékamer"
+    ],
+    "title": [
+      "Padua · an event on campus or online?",
+      "Padoue · sur place ou à distance ?",
+      "Padua · vor Ort oder online?",
+      "帕多瓦 · 先区分线上和到场活动",
+      "Padua · ter plaatse of online?"
+    ],
+    "facts": [
+      "The University of Padua’s Buddy4YOUrope timetable for local volunteers lists in-person Welcome Week events on 22–26 February 2027. It also lists remote activities. Check your own invitation as an incoming student before choosing a travel date.",
+      "Le calendrier Buddy4YOUrope des bénévoles de Padoue annonce des activités d’accueil sur place du 22 au 26 février 2027. Il mentionne aussi des activités à distance. Avant de réserver le voyage, vérifiez l’invitation que vous avez reçue pour votre échange.",
+      "Im Buddy4YOUrope-Programm für Ehrenamtliche in Padua stehen vom 22. bis 26. Februar 2027 Termine vor Ort. Es gibt auch Onlineangebote. Prüfe vor der Buchung deine eigene Einladung als Gaststudentin oder Gaststudent.",
+      "帕多瓦大学给本校志愿者的 Buddy4YOUrope 日程列出 2027 年 2 月 22 日至 26 日的线下迎新周，也列有远程活动。来交换的同学请按自己收到的邀请确认参加哪一场，再决定哪天抵达。",
+      "In de Buddy4YOUrope-planning voor vrijwilligers in Padua staan van 22 tot en met 26 februari 2027 activiteiten ter plaatse. Andere activiteiten zijn online. Controleer als inkomende student je eigen uitnodiging vóór je de reis boekt."
+    ],
+    "example": [
+      "To attend on Monday 22 February, suppose you arrive on Sunday evening. A room opening on 1 March leaves eight nights including the weekend after the events. If you only need to arrive on 1 March, the gap disappears. The July departure is illustrative.",
+      "Pour assister à la journée du lundi 22 février, supposons que vous arriviez le dimanche soir. Si la chambre ouvre le 1er mars, il reste huit nuits, week-end après l’accueil compris. En arrivant le 1er mars, il n’en manque aucune. Le départ en juillet est fictif.",
+      "Für einen Termin am Montag, dem 22. Februar, reist du im Beispiel am Sonntagabend an. Bei Einzug am 1. März fehlen acht Nächte, einschließlich des Wochenendes nach der Begrüßung. Bei Anreise am 1. März entfällt die Lücke. Die Abreise im Juli ist frei gewählt.",
+      "假设要参加 2 月 22 日周一的活动，周日晚抵达，3 月 1 日才能入住。连同活动结束后的周末，要另订 8 晚。若只需 3 月 1 日到场，则无需另订。7 月离开是算例假设。",
+      "Voor een activiteit op maandag 22 februari kom je in dit voorbeeld op zondagavond aan. Tot 1 maart ontbreken acht nachten, ook het weekend na de onthaalweek. Kun je op 1 maart aankomen en intrekken, dan is er geen tekort. De vertrekdatum in juli is fictief."
+    ],
+    "askLang": "it",
+    "ask": "Se arrivo domenica 21 febbraio, posso ritirare le chiavi quella sera? Se la stanza è disponibile solo dal 1° marzo, a che ora posso entrare?",
+    "market": "padua"
   }
 ]

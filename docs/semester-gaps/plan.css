@@ -178,3 +178,21 @@ footer a:last-child{margin-left:auto}
   .scroll-table tr{break-inside:avoid}
   #access{margin-top:1.2rem}
 }
+
+#early-offer{padding:1.35rem 0 .5rem;border-bottom:1px solid var(--line)}
+#early-offer .pair{margin:.8rem 0 .4rem}
+#early-offer .intervals{margin:.55rem 0 .85rem}
+#early-offer .intervals div:last-child{font-weight:700;color:var(--teal);border:0}
+#quote-error{color:var(--spot);font-weight:600}
+.next-city{font-weight:650;margin-top:1.05rem}
+.next-city a,#data-link{overflow-wrap:anywhere}
+.pick{flex-wrap:wrap}
+@media(max-width:1080px) and (min-width:811px),(max-width:575px){
+  #early-offer .pair{grid-template-columns:minmax(0,1fr)}
+  .major p{flex-wrap:wrap;overflow-wrap:anywhere}
+}
+@media print{
+  .next-city{display:none}
+  #early-offer{break-inside:avoid}
+  #early-offer .pair{grid-template-columns:1fr 1fr}
+}
