@@ -69,8 +69,8 @@ OTHER = [
     ("Tokyo · Station walks","tokyo","Which Tokyo rooms fit ¥65,000 after listed fees?",
      "Compare walking times to stations and apartment costs across 21 wards and cities.",
      {"en":"tokyo/","ja":"tokyo/ja.html","zh":"tokyo/zh.html"}),
-    ("Gaeta · Summer","gaeta","What does a summer rental in Gaeta cost by month?",
-     "Shift a three-month stay or enter a separate quote to compare the cost of different dates.",
+    ("Gaeta · Summer","gaeta","Three months in Gaeta. Should the rental start in May or June?",
+     "Compare full-month quotes against the nights you need. Try moving checkout from 1 to 2 August.",
      {"en":"gaeta/en.html","it":"gaeta/","zh":"gaeta/zh.html"}),
 ]
 SUMMARY = {
@@ -84,7 +84,7 @@ SUMMARY = {
     "lisboa/en.html":{"pt":"Escolhe dois de dez destinos e compara os percursos nas quatro linhas de metro.","it":"Scegli due mete fra dieci e confronta i collegamenti sulle quattro linee della metro.","zh":"在十个地点中选两处，比较四条地铁线的通勤选择。"},
     "tokyo-stay/":{"ja":"入居時と退去時の費用を先に確保してから、月々の家賃の上限を確認。","it":"Sottrai i costi di ingresso e di uscita per trovare il canone mensile sostenibile.","zh":"先扣除入住和退房费用，再算每个月可以用来付房租的钱。"},
     "tokyo/":{"ja":"21の区と市で駅までの徒歩時間と毎月の費用を比較。","zh":"比较 21 个区市的房源费用和步行到车站的时间。"},
-    "gaeta/en.html":{"it":"Sposta la data di arrivo di un soggiorno di tre mesi o confronta un altro preventivo.","zh":"把三个月的行程前后挪动，或另填一份报价进行对比。"},
+    "gaeta/en.html":{"it":"Confronta canoni e giorni da coprire. Prova a spostare l’uscita dal 1° al 2 agosto.","zh":"按必住日期比较整月报价，试试把退房日从 8 月 1 日改到 8 月 2 日。"},
     "workbook.html#rent-limit":{"it":"Scegli la durata e sottrai le spese fisse. Il foglio in inglese confronta anche due stanze.","fr":"Fixez la durée et retirez les frais fixes. Le carnet en anglais compare aussi deux chambres.","es":"Elige la duración y resta los gastos fijos. El cuaderno en inglés permite comparar dos habitaciones.","pt":"Escolhe a duração e retira os custos fixos. O caderno em inglês também compara dois quartos.","zh":"按住宿时长和固定费用估算月租上限。英文工作簿还可比较两间房。"},
 }
 # Short labels for the dedicated tools. A language link goes directly to that edition.
@@ -99,7 +99,7 @@ TITLES = {
     "lisboa/en.html":{"pt":"Um quarto para estudar em dois locais de Lisboa", "it":"Una stanza per due sedi a Lisbona", "zh":"在里斯本找一间兼顾两处校址的房"},
     "tokyo-stay/":{"ja":"東京に5か月、月8万円で暮らせる？","it":"Cinque mesi a Tokyo con 80.000 yen al mese","zh":"在东京住五个月，每月 8 万日元够吗？"},
     "tokyo/":{"ja":"東京で月6万5千円に収まる個室は？","zh":"东京租单间，每月 6.5 万日元够吗？"},
-    "gaeta/en.html":{"it":"Quanto costa un affitto a Gaeta mese per mese?","zh":"加埃塔夏季租三个月，哪几个月划算？"},
+    "gaeta/en.html":{"it":"Affitto a Gaeta per tre mesi, meglio iniziare a maggio o a giugno?","zh":"在加埃塔租三个月，5 月还是 6 月起租？"},
     "workbook.html#rent-limit":{"it":"Qual è il canone massimo per un semestre?", "fr":"Quel loyer prévoir pour un semestre ?",
         "es":"¿Cuánto se puede pagar de alquiler por un semestre?", "pt":"Quanto se pode pagar de renda por um semestre?", "zh":"交换一学期，每月房租上限是多少？"},
 }
