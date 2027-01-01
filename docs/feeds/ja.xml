@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T10:00:47Z</updated>
+  <updated>2027-01-01T12:43:00Z</updated>
   <category term="住まい" />
+  <entry xml:lang="ja">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/ja/</id>
+    <title>東京で家賃の上限を7万円から8万円にすると個室は増える？ | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/budget-steps/ja/" />
+    <updated>2027-01-01T12:43:00Z</updated>
+    <published>2027-01-01T12:43:00Z</published>
+    <summary>東京の長期賃貸の掲載件数は322件から712件に増えました。増えた390件はすべて家具家電付きアパートで、シェアハウスの個室は73件のままでした。</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="家計管理" />
+  </entry>
   <entry xml:lang="ja">
     <id>https://jason-shen2.github.io/catcasa-rental-data/waseda-exchange/ja/</id>
     <title>早稲田大学の交換留学生寮の費用と申込期間｜2027年春 | CatCasa</title>

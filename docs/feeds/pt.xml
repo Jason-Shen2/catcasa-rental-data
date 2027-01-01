@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T06:18:40Z</updated>
+  <updated>2027-01-01T12:43:00Z</updated>
   <category term="Habitação" />
+  <entry xml:lang="pt-PT">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/pt/</id>
+    <title>Quartos no Porto até 700 ou 800 euros por mês? | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/budget-steps/pt/" />
+    <updated>2027-01-01T12:43:00Z</updated>
+    <published>2027-01-01T12:43:00Z</published>
+    <summary>Ao subir o limite de 700 para 800 euros, surgem mais dez anúncios na amostra do Porto. Só um é de um quarto individual. Os restantes são seis estúdios e três apartamentos.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Orçamento" />
+  </entry>
   <entry xml:lang="pt-PT">
     <id>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/pt/</id>
     <title>A renda mais baixa cobre o semestre inteiro? | CatCasa</title>

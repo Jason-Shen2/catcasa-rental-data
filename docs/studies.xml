@@ -5,7 +5,103 @@
 <link href="https://jason-shen2.github.io/catcasa-rental-data/studies.xml" rel="self" type="application/atom+xml"/>
 <link href="https://jason-shen2.github.io/catcasa-rental-data/" rel="alternate" type="text/html"/>
 <author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
-<updated>2027-01-01T10:00:47Z</updated>
+<updated>2027-01-01T12:43:00Z</updated>
+<entry xml:lang="en">
+<id>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/</id>
+<title>Does €100 more a month get you more rooms in Porto? | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/budget-steps/"/>
+<updated>2027-01-01T12:43:00Z</updated>
+<published>2027-01-01T12:43:00Z</published>
+<summary>Raising a monthly rent cap from €700 to €800 brought 10 more Porto listings into the January sample. Just one was a private room. Six were studios and three were apartments.</summary>
+</entry>
+<entry xml:lang="zh-Hans">
+<id>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/zh/</id>
+<title>东京租房预算从 6 万加到 7 万日元，多几间单间？ | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/budget-steps/zh/"/>
+<updated>2027-01-01T12:43:00Z</updated>
+<published>2027-01-01T12:43:00Z</published>
+<summary>东京样本里，月租上限提高 1 万日元，可以多看 197 条挂牌。其中 196 条是带家具公寓，独用卧室只从 72 条增加到 73 条。</summary>
+</entry>
+<entry xml:lang="ja">
+<id>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/ja/</id>
+<title>東京で家賃の上限を7万円から8万円にすると個室は増える？ | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/budget-steps/ja/"/>
+<updated>2027-01-01T12:43:00Z</updated>
+<published>2027-01-01T12:43:00Z</published>
+<summary>東京の長期賃貸の掲載件数は322件から712件に増えました。増えた390件はすべて家具家電付きアパートで、シェアハウスの個室は73件のままでした。</summary>
+</entry>
+<entry xml:lang="it">
+<id>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/it/</id>
+<title>Milano, quante stanze in più tra 900 e 1.000 euro al mese? | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/budget-steps/it/"/>
+<updated>2027-01-01T12:43:00Z</updated>
+<published>2027-01-01T12:43:00Z</published>
+<summary>Con un tetto di 1.000 euro anziché 900, nel campione di Milano rientrano altri 307 annunci. Di questi, 146 sono stanze singole, 63 monolocali e 98 appartamenti.</summary>
+</entry>
+<entry xml:lang="es">
+<id>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/es/</id>
+<title>Alquilar una habitación en Madrid con 700 u 800 euros al mes | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/budget-steps/es/"/>
+<updated>2027-01-01T12:43:00Z</updated>
+<published>2027-01-01T12:43:00Z</published>
+<summary>Al subir el tope de 700 a 800 euros, entran 585 anuncios más en la muestra de Madrid. De ellos, 561 son habitaciones individuales, 14 estudios y 10 pisos.</summary>
+</entry>
+<entry xml:lang="de">
+<id>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/de/</id>
+<title>WG-Zimmer in Stuttgart bis 800 oder 900 Euro? | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/budget-steps/de/"/>
+<updated>2027-01-01T12:43:00Z</updated>
+<published>2027-01-01T12:43:00Z</published>
+<summary>Bei 900 statt 800 Euro Monatsmiete kommen in der Stuttgarter Stichprobe drei Studios dazu. Die Zahl der privaten Zimmer bleibt bei 15. Erst bei 1.100 Euro zeigt die Tabelle ein weiteres Zimmer.</summary>
+</entry>
+<entry xml:lang="fr">
+<id>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/fr/</id>
+<title>À Paris, combien de chambres en plus entre 900 et 1 000 € par mois ? | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/budget-steps/fr/"/>
+<updated>2027-01-01T12:43:00Z</updated>
+<published>2027-01-01T12:43:00Z</published>
+<summary>Dans l’échantillon parisien, le nombre de chambres individuelles passe de 15 à 54. Parmi les 42 annonces qui s’ajoutent, on compte 39 chambres et 3 studios.</summary>
+</entry>
+<entry xml:lang="pt-PT">
+<id>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/pt/</id>
+<title>Quartos no Porto até 700 ou 800 euros por mês? | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/budget-steps/pt/"/>
+<updated>2027-01-01T12:43:00Z</updated>
+<published>2027-01-01T12:43:00Z</published>
+<summary>Ao subir o limite de 700 para 800 euros, surgem mais dez anúncios na amostra do Porto. Só um é de um quarto individual. Os restantes são seis estúdios e três apartamentos.</summary>
+</entry>
+<entry xml:lang="nl">
+<id>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/nl/</id>
+<title>Een kamer in Brussel tot 1.200 of 1.300 euro per maand? | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/budget-steps/nl/"/>
+<updated>2027-01-01T12:43:00Z</updated>
+<published>2027-01-01T12:43:00Z</published>
+<summary>Met een grens van 1.300 euro in plaats van 1.200 telt de Brusselse steekproef tien extra studio’s. Het aantal kamers voor één persoon blijft op 21.</summary>
+</entry>
+<entry xml:lang="ko">
+<id>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/ko/</id>
+<title>오사카 월세 상한을 5만 엔에서 6만 엔으로 높이면 개인실은 몇 개 늘까? | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/budget-steps/ko/"/>
+<updated>2027-01-01T12:43:00Z</updated>
+<published>2027-01-01T12:43:00Z</published>
+<summary>오사카 표본에서 예산에 들어오는 공고는 28건에서 66건으로 늘었습니다. 추가된 38건은 모두 가구와 가전이 갖춰진 아파트였고 개인실은 8건으로 같았습니다.</summary>
+</entry>
+<entry xml:lang="zh-Hant">
+<id>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/zh-hant/</id>
+<title>柏林租房預算從 700 提到 800 歐元，能多看幾間單人房？ | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/budget-steps/zh-hant/"/>
+<updated>2027-01-01T12:43:00Z</updated>
+<published>2027-01-01T12:43:00Z</published>
+<summary>柏林樣本中，月租上限提高 100 歐元，符合預算的刊登資料多了 114 筆。當中 112 筆是單人房，另外兩筆是套房和公寓各一筆。</summary>
+</entry>
+<entry xml:lang="id">
+<id>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/id/</id>
+<title>Sewa kamar di Lisboa dengan anggaran 500 atau 600 euro per bulan? | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/budget-steps/id/"/>
+<updated>2027-01-01T12:43:00Z</updated>
+<published>2027-01-01T12:43:00Z</published>
+<summary>Dalam sampel Lisboa, menaikkan batas dari 500 ke 600 euro menambah 1.093 iklan yang masuk anggaran. Semuanya kamar pribadi. Jumlahnya naik dari 879 menjadi 1.972.</summary>
+</entry>
 <entry xml:lang="en">
 <id>https://jason-shen2.github.io/catcasa-rental-data/waseda-exchange/</id>
 <title>Waseda exchange dorm costs and deadlines for spring 2027 | CatCasa</title>

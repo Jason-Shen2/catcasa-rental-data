@@ -2,7 +2,11 @@
 
 [Find a study by area](https://jason-shen2.github.io/catcasa-rental-data/#studies) · [Check a rent figure](https://jason-shen2.github.io/catcasa-rental-data/rent-library/) · [Browse CSV tables](https://jason-shen2.github.io/catcasa-rental-data/rent-library/tables.csv)
 
-CatCasa publishes studies of asking rents, deposits and commuting options in seven European countries and Japan. The directory covers 206 search areas. Each study has its own date, eligibility rules and sample. One ad can describe a room in a building that has several ads.
+CatCasa publishes studies of asking rents, deposits and commuting options in seven European countries and Japan. The directory covers 208 search areas. Each study has its own date, eligibility rules and sample. One ad can describe a room in a building that has several ads.
+
+## How many more rooms fit a higher rent cap?
+
+[Compare 110 search areas](https://jason-shen2.github.io/catcasa-rental-data/budget-steps/) or [download all 1,938 rows of counts](https://jason-shen2.github.io/catcasa-rental-data/budget-steps/counts.csv). Among 32,890 long-term listings observed on 1 January 2027, raising the Porto cap from €700 to €800 brings ten more ads into budget, just one for a private room. In [Tokyo](https://jason-shen2.github.io/catcasa-rental-data/budget-steps/ja/), all 390 extra listings between ¥70,000 and ¥80,000 are labelled furnished apartments. [Read the method and limitations](budget_steps/README.md).
 
 ## Can a lower rent cover the whole semester?
 

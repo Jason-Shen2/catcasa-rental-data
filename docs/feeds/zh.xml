@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T10:00:47Z</updated>
+  <updated>2027-01-01T12:43:00Z</updated>
   <category term="住房" />
+  <entry xml:lang="zh-Hans">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/zh/</id>
+    <title>东京租房预算从 6 万加到 7 万日元，多几间单间？ | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/budget-steps/zh/" />
+    <updated>2027-01-01T12:43:00Z</updated>
+    <published>2027-01-01T12:43:00Z</published>
+    <summary>东京样本里，月租上限提高 1 万日元，可以多看 197 条挂牌。其中 196 条是带家具公寓，独用卧室只从 72 条增加到 73 条。</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="租房预算" />
+  </entry>
   <entry xml:lang="zh-Hans">
     <id>https://jason-shen2.github.io/catcasa-rental-data/waseda-exchange/zh/</id>
     <title>早稻田大学交换生宿舍费用与申请时间｜2027 年春季 | CatCasa</title>

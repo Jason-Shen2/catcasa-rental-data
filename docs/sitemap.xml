@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://jason-shen2.github.io/catcasa-rental-data/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/</loc></url>
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/methods.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/explore.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/workbook.html</loc><lastmod>2026-12-19</lastmod></url>
@@ -266,4 +266,16 @@
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/waseda-exchange/ko/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/waseda-exchange/fr/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/waseda-exchange/it/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/zh/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/ja/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/it/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/es/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/de/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/fr/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/pt/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/nl/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/ko/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/zh-hant/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/id/</loc></url>
 </urlset>

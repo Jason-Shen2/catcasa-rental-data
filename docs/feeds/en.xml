@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T10:00:47Z</updated>
+  <updated>2027-01-01T12:43:00Z</updated>
   <category term="Housing" />
+  <entry xml:lang="en">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/</id>
+    <title>Does €100 more a month get you more rooms in Porto? | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/budget-steps/" />
+    <updated>2027-01-01T12:43:00Z</updated>
+    <published>2027-01-01T12:43:00Z</published>
+    <summary>Raising a monthly rent cap from €700 to €800 brought 10 more Porto listings into the January sample. Just one was a private room. Six were studios and three were apartments.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Budgeting" />
+  </entry>
   <entry xml:lang="en">
     <id>https://jason-shen2.github.io/catcasa-rental-data/waseda-exchange/</id>
     <title>Waseda exchange dorm costs and deadlines for spring 2027 | CatCasa</title>

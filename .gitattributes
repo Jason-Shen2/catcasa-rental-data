@@ -1,2 +1,3 @@
 *.pdf binary
+docs/budget-steps/counts.csv -text whitespace=cr-at-eol
 docs/waseda-exchange/**/application.ics -text whitespace=cr-at-eol

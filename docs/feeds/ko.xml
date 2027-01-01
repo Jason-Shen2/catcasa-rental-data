@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T10:00:47Z</updated>
+  <updated>2027-01-01T12:43:00Z</updated>
   <category term="주거" />
+  <entry xml:lang="ko">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/ko/</id>
+    <title>오사카 월세 상한을 5만 엔에서 6만 엔으로 높이면 개인실은 몇 개 늘까? | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/budget-steps/ko/" />
+    <updated>2027-01-01T12:43:00Z</updated>
+    <published>2027-01-01T12:43:00Z</published>
+    <summary>오사카 표본에서 예산에 들어오는 공고는 28건에서 66건으로 늘었습니다. 추가된 38건은 모두 가구와 가전이 갖춰진 아파트였고 개인실은 8건으로 같았습니다.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="예산 관리" />
+  </entry>
   <entry xml:lang="ko">
     <id>https://jason-shen2.github.io/catcasa-rental-data/waseda-exchange/ko/</id>
     <title>와세다대 교환학생 기숙사 비용과 2027년 봄학기 신청 일정 | CatCasa</title>

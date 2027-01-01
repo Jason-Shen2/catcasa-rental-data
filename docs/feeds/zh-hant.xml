@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T10:00:47Z</updated>
+  <updated>2027-01-01T12:43:00Z</updated>
   <category term="住宅" />
+  <entry xml:lang="zh-Hant">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/zh-hant/</id>
+    <title>柏林租房預算從 700 提到 800 歐元，能多看幾間單人房？ | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/budget-steps/zh-hant/" />
+    <updated>2027-01-01T12:43:00Z</updated>
+    <published>2027-01-01T12:43:00Z</published>
+    <summary>柏林樣本中，月租上限提高 100 歐元，符合預算的刊登資料多了 114 筆。當中 112 筆是單人房，另外兩筆是套房和公寓各一筆。</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="租屋預算" />
+  </entry>
   <entry xml:lang="zh-Hant">
     <id>https://jason-shen2.github.io/catcasa-rental-data/waseda-exchange/zh-hant/</id>
     <title>早稻田大學交換生宿舍費用與申請日期｜2027 年春季 | CatCasa</title>

@@ -63,6 +63,7 @@
 
   // Search vocabulary only. The labels and links keep the source study's scope.
   const keywords = {
+    "budget-steps": "monthly rent cap private room budget steps Wohnungsbudget Mietgrenze chambre individuelle chambre privée quarto individual stanza singola 個室 房租预算 單人房 habitación individual 가격 상한 huurgrens anggaran sewa",
     "waseda-exchange": "Waseda exchange dorm costs room lottery Hoshien Nishi-Waseda Sodai-ryo early move out 2027 spring university Tokyo 早稲田 交換留学生寮 早稲田奉仕園 申込 費用 早稻田 交换生宿舍 交換生宿舍 월세 와세다대 기숙사 교환학생 résidences Tokyo Waseda scadenze alloggio scambio",
     "room-board": "college dorm room and board residence meal plan canteen university halls Oviedo Pomona Peset Temple San Gregorio Mensa Wohnheim residencia pensión completa alojamiento collegio vitto alloggio propinas cantina loyer pension complète campus pension maaltijden kot 住校 宿舍 包餐 学生寮 食費 学食",
     "lease-dates": "lease dates cheaper spring semester move in minimum stay five or six months Mietbeginn Vertragsdauer Frühjahr data ingresso semestre duración estancia entrada datas arrendar alojamento renda durée entrée location huurperiode voorjaarssemester 入住日期 租期 低月租 租屋 入居日 契約期間 입주일 계약기간 tanggal masuk durasi sewa",
@@ -115,6 +116,7 @@
       case 'japan-rent':
       case 'room-message': return href+'#area='+key
       case 'rent-library': return href+'#rent='+[r.c,key,r.u].join('/')
+      case 'budget-steps': return href+'#'+key+(r.c==='JP'?'/60000/70000/room':'/700/800/room')
       case 'waseda-exchange': return href+'#budget'
       case 'room-board': return href+'#'+key
       case 'lease-dates': return href+'#'+key+'/3/5'

@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T06:18:40Z</updated>
+  <updated>2027-01-01T12:43:00Z</updated>
   <category term="Hunian" />
+  <entry xml:lang="id">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/id/</id>
+    <title>Sewa kamar di Lisboa dengan anggaran 500 atau 600 euro per bulan? | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/budget-steps/id/" />
+    <updated>2027-01-01T12:43:00Z</updated>
+    <published>2027-01-01T12:43:00Z</published>
+    <summary>Dalam sampel Lisboa, menaikkan batas dari 500 ke 600 euro menambah 1.093 iklan yang masuk anggaran. Semuanya kamar pribadi. Jumlahnya naik dari 879 menjadi 1.972.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Anggaran" />
+  </entry>
   <entry xml:lang="id">
     <id>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/id/</id>
     <title>Bisakah menyewa tempat yang lebih murah hingga akhir semester? | CatCasa</title>

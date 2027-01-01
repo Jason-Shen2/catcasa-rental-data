@@ -173,6 +173,9 @@ def covers(areas):
     by_topic['fle-logement']=['lyon']
     by_topic['keys-at-eight']=['milan']
     by_topic['waseda-exchange']=['tokyo']
+    from budget_steps.model import places as price_areas
+    assert price_areas.keys()<=areas.keys()
+    by_topic['budget-steps']=sorted(price_areas)
     return by_topic
 
 def locale(tag):

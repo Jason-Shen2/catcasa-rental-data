@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T06:18:40Z</updated>
+  <updated>2027-01-01T12:43:00Z</updated>
   <category term="Wonen" />
+  <entry xml:lang="nl">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/nl/</id>
+    <title>Een kamer in Brussel tot 1.200 of 1.300 euro per maand? | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/budget-steps/nl/" />
+    <updated>2027-01-01T12:43:00Z</updated>
+    <published>2027-01-01T12:43:00Z</published>
+    <summary>Met een grens van 1.300 euro in plaats van 1.200 telt de Brusselse steekproef tien extra studio’s. Het aantal kamers voor één persoon blijft op 21.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Budgetteren" />
+  </entry>
   <entry xml:lang="nl">
     <id>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/nl/</id>
     <title>Past de goedkopere huur bij je hele semester? | CatCasa</title>

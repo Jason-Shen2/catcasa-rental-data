@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T10:00:47Z</updated>
+  <updated>2027-01-01T12:43:00Z</updated>
   <category term="Abitare" />
+  <entry xml:lang="it">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/it/</id>
+    <title>Milano, quante stanze in più tra 900 e 1.000 euro al mese? | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/budget-steps/it/" />
+    <updated>2027-01-01T12:43:00Z</updated>
+    <published>2027-01-01T12:43:00Z</published>
+    <summary>Con un tetto di 1.000 euro anziché 900, nel campione di Milano rientrano altri 307 annunci. Di questi, 146 sono stanze singole, 63 monolocali e 98 appartamenti.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Bilancio personale" />
+  </entry>
   <entry xml:lang="it">
     <id>https://jason-shen2.github.io/catcasa-rental-data/waseda-exchange/it/</id>
     <title>Waseda, costi delle residenze e scadenze per la primavera 2027 | CatCasa</title>

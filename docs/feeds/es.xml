@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T06:18:40Z</updated>
+  <updated>2027-01-01T12:43:00Z</updated>
   <category term="Vivienda" />
+  <entry xml:lang="es">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/es/</id>
+    <title>Alquilar una habitación en Madrid con 700 u 800 euros al mes | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/budget-steps/es/" />
+    <updated>2027-01-01T12:43:00Z</updated>
+    <published>2027-01-01T12:43:00Z</published>
+    <summary>Al subir el tope de 700 a 800 euros, entran 585 anuncios más en la muestra de Madrid. De ellos, 561 son habitaciones individuales, 14 estudios y 10 pisos.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Presupuesto" />
+  </entry>
   <entry xml:lang="es">
     <id>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/es/</id>
     <title>¿El alquiler más barato cubre todo el semestre? | CatCasa</title>

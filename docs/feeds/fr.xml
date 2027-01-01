@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T10:00:47Z</updated>
+  <updated>2027-01-01T12:43:00Z</updated>
   <category term="Logement" />
+  <entry xml:lang="fr">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/fr/</id>
+    <title>À Paris, combien de chambres en plus entre 900 et 1 000 € par mois ? | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/budget-steps/fr/" />
+    <updated>2027-01-01T12:43:00Z</updated>
+    <published>2027-01-01T12:43:00Z</published>
+    <summary>Dans l’échantillon parisien, le nombre de chambres individuelles passe de 15 à 54. Parmi les 42 annonces qui s’ajoutent, on compte 39 chambres et 3 studios.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Budget" />
+  </entry>
   <entry xml:lang="fr">
     <id>https://jason-shen2.github.io/catcasa-rental-data/waseda-exchange/fr/</id>
     <title>Waseda au printemps 2027, tarifs des résidences et dates de candidature | CatCasa</title>

@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T06:18:40Z</updated>
+  <updated>2027-01-01T12:43:00Z</updated>
   <category term="Wohnen" />
+  <entry xml:lang="de">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/budget-steps/de/</id>
+    <title>WG-Zimmer in Stuttgart bis 800 oder 900 Euro? | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/budget-steps/de/" />
+    <updated>2027-01-01T12:43:00Z</updated>
+    <published>2027-01-01T12:43:00Z</published>
+    <summary>Bei 900 statt 800 Euro Monatsmiete kommen in der Stuttgarter Stichprobe drei Studios dazu. Die Zahl der privaten Zimmer bleibt bei 15. Erst bei 1.100 Euro zeigt die Tabelle ein weiteres Zimmer.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Budgetplanung" />
+  </entry>
   <entry xml:lang="de">
     <id>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/de/</id>
     <title>Gilt die günstigere Miete für das ganze Semester? | CatCasa</title>

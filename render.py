@@ -470,6 +470,13 @@ def home():
 <p><a href="semester-gaps/#plan">Check dates and costs →</a> · <a hreflang="fr" lang="fr" href="semester-gaps/fr/#lille-welcome">Arrivée à Lille →</a> · <a hreflang="de" lang="de" href="semester-gaps/de/#vienna-presemester">Früher nach Wien →</a> · <a hreflang="zh-Hans" lang="zh-Hans" href="semester-gaps/zh/#lille-welcome">里尔交换住宿日期 →</a> · <a hreflang="nl" lang="nl" href="semester-gaps/nl/#leuven-friday">Sleutel afhalen in Leuven →</a></p>
 <p class="rd-note">Compare an early handover in <a href="semester-gaps/#lille-welcome">Lille</a> with two arrival deadlines at <a href="semester-gaps/#vienna-kickoff">WU Vienna</a>. The 14 examples include temporary stays on both sides of a rental in Lisbon. Travel dates and temporary rates are illustrative. Eligibility varies by provider.</p>
 </section>
+<section class="block" id="budget-steps">
+<p class="kicker"><strong>Eight countries</strong><time datetime="2027-01-01">1 Jan 2027 · UTC</time></p>
+<h2><a href="budget-steps/">Does a higher rent cap give you more private rooms?</a></h2>
+<p>Ten more Porto listings fit when the monthly cap rises from €700 to €800. Only one is a private room. In Tokyo, the step from ¥70,000 to ¥80,000 adds 390 furnished apartments and no private rooms.</p>
+<p><a href="budget-steps/#areas">Compare 110 search areas →</a> · <a href="budget-steps/counts.csv" download>Download 1,938 rows (CSV)</a> · <a lang="zh-Hans" href="budget-steps/zh/">东京房租预算 →</a> · <a lang="pt" href="budget-steps/pt/">Quartos no Porto →</a> · <a lang="de" href="budget-steps/de/">WG-Zimmer in Stuttgart →</a></p>
+<p class="rd-note">A snapshot of 32,890 long-term asking rents. Prices may be starting rates. The figures do not establish availability.</p>
+</section>
 <section class="block" id="waseda-exchange">
 <p class="kicker"><strong>Tokyo</strong><time datetime="2027-01-01">1 Jan 2027 · UTC</time></p>
 <h2><a href="waseda-exchange/">Which Waseda exchange dorms cost ¥80,000 a month or less?</a></h2>
@@ -929,11 +936,15 @@ if __name__ == "__main__":
     from waseda_exchange.attach import attach as attach_waseda
     build_waseda()
     waseda_pages = attach_waseda()
+    from budget_steps.build import build as build_steps
+    from budget_steps.attach import attach as attach_steps
+    build_steps()
+    price_step_pages=attach_steps()
     from subscriptions.atom import publish as publish_feeds
     from research_index.build import attach as attach_directory
     publish_feeds()
     attach_directory()
     from revisions.sitemap import apply as apply_reviewed_dates
     apply_reviewed_dates()
-    total = len(PAGES) + len(deposits.PROFILES) + len(comparison_pages) + len(library_pages) + len(date_pages) + len(length_pages) + len(first_pay) + len(room_messages) + len(fr_activities) + len(japanese_lesson) + len(japan_studies) + len(campus_rents) + len(new_lessons) + len(listening_lesson) + len(comparisons) + len(board_pages) + len(lease_dates) + len(waseda_pages)
+    total = len(PAGES) + len(deposits.PROFILES) + len(comparison_pages) + len(library_pages) + len(date_pages) + len(length_pages) + len(first_pay) + len(room_messages) + len(fr_activities) + len(japanese_lesson) + len(japan_studies) + len(campus_rents) + len(new_lessons) + len(listening_lesson) + len(comparisons) + len(board_pages) + len(lease_dates) + len(waseda_pages) + len(price_step_pages)
     print(f"Wrote {total} HTML pages and sitemap.xml.")
