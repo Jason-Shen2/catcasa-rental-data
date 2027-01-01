@@ -269,11 +269,11 @@ CatCasa compared three dates using end-of-service times in TUA's public notices.
 
 On 18 December 2026, CatCasa compared 56 long-term room ads in Milan across 37 distinct map points. At €800 and 25 minutes each way, five ads met the Sarfatti 25 limit and three of those also worked for Roentgen 1. At €700 and 15 minutes each way, none served both U1 and U16 in Via Giolli 5. Allowing two extra minutes changed the joint count to four. Use `python3 -B verify_classrooms.py` to check the published counts and distances.
 
-## How can the monthly price for one home in Ostuni change over a year?
+## Ostuni · Fixed or seasonal rent for a year?
 
 [Italiano](https://jason-shen2.github.io/catcasa-rental-data/ostuni-affitto-annuale.html) · [English](https://jason-shen2.github.io/catcasa-rental-data/ostuni-affitto-annuale.html#en) · [中文](https://jason-shen2.github.io/catcasa-rental-data/ostuni-affitto-annuale.html#zh) · [Twelve rent rows](docs/ostuni/canoni-2027.csv) · [Sources and checks](docs/ostuni/README.md)
 
-In one Spacest listing checked on 18 December 2026, eleven months at €2,070 and June at €5,000 put the 2027 rent at €27,770. The deposit is a separate €5,000. The initial date selector and the payment breakdown differed by one day, worth €67 in the latter. Neither rent total covers all charges. Edit any month or check another quote in the browser. The data cannot establish an Ostuni market price.
+Two fictional quotes cover twelve months and two additional nights. The flat rent saves €174 overall but requires €860 more at signing. The [calculation notes](docs/ostuni/README.md) explain both figures, the downloadable amounts and what to ask in Italian. The 1 January 2027 revision replaces the earlier quotation.
 
 ## Paris · Comment comparer les lignes 7 et 7 bis pour aller à Jussieu ?
 
@@ -289,11 +289,11 @@ Dans huit annonces de longue durée du 18 décembre 2026, deux permettaient de r
 
 Con un presupuesto total de 3.000 € y los gastos del ejemplo, pasar de 1.110 a 1.135 € disponibles al entrar elevó de tres a cinco los anuncios de habitación dentro del límite. Son ocho anuncios en un solo catálogo. Los gastos son ficticios y no se comprobó la duración mínima de los contratos.
 
-## Valencia · Is it worth moving in one day later?
+## Valencia · Can a cheaper move-in date cover eight nights elsewhere?
 
 [Italiano](https://jason-shen2.github.io/catcasa-rental-data/valencia-affitto-maggio.html) · [Español](https://jason-shen2.github.io/catcasa-rental-data/valencia-affitto-maggio.html#es) · [English](https://jason-shen2.github.io/catcasa-rental-data/valencia-affitto-maggio.html#en) · [中文](https://jason-shen2.github.io/catcasa-rental-data/valencia-affitto-maggio.html#zh) · [Tables and checks](docs/valencia-dates/README.md)
 
-In two Valencia listings checked by CatCasa on 18 December 2026, moving the start date from 15 to 16 May 2027 cut the listed rent by €900 for an apartment and €45 for a studio. Both stays used 30 June for departure. The apartment billed from the start of the selected half of May. The studio billed from the selected day. At an illustrative €80 for one night elsewhere, the later move saves €820 for the apartment and costs €35 more for the studio. Deposits and service fees are excluded. Results cover the two listings checked, without a citywide estimate.
+Two fictional rental totals differ by €340. After €30 of fixed fees, the most you can pay for each of the eight nights before collecting the keys is €38.75. Read the [calculation notes and examples](docs/valencia-dates/README.md). The 1 January 2027 revision replaces the earlier pricing calendar.
 
 ## Affitto mensile a Trieste con ingresso il 1° ottobre 2027
 

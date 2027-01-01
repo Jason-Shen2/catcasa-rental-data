@@ -9,8 +9,32 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T06:18:40Z</updated>
+  <updated>2027-01-01T08:01:00Z</updated>
   <category term="Abitare" />
+  <entry xml:lang="it">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/valencia-affitto-maggio.html</id>
+    <title>Affitto a Valencia a maggio, conviene entrare otto giorni dopo?</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/valencia-affitto-maggio.html" />
+    <updated>2027-01-01T08:01:00Z</updated>
+    <published>2026-12-18T19:40:00Z</published>
+    <summary>Due preventivi inventati per lasciare casa il 1° luglio. Spostare le chiavi dal 4 al 12 maggio riduce il canone di 340 €. Con otto notti a 36 € e una spesa di 30 €, rimangono 22 € di risparmio. Usa due totali scritti per le date esatte. Qui il prezzo del soggiorno intermedio comprende anche una spesa fissa.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
+  <entry xml:lang="it">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/ostuni-affitto-annuale.html</id>
+    <title>Affitto annuale a Ostuni, canone fisso o stagionale?</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/ostuni-affitto-annuale.html" />
+    <updated>2027-01-01T08:01:00Z</updated>
+    <published>2026-12-18T17:24:00Z</published>
+    <summary>Nell’esempio, A parte da 720 € a gennaio e B costa 930 € al mese. Dopo dodici mesi e due notti extra, B fa risparmiare 174 € ma richiede 860 € in più alla firma. Due preventivi inventati per lo stesso soggiorno. Chiedi i dodici canoni e il prezzo di ogni notte in più.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+  </entry>
   <entry xml:lang="it">
     <id>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/it/</id>
     <title>L’affitto più basso copre tutto il semestre? | CatCasa</title>

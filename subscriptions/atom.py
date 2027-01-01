@@ -17,7 +17,8 @@ XML = 'application/atom+xml'
 ET.register_namespace('', NS)
 
 # Do not syndicate the two older supplier quotations under review.
-HOLD = {'ostuni-affitto-annuale.html', 'valencia-affitto-maggio.html'}
+# Reviewed 1 Jan 2027. Both former quotation pages now use original illustrative cases.
+HOLD = set()
 # Title, housing category, budget, transport, dates and market data.
 TERMS = {
     'en': ('Student housing and rental data', 'Housing', 'Budgeting', 'Public transport', 'Academic calendars', 'Rental data'),

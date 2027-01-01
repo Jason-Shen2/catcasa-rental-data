@@ -7,6 +7,7 @@ import table_metadata
 import rent_limit
 import paris_access
 import ostuni
+import quote_cases
 import classrooms
 import valencia
 import v1
@@ -98,8 +99,9 @@ def page(filename, title, description, body, language="en", schema=None):
         schema["publisher"] = PUBLISHER
         if filename=="index.html":
             schema["creator"] = PUBLISHER
+            schema["dateModified"] = quote_cases.DAY
         else:
-            schema["dateModified"] = "2026-12-31"
+            schema["dateModified"] = quote_cases.DAY
     _, studies, explore, methods, data, _, date = WORDS[language]
     def link(path, label):
         current = ' aria-current="page"' if path == target else ""
@@ -150,6 +152,8 @@ def page(filename, title, description, body, language="en", schema=None):
         atlas_css = '\n<link rel="stylesheet" href="milan-classrooms/walk.css">'
         footer_day = classrooms.WHEN
         date = next(v["date"] for v in classrooms.NOTES if v["slug"] + ".html" == filename)
+    if filename in (ostuni.SLUG+'.html',valencia.SLUG+'.html'):
+        atlas_css='\n<link rel="stylesheet" href="quote-workbook.css">'+atlas_css
     content = f"""<!doctype html>
 <html lang="{language}">
 <head>
@@ -563,8 +567,8 @@ def methods():
 <p><strong>Ostuni with children.</strong> The <a href="ostuni-appartamenti-famiglie.html#en">family apartment example</a> tests 528 combinations of beach days and afternoon returns under three travel and parking rules. All amounts and times are hypothetical. The <a href="ostuni-famiglie/catcasa-ostuni-famiglie.pdf">fillable Italian worksheet</a> has no submit action.</p>
 <p><strong>Milan exchange budget.</strong> The <a href="milan-room-comparison-calculator.html">room comparison calculator</a> illustrates the effect of paying one to five months in advance. The two offers are fictional. The sum of payments for the full term less the deposit refund equals the stay cost. The download reports euro amounts to two decimal places and commute times in minutes.</p>
 <p><strong>Evenings in Montesilvano.</strong> The <a href="montesilvano-pescara-ultima-v1.html#en">last V1 comparison</a> uses public TUA notices for December 2026 plus two fictional housing offers. The 3,640 scenarios compare time at the terminus with the last planned departure. No observed rent or transfer fare enters the calculation. <a href="montesilvano/dec24-26.csv">Example amounts and margins</a> · <a href="montesilvano/v1.csv">Notices and departure times</a>.</p>
-<p><strong>Arrival dates in Valencia.</strong> In a separate 18 December 2026 check, CatCasa found 4 apartments and 3 studios in the Valencia long-term results. Two allowed a minimum of one month. The <a href="valencia-affitto-maggio.html#en">move-in comparison</a> uses the May and June 2027 rent lines on Spacest. Each of 18 schedules was read twice. The <a href="valencia-dates/moves.csv">56 scenarios</a> compare dates within each listing, without interpolating missing prices.</p>
-<p><strong>One annual quote in Ostuni.</strong> The <a href="ostuni-affitto-annuale.html#en">2027 payment breakdown</a> comes from a separate single-listing check on 18 December 2026. It counts each calendar month once. A deposit of €5,000 is separate from the June rent of €5,000. See the <a href="ostuni/canoni-2027.csv">twelve rent rows</a> and the <a href="{REPO}/tree/main/docs/ostuni">date discrepancy and verification notes</a>.</p>
+<p><strong>Arrival dates in Valencia.</strong> The <a href="valencia-affitto-maggio.html#en">move-in worksheet</a> compares two fictional written totals, both ending on 1 July. To find the nightly ceiling, subtract only the fixed fees for temporary lodging from the saving on rent. Divide the remainder by the nights to cover and round down to a cent. To find the actual saving, also deduct the cost of those nights. Changing a date requires a new written quote.</p>
+<p><strong>Annual rent in Ostuni.</strong> The <a href="ostuni-affitto-annuale.html#en">annual worksheet</a> adds twelve independently entered rents and compares that total with twelve equal payments. Extend the stay by the same number of nights on each side. Refundable deposits affect cash needed at signing. These January 2027 examples replace the earlier single-property figures. All amounts for both worksheets are fictional.</p>
 <p><strong>Walking distance.</strong> The <a href="polimi-walk/">Polimi walking study</a> checks each of 56 Milan room ads against four street addresses. It applies the time limit to the longer of the two modelled walks between the address and the advertised point. A separate comparison traces 112 directions between public stations and those addresses. No room locations are published. The <a href="polimi-walk/gate-counts.csv" download>room counts</a> use two catalogue checks at 23:50 UTC on 17 December 2026.</p>
 <p><strong>Reading a search page.</strong> The <a href="metro/#groups">Milan filter comparison</a> shows the progression from 207 M1 results to 205 positive long-term euro rents. Of those, 195 stated Milan as their city and 29 were room ads with Milan explicitly recorded. See the <a href="metro/milan-filters.csv" download>18 filters</a> or the <a href="metro/line-groups.csv" download>341 group counts</a>. CatCasa repeated the filters at 22:35–22:36 UTC and the group counts at 22:53–22:54 UTC. These two supplementary files accompany the three-language comparison and sit outside the original nine-table release.</p>
 <p><strong>Tokyo.</strong> A <a href="https://gist.github.com/Jason-Shen2/bcf3ff8fed3c97babac916c6152ecd5b">table published at 16:09 UTC</a> reported 34 XROSS HOUSE ads, including seven private rooms with a median asking rent of ¥48,000. At 16:42–16:43 UTC the public results covered a different pool. Of 1,078 eligible XROSS HOUSE IDs before checking the type, 73 explicitly described a private room and 21 a shared bedroom. The private-room median in this second sample was ¥47,000. The results omitted the type field for the remaining 984. A missing studio row in the later table cannot establish that no studios were offered.</p>
@@ -807,6 +811,7 @@ def atom_feed():
     (DOCS / "studies.xml").write_text("\n".join(parts) + "\n", encoding="utf-8")
 
 if __name__ == "__main__":
+    quote_cases.build()
     atom_feed()
     table_metadata.publish(DOCS, FILES, BASE, TITLE, DESC)
     home()
