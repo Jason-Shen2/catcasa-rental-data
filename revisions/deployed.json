@@ -1,8 +1,8 @@
 {
   "": {
-    "date": "2026-12-31",
-    "revision": "069dbcd221acdbcadf544c0c1e0fc540b327da41",
-    "sha256": "a3c7c8a753b93692fb58f8ce9399543d16c5cd92a71310c208af0ce5b930d196"
+    "date": "2027-01-01",
+    "revision": "6542baa570f0d8b6f71b007dd9188d9ec1cd5e32",
+    "sha256": "183927d15ea64c9f90edd842fdc07dbe06d5a0cadf0515ab4fd13cb51ad8ad73"
   },
   "berlin-warmmiete.html": {
     "date": "2026-12-19",
@@ -918,6 +918,51 @@
     "date": "2026-12-31",
     "revision": "2155ed66f13869771724cac5751a8855f81afd6d",
     "sha256": "e6f19b3e83730f78ecfa83dee1ddcb2d71ece735321f7ff82a96125d6ef8a1d5"
+  },
+  "room-board/": {
+    "date": "2027-01-01",
+    "revision": "6542baa570f0d8b6f71b007dd9188d9ec1cd5e32",
+    "sha256": "6b3ab32286c50dee85a1be47735ee698ffe64205b869782b42f8d46deeb0862c"
+  },
+  "room-board/de/": {
+    "date": "2027-01-01",
+    "revision": "6542baa570f0d8b6f71b007dd9188d9ec1cd5e32",
+    "sha256": "bbb12a1e4c8bf6dd8d0acccf477346f89359c4a539f37a9ea366310e269ea320"
+  },
+  "room-board/es/": {
+    "date": "2027-01-01",
+    "revision": "6542baa570f0d8b6f71b007dd9188d9ec1cd5e32",
+    "sha256": "b30285104a5b074d3d0e55d5d71a76c357ae1a0a673c870c58538d38712111dc"
+  },
+  "room-board/fr/": {
+    "date": "2027-01-01",
+    "revision": "6542baa570f0d8b6f71b007dd9188d9ec1cd5e32",
+    "sha256": "33bca8f8b54457b11bd0d77bdd9b14fd5e60f3617971729b55b3968f0e246133"
+  },
+  "room-board/it/": {
+    "date": "2027-01-01",
+    "revision": "6542baa570f0d8b6f71b007dd9188d9ec1cd5e32",
+    "sha256": "3c6b80e3d3efc5eb813abd54241d74cb584e90b7c9c877aa276331bf4fde6168"
+  },
+  "room-board/ja/": {
+    "date": "2027-01-01",
+    "revision": "6542baa570f0d8b6f71b007dd9188d9ec1cd5e32",
+    "sha256": "dffc3f718811b6c2dd994a67535c7fb40f5e24c11918a791e2edfc1c34a244ec"
+  },
+  "room-board/nl/": {
+    "date": "2027-01-01",
+    "revision": "6542baa570f0d8b6f71b007dd9188d9ec1cd5e32",
+    "sha256": "23bafaacf148099950ef07d73a90a7121b5edbc4dcb71a65f8a0a1a00adbbfbf"
+  },
+  "room-board/pt/": {
+    "date": "2027-01-01",
+    "revision": "6542baa570f0d8b6f71b007dd9188d9ec1cd5e32",
+    "sha256": "28dd0218d18380b7aa11c3d2963dc8819a4b96cd7468eaff529b5152388bcaa3"
+  },
+  "room-board/zh/": {
+    "date": "2027-01-01",
+    "revision": "6542baa570f0d8b6f71b007dd9188d9ec1cd5e32",
+    "sha256": "4072523d2b9ae17048585ebc146d9ba586e14f5232702bb82c71f8820ccd544a"
   },
   "room-message/": {
     "date": "2026-12-31",
