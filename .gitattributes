@@ -1,1 +1,2 @@
 *.pdf binary
+docs/waseda-exchange/**/application.ics -text whitespace=cr-at-eol

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CatCasa//Tokyo Exchange Dates//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:waseda-exchange-spring-2027-open@catcasa.io
+DTSTAMP:20270101T100047Z
+DTSTART:20270125T010000Z
+TRANSP:TRANSPARENT
+SUMMARY;LANGUAGE=fr:Ouverture des candidatures en résidence d’échange
+  à Waseda
+DESCRIPTION;LANGUAGE=fr:Printemps 2027\, heure de Tokyo. Vérifiez les éve
+ ntuels changements sur la page de candidature de Waseda.
+URL:https://www.waseda.jp/inst/rlc/en/undergraduate/application/exchange/
+END:VEVENT
+BEGIN:VEVENT
+UID:waseda-exchange-spring-2027-close@catcasa.io
+DTSTAMP:20270101T100047Z
+DTSTART:20270205T010000Z
+TRANSP:TRANSPARENT
+SUMMARY;LANGUAGE=fr:Clôture des candidatures en résidence d’échange à
+  Waseda
+DESCRIPTION;LANGUAGE=fr:Printemps 2027\, heure de Tokyo. Vérifiez les éve
+ ntuels changements sur la page de candidature de Waseda.
+URL:https://www.waseda.jp/inst/rlc/en/undergraduate/application/exchange/
+END:VEVENT
+END:VCALENDAR

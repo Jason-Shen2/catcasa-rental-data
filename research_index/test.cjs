@@ -30,11 +30,15 @@ const meta=JSON.parse(el('meta').textContent)
 const links=new Set(),examples=new Map()
 const stats={areas:option('city').length-1,languages:option('lang').length-1,rows:rows.length}
 const canonical=u=>new URL(u,site).href.split(/[?#]/)[0]
-assert.deepEqual(stats,{areas:208,languages:12,rows:75})
+assert.deepEqual(stats,{areas:208,languages:12,rows:76})
 assert.equal(el('filters').hidden,true)
-assert.equal(show().length,75)
+assert.equal(show().length,76)
 assert.equal(all(el('list'),'li[data-kind=film] [data-code]').length,24)
-assert.equal(all(el('list'),'li[data-kind=tool] [data-code]').length,194)
+assert.equal(all(el('list'),'li[data-kind=tool] [data-code]').length,201)
+const waseda=all(el('list'),'li[data-topic="waseda-exchange"]')
+assert.equal(waseda.length,1)
+assert.equal(waseda[0].dataset.cities,'tokyo')
+assert.deepEqual(waseda[0].dataset.langs.split(' ').sort(),['en','fr','it','ja','ko','zh','zh-hant'])
 const plannedGaps=all(el('list'),'li[data-topic="semester-gaps"]')
 assert.equal(plannedGaps.length,1)
 assert.deepEqual(plannedGaps[0].dataset.cities.split(' ').sort(),['bruxelles','dresden','leuven','lille','lisbon','madrid','munich','padua','vienna'])
@@ -157,6 +161,7 @@ for(const tag of languages){
             break
           case 'minimum-stay':assert.equal(u.hash,'#compare/'+area+'.'+r.minimum);break
           case 'exam-rent': assert.equal(u.hash.slice(1),r.exam);break
+          case 'waseda-exchange':assert.equal(area,'tokyo');assert.equal(u.hash,'#budget');break
           case 'room-board':assert.equal(u.hash,'#'+area);break
           case 'lease-dates':assert.equal(u.hash,'#'+area+'/3/5');break
           case 'lower-rent':assert.equal(u.hash,'#'+area+'-'+r.lowerRent);break
@@ -219,7 +224,7 @@ assert.equal(show().length,0)
 assert.equal(el('share').hidden,true)
 assert.doesNotMatch(w.location.href+el('url').value,/private|unknown/)
 el('clear').click()
-assert.equal(show().length,75)
+assert.equal(show().length,76)
 assert.equal(w.document.activeElement,el('city'))
 for (const query of ['payroll','首薪','umzug','gaji','월급']) {
   active('keywords',query,'input')
@@ -235,6 +240,7 @@ for (const [query,area] of [['Vienna landlord','vienna'],['米兰房东','milan'
 }
 for (const [kind,terms] of [
  ['read-rent',['furigana','共益费','租屋廣告','水道光熱費','후리가나','iklan sewa']],
+ ['waseda-exchange',['Sodai-ryo','交換留学生寮','早稻田','와세다대']],
  ['keys-at-eight',['IELTS','student accommodation','英语听力','ingles escucha']],
  ['fle-logement',['loyer corrigé','FLE A2','role play rent','法语租房']]
 ]) {
@@ -315,6 +321,11 @@ if(!process.argv.includes('--directory-only')) {
        assert.equal(doc.document.documentElement.lang,'fr')
        assert.equal(get('check').parentElement.hidden,false)
      }
+     if (kind==='waseda-exchange'){
+       check('cap','80000');check('power','3000')
+       assert.equal(get(url.hash.slice(1)).tagName,'SECTION')
+       assert.equal(get('results').querySelectorAll('.hall').length,3)
+     }
      if (kind==='room-board'){check('scenario',area);assert.ok(get(area).tagName==='ARTICLE')}
      if (kind==='lease-dates') {
        check('where',area);check('start','3');check('months','5')
@@ -336,7 +347,7 @@ if(!process.argv.includes('--directory-only')) {
    } finally {doc.close()}
  }
  stats.activated=verified
- if(!process.argv.includes('--fast'))assert.equal(verified,171)
+ if(!process.argv.includes('--fast'))assert.equal(verified,178)
 }
 assert.deepEqual(errors,[])
 console.log(JSON.stringify(stats,null,2))

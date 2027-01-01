@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T06:18:40Z</updated>
+  <updated>2027-01-01T10:00:47Z</updated>
   <category term="住宅" />
+  <entry xml:lang="zh-Hant">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/waseda-exchange/zh-hant/</id>
+    <title>早稻田大學交換生宿舍費用與申請日期｜2027 年春季 | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/waseda-exchange/zh-hant/" />
+    <updated>2027-01-01T10:00:47Z</updated>
+    <published>2027-01-01T10:00:47Z</published>
+    <summary>如果每月預算是 8 萬日圓，早大寮南、北兩棟都住得起，奉仕園 5 號館則要看分到哪一間。比較六組房間的月費、一學期的額外支出和春季申請日期。</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="租屋預算" />
+  </entry>
   <entry xml:lang="zh-Hant">
     <id>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/zh-hant/</id>
     <title>比較便宜的房子，能住滿一學期嗎？ | CatCasa</title>

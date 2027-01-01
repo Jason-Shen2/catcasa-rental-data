@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CatCasa//Tokyo Exchange Dates//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:waseda-exchange-spring-2027-open@catcasa.io
+DTSTAMP:20270101T100047Z
+DTSTART:20270125T010000Z
+TRANSP:TRANSPARENT
+SUMMARY;LANGUAGE=ja:早稲田大学の交換留学生寮 申込開始
+DESCRIPTION;LANGUAGE=ja:2027年春学期。日時は日本時間です。
+ 変更の有無は大学の申込ページでご確認ください。
+URL:https://www.waseda.jp/inst/rlc/en/undergraduate/application/exchange/
+END:VEVENT
+BEGIN:VEVENT
+UID:waseda-exchange-spring-2027-close@catcasa.io
+DTSTAMP:20270101T100047Z
+DTSTART:20270205T010000Z
+TRANSP:TRANSPARENT
+SUMMARY;LANGUAGE=ja:早稲田大学の交換留学生寮 申込締切
+DESCRIPTION;LANGUAGE=ja:2027年春学期。日時は日本時間です。
+ 変更の有無は大学の申込ページでご確認ください。
+URL:https://www.waseda.jp/inst/rlc/en/undergraduate/application/exchange/
+END:VEVENT
+END:VCALENDAR

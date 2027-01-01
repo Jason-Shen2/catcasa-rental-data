@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://jason-shen2.github.io/catcasa-rental-data/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/</loc></url>
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/methods.html</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/explore.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/workbook.html</loc><lastmod>2026-12-19</lastmod></url>
@@ -259,4 +259,11 @@
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/ja/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/ko/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/id/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/waseda-exchange/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/waseda-exchange/ja/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/waseda-exchange/zh/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/waseda-exchange/zh-hant/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/waseda-exchange/ko/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/waseda-exchange/fr/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/waseda-exchange/it/</loc></url>
 </urlset>

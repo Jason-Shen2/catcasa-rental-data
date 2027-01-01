@@ -1,0 +1,112 @@
+{
+  "title": "Waseda exchange dorm costs and deadlines for spring 2027",
+  "kicker": "Tokyo  /  Spring 2027",
+  "h1": "Would ¥80,000 a month cover a Waseda dorm?",
+  "intro": "At ¥80,000 a month, both wings of Sodai-ryo fit. Only some rooms in Hoshien 5 do. Compare six room groups, the extra fees for one semester and Waseda’s exchange application dates.",
+  "hook": "Hoshien 5 starts at ¥52,000 in rent, ¥2,000 below the North Wing. Add the listed monthly charges and its starting cost is ¥13,100 higher.",
+  "hint": "The lottery lets you name dorms. Waseda assigns the room, so look at the most expensive option in each dorm before listing your preferences. A place is never guaranteed.",
+  "nav": [
+    "Languages",
+    "Budget",
+    "Fee breakdown",
+    "Dates",
+    "Sources"
+  ],
+  "form": [
+    "Compare monthly costs",
+    "My monthly limit in yen",
+    "Electricity per month in Hoshien 3",
+    "Restore example",
+    "Use whole yen. Enter 1 to 999,999 for your limit and 0 to 99,999 for electricity.",
+    "Changes stay on this device. The figures below update as you type."
+  ],
+  "assume": "Hoshien’s ¥9,900 facility charge is counted each month because it appears in the monthly column of Waseda’s comparison. Confirm the billing schedule with the dorm. Hoshien 3 also bills electricity by use. Waseda gives about ¥1,500–4,000 a month. Higher bills are possible.",
+  "report": [
+    "Monthly limit",
+    "Room groups",
+    "All rates fit",
+    "Some rates fit",
+    "Over budget",
+    "Electricity in Hoshien 3"
+  ],
+  "dorms": [
+    "Sodai-ryo",
+    "Waseda Hoshien",
+    "Nishi-Waseda"
+  ],
+  "rooms": [
+    "North Wing",
+    "South Wing",
+    "Building 3",
+    "Building 5",
+    "Regular single",
+    "Large single"
+  ],
+  "caps": [
+    "Highest monthly cost in this dorm",
+    "Room left in budget",
+    "Above your limit",
+    "At your limit",
+    "The line marks your monthly limit. Each band shows the spread of recurring charges for one group. A dot represents a single rate."
+  ],
+  "detail": [
+    "What goes into the total?",
+    "Rent",
+    "Utilities",
+    "Facility charge",
+    "Metered electricity",
+    "Bedding",
+    "Fire insurance",
+    "Annual registration",
+    "Move-out cleaning",
+    "Monthly",
+    "Other fees for one semester",
+    "Four full months plus other fees",
+    "See the arithmetic"
+  ],
+  "example": "The comparison multiplies monthly costs by four and adds each listed extra once, including any annual fee. It uses Nishi-Waseda’s one-semester cleaning rates. It leaves out part months, meals, travel and special charges. Check your own dates and invoices for the actual amount due.",
+  "dates": [
+    "When do I apply?",
+    "Applications open",
+    "Applications close",
+    "Both times are in Tokyo, JST (UTC+9).",
+    "Save the two dates (.ics)",
+    "Check the application page",
+    "Questions for the dorm office"
+  ],
+  "day": [
+    "25 Jan 2027",
+    "5 Feb 2027"
+  ],
+  "eligibility": "These dorms are for incoming exchange students staying at least one semester. The web page permits an application while acceptance is pending, with automatic cancellation if admission falls through. The PDF requires acceptance. Check with Waseda if you are waiting.",
+  "result": "Waseda plans to email lottery results by 19 February. Its FAQ lists 5 August 2027 as the final spring move-out day. Ask how much is due for August before comparing a private lease.",
+  "ask": "Could you confirm the dates and amounts on my first and final bills, and how often the facility fee is charged?",
+  "calendar": [
+    "Waseda exchange dorm applications open",
+    "Waseda exchange dorm application deadline",
+    "Spring 2027. Check the Waseda application page for changes. The university uses Tokyo time."
+  ],
+  "more": [
+    "If the lottery doesn’t work out",
+    "Check Tokyo lease dates and costs",
+    "Browse long-term rentals in Tokyo",
+    "Compare nearby train lines",
+    "Compare the full stay, including any nights outside the lease. Private listings are separate from university housing."
+  ],
+  "sources": [
+    "How CatCasa calculated these figures",
+    "Independent comparison based on Waseda University’s public tables, checked 1 January 2027. Prices can change. No vacancies or chances of admission are estimated.",
+    "Dorm comparison",
+    "Exchange applications",
+    "Spring guidelines (PDF)",
+    "Move-out FAQ",
+    "Download the six example calculations (CSV)",
+    "Reproduce the comparison",
+    "CatCasa housing studies",
+    "Example with a monthly limit of ¥80,000 and ¥3,000 for electricity"
+  ],
+  "last": [
+    "What if I leave on 5 August?",
+    "The English FAQ counts the departure day and divides rent by 30. For the South Wing, ¥63,000 ÷ 30 × 5 gives ¥10,500 for 1–5 August in rent alone. Ask how the dorm handles utilities and rounding. This amount is outside the four-month example."
+  ]
+}

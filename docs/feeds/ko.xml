@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T06:18:40Z</updated>
+  <updated>2027-01-01T10:00:47Z</updated>
   <category term="주거" />
+  <entry xml:lang="ko">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/waseda-exchange/ko/</id>
+    <title>와세다대 교환학생 기숙사 비용과 2027년 봄학기 신청 일정 | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/waseda-exchange/ko/" />
+    <updated>2027-01-01T10:00:47Z</updated>
+    <published>2027-01-01T10:00:47Z</published>
+    <summary>월 8만 엔이면 소다이료 북관과 남관은 모두 예산 안에 듭니다. 호시엔 5호관은 방에 따라 달라집니다. 여섯 가지 방 유형별 월 비용과 한 학기 추가 비용, 교환학생 기숙사 신청 일정을 비교하세요.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="예산 관리" />
+  </entry>
   <entry xml:lang="ko">
     <id>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/ko/</id>
     <title>월세가 더 싼 집에서 학기 말까지 살 수 있을까? | CatCasa</title>

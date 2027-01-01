@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T06:18:40Z</updated>
+  <updated>2027-01-01T10:00:47Z</updated>
   <category term="Housing" />
+  <entry xml:lang="en">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/waseda-exchange/</id>
+    <title>Waseda exchange dorm costs and deadlines for spring 2027 | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/waseda-exchange/" />
+    <updated>2027-01-01T10:00:47Z</updated>
+    <published>2027-01-01T10:00:47Z</published>
+    <summary>At ¥80,000 a month, both wings of Sodai-ryo fit. Only some rooms in Hoshien 5 do. Compare six room groups, the extra fees for one semester and Waseda’s exchange application dates.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Budgeting" />
+  </entry>
   <entry xml:lang="en">
     <id>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/</id>
     <title>Will a cheaper rental cover the full semester? | CatCasa</title>

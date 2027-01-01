@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T06:18:40Z</updated>
+  <updated>2027-01-01T10:00:47Z</updated>
   <category term="住まい" />
+  <entry xml:lang="ja">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/waseda-exchange/ja/</id>
+    <title>早稲田大学の交換留学生寮の費用と申込期間｜2027年春 | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/waseda-exchange/ja/" />
+    <updated>2027-01-01T10:00:47Z</updated>
+    <published>2027-01-01T10:00:47Z</published>
+    <summary>月8万円なら早大寮は北棟も南棟も予算内です。早稲田奉仕園5号館は部屋によって予算を超えます。6区分の月額と1学期分の諸費用、春の申込日程を確認できます。</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="家計管理" />
+  </entry>
   <entry xml:lang="ja">
     <id>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/ja/</id>
     <title>家賃が安い部屋に学期末まで住める？ | CatCasa</title>

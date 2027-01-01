@@ -172,6 +172,7 @@ def covers(areas):
     assert 'lyon' in areas
     by_topic['fle-logement']=['lyon']
     by_topic['keys-at-eight']=['milan']
+    by_topic['waseda-exchange']=['tokyo']
     return by_topic
 
 def locale(tag):

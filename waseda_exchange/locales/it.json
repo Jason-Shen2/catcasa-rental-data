@@ -1,0 +1,112 @@
+{
+  "title": "Waseda, costi delle residenze e scadenze per la primavera 2027",
+  "kicker": "Tokyo  /  Primavera 2027",
+  "h1": "Bastano 80.000 yen al mese per vivere in una residenza di Waseda?",
+  "intro": "Con 80.000 yen al mese rientrano nel budget entrambe le ali di Sodai-ryo, ma solo alcune camere di Hoshien 5. Confronta sei fasce di prezzo, le spese extra del semestre e le date per fare domanda.",
+  "hook": "L’affitto minimo a Hoshien 5 è di 52.000 yen, 2.000 in meno rispetto all’ala nord di Sodai-ryo. Aggiungendo le spese mensili, il minimo di Hoshien 5 supera quello dell’ala nord di 13.100 yen.",
+  "hint": "Puoi indicare le residenze che preferisci. L’università assegna le camere per sorteggio e il posto non è garantito. Prima di scegliere, controlla se puoi sostenere la tariffa più alta di ogni residenza.",
+  "nav": [
+    "Lingue",
+    "Budget",
+    "Dettaglio spese",
+    "Date",
+    "Fonti"
+  ],
+  "form": [
+    "Confronta i costi mensili",
+    "Budget mensile in yen",
+    "Elettricità mensile a Hoshien 3 in yen",
+    "Ripristina l’esempio",
+    "Inserisci importi interi in yen, da 1 a 999.999 per il budget e da 0 a 99.999 per l’elettricità.",
+    "I risultati si aggiornano mentre scrivi. Il calcolo avviene sul tuo dispositivo."
+  ],
+  "assume": "Nella tabella di Waseda il costo dei servizi di Hoshien compare nella colonna mensile. Il calcolo include quindi 9.900 yen al mese. Chiedi alla residenza con quale frequenza li addebita. Nell’edificio 3 l’elettricità si paga anche a consumo. Waseda stima circa 1.500–4.000 yen al mese, talvolta di più.",
+  "report": [
+    "Budget mensile",
+    "Categorie",
+    "Tutte le tariffe entro il budget",
+    "Alcune tariffe entro il budget",
+    "Fuori budget",
+    "Elettricità a Hoshien 3"
+  ],
+  "dorms": [
+    "Sodai-ryo",
+    "Waseda Hoshien",
+    "Nishi-Waseda"
+  ],
+  "rooms": [
+    "Ala nord",
+    "Ala sud",
+    "Edificio 3",
+    "Edificio 5",
+    "Singola standard",
+    "Singola grande"
+  ],
+  "caps": [
+    "Costo mensile massimo della residenza",
+    "Margine mensile",
+    "Eccedenza mensile",
+    "Budget esaurito",
+    "La linea verticale indica il limite mensile. La fascia colorata mostra i costi mensili di ciascuna categoria. Il punto indica una tariffa unica."
+  ],
+  "detail": [
+    "Come si arriva al totale?",
+    "Affitto",
+    "Utenze",
+    "Servizi della struttura",
+    "Elettricità a consumo",
+    "Biancheria",
+    "Assicurazione incendio",
+    "Iscrizione annuale",
+    "Pulizia finale",
+    "Al mese",
+    "Spese extra per un semestre",
+    "Quattro mesi interi con spese extra",
+    "Vedi i calcoli"
+  ],
+  "example": "Per confrontare le tariffe moltiplichiamo la spesa mensile per quattro e aggiungiamo una volta ciascun extra, anche quello annuale. Per la pulizia a Nishi-Waseda vale la tariffa di un semestre. Restano fuori mesi parziali, pasti, trasporti e spese eccezionali. Controlla le date del soggiorno e le fatture per sapere quanto devi pagare.",
+  "dates": [
+    "Quando si presenta la domanda?",
+    "Apertura",
+    "Chiusura",
+    "Gli orari sono quelli di Tokyo, JST (UTC+9). In Italia sono le 2 di notte in entrambe le date.",
+    "Salva le due date (.ics)",
+    "Consulta la pagina della domanda",
+    "Una domanda per la residenza"
+  ],
+  "day": [
+    "25 gennaio 2027",
+    "5 febbraio 2027"
+  ],
+  "eligibility": "Le residenze accolgono studenti in scambio per almeno un semestre. La pagina web permette di fare domanda in attesa dell’ammissione e prevede la cancellazione automatica se questa non arriva. Il PDF richiede di aver già ricevuto la conferma. Se stai aspettando, contatta Waseda.",
+  "result": "Waseda prevede di comunicare l’esito del sorteggio per email entro il 19 febbraio. Nelle FAQ il 5 agosto 2027 è l’ultimo giorno per lasciare la stanza nel semestre primaverile. Prima di confrontare un affitto privato, verifica quanto dovrai pagare per agosto.",
+  "ask": "Potreste confermare i periodi e gli importi della prima e dell’ultima fattura? Con quale frequenza addebitate i servizi della struttura?",
+  "calendar": [
+    "Apertura domande per le residenze di scambio di Waseda",
+    "Scadenza domande per le residenze di scambio di Waseda",
+    "Primavera 2027, ora di Tokyo. Verifica eventuali modifiche sulla pagina di Waseda per le domande."
+  ],
+  "more": [
+    "Se non ottieni un posto",
+    "Controlla la durata e l’ultimo canone a Tokyo",
+    "Cerca affitti a lungo termine a Tokyo",
+    "Confronta le linee ferroviarie (in inglese)",
+    "Confronta il costo dell’intero soggiorno, incluse le notti fuori contratto. Gli annunci privati sono indipendenti dalle residenze universitarie."
+  ],
+  "sources": [
+    "Metodo e fonti",
+    "Confronto indipendente di CatCasa basato sulle tariffe pubbliche dell’Università di Waseda, verificate il 1° gennaio 2027. Le tariffe possono cambiare. Non stimiamo i posti liberi o le probabilità di assegnazione.",
+    "Tabella delle residenze",
+    "Domanda per studenti in scambio",
+    "Guida di primavera (PDF)",
+    "FAQ sulla partenza",
+    "Scarica i sei esempi (CSV)",
+    "Consulta il codice dei calcoli",
+    "Ricerche di CatCasa sugli affitti",
+    "Esempio con 80.000 yen al mese e 3.000 yen di elettricità"
+  ],
+  "last": [
+    "Quanto pago se esco il 5 agosto?",
+    "Le FAQ in inglese dividono il canone mensile per 30 e contano anche il giorno di uscita. Nell’ala sud di Sodai-ryo il solo affitto dal 1° al 5 agosto ammonta a 63.000 ÷ 30 × 5 = 10.500 yen. Chiedi come vengono calcolati gli arrotondamenti e le utenze. La cifra è esclusa dall’esempio dei quattro mesi."
+  ]
+}

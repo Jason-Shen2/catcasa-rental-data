@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T08:01:00Z</updated>
+  <updated>2027-01-01T10:00:47Z</updated>
   <category term="Abitare" />
+  <entry xml:lang="it">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/waseda-exchange/it/</id>
+    <title>Waseda, costi delle residenze e scadenze per la primavera 2027 | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/waseda-exchange/it/" />
+    <updated>2027-01-01T10:00:47Z</updated>
+    <published>2027-01-01T10:00:47Z</published>
+    <summary>Con 80.000 yen al mese rientrano nel budget entrambe le ali di Sodai-ryo, ma solo alcune camere di Hoshien 5. Confronta sei fasce di prezzo, le spese extra del semestre e le date per fare domanda.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Bilancio personale" />
+  </entry>
   <entry xml:lang="it">
     <id>https://jason-shen2.github.io/catcasa-rental-data/valencia-affitto-maggio.html</id>
     <title>Affitto a Valencia a maggio, conviene entrare otto giorni dopo?</title>

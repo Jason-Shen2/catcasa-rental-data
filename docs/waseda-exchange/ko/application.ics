@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CatCasa//Tokyo Exchange Dates//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:waseda-exchange-spring-2027-open@catcasa.io
+DTSTAMP:20270101T100047Z
+DTSTART:20270125T010000Z
+TRANSP:TRANSPARENT
+SUMMARY;LANGUAGE=ko:와세다대 교환학생 기숙사 신청 시작
+DESCRIPTION;LANGUAGE=ko:2027년 봄학기 도쿄 기준입니다. 학교
+  신청 페이지에서 변동 사항을 확인하세요.
+URL:https://www.waseda.jp/inst/rlc/en/undergraduate/application/exchange/
+END:VEVENT
+BEGIN:VEVENT
+UID:waseda-exchange-spring-2027-close@catcasa.io
+DTSTAMP:20270101T100047Z
+DTSTART:20270205T010000Z
+TRANSP:TRANSPARENT
+SUMMARY;LANGUAGE=ko:와세다대 교환학생 기숙사 신청 마감
+DESCRIPTION;LANGUAGE=ko:2027년 봄학기 도쿄 기준입니다. 학교
+  신청 페이지에서 변동 사항을 확인하세요.
+URL:https://www.waseda.jp/inst/rlc/en/undergraduate/application/exchange/
+END:VEVENT
+END:VCALENDAR

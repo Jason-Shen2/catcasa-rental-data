@@ -34,7 +34,7 @@ class Resources(HTMLParser):
             return
         full = urljoin(self.url, link)
         path = urlsplit(full)
-        if full.startswith(SITE) and path.path.endswith(('.js', '.mjs', '.csv', '.json')):
+        if full.startswith(SITE) and path.path.endswith(('.js', '.mjs', '.csv', '.json', '.ics')):
             part = unquote(path.path[len(urlsplit(SITE).path):])
             if part and not part.startswith('/') and '..' not in part.split('/'):
                 self.related.add(part)

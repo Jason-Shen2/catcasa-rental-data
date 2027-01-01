@@ -17,6 +17,16 @@ class PublicationDates(unittest.TestCase):
         self.ledger={'':dict(date='2026-12-19',revision='a'*40,sha256=fingerprint('',self.root)[0])}
         self.xml=f'<urlset xmlns="{NS[1:-1]}"><url><loc>{SITE}</loc></url></urlset>'
         self.day=date(2026,12,30)
+    def test_dates_with_calendar(self):
+        self.path.write_text('<a download href="times.ics">Calendar</a>')
+        f=self.root/'times.ics'
+        f.write_text('DTSTART:20270125T010000Z')
+        rev,files=fingerprint('',self.root)
+        self.assertEqual(files,['index.html','times.ics'])
+        self.ledger['']['sha256']=rev
+        self.assertIn('<lastmod>',self.run_on())
+        f.write_text('DTSTART:20270126T010000Z')
+        self.assertNotIn('<lastmod>',self.run_on())
     def run_on(self,data=None):
         return update(data or self.xml,self.ledger,self.root,self.day)
     def test_deployed(self):

@@ -470,6 +470,13 @@ def home():
 <p><a href="semester-gaps/#plan">Check dates and costs →</a> · <a hreflang="fr" lang="fr" href="semester-gaps/fr/#lille-welcome">Arrivée à Lille →</a> · <a hreflang="de" lang="de" href="semester-gaps/de/#vienna-presemester">Früher nach Wien →</a> · <a hreflang="zh-Hans" lang="zh-Hans" href="semester-gaps/zh/#lille-welcome">里尔交换住宿日期 →</a> · <a hreflang="nl" lang="nl" href="semester-gaps/nl/#leuven-friday">Sleutel afhalen in Leuven →</a></p>
 <p class="rd-note">Compare an early handover in <a href="semester-gaps/#lille-welcome">Lille</a> with two arrival deadlines at <a href="semester-gaps/#vienna-kickoff">WU Vienna</a>. The 14 examples include temporary stays on both sides of a rental in Lisbon. Travel dates and temporary rates are illustrative. Eligibility varies by provider.</p>
 </section>
+<section class="block" id="waseda-exchange">
+<p class="kicker"><strong>Tokyo</strong><time datetime="2027-01-01">1 Jan 2027 · UTC</time></p>
+<h2><a href="waseda-exchange/">Which Waseda exchange dorms cost ¥80,000 a month or less?</a></h2>
+<p>Hoshien 5 has the lowest starting rent, but its minimum with monthly charges is ¥13,100 above Sodai-ryo’s North Wing. Test your budget against the highest charge in each dorm before choosing your preferences.</p>
+<p><a href="waseda-exchange/#budget">Compare six room groups →</a> · <a lang="ja" hreflang="ja" href="waseda-exchange/ja/">交換留学生寮の費用 →</a> · <a lang="zh-Hans" hreflang="zh-Hans" href="waseda-exchange/zh/">春季宿舍预算 →</a> · <a lang="ko" hreflang="ko" href="waseda-exchange/ko/">기숙사 비용 →</a></p>
+<p class="rd-note">Waseda assigns rooms by lottery. The study includes <a href="waseda-exchange/#dates">spring 2027 application dates</a> and an example for a move-out on 5 August. Confirm fee schedules with the university.</p>
+</section>
 <section class="block" id="tokyo-lines">
 <p class="kicker"><strong>Tokyo</strong><time datetime="2026-12-27">27 Dec 2026 · UTC</time></p>
 <h2><a href="tokyo-lines/">Tokyo apartment search by train line</a></h2>
@@ -918,11 +925,15 @@ if __name__ == "__main__":
     from calendar_dates.attach import attach as attach_lease_dates
     build_lease_dates()
     lease_dates = attach_lease_dates()
+    from waseda_exchange.build import build as build_waseda
+    from waseda_exchange.attach import attach as attach_waseda
+    build_waseda()
+    waseda_pages = attach_waseda()
     from subscriptions.atom import publish as publish_feeds
     from research_index.build import attach as attach_directory
     publish_feeds()
     attach_directory()
     from revisions.sitemap import apply as apply_reviewed_dates
     apply_reviewed_dates()
-    total = len(PAGES) + len(deposits.PROFILES) + len(comparison_pages) + len(library_pages) + len(date_pages) + len(length_pages) + len(first_pay) + len(room_messages) + len(fr_activities) + len(japanese_lesson) + len(japan_studies) + len(campus_rents) + len(new_lessons) + len(listening_lesson) + len(comparisons) + len(board_pages) + len(lease_dates)
+    total = len(PAGES) + len(deposits.PROFILES) + len(comparison_pages) + len(library_pages) + len(date_pages) + len(length_pages) + len(first_pay) + len(room_messages) + len(fr_activities) + len(japanese_lesson) + len(japan_studies) + len(campus_rents) + len(new_lessons) + len(listening_lesson) + len(comparisons) + len(board_pages) + len(lease_dates) + len(waseda_pages)
     print(f"Wrote {total} HTML pages and sitemap.xml.")

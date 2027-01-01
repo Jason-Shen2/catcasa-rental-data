@@ -1,0 +1,63 @@
+{
+  "sodai-n": {
+    "rent": [
+      54000,
+      62000
+    ],
+    "utilities": 8000,
+    "linen": 3000,
+    "fire": 3500
+  },
+  "sodai-s": {
+    "rent": [
+      63000,
+      63000
+    ],
+    "utilities": 8000,
+    "linen": 3000,
+    "fire": 3500
+  },
+  "hoshien-3": {
+    "rent": [
+      69000,
+      72000
+    ],
+    "utilities": 9900,
+    "service": 9900,
+    "power": true,
+    "linen": 3300,
+    "registration": 10000,
+    "fire": 3500
+  },
+  "hoshien-5": {
+    "rent": [
+      52000,
+      66000
+    ],
+    "utilities": 13200,
+    "service": 9900,
+    "linen": 3300,
+    "registration": 10000,
+    "fire": 3500
+  },
+  "nishi-r": {
+    "rent": [
+      72000,
+      72000
+    ],
+    "utilities": 11000,
+    "linen": 3143,
+    "fire": 3500,
+    "cleaning": 16500
+  },
+  "nishi-l": {
+    "rent": [
+      85000,
+      85000
+    ],
+    "utilities": 13000,
+    "linen": 3143,
+    "fire": 3500,
+    "cleaning": 22000
+  }
+}

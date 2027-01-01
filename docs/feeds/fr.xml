@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T06:18:40Z</updated>
+  <updated>2027-01-01T10:00:47Z</updated>
   <category term="Logement" />
+  <entry xml:lang="fr">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/waseda-exchange/fr/</id>
+    <title>Waseda au printemps 2027, tarifs des résidences et dates de candidature | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/waseda-exchange/fr/" />
+    <updated>2027-01-01T10:00:47Z</updated>
+    <published>2027-01-01T10:00:47Z</published>
+    <summary>Avec 80 000 ¥ par mois, les deux ailes de Sodai-ryo sont accessibles, mais seules certaines chambres du bâtiment 5 de Hoshien le sont. Comparez six tarifs, les frais du semestre et les dates de candidature.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Budget" />
+  </entry>
   <entry xml:lang="fr">
     <id>https://jason-shen2.github.io/catcasa-rental-data/lease-dates/fr/</id>
     <title>Le logement moins cher couvre-t-il tout le semestre ? | CatCasa</title>
