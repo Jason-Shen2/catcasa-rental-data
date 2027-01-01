@@ -1,8 +1,8 @@
 {
   "": {
     "date": "2027-01-01",
-    "revision": "6542baa570f0d8b6f71b007dd9188d9ec1cd5e32",
-    "sha256": "183927d15ea64c9f90edd842fdc07dbe06d5a0cadf0515ab4fd13cb51ad8ad73"
+    "revision": "89dd039efd0a3722487f507a4985f4e0ca2d9079",
+    "sha256": "274cf5d9b3c52030917eb23f52cabf3577d2cb23070fa0623fc348ae04b23420"
   },
   "berlin-warmmiete.html": {
     "date": "2026-12-19",
@@ -165,64 +165,64 @@
     "sha256": "c9dac9ddcd9e3339a52bbd1ace4498ca3a61aac26112b27a97bea78f6499e271"
   },
   "exam-rent/": {
-    "date": "2026-12-30",
-    "revision": "2f3efabd60066862079a7aff07559747bdde3cd2",
-    "sha256": "8db0784e5fd3f2740cbfcf912624d5b682ab6d0958bf961b1ce9b9d554f6c1ff"
+    "date": "2027-01-01",
+    "revision": "89dd039efd0a3722487f507a4985f4e0ca2d9079",
+    "sha256": "9d6465610a10cf877d06ac9642357c3197542bdeb73fee21a899952330d6628c"
   },
   "exam-rent/de/": {
-    "date": "2026-12-30",
-    "revision": "2f3efabd60066862079a7aff07559747bdde3cd2",
-    "sha256": "a23b770b5bf2316e7fb73f85c8f70ef9f4af363f7b100eb60abeb03ae6ada31c"
+    "date": "2027-01-01",
+    "revision": "89dd039efd0a3722487f507a4985f4e0ca2d9079",
+    "sha256": "98ced3926162bc22e590e2c8283ee1ba45d1146d7d46f7aedbe7f838a5111de5"
   },
   "exam-rent/es/": {
-    "date": "2026-12-30",
-    "revision": "2f3efabd60066862079a7aff07559747bdde3cd2",
-    "sha256": "5b42debad853a50bfa6c8749cb9e1c641c133bb4853cff72406bd537b4b502aa"
+    "date": "2027-01-01",
+    "revision": "89dd039efd0a3722487f507a4985f4e0ca2d9079",
+    "sha256": "1b7ee77d6f91796bf54b05e496873932b1910569c0749f99603415d6e0f4b047"
   },
   "exam-rent/fr/": {
-    "date": "2026-12-30",
-    "revision": "2f3efabd60066862079a7aff07559747bdde3cd2",
-    "sha256": "9ec2cf034da3e2f7f2b6d8c16ab9e9b1ad33e0cf5897b60ebb671c2c6424b329"
+    "date": "2027-01-01",
+    "revision": "89dd039efd0a3722487f507a4985f4e0ca2d9079",
+    "sha256": "ad38a84e9faae4b0f63d2d571b4f4b3a187f97b720aad7133989845c8f7bc61b"
   },
   "exam-rent/id/": {
-    "date": "2026-12-30",
-    "revision": "2f3efabd60066862079a7aff07559747bdde3cd2",
-    "sha256": "606a10c21bc5f50d1c7d2e357d4768f00829642d5d6df0308120b25b75161f98"
+    "date": "2027-01-01",
+    "revision": "89dd039efd0a3722487f507a4985f4e0ca2d9079",
+    "sha256": "4e0976252d7d1977155565062c170db95a99b8b207aebe3224c3831a7ea61a49"
   },
   "exam-rent/it/": {
-    "date": "2026-12-30",
-    "revision": "2f3efabd60066862079a7aff07559747bdde3cd2",
-    "sha256": "d8c5d5732390161ddaf689ce3d71aba480970dea972f6c2a39053a6c590a24b8"
+    "date": "2027-01-01",
+    "revision": "89dd039efd0a3722487f507a4985f4e0ca2d9079",
+    "sha256": "0963242932e6e2bfce1ee436fbdc7235855690add9a61816ff6ca44c9d0cd068"
   },
   "exam-rent/ja/": {
-    "date": "2026-12-30",
-    "revision": "2f3efabd60066862079a7aff07559747bdde3cd2",
-    "sha256": "a813031beda97b67f69fd9a2779f2647f7bf0a2d84e4ee6c6223168b532a3a84"
+    "date": "2027-01-01",
+    "revision": "89dd039efd0a3722487f507a4985f4e0ca2d9079",
+    "sha256": "51cb0fda0011065a7d783b6fe06f698c4c77bd779c9c6b1e917f929719dae218"
   },
   "exam-rent/ko/": {
-    "date": "2026-12-30",
-    "revision": "2f3efabd60066862079a7aff07559747bdde3cd2",
-    "sha256": "3dc4d38b4a097ef0f3f6b113e1085a5bd054cba3ce57290ae5c3015ab2428ac6"
+    "date": "2027-01-01",
+    "revision": "89dd039efd0a3722487f507a4985f4e0ca2d9079",
+    "sha256": "a83cb87812e1888031d0120aa6404dbbe0293e83af17dbe66e02ee0b8b9af315"
   },
   "exam-rent/nl/": {
-    "date": "2026-12-30",
-    "revision": "2f3efabd60066862079a7aff07559747bdde3cd2",
-    "sha256": "3a17e7f415887f9907306d2a7efec3d675b4f600dd57de75b1464971ad13ff8f"
+    "date": "2027-01-01",
+    "revision": "89dd039efd0a3722487f507a4985f4e0ca2d9079",
+    "sha256": "f0806dc730af93c48d5caf562851f600c1036c85415418f0e3b5c6239f118a31"
   },
   "exam-rent/pt/": {
-    "date": "2026-12-30",
-    "revision": "2f3efabd60066862079a7aff07559747bdde3cd2",
-    "sha256": "2ddae4f01fd273c842b3253c36aaf5760ad682e7f06bdb0f11d575a9839ddb6c"
+    "date": "2027-01-01",
+    "revision": "89dd039efd0a3722487f507a4985f4e0ca2d9079",
+    "sha256": "8f91e85dfb6f383c54fa30555e0e23c34fd82649bf4a2ab487d1703ee2b94f14"
   },
   "exam-rent/zh-hant/": {
-    "date": "2026-12-30",
-    "revision": "2f3efabd60066862079a7aff07559747bdde3cd2",
-    "sha256": "3ab58a87032319bb7b4fffd52f9eb052b3d7c160d790d9db8054b9001759474c"
+    "date": "2027-01-01",
+    "revision": "89dd039efd0a3722487f507a4985f4e0ca2d9079",
+    "sha256": "2cbcbeee5a424d9309ba1f04821df95bfbbd84a072019771f129e582c5469abd"
   },
   "exam-rent/zh/": {
-    "date": "2026-12-30",
-    "revision": "2f3efabd60066862079a7aff07559747bdde3cd2",
-    "sha256": "8bab0a1774dd460af42d1a91f4fc2d2428926872b5e71b5cfe3ea8b3acc16a5a"
+    "date": "2027-01-01",
+    "revision": "89dd039efd0a3722487f507a4985f4e0ca2d9079",
+    "sha256": "2472e32133b3d7ac74daa6a3ee91c6d552301ea390b35fd09eb9cb5a1bf4dea6"
   },
   "explore.html": {
     "date": "2026-12-29",
@@ -965,64 +965,64 @@
     "sha256": "4072523d2b9ae17048585ebc146d9ba586e14f5232702bb82c71f8820ccd544a"
   },
   "room-message/": {
-    "date": "2026-12-31",
-    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
-    "sha256": "fd48cfa6ee5736e772686736c1564b098d8ee778daa5da9180bbc2dcba9b5ff8"
+    "date": "2027-01-01",
+    "revision": "89dd039efd0a3722487f507a4985f4e0ca2d9079",
+    "sha256": "4757f0ebacaa4784be40cc2382cae0645313a9a3b043aa9a907862a715aab350"
   },
   "room-message/de/": {
-    "date": "2026-12-31",
-    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
-    "sha256": "f557d185a1f77f4bffad5327e88f8fe377d6bbeaa41fbc636fbb1ba3a0988011"
+    "date": "2027-01-01",
+    "revision": "89dd039efd0a3722487f507a4985f4e0ca2d9079",
+    "sha256": "499e59ece31a8f72eac303ab01f7a3c92d3942cb8a7f6599a9fa9ab14f4c22c9"
   },
   "room-message/es/": {
-    "date": "2026-12-31",
-    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
-    "sha256": "c2243ef18007524b2106a4d538c21882fbc54b775f50243ed47e4b8a19fd7c9b"
+    "date": "2027-01-01",
+    "revision": "89dd039efd0a3722487f507a4985f4e0ca2d9079",
+    "sha256": "adab798552a2c94dc47009cd10c9d4085393cfe8394a3e225a68666989481b77"
   },
   "room-message/fr/": {
-    "date": "2026-12-31",
-    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
-    "sha256": "32f4a0fb7fe44db88e405766b493a53f7aca79e25b96a04fdcc10c739cbc34ea"
+    "date": "2027-01-01",
+    "revision": "89dd039efd0a3722487f507a4985f4e0ca2d9079",
+    "sha256": "d59c05d09c3e483835883d99aa90bc60c0a8f5503a08396a9bf3ccd092cc0713"
   },
   "room-message/id/": {
-    "date": "2026-12-31",
-    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
-    "sha256": "1fa391f6d992c192d59f7349654d3d99b231b08b9c17b3c26ce6a1d9857ccb7f"
+    "date": "2027-01-01",
+    "revision": "89dd039efd0a3722487f507a4985f4e0ca2d9079",
+    "sha256": "d966779241cef76d606388deacb45a15984cbafd66b017307d6248bb90e399f1"
   },
   "room-message/it/": {
-    "date": "2026-12-31",
-    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
-    "sha256": "36db2140eee0dad5fb25a5ae3795a92e3c5dda6e842f3fb06067db53f6fedf51"
+    "date": "2027-01-01",
+    "revision": "89dd039efd0a3722487f507a4985f4e0ca2d9079",
+    "sha256": "11e6d21b4f3c47a8abeb1ded269313d81ac38b76813d20f4da9e0461b81a8bf6"
   },
   "room-message/ja/": {
-    "date": "2026-12-31",
-    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
-    "sha256": "c46f98ee3ffadf1351c3f6fa85cab2d60d14f0046deb7a3ab80ee32deccdd20a"
+    "date": "2027-01-01",
+    "revision": "89dd039efd0a3722487f507a4985f4e0ca2d9079",
+    "sha256": "f4608197134196d5f5e91ff257e844648d6ebb1d4c36d6ff53fefa6290fc927a"
   },
   "room-message/ko/": {
-    "date": "2026-12-31",
-    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
-    "sha256": "8371c7af2bb83893047e4644fa795cfb8d29e8553268b1a5cd15a73ec33cd81e"
+    "date": "2027-01-01",
+    "revision": "89dd039efd0a3722487f507a4985f4e0ca2d9079",
+    "sha256": "94849587c1badee996064d548dd45f8a81856e38967221884f79fa7f0760e635"
   },
   "room-message/nl/": {
-    "date": "2026-12-31",
-    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
-    "sha256": "41f9098bd9b8866ded9e67ec8e29ddb8ac22e614b87952da3701c58608b7510e"
+    "date": "2027-01-01",
+    "revision": "89dd039efd0a3722487f507a4985f4e0ca2d9079",
+    "sha256": "790b5e9dc7cb59787ba39cacefb3d25fd9da49ba7ad2cb1d2c2825448dd9d8ff"
   },
   "room-message/pt/": {
-    "date": "2026-12-31",
-    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
-    "sha256": "bd5f97cc580c5accf418f43d18f9b16cc84617b88a99335863450e229e96e195"
+    "date": "2027-01-01",
+    "revision": "89dd039efd0a3722487f507a4985f4e0ca2d9079",
+    "sha256": "aa0ab8bdac9841f9554c13736d8d3c8899a5771b6bb268d6f8615101fe440331"
   },
   "room-message/zh-hant/": {
-    "date": "2026-12-31",
-    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
-    "sha256": "c63cc45666350a0948fbc674f37b066890597cbd500be207d249c11d02add977"
+    "date": "2027-01-01",
+    "revision": "89dd039efd0a3722487f507a4985f4e0ca2d9079",
+    "sha256": "50d962936f7914dbbc5c0052f09afe67b161cc2fcbd9572aae63d3fc2adedb66"
   },
   "room-message/zh/": {
-    "date": "2026-12-31",
-    "revision": "c1472d37b793623d5f8ac198d1e3a01c213e2cff",
-    "sha256": "fbb7f6f4db8b28955fae3ef4383eeee6b44bd0c91946434bda93af413107f4a8"
+    "date": "2027-01-01",
+    "revision": "89dd039efd0a3722487f507a4985f4e0ca2d9079",
+    "sha256": "d21e97e054b17bda4cac5322193ca3581786a1663fd8d0c9aec68c27ac350fe7"
   },
   "semester-gaps/": {
     "date": "2026-12-27",
