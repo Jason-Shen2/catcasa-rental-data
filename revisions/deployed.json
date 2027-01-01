@@ -1,8 +1,8 @@
 {
   "": {
     "date": "2027-01-01",
-    "revision": "4a2df21cafc59d7284461803787627b85f058c06",
-    "sha256": "2de1a6f3bb2925734609c7d7dbe1115ca16577752feb87507017d8847ee43286"
+    "revision": "5a9fe6039d4a2f356eca4e2ac30ffd7b5e8b9d75",
+    "sha256": "a367534334d089ad24a5106e689552147665d74748576444fa26ddcb78336791"
   },
   "berlin-warmmiete.html": {
     "date": "2026-12-19",
@@ -38,6 +38,66 @@
     "date": "2026-12-19",
     "revision": "5bdda9a1c20b5c44fd66f4afe8de23a96f8dcc4e",
     "sha256": "dd44c2957453ae5772ba0a6c8b67ab3694a15b66e0b7b5636b51bc38fccc0778"
+  },
+  "budget-steps/": {
+    "date": "2027-01-01",
+    "revision": "5a9fe6039d4a2f356eca4e2ac30ffd7b5e8b9d75",
+    "sha256": "09c9f9c165b6cc388a21c4632ec2dd8ee728926de3101adf0a3b80ce3a201b68"
+  },
+  "budget-steps/de/": {
+    "date": "2027-01-01",
+    "revision": "5a9fe6039d4a2f356eca4e2ac30ffd7b5e8b9d75",
+    "sha256": "21c8cf7a8e1e8cea28a7fe0eb0f3f51a847bcaf99049d363c48aa0fbecb9e141"
+  },
+  "budget-steps/es/": {
+    "date": "2027-01-01",
+    "revision": "5a9fe6039d4a2f356eca4e2ac30ffd7b5e8b9d75",
+    "sha256": "ecc2213bb446b5c071e11c27dcab4d42f96162c9aa58c3cdd19efc80cd983853"
+  },
+  "budget-steps/fr/": {
+    "date": "2027-01-01",
+    "revision": "5a9fe6039d4a2f356eca4e2ac30ffd7b5e8b9d75",
+    "sha256": "9a177c7bd718ce19e22e95feacc4f907b4486726d8fbbb9448d32f4d31329f76"
+  },
+  "budget-steps/id/": {
+    "date": "2027-01-01",
+    "revision": "5a9fe6039d4a2f356eca4e2ac30ffd7b5e8b9d75",
+    "sha256": "cbba0dfe70eeb94d35e644660f1331a1b53b2db7c05e0645cdb233d8c332cc4f"
+  },
+  "budget-steps/it/": {
+    "date": "2027-01-01",
+    "revision": "5a9fe6039d4a2f356eca4e2ac30ffd7b5e8b9d75",
+    "sha256": "d3196cdcc374b461e0a79a413fc250033951c24e96805dbc5203b2f158483d97"
+  },
+  "budget-steps/ja/": {
+    "date": "2027-01-01",
+    "revision": "5a9fe6039d4a2f356eca4e2ac30ffd7b5e8b9d75",
+    "sha256": "57229602440eb5fbbbad791e668e8aafcb983ca0c3a63f051847dc6848389ba9"
+  },
+  "budget-steps/ko/": {
+    "date": "2027-01-01",
+    "revision": "5a9fe6039d4a2f356eca4e2ac30ffd7b5e8b9d75",
+    "sha256": "01fe3afd920ed7340d4da95e2ad0d18ec24c4431a59d5aaf4e39f28e053b3fe3"
+  },
+  "budget-steps/nl/": {
+    "date": "2027-01-01",
+    "revision": "5a9fe6039d4a2f356eca4e2ac30ffd7b5e8b9d75",
+    "sha256": "de2ba8e332776488b702afb5f2145c6a05802e2838a23e657de95505e736c52c"
+  },
+  "budget-steps/pt/": {
+    "date": "2027-01-01",
+    "revision": "5a9fe6039d4a2f356eca4e2ac30ffd7b5e8b9d75",
+    "sha256": "2ad703952e9888b863d14a3f8952058a0a05f31eefb5323307ab033e3269d145"
+  },
+  "budget-steps/zh-hant/": {
+    "date": "2027-01-01",
+    "revision": "5a9fe6039d4a2f356eca4e2ac30ffd7b5e8b9d75",
+    "sha256": "825c87de02f83bdb2931fb8bd63f9dccb5683ba2d7d0b8cf7d4fd960d78d4ab2"
+  },
+  "budget-steps/zh/": {
+    "date": "2027-01-01",
+    "revision": "5a9fe6039d4a2f356eca4e2ac30ffd7b5e8b9d75",
+    "sha256": "5e16f3dc2e96e52a23925103da0553335e83b687251608bc39cbf4e5c05b1a58"
   },
   "campus-lines/": {
     "date": "2026-12-29",
