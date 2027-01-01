@@ -34,7 +34,11 @@ assert.deepEqual(stats,{areas:208,languages:12,rows:74})
 assert.equal(el('filters').hidden,true)
 assert.equal(show().length,74)
 assert.equal(all(el('list'),'li[data-kind=film] [data-code]').length,24)
-assert.equal(all(el('list'),'li[data-kind=tool] [data-code]').length,181)
+assert.equal(all(el('list'),'li[data-kind=tool] [data-code]').length,182)
+const plannedGaps=all(el('list'),'li[data-topic="semester-gaps"]')
+assert.equal(plannedGaps.length,1)
+assert.deepEqual(plannedGaps[0].dataset.cities.split(' ').sort(),['bruxelles','dresden','leuven','munich'])
+assert.deepEqual(plannedGaps[0].dataset.langs.split(' ').sort(),['de','en','fr','nl','zh'])
 const residence=rows.filter(n=>key(n)==='room-board')
 assert.equal(residence.length,1)
 assert.deepEqual(residence[0].dataset.cities.split(' ').sort(),['tokyo','valencia'])
@@ -323,7 +327,7 @@ if(!process.argv.includes('--directory-only')) {
    } finally {doc.close()}
  }
  stats.activated=verified
- if(!process.argv.includes('--fast'))assert.equal(verified,158)
+ if(!process.argv.includes('--fast'))assert.equal(verified,159)
 }
 assert.deepEqual(errors,[])
 console.log(JSON.stringify(stats,null,2))

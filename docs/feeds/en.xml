@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T03:20:00Z</updated>
+  <updated>2027-01-01T04:13:00Z</updated>
   <category term="Housing" />
+  <entry xml:lang="en">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/</id>
+    <title>Does your student room cover every night?</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/" />
+    <updated>2027-01-01T04:13:00Z</updated>
+    <published>2026-12-27T17:00:00Z</published>
+    <summary>When do you need a second room? Compare Friday and Monday key collection in Leuven, then check your own stay against university dates in Belgium and Germany.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Rental data" />
+  </entry>
   <entry xml:lang="en">
     <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/</id>
     <title>How many extra nights do you need for exams? Rental calculator</title>
@@ -253,19 +266,6 @@
       <uri>https://catcasa.io/</uri>
     </author>
     <category term="Budgeting" />
-  </entry>
-  <entry xml:lang="en">
-    <id>https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/</id>
-    <title>Does your student room cover every night?</title>
-    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/" />
-    <updated>2026-12-27T17:00:00Z</updated>
-    <published>2026-12-27T17:00:00Z</published>
-    <summary>At Saint-Louis Bruxelles the spring exchange room ends at 16:00 on 25 June 2027. The exam period runs through 26 June. If your last exam is that Saturday and you leave afterwards, check where you will sleep on Friday night.</summary>
-    <author>
-      <name>CatCasa</name>
-      <uri>https://catcasa.io/</uri>
-    </author>
-    <category term="Academic calendars" />
   </entry>
   <entry xml:lang="en">
     <id>https://jason-shen2.github.io/catcasa-rental-data/tokyo-lines/</id>

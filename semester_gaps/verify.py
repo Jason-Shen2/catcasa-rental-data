@@ -30,27 +30,49 @@ for year,month,day in [(2028,2,24),(2027,3,23),(2027,10,26),(2026,12,26)]:
 here=build.OUT
 with (here/build.DOWNLOAD).open(encoding="utf8",newline="") as handle:
     table=list(csv.DictReader(handle))
-assert len(table)==len(build.CASES)==4
+assert len(table)==len(build.CASES)==8
 for i,(row,case) in enumerate(zip(table,build.CASES)):
     times=[row[key] for key in ('example_arrival','example_departure','room_first_night','room_check_out')]
     assert row['example']==case['id'] and row['campus']==case['campus'] and times==case['dates']
-    assert row['room_dates_basis']==('assumed' if row['example']=='munich-lmu' else 'published')
+    assert row['room_dates_basis']==('assumed' if row['example'] in ('munich-lmu','leuven-sublet','dresden-two-stays') else 'published')
     assert [row[key] for key in ('housing_reference','calendar_reference')]==[build.REFS['sources'][s] for s in case['sources'][:2]]
     assert int(row['example_nightly_eur'])==60 and int(row['example_per_booking_eur'])==10
     got=enumerate_nights(times,60,10)
     for key,field in zip(('all','covered','early','late','gaps','bookings','price'),
                          ('nights_needed','covered','before','after','extra_nights','extra_bookings','example_extra_eur')):
         assert got[key]==int(row[field]),(i,field)
-    assert (got['all'],got['covered'],got['price'])==[(153,152,70),(139,138,70),(127,125,130),(127,124,190)][i]
+    assert (got['all'],got['covered'],got['price'])==[(153,152,70),(139,138,70),(127,125,130),(127,124,190),(146,142,250),(146,139,430),(146,111,2110),(139,111,1700)][i]
 for key,weekday in [('2027-06-25',4),('2027-06-26',5),('2027-01-22',4),('2027-01-23',5)]:
     assert date.fromisoformat(key).weekday()==weekday
 assert (here/build.DOWNLOAD).read_bytes()==build.csv_export().encode('utf8')
+with (here/build.BILLING).open(encoding="utf8",newline="") as handle:
+    ledger=list(csv.DictReader(handle))
+assert (here/build.BILLING).read_bytes()==build.access_csv().encode()
+assert len(ledger)==8
+for row,base,case in zip(ledger,table,build.CASES):
+    assert row['example']==case['id']
+    assert row['nights_to_arrange']==base['extra_nights']
+    assert row['study']==build.BASE+'#'+case['id']
+    assert [row[f'reference_{i}']for i in range(1,5)if row[f'reference_{i}']]==[build.REFS['sources'][k]for k in case['sources']]
+    nights=row['of_which_within_billed_period_if_known']
+    if case.get('billed'):
+        def generate(pair):
+            lo,hi=map(date.fromisoformat,pair)
+            return {lo+timedelta(days=n)for n in range((hi-lo).days)}
+        unpaid_access=generate(case['dates'][:2])-generate(case['dates'][2:])
+        assert int(nights)==len(unpaid_access&generate(case['billed']))
+        assert int(nights)==(3 if case['id']=='leuven-monday'else 0)
+    else:
+        assert nights==row['billed_start_if_known']==row['billed_end_if_known']==''
+assert int(table[5]['example_extra_eur'])-int(table[4]['example_extra_eur'])==180
+assert [int(table[7][s])for s in ('before','after','extra_bookings')]==[7,21,2]
+assert date(2027,2,5).weekday()==4 and date(2027,2,8).weekday()==0
 home=(here.parent/'index.html').read_text(encoding='utf8')
 urls=[n.text for n in ET.parse(here.parent/'sitemap.xml').findall('.//{*}loc')]
 feed=ET.parse(here.parent/'studies.xml').findall('./{*}entry')
 entries=[n.find('{*}id').text for n in feed]
 assert len(urls)==len(set(urls)) and len(entries)==len(set(entries))
-assert {u for u in urls if u.startswith(build.BASE)}=={build.canonical(i) for i in range(4)}
+assert {u for u in urls if u.startswith(build.BASE)}=={build.canonical(i) for i in range(5)}
 for i,slug in enumerate(build.SLUGS):
     text=(here/slug/'index.html').read_text(encoding='utf8')
     assert text==build.build(i) and '<html lang="'+build.LANGS[i]+'">' in text
@@ -62,6 +84,9 @@ for i,slug in enumerate(build.SLUGS):
     assert len(set(ids))==len(ids) and set(['plan','method','examples','next'])<=set(ids)
     easy=unescape(text.split('<body')[1].split('<script')[0])
     assert build.COPY['intro'][i] in easy
+    assert easy.count('<th scope="row">')==8 and build.BILLING in easy
+    assert text.count('rel="alternate" hreflang="')==6
+    assert all(f'hreflang="{code}" href="{build.canonical(j)}"' in text for j,code in enumerate(build.LANGS))
     for row,case in zip(table,build.CASES):
         block=easy.split('<article id="'+case['id']+'">')[1].split('</article>')[0]
         assert case['facts'][i] in block and case['example'][i] in block and case['ask'] in block
@@ -76,4 +101,4 @@ for i,slug in enumerate(build.SLUGS):
     image=(here/ld['image'].rsplit('/',1)[-1]).read_bytes()
     assert image[:8]==b'\x89PNG\r\n\x1a\n' and struct.unpack('!II',image[16:24])==(1200,630)
 print(json.dumps(dict(examples=len(table),formulaChecks=checks,editions=len(build.SLUGS),
-                      sitemap=len(urls),feed=len(entries),staticArticles=16)))
+                      sitemap=len(urls),feed=len(entries),staticArticles=40)))

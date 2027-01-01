@@ -6,7 +6,7 @@
   const texts = config.labels
   const stamps = ['start','end','key','check']
   const ids = [...stamps,'night','fee']
-  const region = ({en:'en-GB',fr:'fr-BE',de:'de-DE','zh-Hans':'zh-CN'})[document.documentElement.lang]
+  const region = ({en:'en-GB',fr:'fr-BE',de:'de-DE','zh-Hans':'zh-CN',nl:'nl-BE'})[document.documentElement.lang]
   const localDate = new Intl.DateTimeFormat(region,{year:'numeric',month:'short',day:'numeric',timeZone:'UTC'})
   const euro = new Intl.NumberFormat(region,{style:'currency',currency:'EUR',minimumFractionDigits:0,maximumFractionDigits:2})
   const money = cents => euro.format(cents/100)

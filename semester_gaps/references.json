@@ -7,7 +7,16 @@
     "tumTerm": "https://www.tum.de/en/studies/application/application-info-portal/dates-periods-and-deadlines",
     "slbHousing": "https://uclouvain.be/en/sites/st-louis-bruxelles/le-logement-sur-le-campus",
     "slbTerm": "https://uclouvain.be/fr/system/files/uclouvain_assetmanager/groups/cms-editors-st-louis/slb-/-sitecampus/srib/Factsheet%2026-27%20AN.pdf#page=2",
-    "slbWelcome": "https://uclouvain.be/en/sites/st-louis-bruxelles/integration-week"
+    "slbWelcome": "https://uclouvain.be/en/sites/st-louis-bruxelles/integration-week",
+    "stuvoPeriod": "https://www.kuleuven.be/english/life-at-ku-leuven/money-matters/housing/students/residences/student-services-residence-halls/apply",
+    "leuvenTerm": "https://www.kuleuven.be/english/about-kuleuven/calendars/2026-2027/ku-leuven-leuven",
+    "stuvoKeys": "https://www.kuleuven.be/english/stuvo/life-at-ku-leuven/housing/students/residences/student-services-residence-halls/faq/when-and-where-can-you-pick-up-the-keys-to-your-room",
+    "leuvenWelcome": "https://feb.kuleuven.be/eng/international/orientation-days-at-the-faculty-of-economics-and-business/leuven-campus",
+    "leuvenPrivate": "https://www.kuleuven.be/english/life-at-ku-leuven/housing/students/guidance-for-exchange-students",
+    "dresdenTerms": "https://www.studentenwerk-dresden.de/wohnen/faq-9.html",
+    "dresdenCalendar": "https://www.htw-dresden.de/fileadmin/HTW/Studium/2_im_Studium/Studierendenservice/Dokumente/Studienjahresablaufplan_2026-27.pdf#page=1",
+    "dresdenWelcome": "https://www.htw-dresden.de/international/wege-an-die-htw-dresden/austauschstudium",
+    "dresdenSheet": "https://www.htw-dresden.de/en/international/coming-to-htw-dresden/exchange-programmes/fact-sheet"
   },
   "editions": {
     "fr": {
@@ -24,49 +33,131 @@
       "Exchange calendar · p. 2",
       "Calendrier des échanges · p. 2",
       "Austauschkalender · S. 2",
-      "交换生日程 · 第 2 页"
+      "交换生日程 · 第 2 页",
+      "Kalender uitwisseling · p. 2"
     ],
     "slbWelcome": [
       "Welcome week",
       "Semaine d’accueil",
       "Begrüßungswoche",
-      "迎新周"
+      "迎新周",
+      "Onthaalweek"
     ],
     "slbHousing": [
       "Exchange room schedule",
       "Logement des étudiants en échange",
       "Wohnheimzeiten für Austauschstudierende",
-      "校区住宿安排"
+      "校区住宿安排",
+      "Kamer voor uitwisselingsstudenten"
     ],
     "lmuTerm": [
       "LMU lecture dates",
       "Cours à la LMU",
       "Vorlesungszeiten der LMU",
-      "LMU 上课日期"
+      "LMU 上课日期",
+      "Lesperiode LMU"
     ],
     "lmuGuide": [
       "LMU semester guide · p. 2",
       "Fiche LMU · p. 2",
       "LMU-Infoblatt · S. 2",
-      "LMU 学期说明 · 第 2 页"
+      "LMU 学期说明 · 第 2 页",
+      "Infoblad LMU · p. 2"
     ],
     "lmuHousing": [
       "LMU housing",
       "Logement à la LMU",
       "LMU-Wohnheimplätze",
-      "LMU 交换住宿"
+      "LMU 交换住宿",
+      "Huisvesting LMU"
     ],
     "tumTerm": [
       "TUM academic dates",
       "Calendrier de la TUM",
       "TUM-Semestertermine",
-      "TUM 学期日程"
+      "TUM 学期日程",
+      "Academische kalender TUM"
     ],
     "tumHousing": [
       "TUM room allocation",
       "Logement à la TUM",
       "Wohnraum-Service der TUM",
-      "TUM 住宿服务"
+      "TUM 住宿服务",
+      "Kamer via TUM"
+    ],
+    "stuvoPeriod": [
+      "Stuvo rent period",
+      "Période facturée",
+      "Stuvo-Mietzeit",
+      "Stuvo 计费期",
+      "Huurperiode Stuvo"
+    ],
+    "leuvenTerm": [
+      "Leuven calendar",
+      "Calendrier de Louvain",
+      "Kalender Leuven",
+      "鲁汶校历",
+      "Academische kalender"
+    ],
+    "stuvoKeys": [
+      "Key collection",
+      "Retrait des clés",
+      "Schlüsselausgabe",
+      "领钥匙窗口",
+      "Sleutel afhalen"
+    ],
+    "leuvenWelcome": [
+      "FEB welcome programme",
+      "Accueil FEB",
+      "FEB-Begrüßung",
+      "经管学院迎新",
+      "Onthaal FEB"
+    ],
+    "leuvenPrivate": [
+      "Exchange sublets",
+      "Sous-location en échange",
+      "Untermiete im Austausch",
+      "交换生转租指引",
+      "Onderhuur bij uitwisseling"
+    ],
+    "dresdenTerms": [
+      "Residence terms",
+      "Conditions du foyer",
+      "Wohnheimlaufzeit",
+      "学生宿舍租期",
+      "Voorwaarden studentenhuis"
+    ],
+    "dresdenCalendar": [
+      "HTWD academic year · PDF",
+      "Année HTWD · PDF",
+      "Studienjahr HTWD · PDF",
+      "HTWD 校历 · PDF",
+      "Academiejaar HTWD · PDF"
+    ],
+    "dresdenWelcome": [
+      "HTWD welcome week",
+      "Accueil à la HTWD",
+      "HTWD-Willkommenswoche",
+      "HTWD 迎新周",
+      "Onthaal HTWD"
+    ],
+    "dresdenSheet": [
+      "Exchange fact sheet",
+      "Fiche des échanges",
+      "Infoblatt zum Austausch",
+      "交换生资料页",
+      "Infoblad uitwisseling"
     ]
+  },
+  "languages": {
+    "stuvoPeriod": "en",
+    "leuvenTerm": "en",
+    "stuvoKeys": "en",
+    "leuvenWelcome": "en",
+    "leuvenPrivate": "en",
+    "dresdenTerms": "de",
+    "dresdenCalendar": "de",
+    "dresdenWelcome": "de",
+    "dresdenSheet": "en"
   }
 }

@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T03:20:00Z</updated>
+  <updated>2027-01-01T04:13:00Z</updated>
   <category term="住房" />
+  <entry xml:lang="zh-Hans">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/zh/</id>
+    <title>宿舍住到哪一天？算算交换期间有几晚要另找住处</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/zh/" />
+    <updated>2027-01-01T04:13:00Z</updated>
+    <published>2026-12-27T17:00:00Z</published>
+    <summary>鲁汶周五取钥匙和下周一取相差几晚？用比利时和德国四城八个案例，对照迎新、考试与退房日期，计算要另找住处的晚数和临时住宿费用。</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="租金数据" />
+  </entry>
   <entry xml:lang="zh-Hans">
     <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/zh/</id>
     <title>大学考试前租约到期怎么办？续租晚数和费用计算器</title>
@@ -265,19 +278,6 @@
       <uri>https://catcasa.io/</uri>
     </author>
     <category term="租房预算" />
-  </entry>
-  <entry xml:lang="zh-Hans">
-    <id>https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/zh/</id>
-    <title>宿舍住到哪一天？算算交换期间有几晚要另找住处</title>
-    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/zh/" />
-    <updated>2026-12-27T17:00:00Z</updated>
-    <published>2026-12-27T17:00:00Z</published>
-    <summary>布鲁塞尔 Saint-Louis 校区的交换生春季住宿在 2027 年 6 月 25 日 16 点结束，考试期到 6 月 26 日。如果你周六考完就走，还要确认周五晚上住在哪里。</summary>
-    <author>
-      <name>CatCasa</name>
-      <uri>https://catcasa.io/</uri>
-    </author>
-    <category term="校历" />
   </entry>
   <entry xml:lang="zh-Hans">
     <id>https://jason-shen2.github.io/catcasa-rental-data/tokyo-lines/zh/</id>

@@ -1,4 +1,4 @@
-"""Publish four parallel readings of the 2026–27 exchange calendars."""
+"""Publish five parallel readings of the 2026–27 exchange calendars."""
 import csv
 from datetime import date
 from html import escape
@@ -12,16 +12,18 @@ HOME='https://jason-shen2.github.io/catcasa-rental-data/'
 BASE=HOME+'semester-gaps/'
 SOURCE='https://github.com/Jason-Shen2/catcasa-rental-data/tree/main/semester_gaps'
 SITE='https://catcasa.io'
-LANGS=('en','fr','de','zh-Hans')
-SLUGS=('','fr/','de/','zh/')
-NAMES=('English','Français','Deutsch','中文')
-LOCALES=('en_GB','fr_BE','de_DE','zh_CN')
+LANGS=('en','fr','de','zh-Hans','nl')
+SLUGS=('','fr/','de/','zh/','nl/')
+NAMES=('English','Français','Deutsch','中文','Nederlands')
+LOCALES=('en_GB','fr_BE','de_DE','zh_CN','nl_BE')
 COPY=json.loads((HERE/'copy.json').read_bytes())
 REFS=json.loads((HERE/'references.json').read_bytes())
 CASES=json.loads((HERE/'cases.json').read_bytes())
 DEFAULT_RATE=60
 DEFAULT_FEE=10
-DATE='2026-12-27'
+ORIGINAL='2026-12-27'
+DATE='2027-01-01'
+BILLING='billing-access.csv'
 DOWNLOAD='semester-dates.csv'
 FIELDS=('start','end','key','check')
 
@@ -45,18 +47,18 @@ def gap(dates,night=DEFAULT_RATE,charge=DEFAULT_FEE):
             'price':uncovered*night+count*charge}
 
 def source_name(key,k):
-    language=('en','fr','de','zh')[k]
+    language=('en','fr','de','zh','nl')[k]
     found=REFS['editions'].get(language,{}).get(key)
-    return (found or REFS['sources'][key],language if found else 'en')
+    return (found or REFS['sources'][key],language if found else REFS['languages'].get(key,'en'))
 def show(value,k):
     d=date.fromisoformat(value)
-    return (d.strftime('%d %b %Y'),d.strftime('%d/%m/%Y'),d.strftime('%d.%m.%Y'),f'{d.year}年{d.month}月{d.day}日')[k]
+    return (d.strftime('%d %b %Y'),d.strftime('%d/%m/%Y'),d.strftime('%d.%m.%Y'),f'{d.year}年{d.month}月{d.day}日',d.strftime('%d-%m-%Y'))[k]
 def link_ref(key,k):
     url,lang=source_name(key,k)
     label=REFS['titles'][key][k]
-    suffix=' (EN)' if lang!=LANGS[k] else ''
+    suffix=f' ({lang.upper()})' if lang!=LANGS[k] else ''
     return f'<a href="{esc(url)}" hreflang="{lang}">{esc(label+suffix)} ↗</a>'
-def amt(x,k):return ('€'+str(x)) if k in (0,3) else (str(x)+' €')
+def amt(x,k):return ('€'+str(x)) if k in (0,3) else ('€ '+str(x) if k==4 else str(x)+' €')
 def window(dates,k):
     return ' → '.join(f'<time datetime="{d}">{show(d,k)}</time>' for d in dates)
 def csv_export():
@@ -70,12 +72,57 @@ def csv_export():
                DEFAULT_RATE,DEFAULT_FEE,g['price'],*[REFS['sources'][key] for key in case['sources'][:2]]])
     return out.getvalue()
 
+def overlap_charge(case):
+    if 'billed' not in case:
+        return None
+    a,b,c,d=map(date.fromisoformat,case['dates'])
+    first,last=map(date.fromisoformat,case['billed'])
+    assert first<=c<d<=last
+    due=max(0,(min(b,last)-max(a,first)).days)
+    result=due-gap(case['dates'])['covered']
+    assert 0<=result<=gap(case['dates'])['gaps']
+    return result
+
+def access_table(k,t):
+    cols=['load','access','gaps','diff']
+    head=''.join(f'<th scope="col">{esc(t[key])}</th>' for key in cols)
+    body=''
+    for case in CASES:
+        n=overlap_charge(case)
+        dates=case['dates']
+        body+=f"""<tr>
+<th scope="row"><a href="#{case['id']}">{esc(case['title'][k])}</a></th>
+<td><time datetime="{dates[2]}">{show(dates[2],k)}</time></td>
+<td>{gap(dates)['gaps']}</td><td>{n if n is not None else '—'}</td></tr>"""
+    return f"""<section id="access" aria-labelledby="access-title">
+<h2 id="access-title">{esc(t['matrix'])}</h2><p>{esc(t['teaser'])}</p>
+<div role="region" tabindex="0" aria-labelledby="access-title" class="scroll-table">
+<table aria-labelledby="access-title" aria-describedby="period-hint"><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table>
+</div>
+<p class="hint" id="period-hint">{esc(t['unpriced'])}</p>
+</section>"""
+
+def access_csv():
+    out=StringIO(newline='')
+    write=csv.writer(out,lineterminator='\n').writerow
+    write(['example','location','example_arrival','example_departure','assumed_first_access','assumed_check_out',
+           'access_basis','billed_start_if_known','billed_end_if_known','before','after','nights_to_arrange',
+           'of_which_within_billed_period_if_known','reference_1','reference_2','reference_3','reference_4','study'])
+    for case in CASES:
+        g=gap(case['dates'])
+        links=[REFS['sources'][key] for key in case['sources']]
+        assert 2<=len(links)<=4
+        write([case['id'],case['campus'],*case['dates'],case['basis'],*case.get('billed',('','')),
+               g['early'],g['late'],g['gaps'],overlap_charge(case),
+               *links,*(['']*(4-len(links))),BASE+'#'+case['id']])
+    return out.getvalue()
+
 def build(k):
     lang=LANGS[k]
     part=SLUGS[k]
     prefix='../' if part else './'
     url=canonical(k)
-    slug=('en','fr','de','zh')[k]
+    slug=('en','fr','de','zh','nl')[k]
     t={a:b[k] for a,b in COPY.items()}
     first=CASES[0]
     alternate=''.join(f'<link rel="alternate" hreflang="{code}" href="{canonical(j)}">\n' for j,code in enumerate(LANGS))
@@ -83,7 +130,7 @@ def build(k):
     citation_list=list(dict.fromkeys(source_name(key,k)[0] for s in CASES for key in s['sources']))
     image=BASE+'cover-'+slug+'.png'
     ld={'@context':'https://schema.org','@type':'WebPage','name':t['title'],'description':t['summary'],'url':url,'inLanguage':lang,
-        'datePublished':DATE,'author':{'@type':'Organization','name':'CatCasa','url':SITE+'/'},
+        'datePublished':DATE if k==4 else ORIGINAL,'dateModified':DATE,'author':{'@type':'Organization','name':'CatCasa','url':SITE+'/'},
         'citation':citation_list,'image':image,
         'mainEntity':{'@type':'WebApplication','name':t['short'],'url':url+'#plan','inLanguage':lang,
                       'applicationCategory':'EducationalApplication','operatingSystem':'Web','isAccessibleForFree':True}}
@@ -114,10 +161,12 @@ def build(k):
     data={'labels':{key:t[key] for key in ('outside','sample','changed','clear','bad')},'night':DEFAULT_RATE,'fee':DEFAULT_FEE,
           'cases':[{'id':v['id'],'title':v['title'][k],'label':v['label'][k],'dates':v['dates']} for v in CASES]}
     def market(code,name):
-        locale='en' if k==2 and code=='bruxelles' else slug
+        locale='en' if k==4 or (k==2 and code in ('bruxelles','leuven')) else slug
         return f'<a href="{SITE}/{locale}/{code}" hreflang="{locale if locale!="zh" else "zh-Hans"}">{name}{" (EN)" if locale!=slug else ""}</a>'
-    eu=('Brussels','Bruxelles','Brüssel','布鲁塞尔')[k]
-    de=('Munich','Munich','München','慕尼黑')[k]
+    eu=('Brussels','Bruxelles','Brüssel','布鲁塞尔','Brussel')[k]
+    de=('Munich','Munich','München','慕尼黑','München')[k]
+    leuven=('Leuven','Louvain (Leuven)','Leuven','鲁汶','Leuven')[k]
+    dresden=('Dresden','Dresde','Dresden','德累斯顿','Dresden')[k]
     labels=('early','covered','late')
     result=gap(first['dates'])
     bars=''.join(f'<i style="width:{100*result[key]/result["all"]:.4f}%"></i>' for key in labels)
@@ -128,6 +177,7 @@ def build(k):
 <meta name="robots" content="max-image-preview:large">
 <link rel="canonical" href="{url}">{alternate}<link rel="alternate" hreflang="x-default" href="{BASE}">
 <link rel="alternate" type="text/csv" href="{BASE}{DOWNLOAD}" title="{esc(t['download'])}">
+<link rel="alternate" type="text/csv" href="{BASE}{BILLING}" title="{esc(t['ledger'])}">
 <link rel="alternate" type="application/atom+xml" href="{HOME}studies.xml" title="CatCasa">
 <meta property="og:site_name" content="CatCasa"><meta property="og:type" content="article">
 <meta property="og:url" content="{url}"><meta property="og:locale" content="{LOCALES[k]}">
@@ -184,17 +234,21 @@ def build(k):
 <p class="hint">{esc(t['endnote'])}</p>
 </div>
 </section>
+{access_table(k,t)}
 <section id="examples"><h2>{esc(t['cases'])}</h2><p>{esc(t['endnote'])}</p>
 {''.join(row(case) for case in CASES)}</section>
 <section id="method">
 <div><h2>{esc(t['method'])}</h2>
 <div class="downloads"><a href="{prefix}{DOWNLOAD}" download>{esc(t['download'])}</a>
+<a href="{prefix}{BILLING}" download>{esc(t['ledger'])}</a>
 <a href="{SOURCE}">{esc(t['sourcecode'])} ↗</a></div></div>
 <div><p>{esc(t['how'])}</p><p>{esc(t['limit'])}</p>
 <p class="credit"><b>{esc(t['cite'])}</b><br>CatCasa, <cite>{esc(t['short'])}</cite>, <time datetime="{DATE}">{esc(t['date'])}</time>. <a href="{url}">{url}</a></p></div>
 </section>
 <section id="next"><h2>{esc(t['links'])}</h2><p>{esc(t['cityHint'])}</p>
-<div class="refs">{market('bruxelles',eu)}{market('munich',de)}<a href="{SITE}{'/'+slug if k!=3 else ''}/guides/rent-comparison">{esc(t['budget'])}</a></div></section>
+<div class="refs">{market('bruxelles',eu)}{market('leuven',leuven)}{market('munich',de)}{market('dresden',dresden)}
+<a href="{SITE}{'/en' if k==4 else '/'+slug if k!=3 else ''}/guides/rent-comparison">{esc(t['budget'])}{' (EN)' if k==4 else ''}</a>
+<a href="{HOME}exam-rent/{part}">{esc(t['exam'])}</a></div></section>
 </main>
 <footer class="box"><a class="brand" href="{HOME}">CatCasa</a><a href="#plan">{esc(t['compare'])} ↑</a>
 <a href="#method">{esc(t['method'])}</a></footer>
@@ -203,16 +257,17 @@ def build(k):
 '''
 
 def publish():
-    assert len({case['id'] for case in CASES})==4
+    assert len({case['id'] for case in CASES})==8
     assert all(len(v)==len(LANGS) for v in COPY.values())
-    assert [gap(c['dates'])['gaps'] for c in CASES]==[1,1,2,3]
+    assert [gap(c['dates'])['gaps'] for c in CASES]==[1,1,2,3,4,7,35,28]
     OUT.mkdir(exist_ok=True,parents=True)
     for k,slug in enumerate(SLUGS):
         path=OUT/slug
         path.mkdir(exist_ok=True)
         (path/'index.html').write_text(build(k),encoding='utf8')
     (OUT/DOWNLOAD).write_text(csv_export(),encoding='utf8')
-    return [canonical(i) for i in range(4)]
+    (OUT/BILLING).write_text(access_csv(),encoding='utf8')
+    return [canonical(i) for i in range(len(LANGS))]
 
 if __name__=='__main__':
     print(*publish(),sep='\n')

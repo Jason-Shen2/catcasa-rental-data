@@ -139,7 +139,7 @@ In the 26 December 2026 sample, a private room in Milan had a median asking rent
 
 [Check your dates](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/) · [Logement en échange](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/fr/) · [Semester und Wohnheim](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/de/) · [交换生住宿空档](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/zh/) · [Method and checks](semester_gaps/README.md)
 
-At UCLouvain Saint-Louis Bruxelles the 2027 spring exchange room ends a day before the exam period does. Use the [four calendars](docs/semester-gaps/semester-dates.csv) to work through two Brussels examples and compare how the summer term lines up with different exchange programmes at LMU and TUM in Munich. The planner counts nights before and after the room is available, using any travel dates and temporary rates you enter locally.
+At UCLouvain Saint-Louis Bruxelles the 2027 spring exchange room ends a day before the exam period does. The [eight worked examples](docs/semester-gaps/semester-dates.csv) also cover [Friday or Monday key collection in Leuven](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/nl/#leuven-friday), a [private room between two visits in Dresden](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/de/#dresden-two-stays) and different exchange programmes at LMU and TUM in Munich. The planner counts nights before and after the room is available, using any travel dates and temporary rates you enter locally.
 
 ## How much does a second Tokyo train line add?
 

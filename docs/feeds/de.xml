@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T03:20:00Z</updated>
+  <updated>2027-01-01T04:13:00Z</updated>
   <category term="Wohnen" />
+  <entry xml:lang="de">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/de/</id>
+    <title>Reicht der Wohnheimvertrag für den ganzen Aufenthalt?</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/de/" />
+    <updated>2027-01-01T04:13:00Z</updated>
+    <published>2026-12-27T17:00:00Z</published>
+    <summary>Wie viele Nächte musst du zusätzlich buchen? Vergleiche zwei Schlüsseltermine in Leuven und prüfe deine eigenen Reisedaten für Belgien und Deutschland.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Mietdaten" />
+  </entry>
   <entry xml:lang="de">
     <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/de/</id>
     <title>Mietende vor den Prüfungen? Zusätzliche Nächte berechnen</title>
@@ -204,19 +217,6 @@
       <uri>https://catcasa.io/</uri>
     </author>
     <category term="Budgetplanung" />
-  </entry>
-  <entry xml:lang="de">
-    <id>https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/de/</id>
-    <title>Reicht der Wohnheimvertrag für den ganzen Aufenthalt?</title>
-    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/de/" />
-    <updated>2026-12-27T17:00:00Z</updated>
-    <published>2026-12-27T17:00:00Z</published>
-    <summary>Am Campus Saint-Louis Bruxelles endet die Wohnzeit für Austauschstudierende im zweiten Semester am 25. Juni 2027 um 16 Uhr. Die Prüfungszeit reicht bis zum 26. Juni. Wenn die letzte Prüfung auf diesen Samstag fällt und die Abreise danach geplant ist, bleibt die Nacht von Freitag auf Samstag zu klären.</summary>
-    <author>
-      <name>CatCasa</name>
-      <uri>https://catcasa.io/</uri>
-    </author>
-    <category term="Semestertermine" />
   </entry>
   <entry xml:lang="de">
     <id>https://jason-shen2.github.io/catcasa-rental-data/mietvergleich/</id>

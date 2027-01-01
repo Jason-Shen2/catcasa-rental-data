@@ -25,7 +25,7 @@
     "film": "Video",
     "tool": "Tool",
     "caveat": "Open a local example. The prices come from dated samples. Confirm current availability with the provider.",
-    "gaps": "Check four housing calendars in Brussels and Munich. Compare your arrival and departure with the nights covered by your agreement."
+    "gaps": "Check eight housing examples in Leuven, Brussels, Munich and Dresden. Count the nights between arriving, getting your keys and leaving."
   },
   "zh": {
     "words": [
@@ -53,7 +53,7 @@
     "film": "视频",
     "tool": "工具",
     "caveat": "租金取自注明日期的挂牌样本。当前空房和报价请向发布方确认。",
-    "gaps": "查看布鲁塞尔和慕尼黑的四个住宿案例，逐晚核对实际行程与租约，算出要提前订房或延住几晚。"
+    "gaps": "用鲁汶、布鲁塞尔、慕尼黑和德累斯顿的八个例子，核对从抵达、取钥匙到离开之间有几晚需要另订住宿。"
   },
   "zh-hant": {
     "words": [
@@ -108,7 +108,7 @@
     "film": "Video",
     "tool": "Werkzeug",
     "caveat": "Die Mieten stammen aus datierten Inseratsstichproben. Prüfe Verfügbarkeit und Preise beim Anbieter.",
-    "gaps": "Prüfe vier Beispiele für Brüssel und München. Vergleiche deine Reisedaten mit den Nächten, die dein Mietvertrag abdeckt."
+    "gaps": "Acht Beispiele aus Leuven, Brüssel, München und Dresden zeigen, für welche Nächte vor und nach der Schlüsselübergabe du ein Bett brauchst."
   },
   "it": {
     "words": [
@@ -163,7 +163,7 @@
     "film": "Vidéo",
     "tool": "Outil",
     "caveat": "Les loyers proviennent d’échantillons d’annonces datés. Vérifiez le tarif et la disponibilité auprès de l’annonceur.",
-    "gaps": "Consultez quatre exemples de logement à Bruxelles et à Munich. Comparez vos dates de voyage aux nuits couvertes par le contrat."
+    "gaps": "Huit exemples à Louvain, Bruxelles, Munich et Dresde pour compter les nuits à réserver avant et après le séjour en résidence."
   },
   "es": {
     "words": [
@@ -271,7 +271,8 @@
     "all": "Alle talen voor dit gebied",
     "film": "Video",
     "tool": "Hulpmiddel",
-    "caveat": "De huurprijzen komen uit steekproeven op de vermelde data. Vraag de aanbieder naar de actuele prijs en beschikbaarheid."
+    "caveat": "De huurprijzen komen uit steekproeven op de vermelde data. Vraag de aanbieder naar de actuele prijs en beschikbaarheid.",
+    "gaps": "Vergelijk acht voorbeelden uit Leuven, Brussel, München en Dresden. Tel de nachten vóór je de sleutel krijgt en na de dag waarop je hem teruggeeft."
   },
   "ko": {
     "words": [

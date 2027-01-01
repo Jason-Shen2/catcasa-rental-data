@@ -6,9 +6,9 @@ const cases=JSON.parse(read(join(__dirname,'cases.json')))
 const root=resolve(__dirname,'../docs/semester-gaps')
 const code=read(join(root,'plan.js'),'utf8')
 const home='https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/'
-const editions=['','fr/','de/','zh/']
+const editions=['','fr/','de/','zh/','nl/']
 const keys=['start','end','key','check','night','fee']
-const fmt=['en-GB','fr-BE','de-DE','zh-CN']
+const fmt=['en-GB','fr-BE','de-DE','zh-CN','nl-BE']
 const checks={pages:0,examples:0,custom:0,rejected:0,prints:0}
 for (const [k,slug] of editions.entries()){
   const url=home+slug
@@ -48,8 +48,8 @@ for (const [k,slug] of editions.entries()){
   }
   assert.equal(new Set(all('[id]').map(e=>e.id)).size,all('[id]').length)
   assert.equal(all('h1').length,1)
-  assert.equal(all('article').length,4)
-  assert.equal(all('article blockquote').length,4)
+  assert.equal(all('article').length,8)
+  assert.equal(all('article blockquote').length,8)
   assert.equal(all('form,iframe,script[src^=http]').length,0)
   assert.deepEqual(all('link[hreflang]').map(l=>l.href),[...editions,''].map(part=>home+part))
   assert.equal(all('link[rel=canonical]')[0].href,url)
@@ -67,7 +67,7 @@ for (const [k,slug] of editions.entries()){
   assert.equal(el('nojs').hidden,true)
   assert.equal(all('.fields')[0].hidden,false)
   valid(0,152,1,70)
-  const expected=[[0,152,1,70],[0,138,1,70],[0,125,2,130],[3,124,0,190]]
+  const expected=[[0,152,1,70],[0,138,1,70],[0,125,2,130],[3,124,0,190],[4,142,0,250],[7,139,0,430],[0,111,35,2110],[7,111,21,1700]]
   for(const [j,c] of cases.entries()){
     fire('school',c.id)
     assert.deepEqual(values(),[...c.dates,'60','10'])
@@ -111,7 +111,7 @@ for (const [k,slug] of editions.entries()){
   }
   w.history.replaceState(null,'','#start=2028-10-29')
   w.dispatchEvent(new w.Event('hashchange'))
-  assert.equal(el('school').value,'munich-tum')
+  assert.equal(el('school').value,'dresden-two-stays')
   assert.deepEqual(values(),[...cases.at(-1).dates,'60','10'])
   assert.deepEqual(errors,[])
   assert.equal(w.localStorage.length+w.sessionStorage.length+w.document.cookie.length,0)

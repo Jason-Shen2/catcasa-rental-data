@@ -5,7 +5,7 @@
 <link href="https://jason-shen2.github.io/catcasa-rental-data/studies.xml" rel="self" type="application/atom+xml"/>
 <link href="https://jason-shen2.github.io/catcasa-rental-data/" rel="alternate" type="text/html"/>
 <author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
-<updated>2027-01-01T03:20:00Z</updated>
+<updated>2027-01-01T04:13:00Z</updated>
 <entry xml:lang="en">
 <id>https://jason-shen2.github.io/catcasa-rental-data/room-board/</id>
 <title>Room and board vs off-campus rent calculator | CatCasa</title>
@@ -1410,33 +1410,41 @@
 <id>https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/</id>
 <title>Does your student room cover every night?</title>
 <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/"/>
-<updated>2026-12-27T17:00:00Z</updated>
+<updated>2027-01-01T04:13:00Z</updated>
 <published>2026-12-27T17:00:00Z</published>
-<summary>At Saint-Louis Bruxelles the spring exchange room ends at 16:00 on 25 June 2027. The exam period runs through 26 June. If your last exam is that Saturday and you leave afterwards, check where you will sleep on Friday night.</summary>
+<summary>When do you need a second room? Compare Friday and Monday key collection in Leuven, then check your own stay against university dates in Belgium and Germany.</summary>
 </entry>
 <entry xml:lang="fr">
 <id>https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/fr/</id>
 <title>Votre logement couvre-t-il tout le séjour ?</title>
 <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/fr/"/>
-<updated>2026-12-27T17:00:00Z</updated>
+<updated>2027-01-01T04:13:00Z</updated>
 <published>2026-12-27T17:00:00Z</published>
-<summary>À Saint-Louis Bruxelles, le logement du second quadrimestre pour les étudiants en échange prend fin le 25 juin 2027 à 16 h. La session d’examens court jusqu’au 26 juin. Si votre dernière épreuve tombe ce samedi et que vous repartez ensuite, prévoyez où dormir le vendredi soir.</summary>
+<summary>Combien de nuits réserver en plus ? Comparez deux dates de remise des clés à Louvain et calculez les nuits à prévoir en Belgique ou en Allemagne.</summary>
 </entry>
 <entry xml:lang="de">
 <id>https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/de/</id>
 <title>Reicht der Wohnheimvertrag für den ganzen Aufenthalt?</title>
 <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/de/"/>
-<updated>2026-12-27T17:00:00Z</updated>
+<updated>2027-01-01T04:13:00Z</updated>
 <published>2026-12-27T17:00:00Z</published>
-<summary>Am Campus Saint-Louis Bruxelles endet die Wohnzeit für Austauschstudierende im zweiten Semester am 25. Juni 2027 um 16 Uhr. Die Prüfungszeit reicht bis zum 26. Juni. Wenn die letzte Prüfung auf diesen Samstag fällt und die Abreise danach geplant ist, bleibt die Nacht von Freitag auf Samstag zu klären.</summary>
+<summary>Wie viele Nächte musst du zusätzlich buchen? Vergleiche zwei Schlüsseltermine in Leuven und prüfe deine eigenen Reisedaten für Belgien und Deutschland.</summary>
 </entry>
 <entry xml:lang="zh-Hans">
 <id>https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/zh/</id>
 <title>宿舍住到哪一天？算算交换期间有几晚要另找住处</title>
 <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/zh/"/>
-<updated>2026-12-27T17:00:00Z</updated>
+<updated>2027-01-01T04:13:00Z</updated>
 <published>2026-12-27T17:00:00Z</published>
-<summary>布鲁塞尔 Saint-Louis 校区的交换生春季住宿在 2027 年 6 月 25 日 16 点结束，考试期到 6 月 26 日。如果你周六考完就走，还要确认周五晚上住在哪里。</summary>
+<summary>鲁汶周五取钥匙和下周一取相差几晚？用比利时和德国四城八个案例，对照迎新、考试与退房日期，计算要另找住处的晚数和临时住宿费用。</summary>
+</entry>
+<entry xml:lang="nl">
+<id>https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/nl/</id>
+<title>Heb je elke nacht een slaapplaats?</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/nl/"/>
+<updated>2027-01-01T04:13:00Z</updated>
+<published>2027-01-01T04:13:00Z</published>
+<summary>Wanneer krijg je de sleutel van je kot? Tel de nachten vóór en na je huurperiode. Vergelijk twee afhaalmomenten in Leuven en je eigen reisdata.</summary>
 </entry>
 <entry xml:lang="en">
 <id>https://jason-shen2.github.io/catcasa-rental-data/tokyo-lines/</id>

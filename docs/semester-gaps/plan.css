@@ -156,3 +156,25 @@ footer a:last-child{margin-left:auto}
   h1,h2,h3,h4{break-after:avoid}
   #examples{padding-top:1rem}
 }
+
+#access{margin-top:clamp(2rem,6vw,4rem);scroll-margin-top:1rem}
+#access>p{max-width:76ch;padding:.6rem 0}
+.scroll-table{overflow-x:auto;border:1px solid var(--line);border-radius:.5rem;margin:.65rem 0}
+.scroll-table table{border-collapse:collapse;width:100%;line-height:1.4;font-size:.95rem}
+.scroll-table td,.scroll-table th{padding:.82rem .92rem;text-align:right;border-bottom:1px solid var(--line);vertical-align:middle}
+.scroll-table thead{background:var(--light);color:var(--teal)}
+.scroll-table th:first-child{text-align:left;width:35%}
+.scroll-table :is(td,th):nth-child(2){text-align:left}
+.scroll-table tr:last-child td,.scroll-table tbody tr:last-child th{border-bottom:0}
+.scroll-table tbody tr:focus-within{background:var(--sheet)}
+@media(max-width:600px){
+  .scroll-table td,.scroll-table th{padding:.65rem .45rem;hyphens:auto}
+  .scroll-table table{font-size:.84rem}
+  .scroll-table th:first-child{min-width:8rem}
+  .scroll-table time{display:block;min-width:5rem}
+}
+@media print{
+  .scroll-table{overflow:visible}
+  .scroll-table tr{break-inside:avoid}
+  #access{margin-top:1.2rem}
+}

@@ -1,12 +1,12 @@
 # Does an exchange room cover the whole stay?
 
-[Check your dates](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/) · [Français](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/fr/) · [Deutsch](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/de/) · [中文](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/zh/) · [Worked examples](../docs/semester-gaps/semester-dates.csv)
+[Check your dates](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/) · [Français](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/fr/) · [Deutsch](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/de/) · [中文](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/zh/) · [Nederlands](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/nl/) · [Worked examples](../docs/semester-gaps/semester-dates.csv)
 
 The published spring exchange room at [UCLouvain Saint-Louis Bruxelles](https://uclouvain.be/en/sites/st-louis-bruxelles/le-logement-sur-le-campus) ends at 16:00 on Friday 25 June 2027. The campus [exam period](https://uclouvain.be/fr/system/files/uclouvain_assetmanager/groups/cms-editors-st-louis/slb-/-sitecampus/srib/Factsheet%2026-27%20AN.pdf#page=2) lasts through Saturday 26 June. A student who takes an exam that Saturday and leaves the same day needs a plan for Friday night. A student who leaves on Friday may still need a place to store luggage.
 
 ## Which dates are fixed?
 
-CatCasa compared publicly available university material on 27 December 2026. The [references](references.json) link to the underlying pages and PDFs. Check the signed agreement, key appointments, travel arrangements and your own exam timetable. The examples assume a room was offered. Neither the tool nor the calendar confirms your place or the right to extend it.
+CatCasa compared publicly available university material on 27 December 2026 and added Leuven and Dresden on 1 January 2027. The [references](references.json) link to the underlying pages and PDFs. Check the signed agreement, key appointments, travel arrangements and your own exam timetable. The examples assume a room was offered. Neither the tool nor the calendar confirms your place or the right to extend it.
 
 | 2026–27 example | Hypothetical stay, check-out excluded | Access used in the example | Nights outside this room |
 |---|---|---|---|
@@ -14,8 +14,22 @@ CatCasa compared publicly available university material on 27 December 2026. The
 | [Saint-Louis, autumn](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/#brussels-january) | 6 Sep to 23 Jan | 31 Aug to 22 Jan | 22 Jan |
 | [LMU, summer](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/#munich-lmu) | 29 Mar to 3 Aug | **Assumed** 1 Mar to 1 Aug | 1–2 Aug |
 | [TUM Service Package, summer](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/#munich-tum) | 29 Mar to 3 Aug | 1 Apr to 30 Sep | 29–31 Mar |
+| [Leuven, Friday collection](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/#leuven-friday) | 1 Feb to 27 Jun | 5 Feb to 10 Jul | 1–4 Feb |
+| [Leuven, missed collection](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/#leuven-monday) | 1 Feb to 27 Jun | 8 Feb to 10 Jul | 1–7 Feb |
+| [Leuven, private sublet](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/#leuven-sublet) | 1 Feb to 27 Jun | **Assumed** 1 Feb to 23 May | 23 May to 26 Jun |
+| [Dresden, private room](https://jason-shen2.github.io/catcasa-rental-data/semester-gaps/#dresden-two-stays) | 8 Mar to 25 Jul | **Assumed** 15 Mar to 4 Jul | 8–14 Mar and 4–24 Jul |
 
-LMU publishes months for the exchange offer. Changing the assumed handover from 1 August to 31 July adds one night. TUM has separate eligibility and key collection rules. Neither travel window in Munich is an official exam schedule. The dates in the last two rows illustrate the effect of different contracts for the same trip.
+LMU publishes months for the exchange offer. Changing the assumed handover from 1 August to 31 July adds one night. TUM has separate eligibility and key collection rules. Neither travel window in Munich is an official exam schedule. The dates in the Munich rows illustrate the effect of different contracts for the same trip.
+
+## Can paid rent and a hotel night overlap?
+
+Yes. Suppose you reach Leuven on 1 February for [orientation](https://feb.kuleuven.be/eng/international/orientation-days-at-the-faculty-of-economics-and-business/leuven-campus) and have a confirmed [Stuvo room](https://www.kuleuven.be/english/life-at-ku-leuven/money-matters/housing/students/residences/student-services-residence-halls/apply) billed from 5 February to 10 July. Collect the keys on [Friday 5 February](https://www.kuleuven.be/english/stuvo/life-at-ku-leuven/housing/students/residences/student-services-residence-halls/faq/when-and-where-can-you-pick-up-the-keys-to-your-room) and four nights need separate accommodation. Wait until Monday 8 February and seven nights do. The three extra nights are already inside the rent period. Extending the same booking from four nights to seven at an illustrative €60 per night and one €10 fee raises the temporary bill from €250 to €430.
+
+The [Leuven exam calendar](https://www.kuleuven.be/english/about-kuleuven/calendars/2026-2027/ku-leuven-leuven) runs beyond the May lecture period. The 35-night gap applies to the private sublet example only. A Stuvo resident in either February case can use the same room throughout June. Confirm your eligibility, allocation and precise handover times. The July date here is the published end of the rental period.
+
+The [Dresden academic calendar](https://www.htw-dresden.de/fileadmin/HTW/Studium/2_im_Studium/Studierendenservice/Dokumente/Studienjahresablaufplan_2026-27.pdf#page=1) lists 3 July as the last lecture day. The [English fact sheet](https://www.htw-dresden.de/en/international/coming-to-htw-dresden/exchange-programmes/fact-sheet) gives 7 July. Both show exams ending on 24 July. The private room example follows the academic calendar. It needs two separate bookings and two fees. [Studentenwerk contracts](https://www.studentenwerk-dresden.de/wohnen/faq-9.html) for international programme students have a four-month minimum.
+
+The [access table](../docs/semester-gaps/billing-access.csv) keeps rent dates separate from key dates. Blank billing dates and overlap counts mean unknown. A zero in the overlap column means none of the temporary nights is already within the published rent period. The columns describing access are illustrative even when the underlying window is published. The last night is always the night before check-out.
 
 ## Recompute the estimate
 

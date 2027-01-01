@@ -97,18 +97,18 @@ struct Canvas {
 let folder = URL(fileURLWithPath: CommandLine.arguments[1])
 let source = try String(contentsOf:folder.appendingPathComponent("semester-dates.csv"), encoding:.utf8)
 let rows = source.split(separator:"\n").dropFirst().map { $0.split(separator:",",omittingEmptySubsequences:false).map(String.init) }
-precondition(rows.count == 4)
+precondition(rows.count == 8)
 let row = rows[0]
 precondition(row[0] == "brussels-june" && row[5]=="2027-06-25" && row[3]=="2027-06-26" && row[6]=="published")
 precondition(row[7]=="153" && row[8]=="152" && row[10]=="1" && row[11]=="1")
-let names = ["en","fr","de","zh"]
-let headings = ["Where will you sleep after check-out?", "Où dormir après la remise des clés ?", "Wo schläfst du nach der Rückgabe?", "退宿后还有考试，最后一晚住哪儿？"]
-let june = ["JUNE 2027", "JUIN 2027", "JUNI 2027", "2027 年 6 月"]
-let rooms = ["Room ends at 16:00", "Fin du logement à 16 h", "Auszug bis 16 Uhr", "16 点前退宿"]
-let title = ["Exchange housing", "Logement en échange", "Austauschsemester", "交换生住宿"]
-let exams = ["Exam period ends", "Fin de la session", "Ende der Prüfungszeit", "考试期结束"]
-let gaps = ["1 night", "1 nuit", "1 Nacht", "1 晚"]
-let ifs = ["Example if you leave after an exam on 26 June.", "Exemple pour un départ après une épreuve le 26 juin.", "Beispiel bei Abreise nach einer Prüfung am 26. Juni.", "假设 6 月 26 日考完离开，需另找 6 月 25 日晚的住处。"]
+let names = ["en","fr","de","zh","nl"]
+let headings = ["Where will you sleep after check-out?", "Où dormir après la remise des clés ?", "Wo schläfst du nach der Rückgabe?", "退宿后还有考试，最后一晚住哪儿？", "Waar slaap je na de sleuteloverdracht?"]
+let june = ["JUNE 2027", "JUIN 2027", "JUNI 2027", "2027 年 6 月", "JUNI 2027"]
+let rooms = ["Room ends at 16:00", "Fin du logement à 16 h", "Auszug bis 16 Uhr", "16 点前退宿", "Sleutel in vóór 16 u"]
+let title = ["Exchange housing", "Logement en échange", "Austauschsemester", "交换生住宿", "Kot op uitwisseling"]
+let exams = ["Exam period ends", "Fin de la session", "Ende der Prüfungszeit", "考试期结束", "Einde examens"]
+let gaps = ["1 night", "1 nuit", "1 Nacht", "1 晚", "1 nacht"]
+let ifs = ["Example if you leave after an exam on 26 June.", "Exemple pour un départ après une épreuve le 26 juin.", "Beispiel bei Abreise nach einer Prüfung am 26. Juni.", "假设 6 月 26 日考完离开，需另找 6 月 25 日晚的住处。", "Als je na je examen op 26 juni vertrekt."]
 for i in 0..<names.count {
     let c=Canvas(locale:i)
     c.box(0,0,1200,630,cream)
@@ -126,7 +126,7 @@ for i in 0..<names.count {
     }
     c.stroke([CGPoint(x:456,y:391),CGPoint(x:744,y:391)],rust,width:4)
     c.stroke([CGPoint(x:722,y:373),CGPoint(x:744,y:391),CGPoint(x:722,y:409)],rust,width:4)
-    let lefts:[CGFloat]=[535,546,528,555]
+    let lefts:[CGFloat]=[535,546,528,555,537]
     c.text(gaps[i],from:lefts[i],to:736,baseline:361,size:39,.bold,rust)
     c.box(60,527,1080,2,divider)
     c.text(ifs[i],from:60,to:1140,baseline:590,size:29,.demi,pine)

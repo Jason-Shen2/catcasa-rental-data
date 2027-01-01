@@ -1,344 +1,450 @@
 {
   "title": [
-    "Exchange housing dates in Brussels and Munich | CatCasa",
-    "Logement en échange à Bruxelles et Munich · Dates des séjours | CatCasa",
-    "Auslandssemester in Brüssel und München · Wohnheimzeiten | CatCasa",
-    "布鲁塞尔和慕尼黑交换生住宿日期对照与空档计算 | CatCasa"
+    "Student housing dates in Leuven, Brussels, Munich and Dresden | CatCasa",
+    "Logement étudiant à Louvain, Bruxelles, Munich et Dresde | CatCasa",
+    "Wohnheim und Prüfungen in Löwen, Brüssel, München und Dresden | CatCasa",
+    "鲁汶、布鲁塞尔、慕尼黑与德累斯顿交换生住宿日期计算器 | CatCasa",
+    "Kot en examens in Leuven, Brussel, München en Dresden | CatCasa"
   ],
   "summary": [
-    "Check which nights fall outside your student room contract. Compare 2026–27 residence and exam dates for Saint-Louis Bruxelles, LMU and TUM with your own travel dates.",
-    "Comptez les nuits à prévoir avant la remise des clés ou après le départ du logement. Exemples 2026–2027 à Saint-Louis Bruxelles, à la LMU et à la TUM.",
-    "Wie viele Nächte fehlen vor dem Einzug oder nach der Rückgabe? Aufenthaltsdaten mit Wohnheimzeiten von Saint-Louis Bruxelles, LMU und TUM für 2026/27 abgleichen.",
-    "对照布鲁塞尔 Saint-Louis 校区、慕尼黑 LMU 与 TUM 的 2026–27 学年安排。输入行程和实际交接日期，算清入住前、退房后还需另住几晚及临时住宿预算。"
+    "When do you need a second room? Compare Friday and Monday key collection in Leuven, then check your own stay against university dates in Belgium and Germany.",
+    "Combien de nuits réserver en plus ? Comparez deux dates de remise des clés à Louvain et calculez les nuits à prévoir en Belgique ou en Allemagne.",
+    "Wie viele Nächte musst du zusätzlich buchen? Vergleiche zwei Schlüsseltermine in Leuven und prüfe deine eigenen Reisedaten für Belgien und Deutschland.",
+    "鲁汶周五取钥匙和下周一取相差几晚？用比利时和德国四城八个案例，对照迎新、考试与退房日期，计算要另找住处的晚数和临时住宿费用。",
+    "Wanneer krijg je de sleutel van je kot? Tel de nachten vóór en na je huurperiode. Vergelijk twee afhaalmomenten in Leuven en je eigen reisdata."
   ],
   "short": [
     "Exchange housing planner",
     "Calendrier du logement en échange",
     "Wohnheim und Semestertermine",
-    "交换生住宿日历"
+    "交换生住宿日历",
+    "Kotplanner voor uitwisselingsstudenten"
   ],
   "h1": [
     "Does your student room cover every night?",
     "Votre logement couvre-t-il tout le séjour ?",
     "Reicht der Wohnheimvertrag für den ganzen Aufenthalt?",
-    "宿舍住到哪一天？算算交换期间有几晚要另找住处"
+    "宿舍住到哪一天？算算交换期间有几晚要另找住处",
+    "Heb je elke nacht een slaapplaats?"
   ],
   "intro": [
     "At Saint-Louis Bruxelles the spring exchange room ends at 16:00 on 25 June 2027. The exam period runs through 26 June. If your last exam is that Saturday and you leave afterwards, check where you will sleep on Friday night.",
     "À Saint-Louis Bruxelles, le logement du second quadrimestre pour les étudiants en échange prend fin le 25 juin 2027 à 16 h. La session d’examens court jusqu’au 26 juin. Si votre dernière épreuve tombe ce samedi et que vous repartez ensuite, prévoyez où dormir le vendredi soir.",
     "Am Campus Saint-Louis Bruxelles endet die Wohnzeit für Austauschstudierende im zweiten Semester am 25. Juni 2027 um 16 Uhr. Die Prüfungszeit reicht bis zum 26. Juni. Wenn die letzte Prüfung auf diesen Samstag fällt und die Abreise danach geplant ist, bleibt die Nacht von Freitag auf Samstag zu klären.",
-    "布鲁塞尔 Saint-Louis 校区的交换生春季住宿在 2027 年 6 月 25 日 16 点结束，考试期到 6 月 26 日。如果你周六考完就走，还要确认周五晚上住在哪里。"
+    "布鲁塞尔 Saint-Louis 校区的交换生春季住宿在 2027 年 6 月 25 日 16 点结束，考试期到 6 月 26 日。如果你周六考完就走，还要确认周五晚上住在哪里。",
+    "Op de Brusselse campus Saint-Louis lever je de sleutel van je voorjaarskot op 25 juni 2027 om 16 uur in. De examens lopen tot en met 26 juni. Heb je die zaterdag nog examen en vertrek je daarna, zoek dan uit waar je vrijdagnacht kunt slapen."
   ],
   "note": [
     "Your individual exam timetable and confirmed key dates decide the answer. Examples assume one traveller and local calendar dates.",
     "Vérifiez vos dates personnelles d’examens et de remise des clés. Les exemples concernent une personne et utilisent les dates locales.",
     "Entscheidend sind der eigene Prüfungsplan und die bestätigte Schlüsselübergabe. Alle Beispiele gelten für eine Person und rechnen mit Ortsdaten.",
-    "请以个人考试安排、宿舍确认函和实际交钥匙时间为准。例子均按一人、当地日历日期计算。"
+    "请以个人考试安排、宿舍确认函和实际交钥匙时间为准。例子均按一人、当地日历日期计算。",
+    "Vul je eigen examenrooster en bevestigde sleutelafspraken in. De voorbeelden gelden voor één persoon en gebruiken lokale data."
   ],
   "research": [
     "Research",
     "Études",
     "Studien",
-    "研究目录"
+    "研究目录",
+    "Onderzoek"
   ],
   "compare": [
     "Check my nights",
     "Calculer les nuits",
     "Nächte berechnen",
-    "计算住宿空档"
+    "计算住宿空档",
+    "Bereken mijn nachten"
   ],
   "source": [
     "Check the sources",
     "Vérifier les sources",
     "Quellen prüfen",
-    "核对校方来源"
+    "核对校方来源",
+    "Bekijk de bronnen"
   ],
   "period": [
-    "Brussels & Munich · 2026/27",
-    "Bruxelles et Munich · 2026–2027",
-    "Brüssel und München · 2026/27",
-    "布鲁塞尔与慕尼黑 · 2026–27 学年"
+    "Belgium & Germany · 2026/27",
+    "Belgique et Allemagne · 2026/27",
+    "Belgien und Deutschland · 2026/27",
+    "比利时和德国 · 2026/27",
+    "België en Duitsland · 2026/27"
   ],
   "dates": [
     "Your dates",
     "Vos dates",
     "Eigene Daten",
-    "换成你的日期"
+    "换成你的日期",
+    "Jouw data"
   ],
   "load": [
     "Start with an example",
     "Partir d’un exemple",
     "Beispiel auswählen",
-    "选一个算例"
+    "选一个算例",
+    "Kies een voorbeeld"
   ],
   "yourStay": [
     "Stay in town",
     "Séjour sur place",
     "Aufenthalt vor Ort",
-    "需要在当地住宿的日期"
+    "需要在当地住宿的日期",
+    "Verblijf in de stad"
   ],
   "start": [
     "First night needed",
     "Première nuit à couvrir",
     "Erste benötigte Nacht",
-    "需要住的第一晚"
+    "需要住的第一晚",
+    "Eerste nacht ter plaatse"
   ],
   "end": [
     "Departure day",
     "Jour du départ",
     "Abreisetag",
-    "离开日"
+    "离开日",
+    "Dag van vertrek"
   ],
   "home": [
     "Confirmed room access",
     "Accès confirmé au logement",
     "Bestätigte Wohnzeit",
-    "房间实际可住日期"
+    "房间实际可住日期",
+    "Toegang tot je kamer"
   ],
   "key": [
     "First night with keys",
     "Première nuit dans le logement",
     "Erste Nacht mit Schlüssel",
-    "能拿到钥匙住下的第一晚"
+    "能拿到钥匙住下的第一晚",
+    "Eerste nacht met sleutel"
   ],
   "check": [
     "Check-out day",
     "Jour de restitution des clés",
     "Tag der Zimmerübergabe beim Auszug",
-    "退房交钥匙日"
+    "退房交钥匙日",
+    "Dag van sleutelteruggave"
   ],
   "night": [
     "Temporary rate per night (€)",
     "Nuit ailleurs (€)",
     "Ersatzunterkunft pro Nacht (€)",
-    "临时住宿每晚（欧元）"
+    "临时住宿每晚（欧元）",
+    "Tijdelijk verblijf per nacht (€)"
   ],
   "fee": [
     "Fee per extra booking (€)",
     "Frais par réservation (€)",
     "Gebühr je Ersatzbuchung (€)",
-    "每笔临时预订的另收费（欧元）"
+    "每笔临时预订的另收费（欧元）",
+    "Kosten per extra boeking (€)"
   ],
   "hint": [
     "Use the first night you can actually enter. The departure and check-out days do not count as nights. Replace the sample prices with an all-in quote, keeping any per-booking fee separate.",
     "Saisissez la première nuit où vous avez accès aux lieux. Les jours de départ et de restitution ne comptent pas comme nuits. Remplacez les prix fictifs par votre tarif, en séparant les frais par réservation.",
     "Die erste Nacht zählt ab dem tatsächlichen Zugang zum Zimmer. Abreise- und Auszugstag zählen nicht als Übernachtungen. Für den Preis pro Nacht bitte alle Kosten außer der separaten Buchungsgebühr eintragen.",
-    "入住日期请填实际能拿钥匙住进去的那晚，离开和退房当天不再计夜。把示例价改为含税费的每晚报价，按预订单另收的费用单独填。"
+    "入住日期请填实际能拿钥匙住进去的那晚，离开和退房当天不再计夜。把示例价改为含税费的每晚报价，按预订单另收的费用单独填。",
+    "Vul de eerste nacht in waarop je echt binnen kunt. De dag van vertrek en de dag waarop je de sleutel teruggeeft, tellen niet mee als overnachting. Vul de prijs inclusief toeslagen in en houd de vaste boekingskosten apart."
   ],
   "private": [
     "Calculated on this page. Your entries stay here. The links below carry only the published examples.",
     "Le calcul se fait ici. Vos saisies restent sur cette page. Seuls les exemples publiés ont un lien de partage.",
     "Die Rechnung erfolgt lokal. Die Eingaben bleiben auf dieser Seite. Teilbar sind nur die veröffentlichten Beispiele.",
-    "只在本页本地计算，不上传输入内容。分享链接只包含公开算例。"
+    "只在本页本地计算，不上传输入内容。分享链接只包含公开算例。",
+    "De berekening gebeurt op deze pagina. Je invoer blijft hier. De links verwijzen alleen naar de gepubliceerde voorbeelden."
   ],
   "reset": [
     "Reset example",
     "Rétablir l’exemple",
     "Beispiel zurücksetzen",
-    "恢复当前算例"
+    "恢复当前算例",
+    "Herstel het voorbeeld"
   ],
   "print": [
     "Print my plan",
     "Imprimer mon calcul",
     "Plan drucken",
-    "打印住宿计划"
+    "打印住宿计划",
+    "Afdrukken"
   ],
   "all": [
     "Total nights needed",
     "Nuits sur place",
     "Benötigte Nächte",
-    "共需住宿"
+    "共需住宿",
+    "Nachten ter plaatse"
   ],
   "covered": [
     "Covered by the room",
     "Nuits couvertes",
     "Im Zimmer abgedeckt",
-    "房间已覆盖"
+    "房间已覆盖",
+    "Nachten op kot"
   ],
   "early": [
     "Before move-in",
     "Avant l’entrée",
     "Vor dem Einzug",
-    "入住前"
+    "入住前",
+    "Vóór de sleuteloverdracht"
   ],
   "late": [
     "After check-out",
     "Après la sortie",
     "Nach dem Auszug",
-    "退房后"
+    "退房后",
+    "Na het uitchecken"
   ],
   "gaps": [
     "Nights to arrange",
     "Nuits à prévoir ailleurs",
     "Nächte zusätzlich zu buchen",
-    "需另住的晚数"
+    "需另住的晚数",
+    "Nachten te regelen"
   ],
   "price": [
     "Temporary accommodation only",
     "Hébergement complémentaire seul",
     "Nur die Ersatzunterkunft",
-    "临时住宿费用"
+    "临时住宿费用",
+    "Kosten tijdelijk verblijf"
   ],
   "formula": [
     "Nights × rate + bookings × fee",
     "Nuits × tarif + réservations × frais",
     "Nächte × Preis + Buchungen × Gebühr",
-    "晚数 × 每晚报价 + 预订笔数 × 另收费"
+    "晚数 × 每晚报价 + 预订笔数 × 另收费",
+    "Nachten × nachtprijs + boekingen × boekingskosten"
   ],
   "clear": [
     "All nights are covered. Confirm access times and luggage storage on handover days.",
     "Toutes les nuits sont couvertes. Vérifiez les horaires et le dépôt des bagages les jours de remise des clés.",
     "Alle Nächte sind abgedeckt. Für die Übergabetage noch Uhrzeiten und Gepäckaufbewahrung klären.",
-    "所有晚数均已覆盖。交接当天还要确认具体时刻和行李存放。"
+    "所有晚数均已覆盖。交接当天还要确认具体时刻和行李存放。",
+    "Je hebt voor elke nacht een kamer. Controleer de uren voor de sleuteloverdracht en vraag waar je bagage terechtkan."
   ],
   "range": [
     "First night → check-out",
     "Première nuit → départ",
     "Erste Nacht → Abreise",
-    "首晚 → 离店日"
+    "首晚 → 离店日",
+    "Eerste nacht → vertrekdag"
   ],
   "outside": [
     "No overlap between the two intervals. Check the year and the room dates.",
     "Les deux périodes ne se recoupent pas. Vérifiez l’année et les dates du logement.",
     "Die Zeiträume überschneiden sich nicht. Bitte Jahr und Zimmerdaten prüfen.",
-    "两段日期完全不重叠，请核对年份及住宿安排。"
+    "两段日期完全不重叠，请核对年份及住宿安排。",
+    "De periodes overlappen niet. Kijk het jaar en de huurdata na."
   ],
   "bad": [
     "Choose valid dates between 2000 and 2099. Each departure must follow its start. Enter amounts from €0 to €9,999.99, with at most two decimal places.",
     "Choisissez des dates valides entre 2000 et 2099. Chaque départ doit suivre son arrivée. Saisissez de 0 à 9 999,99 € avec deux décimales au maximum.",
     "Gültige Daten zwischen 2000 und 2099 wählen. Das Ende muss jeweils nach dem Beginn liegen. Beträge von 0 bis 9.999,99 € mit bis zu zwei Nachkommastellen eingeben.",
-    "请填写 2000–2099 年间的有效日期，每段结束日必须晚于开始日。金额范围为 0 到 9,999.99 欧元，最多两位小数。"
+    "请填写 2000–2099 年间的有效日期，每段结束日必须晚于开始日。金额范围为 0 到 9,999.99 欧元，最多两位小数。",
+    "Kies geldige data van 2000 tot en met 2099. Elke einddatum moet na de begindatum vallen. Bedragen mogen van € 0 tot € 9.999,99 gaan, met maximaal twee decimalen."
   ],
   "sample": [
     "Published example",
     "Exemple publié",
     "Veröffentlichtes Beispiel",
-    "公开算例"
+    "公开算例",
+    "Rekenvoorbeeld"
   ],
   "changed": [
     "Your entries",
     "Vos saisies",
     "Eigene Eingaben",
-    "按你的输入计算"
+    "按你的输入计算",
+    "Jouw invoer"
   ],
   "jump": [
     "Load these dates",
     "Utiliser ces dates",
     "Daten übernehmen",
-    "使用这组日期"
+    "使用这组日期",
+    "Neem deze data over"
   ],
   "read": [
     "See the calendar",
     "Voir le calendrier",
     "Termine ansehen",
-    "查看校历与依据"
+    "查看校历与依据",
+    "Bekijk de kalender"
   ],
   "copy": [
     "Link to this example",
     "Lien vers cet exemple",
     "Link zum Beispiel",
-    "此算例的固定链接"
+    "此算例的固定链接",
+    "Link naar dit voorbeeld"
   ],
   "method": [
     "How nights and costs are counted",
     "Méthode de calcul",
     "So wird gerechnet",
-    "计算口径与复算"
+    "计算口径与复算",
+    "Zo tellen we de nachten"
   ],
   "nojs": [
     "The examples and sources below work without scripts. Enable JavaScript to change dates.",
     "Les exemples et leurs sources restent lisibles sans script. Activez JavaScript pour changer les dates.",
     "Beispiele und Quellen sind ohne JavaScript lesbar. Zum Ändern der Daten JavaScript aktivieren.",
-    "不用脚本也能阅读下方算例和出处。更改日期需启用 JavaScript。"
+    "不用脚本也能阅读下方算例和出处。更改日期需启用 JavaScript。",
+    "De voorbeelden, berekeningen en bronnen zijn zonder JavaScript te lezen. Schakel JavaScript in om de data aan te passen."
   ],
   "ask": [
-    "Ask the residence",
-    "À demander à la résidence",
-    "Frage an die Wohnheimverwaltung",
-    "可以直接询问宿舍"
+    "Ask the housing provider",
+    "À demander au bailleur",
+    "Frage an die Vermietung",
+    "向住宿方确认",
+    "Vraag aan de verhuurder"
   ],
   "budget": [
     "Compare two rental quotes",
     "Comparer deux offres de location",
     "Zwei Mietangebote vergleichen",
-    "比较两份租房报价"
+    "比较两份租房报价",
+    "Vergelijk twee huurvoorstellen"
   ],
   "links": [
     "Long-term housing guides",
     "Guides pour un séjour long",
     "Wohnen für längere Zeit",
-    "长期住宿参考"
+    "长期住宿参考",
+    "Een kamer voor het semester"
   ],
   "cityHint": [
     "Use these if you still need a room for the semester. These pages do not confirm beds for individual nights.",
     "Pour chercher une chambre au semestre. Ces pages ne confirment aucune disponibilité à la nuit.",
     "Für die Zimmersuche über ein ganzes Semester. Die Verfügbarkeit einzelner Nächte ist hier nicht bestätigt.",
-    "以下入口适合仍需寻找整学期住房的读者。临时过夜须另查空房。"
+    "以下入口适合仍需寻找整学期住房的读者。临时过夜须另查空房。",
+    "Hier vind je huurgidsen voor langere verblijven. De links geven geen zekerheid over een vrije kamer voor losse nachten."
   ],
   "cases": [
-    "Four dates to double-check",
-    "Quatre situations à vérifier",
-    "Vier Zeiträume zum Nachprüfen",
-    "四个容易漏算的交接日"
+    "Eight stays to check",
+    "Huit séjours à vérifier",
+    "Acht Beispiele zum Nachrechnen",
+    "四座城市的八种住宿安排",
+    "Acht situaties om na te rekenen"
   ],
   "download": [
     "Download dates and assumptions (CSV)",
     "Télécharger les dates et hypothèses (CSV)",
     "Daten und Annahmen herunterladen (CSV)",
-    "下载日期和假设表（CSV）"
+    "下载日期和假设表（CSV）",
+    "Download de data en aannames (CSV)"
   ],
   "sourcecode": [
     "Calculation and tests",
     "Calculs et tests",
     "Rechenweg und Tests",
-    "复算脚本和测试"
+    "复算脚本和测试",
+    "Berekening en tests"
   ],
   "cite": [
     "Suggested citation",
     "Pour citer cette étude",
     "Zitiervorschlag",
-    "引用格式"
+    "引用格式",
+    "Bronvermelding"
   ],
   "date": [
-    "27 December 2026",
-    "27 décembre 2026",
-    "27. Dezember 2026",
-    "2026 年 12 月 27 日"
+    "1 January 2027",
+    "1er janvier 2027",
+    "1. Januar 2027",
+    "2027 年 1 月 1 日",
+    "1 januari 2027"
   ],
   "endnote": [
     "The €60 nightly rate and €10 booking fee are examples. A single uncovered night costs €70 under these assumptions. No institution supplied these prices.",
     "Le tarif de 60 € par nuit et les frais de 10 € par réservation sont fictifs. Une nuit revient donc à 70 €. Aucun établissement n’a fourni ces tarifs.",
     "60 € pro Nacht und 10 € je Buchung sind frei gewählte Rechenwerte. Eine zusätzliche Nacht kostet damit 70 €. Die Beträge stammen von keiner Hochschule.",
-    "每晚 60 欧元和每笔预订 10 欧元均为假设，按此计算单独住一晚共 70 欧元。这些价格不来自校方。"
+    "每晚 60 欧元和每笔预订 10 欧元均为假设，按此计算单独住一晚共 70 欧元。这些价格不来自校方。",
+    "€ 60 per nacht en € 10 per boeking zijn fictieve bedragen. Eén losse nacht kost zo € 70. Deze bedragen komen niet van de instellingen."
   ],
   "stats": [
     "Nights",
     "Nuits",
     "Nächte",
-    "晚"
+    "晚",
+    "Nachten"
   ],
   "calculated": [
     "Example stay",
     "Séjour simulé",
     "Beispielaufenthalt",
-    "假设行程"
+    "假设行程",
+    "Voorbeeldverblijf"
   ],
   "residence": [
-    "Room dates used",
-    "Dates du logement retenues",
-    "Angenommene Wohnzeit",
-    "算例采用的住宿日期"
+    "Room access in this example",
+    "Accès dans cet exemple",
+    "Zugang im Beispiel",
+    "算例中能使用房间的日期",
+    "Toegang in dit voorbeeld"
   ],
   "how": [
     "Count local calendar nights from arrival up to, but excluding, departure. Subtract the nights shared with your room access period. Changing clocks does not alter the count. Each separate uncovered block needs one extra booking in the example.",
     "Comptez les nuits locales à partir de l’arrivée, sans compter le jour du départ. Retirez les nuits couvertes par le logement. Le changement d’heure ne modifie pas le résultat. Chaque période non couverte compte ici pour une réservation.",
     "Gezählt werden Kalendertage ab der Ankunft bis zum Abreisetag, der nicht mitzählt. Die Überschneidung mit der Wohnzeit wird abgezogen. Eine Zeitumstellung ändert die Zahl der Nächte nicht. Pro zusammenhängender Lücke wird eine Buchung angesetzt.",
-    "以当地日历为准，从首晚数到离开日前一晚，再减去与实际可住区间重叠的晚数。夏令时变化不影响结果。每段连续空档按一笔临时住宿预订计算。"
+    "以当地日历为准，从首晚数到离开日前一晚，再减去与实际可住区间重叠的晚数。夏令时变化不影响结果。每段连续空档按一笔临时住宿预订计算。",
+    "Tel alle nachten vanaf aankomst tot de dag vóór vertrek. Trek de nachten af waarop je in je kamer terechtkunt. Zomer- en wintertijd hebben geen invloed op het aantal. In het voorbeeld maak je voor elk aaneengesloten blok ontbrekende nachten één extra boeking."
   ],
   "limit": [
     "The estimate omits residence rent, deposits, unused contract days, transport and storage. Record departure times separately. Earlier access, a shorter booking or any refund needs confirmation from the provider.",
     "Le calcul laisse de côté le loyer principal, la garantie, les jours de contrat inutilisés, le transport et la consigne. Notez aussi les heures de départ. Faites confirmer par écrit tout accès anticipé, réduction de durée ou remboursement.",
     "Wohnheimmiete, Kaution, ungenutzte Vertragstage, Fahrt und Gepäckaufbewahrung bleiben außen vor. Uhrzeiten getrennt prüfen. Einen früheren Zugang, eine kürzere Buchung oder eine Erstattung vorab bestätigen lassen.",
-    "结果不含宿舍租金、押金、合同内未住的日期、交通和行李寄存费用。另记具体交接时间。提前入住、缩短租期及任何退款都要向住宿方核实。"
+    "结果不含宿舍租金、押金、合同内未住的日期、交通和行李寄存费用。另记具体交接时间。提前入住、缩短租期及任何退款都要向住宿方核实。",
+    "De raming houdt geen rekening met de huur van je kot, de waarborg, ongebruikte huurdagen, vervoer of bagageopslag. Noteer ook de uren van vertrek. Vraag de verhuurder of je eerder binnen kunt, korter mag huren of geld terugkrijgt."
+  ],
+  "matrix": [
+    "When do I actually have the keys?",
+    "Quand aurai-je les clés ?",
+    "Wann komme ich ins Zimmer?",
+    "哪天才能真正住进去？",
+    "Wanneer kan ik echt op kot?"
+  ],
+  "teaser": [
+    "In Leuven a Friday key appointment can save three hotel nights, even with exactly the same rent. In Dresden, leave room for both welcome week and exams. Select a case to see the assumptions.",
+    "À Louvain, récupérer les clés le vendredi peut éviter trois nuits d’hôtel à loyer égal. À Dresde, prévoyez la semaine d’accueil et les examens. Chaque lien mène aux hypothèses du calcul.",
+    "In Leuven kann die Schlüsselübergabe am Freitag bei gleicher Miete drei Hotelnächte sparen. In Dresden zählen die Begrüßungswoche und die Prüfungen. Wähle ein Beispiel für die Annahmen.",
+    "同一间鲁汶宿舍，周五取到钥匙就能少订三晚临时住处。德累斯顿的例子则要同时算迎新和考试。点开各例可核对假设与校方资料。",
+    "Wie in Leuven op vrijdag de sleutel afhaalt, kan voor dezelfde huur drie hotelnachten uitsparen. Tel in Dresden ook de onthaalweek en de examens mee. Klik door voor de aannames."
+  ],
+  "access": [
+    "First night with keys",
+    "Première nuit avec les clés",
+    "Erste Nacht mit Schlüssel",
+    "最早能住的晚上",
+    "Eerste nacht met sleutel"
+  ],
+  "diff": [
+    "Within the billed period",
+    "Dont nuits déjà facturées",
+    "Davon in der Mietzeit",
+    "其中已计租的晚数",
+    "Waarvan binnen de huurperiode"
+  ],
+  "unpriced": [
+    "A dash means the full billing period is unknown. The last column is part of the nights to arrange. Do not add it again.",
+    "Un tiret indique une période de facturation inconnue. Les nuits de la dernière colonne sont déjà comprises dans le total à prévoir.",
+    "Ein Strich bedeutet, dass der Abrechnungszeitraum unbekannt ist. Die letzte Spalte ist in den zu buchenden Nächten bereits enthalten.",
+    "横线表示未核实完整计费期。最后一列已经包含在另找住处的晚数中，不要重复相加。",
+    "Een streepje betekent dat de volledige huurperiode onbekend is. De laatste kolom zit al in het aantal te regelen nachten. Tel die niet nog eens mee."
+  ],
+  "ledger": [
+    "Billing and access (CSV)",
+    "Loyer et accès (CSV)",
+    "Mietzeit und Zugang (CSV)",
+    "计费期和入住日对照表（CSV）",
+    "Huurperiode en toegang (CSV)"
+  ],
+  "exam": [
+    "Check dates at other universities",
+    "Vérifier d’autres calendriers universitaires",
+    "Weitere Hochschultermine prüfen",
+    "其他学校的考试日期",
+    "Bekijk andere academische kalenders"
   ]
 }

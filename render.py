@@ -460,11 +460,11 @@ def home():
 <p class="rd-note">Based on 32,506 long-term ads in 194 search areas on 26 December 2026. Currency conversions use European Central Bank reference rates from 24 December. Allow separately for bills, fees and deposits.</p>
 </section>
 <section class="block" id="semester-gaps">
-<p class="kicker"><strong>Brussels and Munich</strong><time datetime="2026-12-27">27 Dec 2026 · UTC</time></p>
-<h2><a href="semester-gaps/">Will your room cover the last night of exams?</a></h2>
-<p>At Saint-Louis Bruxelles the spring exchange room ends at 16:00 on Friday 25 June 2027. If you have an exam on Saturday 26 June and leave that day, where will you sleep on Friday? Check both ends of your stay against your own contract.</p>
-<p><a href="semester-gaps/#plan">Check dates and costs →</a> · <a hreflang="fr" lang="fr" href="semester-gaps/fr/">Mes nuits à prévoir →</a> · <a hreflang="de" lang="de" href="semester-gaps/de/">Einzug und Auszug prüfen →</a> · <a hreflang="zh-Hans" lang="zh-Hans" href="semester-gaps/zh/">交换生住宿日期核对 →</a></p>
-<p class="rd-note">Four worked examples use the 2026–27 university calendars. Travel dates and prices are illustrative. Housing programmes at LMU and TUM have separate eligibility rules.</p>
+<p class="kicker"><strong>Belgium and Germany</strong><time datetime="2027-01-01">1 Jan 2027 · UTC</time></p>
+<h2><a href="semester-gaps/">Will you have your room keys when you need them?</a></h2>
+<p>For a Stuvo contract starting on Friday 5 February 2027 in Leuven, an arrival on 1 February can mean four nights elsewhere. Miss both Friday key slots and wait until Monday, and that becomes seven nights under the same contract.</p>
+<p><a href="semester-gaps/#plan">Check dates and costs →</a> · <a hreflang="fr" lang="fr" href="semester-gaps/fr/">Mes nuits à prévoir →</a> · <a hreflang="de" lang="de" href="semester-gaps/de/">Einzug und Auszug prüfen →</a> · <a hreflang="zh-Hans" lang="zh-Hans" href="semester-gaps/zh/">交换生住宿日期核对 →</a> · <a hreflang="nl" lang="nl" href="semester-gaps/nl/#leuven-friday">Sleutel afhalen in Leuven →</a></p>
+<p class="rd-note">Eight examples in Brussels, Leuven, Munich and Dresden compare key collection, checkout and exam dates. Travel dates and temporary rates are illustrative. Eligibility varies by provider.</p>
 </section>
 <section class="block" id="tokyo-lines">
 <p class="kicker"><strong>Tokyo</strong><time datetime="2026-12-27">27 Dec 2026 · UTC</time></p>
@@ -722,7 +722,8 @@ def atom_feed():
     fit_date = "2026-12-26T20:26:00Z"
     tokyo_date = "2026-12-27T16:28:00Z"
     semester_date = "2026-12-27T17:00:00Z"
-    revised = max(erasmus.STAMP, italy_stays.STAMP, term_budget.STAMP, semester_date, tokyo_date, fit_date, edu_date, studio_date, max(i.get("revised", i.get("updated", first_release)) for i in NOTES))
+    semester_updated = "2027-01-01T04:13:00Z"
+    revised = max(erasmus.STAMP, italy_stays.STAMP, term_budget.STAMP, semester_updated, tokyo_date, fit_date, edu_date, studio_date, max(i.get("revised", i.get("updated", first_release)) for i in NOTES))
     parts = ['<?xml version="1.0" encoding="utf-8"?>',
              '<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">',
              f'<id>{BASE}#studies</id>',
@@ -761,8 +762,8 @@ def atom_feed():
         parts.extend([f'<entry xml:lang="{lang}">',f'<id>{url}</id>',
                       f'<title>{esc(values["h1"][k])}</title>',
                       f'<link rel="alternate" type="text/html" href="{url}"/>',
-                      f'<updated>{semester_date}</updated>', f'<published>{semester_date}</published>',
-                      f'<summary>{esc(values["intro"][k])}</summary>', '</entry>'])
+                      f'<updated>{semester_updated}</updated>', f'<published>{semester_updated if lang=="nl" else semester_date}</published>',
+                      f'<summary>{esc(values["summary"][k])}</summary>', '</entry>'])
     for k,lang in enumerate(tokyo_lines.LANGS):
         values=tokyo_lines.COPY["ui"]
         url=tokyo_lines.canonical(k)
