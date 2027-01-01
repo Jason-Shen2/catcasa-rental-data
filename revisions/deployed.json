@@ -1,8 +1,8 @@
 {
   "": {
     "date": "2027-01-01",
-    "revision": "fd3a27333285bbd855c170ce71f3e3d152e7d968",
-    "sha256": "9a07568fc87ac74ba56427ac0716f4cdaa7e450a6c8f22ac3f1d31822294b155"
+    "revision": "71edc7ad306c48a9c31fa49657db2f6ebd4f86b0",
+    "sha256": "0b468ac21a1f12f1ed2a6f5b0833d69094da90b4df30d05e840b7eba5394ad4b"
   },
   "berlin-warmmiete.html": {
     "date": "2026-12-19",
@@ -320,19 +320,19 @@
     "sha256": "faa2d5b7e3c9279a4499993a2e91f4e74486ecb39055689bdc55368f2a36777e"
   },
   "gaeta/": {
-    "date": "2026-12-30",
-    "revision": "7e3bb0a86b55d72d510f0fcd62427d8d5d8e2c63",
-    "sha256": "ec7a450bc1184c8b3a5a6befc44598215e34201a1c7ef1d4533b2913639d0409"
+    "date": "2027-01-01",
+    "revision": "71edc7ad306c48a9c31fa49657db2f6ebd4f86b0",
+    "sha256": "ad1b39ad8f793db18fa2ab6521ca5e782c2d4ef9dd212813a0742a92dc56e324"
   },
   "gaeta/en.html": {
-    "date": "2026-12-30",
-    "revision": "7e3bb0a86b55d72d510f0fcd62427d8d5d8e2c63",
-    "sha256": "7c0aa8955dccd565e3ba5640986a787eea854367f75656d786c3620e6148a4b6"
+    "date": "2027-01-01",
+    "revision": "71edc7ad306c48a9c31fa49657db2f6ebd4f86b0",
+    "sha256": "da9aa8f10051806c1d330b8352b6ab96dad33707b5d74c3423afc16d482c3c8d"
   },
   "gaeta/zh.html": {
-    "date": "2026-12-30",
-    "revision": "7e3bb0a86b55d72d510f0fcd62427d8d5d8e2c63",
-    "sha256": "931668bce89c33641a56a13b5e5bbfe30437507f45405d2d3518fb8e2583b053"
+    "date": "2027-01-01",
+    "revision": "71edc7ad306c48a9c31fa49657db2f6ebd4f86b0",
+    "sha256": "dc19a4ccf27d1e101b46f003a59721c0354b43370665625b08f40b71a3572035"
   },
   "italy-flatmates.html": {
     "date": "2026-12-19",
@@ -611,8 +611,8 @@
   },
   "methods.html": {
     "date": "2027-01-01",
-    "revision": "fd3a27333285bbd855c170ce71f3e3d152e7d968",
-    "sha256": "806fa898877796bda59be92d5ee0335fdd136e652dec066ada06a90bbd1b37ff"
+    "revision": "71edc7ad306c48a9c31fa49657db2f6ebd4f86b0",
+    "sha256": "2408aea867b553ab5bc454b896b692b1bc95ff97e9124b606b18caa46c54d9f1"
   },
   "metro/": {
     "date": "2026-12-30",
