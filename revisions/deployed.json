@@ -1,8 +1,8 @@
 {
   "": {
     "date": "2027-01-01",
-    "revision": "71edc7ad306c48a9c31fa49657db2f6ebd4f86b0",
-    "sha256": "0b468ac21a1f12f1ed2a6f5b0833d69094da90b4df30d05e840b7eba5394ad4b"
+    "revision": "4a2df21cafc59d7284461803787627b85f058c06",
+    "sha256": "2de1a6f3bb2925734609c7d7dbe1115ca16577752feb87507017d8847ee43286"
   },
   "berlin-warmmiete.html": {
     "date": "2026-12-19",
@@ -1288,6 +1288,41 @@
     "date": "2026-12-19",
     "revision": "9ce322fd57b506aafae4e72c6c989c960a65eebd",
     "sha256": "75c31747466c0ba3c5507124904ce9a1d524c1a047f14d9364639f4c89e5532a"
+  },
+  "waseda-exchange/": {
+    "date": "2027-01-01",
+    "revision": "4a2df21cafc59d7284461803787627b85f058c06",
+    "sha256": "c6a0d09a88e308d8bfe8a689ca3543ca461bea106df77a37150c672a9fdfb48d"
+  },
+  "waseda-exchange/fr/": {
+    "date": "2027-01-01",
+    "revision": "4a2df21cafc59d7284461803787627b85f058c06",
+    "sha256": "89218c1c850959c8de18bc5609a2953642a3faf4a3134dc854060b9e878bc15b"
+  },
+  "waseda-exchange/it/": {
+    "date": "2027-01-01",
+    "revision": "4a2df21cafc59d7284461803787627b85f058c06",
+    "sha256": "c4b526f217bef1fb68aab39c0c3e132a642a5b565eb9be1cc0fee40c07fc465f"
+  },
+  "waseda-exchange/ja/": {
+    "date": "2027-01-01",
+    "revision": "4a2df21cafc59d7284461803787627b85f058c06",
+    "sha256": "3cf3ef070b746099765367fb4508b8ceee7893a3c79c7b62e6be572299ce66af"
+  },
+  "waseda-exchange/ko/": {
+    "date": "2027-01-01",
+    "revision": "4a2df21cafc59d7284461803787627b85f058c06",
+    "sha256": "641e5e4b39b5a819ecaccf6723ceb4808097f4d29ea29f43716f623ff8ea1819"
+  },
+  "waseda-exchange/zh-hant/": {
+    "date": "2027-01-01",
+    "revision": "4a2df21cafc59d7284461803787627b85f058c06",
+    "sha256": "248acb944a19ab378a0e1a7439b3dba5869a8fbc45b99bc5190eec5f722586d1"
+  },
+  "waseda-exchange/zh/": {
+    "date": "2027-01-01",
+    "revision": "4a2df21cafc59d7284461803787627b85f058c06",
+    "sha256": "a9c87771d82747ab9abb163e508dbbac1b62b9bf56783a0b9f7ac66ee2418049"
   },
   "workbook.html": {
     "date": "2026-12-19",
