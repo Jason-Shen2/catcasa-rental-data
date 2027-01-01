@@ -1,8 +1,8 @@
 {
   "": {
     "date": "2027-01-01",
-    "revision": "ee06e7ca0457c45c5241dd6acd5133d8254c4b3f",
-    "sha256": "aebd5bbc1e536e8e7c0f180b8c2260896c9ed2a92b8b11de22c67bc2f60808f4"
+    "revision": "fd3a27333285bbd855c170ce71f3e3d152e7d968",
+    "sha256": "9a07568fc87ac74ba56427ac0716f4cdaa7e450a6c8f22ac3f1d31822294b155"
   },
   "berlin-warmmiete.html": {
     "date": "2026-12-19",
@@ -610,9 +610,9 @@
     "sha256": "018a9c07b670fe65cdf1dd7f7ec53379e6068ad4440cc4c07721cbe5627fff16"
   },
   "methods.html": {
-    "date": "2026-12-31",
-    "revision": "35c1e3f4c76f15907ca0f75589f276989e8992f1",
-    "sha256": "d8c7c252b85f9c90fbf053e0ffde7a64a389d118e8399b64854e69b97a1dcdcc"
+    "date": "2027-01-01",
+    "revision": "fd3a27333285bbd855c170ce71f3e3d152e7d968",
+    "sha256": "806fa898877796bda59be92d5ee0335fdd136e652dec066ada06a90bbd1b37ff"
   },
   "metro/": {
     "date": "2026-12-30",
@@ -758,6 +758,11 @@
     "date": "2026-12-19",
     "revision": "e2991741bffc8befa7b6efb58fc04ae069a8166b",
     "sha256": "c42366a5fee5264162de73a47cd22ac822f4af3a92cc3cab713a76a0e5122a44"
+  },
+  "ostuni-affitto-annuale.html": {
+    "date": "2027-01-01",
+    "revision": "fd3a27333285bbd855c170ce71f3e3d152e7d968",
+    "sha256": "5ee859a79589cfdbce29290cd4d671eda9bfa8d94a24f33ec8d772b74285f167"
   },
   "ostuni-appartamenti-famiglie.html": {
     "date": "2026-12-19",
@@ -1268,6 +1273,11 @@
     "date": "2026-12-19",
     "revision": "9ce322fd57b506aafae4e72c6c989c960a65eebd",
     "sha256": "1f55735651095390f16f039deda6be0b56d4a5e67069a5c7f725c427ddcd277a"
+  },
+  "valencia-affitto-maggio.html": {
+    "date": "2027-01-01",
+    "revision": "fd3a27333285bbd855c170ce71f3e3d152e7d968",
+    "sha256": "061a8056833489e3922e133a116fbb78c0481e5f1d814705233b24f298696e05"
   },
   "valencia-habitaciones.html": {
     "date": "2026-12-19",
