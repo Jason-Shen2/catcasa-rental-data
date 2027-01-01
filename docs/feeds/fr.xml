@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T21:44:45Z</updated>
+  <updated>2027-01-01T00:27:00Z</updated>
   <category term="Logement" />
+  <entry xml:lang="fr">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/room-board/fr/</id>
+    <title>Résidence en pension complète ou location étudiante ? Simulateur | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-board/fr/" />
+    <updated>2027-01-01T00:27:00Z</updated>
+    <published>2027-01-01T00:27:00Z</published>
+    <summary>Dans cet exemple, cinq loyers de 650 € font économiser 60 €. Avec un sixième loyer, la location coûte 590 € de plus. Vérifiez les frais qui restent à votre charge.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Budget" />
+  </entry>
   <entry xml:lang="fr">
     <id>https://jason-shen2.github.io/catcasa-rental-data/lower-rent/fr/</id>
     <title>Loyer plus bas, dépôt de garantie plus élevé. Quelle somme prévoir ? | CatCasa</title>

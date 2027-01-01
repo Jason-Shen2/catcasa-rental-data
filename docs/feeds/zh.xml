@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T21:44:45Z</updated>
+  <updated>2027-01-01T00:27:00Z</updated>
   <category term="住房" />
+  <entry xml:lang="zh-Hans">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/room-board/zh/</id>
+    <title>住校包餐和校外租房费用计算器 | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-board/zh/" />
+    <updated>2027-01-01T00:27:00Z</updated>
+    <published>2027-01-01T00:27:00Z</published>
+    <summary>看一组假设报价。月租 €650，交五次比住校省 €60，多交一次就要多花 €590。先查租金交几次，再问搬出去后学校还会收哪些钱。</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="租房预算" />
+  </entry>
   <entry xml:lang="zh-Hans">
     <id>https://jason-shen2.github.io/catcasa-rental-data/lower-rent/zh/</id>
     <title>月租低了，加上押金要多准备多少钱？ | CatCasa</title>

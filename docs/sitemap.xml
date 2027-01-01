@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://jason-shen2.github.io/catcasa-rental-data/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/</loc></url>
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/methods.html</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/explore.html</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/workbook.html</loc><lastmod>2026-12-19</lastmod></url>
@@ -237,4 +237,13 @@
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/lower-rent/de/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/lower-rent/nl/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://jason-shen2.github.io/catcasa-rental-data/lower-rent/ja/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/room-board/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/room-board/zh/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/room-board/it/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/room-board/es/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/room-board/pt/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/room-board/fr/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/room-board/de/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/room-board/nl/</loc></url>
+<url><loc>https://jason-shen2.github.io/catcasa-rental-data/room-board/ja/</loc></url>
 </urlset>

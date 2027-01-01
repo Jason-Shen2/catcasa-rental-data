@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T21:44:45Z</updated>
+  <updated>2027-01-01T00:27:00Z</updated>
   <category term="Abitare" />
+  <entry xml:lang="it">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/room-board/it/</id>
+    <title>Residenza con vitto o stanza in affitto? Calcola il costo | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-board/it/" />
+    <updated>2027-01-01T00:27:00Z</updated>
+    <published>2027-01-01T00:27:00Z</published>
+    <summary>Con un affitto di 650 € per cinque mesi, in questo esempio risparmi 60 €. Con una sesta mensilità spendi 590 € in più. Verifica quali quote restano a tuo carico.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Bilancio personale" />
+  </entry>
   <entry xml:lang="it">
     <id>https://jason-shen2.github.io/catcasa-rental-data/lower-rent/it/</id>
     <title>Affitto più basso, ma quanto serve con la cauzione? | CatCasa</title>

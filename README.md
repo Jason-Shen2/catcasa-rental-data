@@ -4,6 +4,12 @@
 
 CatCasa publishes studies of asking rents, deposits and commuting options in seven European countries and Japan. The directory covers 206 search areas. Each study has its own date, eligibility rules and sample. One ad can describe a room in a building that has several ads.
 
+## How much rent fits within a room and board budget?
+
+[Change the figures](https://jason-shen2.github.io/catcasa-rental-data/room-board/) · [Four worked cases](docs/room-board/examples.csv) · [Assumptions and sources](room_board/README.md)
+
+In an illustrative five-payment term, €662 covers the most you can pay in rent without exceeding the residence budget. If €350 of the school charge still applies, the limit falls to €592 per payment. The nine editions include two examples using published Spanish residence rates, a hypothetical Tokyo term and a question to send the housing office.
+
 ## When does a lower rent leave you needing more cash?
 
 [Compare two offers](https://jason-shen2.github.io/catcasa-rental-data/lower-rent/#compare) · [Look up an area](https://jason-shen2.github.io/catcasa-rental-data/lower-rent/#areas) · [Tables and methods](lower_rent/README.md)

@@ -473,6 +473,12 @@ def home():
 <p><a href="tokyo-lines/#compare">Compare 23 train lines →</a> · <a hreflang="ja" lang="ja" href="tokyo-lines/ja/">家賃・駅徒歩で沿線を比較 →</a> · <a hreflang="zh-Hans" lang="zh-Hans" href="tokyo-lines/zh/">东京租房线路对比 →</a></p>
 <p class="rd-note">The sample covers 955 furnished apartment ads from XROSS HOUSE in CatCasa’s Tokyo area. Of these, 695 had station data. Prices use the minimum advertised rent before fees.</p>
 </section>
+<section class="block" id="room-board">
+<p class="kicker"><strong>Student costs</strong><time datetime="2027-01-01">1 Jan 2027 · UTC</time></p>
+<h2><a href="room-board/">Would you save money by moving out of residence?</a></h2>
+<p>One €650 room saves €60 over five payments in a made-up semester budget. Paying for one extra month makes the private room €590 more expensive. Compare your bill with and without the school meal plan, then check what you still owe.</p>
+<p><a href="room-board/#compare">Check your limit →</a> · <a href="room-board/#valencia">Valencia</a> · <a href="room-board/#oviedo">Oviedo</a> · <a href="room-board/#tokyo">Tokyo</a></p>
+</section>
 <section class="block" id="lower-rent">
 <p class="kicker"><strong>Rent and deposit</strong><time datetime="2026-12-31">31 Dec 2026 · UTC</time></p>
 <h2><a href="lower-rent/">When does a cheaper rent take more of your moving budget?</a></h2>
@@ -898,11 +904,15 @@ if __name__ == "__main__":
     from lower_rent.attach import attach as attach_pairs
     build_pairs()
     comparisons = attach_pairs()
+    from room_board.build import build as build_board
+    from room_board.attach import attach as attach_board
+    build_board()
+    board_pages = attach_board()
     from subscriptions.atom import publish as publish_feeds
     from research_index.build import attach as attach_directory
     publish_feeds()
     attach_directory()
     from revisions.sitemap import apply as apply_reviewed_dates
     apply_reviewed_dates()
-    total = len(PAGES) + len(deposits.PROFILES) + len(comparison_pages) + len(library_pages) + len(date_pages) + len(length_pages) + len(first_pay) + len(room_messages) + len(fr_activities) + len(japanese_lesson) + len(japan_studies) + len(campus_rents) + len(new_lessons) + len(listening_lesson) + len(comparisons)
+    total = len(PAGES) + len(deposits.PROFILES) + len(comparison_pages) + len(library_pages) + len(date_pages) + len(length_pages) + len(first_pay) + len(room_messages) + len(fr_activities) + len(japanese_lesson) + len(japan_studies) + len(campus_rents) + len(new_lessons) + len(listening_lesson) + len(comparisons) + len(board_pages)
     print(f"Wrote {total} HTML pages and sitemap.xml.")

@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T21:44:45Z</updated>
+  <updated>2027-01-01T00:27:00Z</updated>
   <category term="Habitação" />
+  <entry xml:lang="pt-PT">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/room-board/pt/</id>
+    <title>Residência com refeições ou quarto arrendado? Simulador | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-board/pt/" />
+    <updated>2027-01-01T00:27:00Z</updated>
+    <published>2027-01-01T00:27:00Z</published>
+    <summary>Neste exemplo, um quarto a 650 € permite poupar 60 € se pagar cinco rendas. Com uma sexta renda, paga mais 590 €. Confirme quais as despesas que se mantêm.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Orçamento" />
+  </entry>
   <entry xml:lang="pt-PT">
     <id>https://jason-shen2.github.io/catcasa-rental-data/lower-rent/pt/</id>
     <title>Renda mais baixa, mas quanto é preciso com a caução? | CatCasa</title>

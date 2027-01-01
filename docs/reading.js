@@ -63,6 +63,7 @@
 
   // Search vocabulary only. The labels and links keep the source study's scope.
   const keywords = {
+    "room-board": "college dorm room and board residence meal plan canteen university halls Oviedo Pomona Peset Temple San Gregorio Mensa Wohnheim residencia pensión completa alojamiento collegio vitto alloggio propinas cantina loyer pension complète campus pension maaltijden kot 住校 宿舍 包餐 学生寮 食費 学食",
     "lower-rent": "rent deposit lower rent more cash caution Kaution cauzione anticipo fianza mudanza caução renda loyer dépôt waarborg borg verhuizing 押金 保証金 引っ越し",
     "rent-deposit": "fianza deposito deposit kaution caução borg waarborgsom dépôt de garantie 敷金 押金 保証金 初期費用 租房入住费用 入住資金",
     "semester-lab": "worksheet student rental quiz school classroom budget deposit cases esercizi semestre preguntas ficha exercícios logement corrigé Übungsblatt 留学費用 練習問題 租房练习 视频 字幕",
@@ -112,6 +113,7 @@
       case 'japan-rent':
       case 'room-message': return href+'#area='+key
       case 'rent-library': return href+'#rent='+[r.c,key,r.u].join('/')
+      case 'room-board': return href+'#'+key
       case 'lower-rent': return href+'#'+key+'-'+r.lowerRent
       case 'rent-deposit': return href+'#area='+key+'&unit='+r.deposit
       case 'minimum-stay': return href+'#compare/'+key+'.'+r.minimum

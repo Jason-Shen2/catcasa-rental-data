@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T21:44:45Z</updated>
+  <updated>2027-01-01T00:27:00Z</updated>
   <category term="住まい" />
+  <entry xml:lang="ja">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/room-board/ja/</id>
+    <title>食事付き学生寮と一人暮らしの費用比較 | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-board/ja/" />
+    <updated>2027-01-01T00:27:00Z</updated>
+    <published>2027-01-01T00:27:00Z</published>
+    <summary>家賃650ユーロを5回払うと、この例では寮より60ユーロ安くなります。6回なら逆に590ユーロ高くなります。支払い回数と寮を出ても残る費用を確かめましょう。</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="家計管理" />
+  </entry>
   <entry xml:lang="ja">
     <id>https://jason-shen2.github.io/catcasa-rental-data/lower-rent/ja/</id>
     <title>家賃が安い部屋でも、保証金を足すといくらになる？ | CatCasa</title>

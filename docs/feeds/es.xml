@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T21:44:45Z</updated>
+  <updated>2027-01-01T00:27:00Z</updated>
   <category term="Vivienda" />
+  <entry xml:lang="es">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/room-board/es/</id>
+    <title>Calculadora de residencia con pensión completa o piso de alquiler | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-board/es/" />
+    <updated>2027-01-01T00:27:00Z</updated>
+    <published>2027-01-01T00:27:00Z</published>
+    <summary>En este ejemplo, una habitación de 650 € ahorra 60 € si pagas cinco mensualidades. Con una sexta, el piso sale 590 € más caro. Comprueba qué cuotas se mantienen.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Presupuesto" />
+  </entry>
   <entry xml:lang="es">
     <id>https://jason-shen2.github.io/catcasa-rental-data/lower-rent/es/</id>
     <title>¿Baja el alquiler pero sube la suma con la fianza? | CatCasa</title>

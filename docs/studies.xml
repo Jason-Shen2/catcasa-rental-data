@@ -5,7 +5,79 @@
 <link href="https://jason-shen2.github.io/catcasa-rental-data/studies.xml" rel="self" type="application/atom+xml"/>
 <link href="https://jason-shen2.github.io/catcasa-rental-data/" rel="alternate" type="text/html"/>
 <author><name>CatCasa</name><uri>https://catcasa.io/</uri></author>
-<updated>2026-12-31T21:44:45Z</updated>
+<updated>2027-01-01T00:27:00Z</updated>
+<entry xml:lang="en">
+<id>https://jason-shen2.github.io/catcasa-rental-data/room-board/</id>
+<title>Room and board vs off-campus rent calculator | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-board/"/>
+<updated>2027-01-01T00:27:00Z</updated>
+<published>2027-01-01T00:27:00Z</published>
+<summary>A €650 room saves €60 over five payments in this example. A sixth payment makes it €590 more expensive. Check how many months you owe and which campus fees you can actually drop.</summary>
+</entry>
+<entry xml:lang="zh-Hans">
+<id>https://jason-shen2.github.io/catcasa-rental-data/room-board/zh/</id>
+<title>住校包餐和校外租房费用计算器 | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-board/zh/"/>
+<updated>2027-01-01T00:27:00Z</updated>
+<published>2027-01-01T00:27:00Z</published>
+<summary>看一组假设报价。月租 €650，交五次比住校省 €60，多交一次就要多花 €590。先查租金交几次，再问搬出去后学校还会收哪些钱。</summary>
+</entry>
+<entry xml:lang="it">
+<id>https://jason-shen2.github.io/catcasa-rental-data/room-board/it/</id>
+<title>Residenza con vitto o stanza in affitto? Calcola il costo | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-board/it/"/>
+<updated>2027-01-01T00:27:00Z</updated>
+<published>2027-01-01T00:27:00Z</published>
+<summary>Con un affitto di 650 € per cinque mesi, in questo esempio risparmi 60 €. Con una sesta mensilità spendi 590 € in più. Verifica quali quote restano a tuo carico.</summary>
+</entry>
+<entry xml:lang="es">
+<id>https://jason-shen2.github.io/catcasa-rental-data/room-board/es/</id>
+<title>Calculadora de residencia con pensión completa o piso de alquiler | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-board/es/"/>
+<updated>2027-01-01T00:27:00Z</updated>
+<published>2027-01-01T00:27:00Z</published>
+<summary>En este ejemplo, una habitación de 650 € ahorra 60 € si pagas cinco mensualidades. Con una sexta, el piso sale 590 € más caro. Comprueba qué cuotas se mantienen.</summary>
+</entry>
+<entry xml:lang="pt-PT">
+<id>https://jason-shen2.github.io/catcasa-rental-data/room-board/pt/</id>
+<title>Residência com refeições ou quarto arrendado? Simulador | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-board/pt/"/>
+<updated>2027-01-01T00:27:00Z</updated>
+<published>2027-01-01T00:27:00Z</published>
+<summary>Neste exemplo, um quarto a 650 € permite poupar 60 € se pagar cinco rendas. Com uma sexta renda, paga mais 590 €. Confirme quais as despesas que se mantêm.</summary>
+</entry>
+<entry xml:lang="fr">
+<id>https://jason-shen2.github.io/catcasa-rental-data/room-board/fr/</id>
+<title>Résidence en pension complète ou location étudiante ? Simulateur | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-board/fr/"/>
+<updated>2027-01-01T00:27:00Z</updated>
+<published>2027-01-01T00:27:00Z</published>
+<summary>Dans cet exemple, cinq loyers de 650 € font économiser 60 €. Avec un sixième loyer, la location coûte 590 € de plus. Vérifiez les frais qui restent à votre charge.</summary>
+</entry>
+<entry xml:lang="de">
+<id>https://jason-shen2.github.io/catcasa-rental-data/room-board/de/</id>
+<title>Wohnheim mit Verpflegung oder WG? Mietkostenrechner | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-board/de/"/>
+<updated>2027-01-01T00:27:00Z</updated>
+<published>2027-01-01T00:27:00Z</published>
+<summary>Bei fünf Mieten zu je 650 € sparst du in diesem Beispiel 60 €. Mit einer sechsten zahlst du 590 € drauf. Kläre, welche Gebühren trotz Auszug anfallen.</summary>
+</entry>
+<entry xml:lang="nl">
+<id>https://jason-shen2.github.io/catcasa-rental-data/room-board/nl/</id>
+<title>Studentenhuisvesting met maaltijden of een kamer huren? | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-board/nl/"/>
+<updated>2027-01-01T00:27:00Z</updated>
+<published>2027-01-01T00:27:00Z</published>
+<summary>Betaal je vijf keer € 650 huur, dan bespaar je in dit voorbeeld € 60. Met een zesde betaling ben je € 590 duurder uit. Vraag eerst welke kosten je sowieso betaalt.</summary>
+</entry>
+<entry xml:lang="ja">
+<id>https://jason-shen2.github.io/catcasa-rental-data/room-board/ja/</id>
+<title>食事付き学生寮と一人暮らしの費用比較 | CatCasa</title>
+<link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-board/ja/"/>
+<updated>2027-01-01T00:27:00Z</updated>
+<published>2027-01-01T00:27:00Z</published>
+<summary>家賃650ユーロを5回払うと、この例では寮より60ユーロ安くなります。6回なら逆に590ユーロ高くなります。支払い回数と寮を出ても残る費用を確かめましょう。</summary>
+</entry>
 <entry xml:lang="en">
 <id>https://jason-shen2.github.io/catcasa-rental-data/lower-rent/</id>
 <title>When does a lower rent mean more cash for the deposit and first month? | CatCasa</title>

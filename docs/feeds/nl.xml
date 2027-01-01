@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T21:44:45Z</updated>
+  <updated>2027-01-01T00:27:00Z</updated>
   <category term="Wonen" />
+  <entry xml:lang="nl">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/room-board/nl/</id>
+    <title>Studentenhuisvesting met maaltijden of een kamer huren? | CatCasa</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/room-board/nl/" />
+    <updated>2027-01-01T00:27:00Z</updated>
+    <published>2027-01-01T00:27:00Z</published>
+    <summary>Betaal je vijf keer € 650 huur, dan bespaar je in dit voorbeeld € 60. Met een zesde betaling ben je € 590 duurder uit. Vraag eerst welke kosten je sowieso betaalt.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Budgetteren" />
+  </entry>
   <entry xml:lang="nl">
     <id>https://jason-shen2.github.io/catcasa-rental-data/lower-rent/nl/</id>
     <title>Minder huur, meer waarborg. Hoeveel moet je voorzien? | CatCasa</title>

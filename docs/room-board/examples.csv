@@ -1,0 +1,5 @@
+example,currency,food_weeks,rent_payments,package_total,residence_food_per_week,residence_extras,rent_per_payment,private_food_per_week,private_extras,package_retained,residence_total,private_total,private_saving,maximum_rent
+generic,EUR,18,5,4100.00,20.00,120.00,650.00,65.00,100.00,0.00,4580.00,4520.00,60.00,662.00
+valencia,EUR,36,9,7065.54,5.00,0.00,600.00,50.00,100.00,0.00,7245.54,7300.00,-54.46,593.94
+oviedo,EUR,16,4,3708.80,10.00,0.00,595.00,80.00,200.00,0.00,3868.80,3860.00,8.80,597.20
+tokyo,JPY,18,5,420000,2800,18000,69000,8000,40000,0,488400,529000,-40600,60880
