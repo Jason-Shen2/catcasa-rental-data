@@ -1,8 +1,8 @@
 {
   "": {
     "date": "2027-01-01",
-    "revision": "89dd039efd0a3722487f507a4985f4e0ca2d9079",
-    "sha256": "274cf5d9b3c52030917eb23f52cabf3577d2cb23070fa0623fc348ae04b23420"
+    "revision": "cd242c023acfcb70535bfff7c8728cda68d01515",
+    "sha256": "7c38564ac3d629b5680f714601578282fa47d9ea8cd350cfd24302edb25b5496"
   },
   "berlin-warmmiete.html": {
     "date": "2026-12-19",
@@ -1025,24 +1025,29 @@
     "sha256": "d21e97e054b17bda4cac5322193ca3581786a1663fd8d0c9aec68c27ac350fe7"
   },
   "semester-gaps/": {
-    "date": "2026-12-27",
-    "revision": "e7f1ccafde17c267a361e2365b775651c357d5d5",
-    "sha256": "9d34410aebe29b570c23920181db2a69504f713ea28d9e8d86885ad99bacfdfd"
+    "date": "2027-01-01",
+    "revision": "cd242c023acfcb70535bfff7c8728cda68d01515",
+    "sha256": "8d0cfab1be5c9f2a0f430be66c993fb60ad3e3d68f298695d6ab1027f7396130"
   },
   "semester-gaps/de/": {
-    "date": "2026-12-27",
-    "revision": "e7f1ccafde17c267a361e2365b775651c357d5d5",
-    "sha256": "b84ea57ced31e210326601960a5ddeb6cd6ceb75a8802990f56eef582f9829da"
+    "date": "2027-01-01",
+    "revision": "cd242c023acfcb70535bfff7c8728cda68d01515",
+    "sha256": "e75744eff1625fc4905dd8c14a1de24accf4665fa50be7c7862d576068b80993"
   },
   "semester-gaps/fr/": {
-    "date": "2026-12-27",
-    "revision": "e7f1ccafde17c267a361e2365b775651c357d5d5",
-    "sha256": "8ce52cc1d9405a901f6684af2f005a37a74d9b911c612402da3e00a58e1b2a4a"
+    "date": "2027-01-01",
+    "revision": "cd242c023acfcb70535bfff7c8728cda68d01515",
+    "sha256": "9cd8e30a3a5d8c7b831223a59d58c2f2e53a92f836d7704609721380f93fde96"
+  },
+  "semester-gaps/nl/": {
+    "date": "2027-01-01",
+    "revision": "cd242c023acfcb70535bfff7c8728cda68d01515",
+    "sha256": "691435e175c73244905b214649336b8c47b8e2f9d8a54ae651b3015490c81383"
   },
   "semester-gaps/zh/": {
-    "date": "2026-12-27",
-    "revision": "e7f1ccafde17c267a361e2365b775651c357d5d5",
-    "sha256": "049b19c6f239edbef6f98550861720f9075e895a8e44289b42eb3731850b690b"
+    "date": "2027-01-01",
+    "revision": "cd242c023acfcb70535bfff7c8728cda68d01515",
+    "sha256": "9530358e35172613d1a791d8d26c1b46bf68b542b54e78f5d1f0dddb5fe2899f"
   },
   "semester-lab/": {
     "date": "2026-12-31",
