@@ -99,6 +99,11 @@ thead th:nth-child(2){width:14%}
 thead th:nth-child(3){width:17%}
 thead th:nth-child(4){width:11%}
 tbody th strong{font-size:1.14rem}
+th a.permalink{display:inline;margin:0;font:inherit;color:inherit;text-decoration-color:var(--rust);text-underline-offset:.19em}
+tr[id]{scroll-margin-top:1rem}
+tr:target{outline:2px solid var(--rust);outline-offset:-2px}
+td.choices .checkout{font-weight:650;color:var(--night);margin:0 0 .5rem}
+.checkout time{white-space:nowrap}
 tbody th span,tbody th small{display:block;line-height:1.44;margin-top:.25rem}
 tbody th small{font-size:.87rem;color:var(--minor)}
 tbody td b{font-size:1.43rem;color:#884522}

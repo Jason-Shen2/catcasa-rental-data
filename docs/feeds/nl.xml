@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T00:27:00Z</updated>
+  <updated>2027-01-01T03:20:00Z</updated>
   <category term="Wonen" />
+  <entry xml:lang="nl">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/nl/</id>
+    <title>Hoeveel nachten moet je bijboeken voor je tentamens?</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/nl/" />
+    <updated>2027-01-01T03:20:00Z</updated>
+    <published>2026-12-29T12:55:00Z</published>
+    <summary>Bekijk 24 academische kalenders in acht landen. Bereken de extra nachten, vergelijk twee prijzen en vraag in de plaatselijke taal of je langer kunt blijven.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Academische kalenders" />
+  </entry>
   <entry xml:lang="nl">
     <id>https://jason-shen2.github.io/catcasa-rental-data/room-board/nl/</id>
     <title>Studentenhuisvesting met maaltijden of een kamer huren? | CatCasa</title>
@@ -102,19 +115,6 @@
       <uri>https://catcasa.io/</uri>
     </author>
     <category term="Budgetteren" />
-  </entry>
-  <entry xml:lang="nl">
-    <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/nl/</id>
-    <title>Hoeveel nachten moet je bijboeken voor je tentamens?</title>
-    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/nl/" />
-    <updated>2026-12-29T12:55:00Z</updated>
-    <published>2026-12-29T12:55:00Z</published>
-    <summary>Bekijk 16 academische kalenders in acht landen. Bereken de extra nachten, vergelijk twee prijzen en vraag in de plaatselijke taal of je langer kunt blijven.</summary>
-    <author>
-      <name>CatCasa</name>
-      <uri>https://catcasa.io/</uri>
-    </author>
-    <category term="Academische kalenders" />
   </entry>
   <entry xml:lang="nl">
     <id>https://jason-shen2.github.io/catcasa-rental-data/campus-lines/nl/</id>

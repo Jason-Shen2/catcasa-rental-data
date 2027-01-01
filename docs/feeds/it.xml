@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T00:27:00Z</updated>
+  <updated>2027-01-01T03:20:00Z</updated>
   <category term="Abitare" />
+  <entry xml:lang="it">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/it/</id>
+    <title>Affitto ed esami universitari, quante notti in più servono?</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/it/" />
+    <updated>2027-01-01T03:20:00Z</updated>
+    <published>2026-12-29T12:55:00Z</published>
+    <summary>Consulta 24 calendari in otto Paesi. Calcola le notti fino all’ultimo esame, confronta due preventivi e chiedi una proroga nella lingua del posto.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Calendari accademici" />
+  </entry>
   <entry xml:lang="it">
     <id>https://jason-shen2.github.io/catcasa-rental-data/room-board/it/</id>
     <title>Residenza con vitto o stanza in affitto? Calcola il costo | CatCasa</title>
@@ -139,19 +152,6 @@
       <uri>https://catcasa.io/</uri>
     </author>
     <category term="Bilancio personale" />
-  </entry>
-  <entry xml:lang="it">
-    <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/it/</id>
-    <title>Affitto ed esami universitari, quante notti in più servono?</title>
-    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/it/" />
-    <updated>2026-12-29T12:55:00Z</updated>
-    <published>2026-12-29T12:55:00Z</published>
-    <summary>Consulta 16 calendari in otto Paesi. Calcola le notti fino all’ultimo esame, confronta due preventivi e chiedi una proroga nella lingua del posto.</summary>
-    <author>
-      <name>CatCasa</name>
-      <uri>https://catcasa.io/</uri>
-    </author>
-    <category term="Calendari accademici" />
   </entry>
   <entry xml:lang="it">
     <id>https://jason-shen2.github.io/catcasa-rental-data/campus-lines/it/</id>

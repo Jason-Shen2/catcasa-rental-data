@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T17:20:41Z</updated>
+  <updated>2027-01-01T03:20:00Z</updated>
   <category term="住宅" />
+  <entry xml:lang="zh-Hant">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/zh-hant/</id>
+    <title>大學考試前租約到期怎麼辦？續租晚數與費用試算</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/zh-hant/" />
+    <updated>2027-01-01T03:20:00Z</updated>
+    <published>2026-12-29T12:55:00Z</published>
+    <summary>查閱八國 24 份大學校曆，依最後一場考試和交還鑰匙的日期算出還要住幾晚，比較續租與暫時搬家的花費，並用當地語言詢價。</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="行事曆" />
+  </entry>
   <entry xml:lang="zh-Hant">
     <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/zh-hant/</id>
     <title>八國各地租屋行情與房型資料｜CatCasa 租屋研究</title>
@@ -88,19 +101,6 @@
       <uri>https://catcasa.io/</uri>
     </author>
     <category term="租屋預算" />
-  </entry>
-  <entry xml:lang="zh-Hant">
-    <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/zh-hant/</id>
-    <title>大學考試前租約到期怎麼辦？續租晚數與費用試算</title>
-    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/zh-hant/" />
-    <updated>2026-12-29T12:55:00Z</updated>
-    <published>2026-12-29T12:55:00Z</published>
-    <summary>查閱八國 16 份大學校曆，依最後一場考試和交還鑰匙的日期算出還要住幾晚，比較續租與暫時搬家的花費，並用當地語言詢價。</summary>
-    <author>
-      <name>CatCasa</name>
-      <uri>https://catcasa.io/</uri>
-    </author>
-    <category term="行事曆" />
   </entry>
   <entry xml:lang="zh-Hant">
     <id>https://jason-shen2.github.io/catcasa-rental-data/term-budget/zh-hant/</id>

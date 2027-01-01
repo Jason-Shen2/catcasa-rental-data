@@ -30,7 +30,7 @@ const meta=JSON.parse(el('meta').textContent)
 const links=new Set(),examples=new Map()
 const stats={areas:option('city').length-1,languages:option('lang').length-1,rows:rows.length}
 const canonical=u=>new URL(u,site).href.split(/[?#]/)[0]
-assert.deepEqual(stats,{areas:206,languages:12,rows:74})
+assert.deepEqual(stats,{areas:208,languages:12,rows:74})
 assert.equal(el('filters').hidden,true)
 assert.equal(show().length,74)
 assert.equal(all(el('list'),'li[data-kind=film] [data-code]').length,24)
@@ -174,7 +174,7 @@ for(const tag of languages){
   }
 }
 stats.empty=empty;stats.combos=combos;stats.selected=chosen;stats.scenarios=variants;stats.routes=links.size
-if(!process.argv.includes('--fast'))assert.equal(links.size,843)
+if(!process.argv.includes('--fast'))assert.equal(links.size,854)
 for(const [hash,area,tag] of [['#studies/sao-joao-da-madeira/zh-hant','sao-joao-da-madeira','zh-hant'],
  ['#studies/bruxelles/fr','bruxelles','fr'],['#studies/all/ja','','ja'],
  ['#studies/tokyo/all','tokyo',''],['#studies/constructor/toString','',''],
@@ -289,7 +289,7 @@ if(!process.argv.includes('--directory-only')) {
        assert.equal(get('guide').href.split('/').pop(),area)
      }
      if (kind==='room-message'){
-       const lang={IT:'it',DE:'de',AT:'de',PT:'pt',FR:'fr',BE:'fr',JP:'ja',ES:'es'}[meta.areas[area].c]
+       const lang=area==='leuven'?'nl':{IT:'it',DE:'de',AT:'de',PT:'pt',FR:'fr',BE:'fr',JP:'ja',ES:'es'}[meta.areas[area].c]
        check('to',lang)
        assert.equal(get('area').hidden,false)
        assert.ok(get('area').href.endsWith('/'+area))

@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T17:20:41Z</updated>
+  <updated>2027-01-01T03:20:00Z</updated>
   <category term="주거" />
+  <entry xml:lang="ko">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/ko/</id>
+    <title>계약 만료일이 시험보다 빠르다면? 추가 숙박비 계산기</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/ko/" />
+    <updated>2027-01-01T03:20:00Z</updated>
+    <published>2026-12-29T12:55:00Z</published>
+    <summary>8개국 대학 학사 일정 24개를 확인하고 마지막 시험까지 필요한 숙박 일수를 계산하세요. 연장 비용과 다른 숙소 가격을 비교하고 현지어로 연장을 문의할 수 있습니다.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="학사 일정" />
+  </entry>
   <entry xml:lang="ko">
     <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/ko/</id>
     <title>도시와 주거 유형별 월세 자료 | CatCasa</title>
@@ -88,19 +101,6 @@
       <uri>https://catcasa.io/</uri>
     </author>
     <category term="예산 관리" />
-  </entry>
-  <entry xml:lang="ko">
-    <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/ko/</id>
-    <title>계약 만료일이 시험보다 빠르다면? 추가 숙박비 계산기</title>
-    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/ko/" />
-    <updated>2026-12-29T12:55:00Z</updated>
-    <published>2026-12-29T12:55:00Z</published>
-    <summary>8개국 대학 학사 일정 16개를 확인하고 마지막 시험까지 필요한 숙박 일수를 계산하세요. 연장 비용과 다른 숙소 가격을 비교하고 현지어로 연장을 문의할 수 있습니다.</summary>
-    <author>
-      <name>CatCasa</name>
-      <uri>https://catcasa.io/</uri>
-    </author>
-    <category term="학사 일정" />
   </entry>
   <entry xml:lang="ko">
     <id>https://jason-shen2.github.io/catcasa-rental-data/term-budget/ko/</id>

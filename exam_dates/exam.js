@@ -164,7 +164,7 @@
     el('exception').textContent = record.note
     el('homes').href = record.target
     el('homes').hreflang = record.lang
-    el('homes').textContent = record.name + ' · ' + t.find + ' ↗'
+    el('homes').textContent = record.name + ' · ' + (record.browse || t.find) + ' ↗'
     el('share-status').textContent = ''
     el('out').value = record.checkout_after_teaching
     el('exam').value = record.exam_end
@@ -187,7 +187,7 @@
     }
     summary()
   }
-  const active = () => lookup(location.hash.slice(1))
+  const active = () => lookup(location.hash.slice(1).replace(/^row-/, ''))
   course.addEventListener('change', () => swap(lookup(course.value), true))
   el('currency').addEventListener('change', changeCurrency)
   for (const k of [...moneyFields, 'out', 'exam']) {

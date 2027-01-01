@@ -3,7 +3,7 @@ from datetime import date
 from html import escape as esc
 import json, shutil
 from subscriptions.atom import footer as feed_link, metadata as feed_metadata
-from .model import (HERE, OUT, CASES, CHECKED, EDITIONS, BASE, SITE, HOST, START, REQUEST,
+from .model import (HERE, OUT, CASES, CHECKED, EDITION, EDITIONS, BASE, SITE, HOST, START, REQUEST,
                     MESSAGES, source_text, path, language, canonical, label_date, route, entries,
                     table, digest)
 
@@ -27,7 +27,11 @@ def data(tag,t):
         during=r['nights']-before
         assert before>=0 and during>0
         yield dict(r, name=t['cities'][r['id']],note=t['notes'][r['id']],target=target,lang=lang,
-                   ask=REQUEST[r['country']],before=before,during=during,
+                   browse=t['find']+' · '+lang.split('-')[0].upper(),
+                   reviewed=label_date(tag,r['checked']),
+                   oldOut=label_date(tag,r['checkout_after_teaching']),
+                   newOut=label_date(tag,r['checkout_after_exams']),
+                   ask='nl' if r['id']=='leuven' else REQUEST[r['country']],before=before,during=during,
                    preparation=round(before/r['nights']*100,3),
                    classLabel=label_date(tag,r['teaching_end']),
                    examLabel=label_date(tag,first)+' – '+label_date(tag,last))
@@ -39,7 +43,7 @@ def linked_data(tag,t,rows):
     dataset={
         '@type':'Dataset','@id':BASE+'#calendar-data',
         'name':t['title'],'description':t['rules']+' '+t['help'],
-        'url':BASE,'identifier':'catcasa-exam-rent-2026-27-20261229','version':CHECKED,
+        'url':BASE,'identifier':'catcasa-exam-rent-2026-27-20261229','version':EDITION,'dateModified':EDITION,
         'creator':author,'datePublished':CHECKED,'inLanguage':[language(k)for k in EDITIONS],
         'measurementTechnique':t['rules'],'variableMeasured':['teaching_end','exam_start','exam_end','nights'],
         'temporalCoverage':'2027-01-12/2027-08-06','spatialCoverage':[
@@ -48,7 +52,7 @@ def linked_data(tag,t,rows):
         'distribution':{'@type':'DataDownload','contentUrl':BASE+'calendar.csv','encodingFormat':'text/csv'}}
     page={'@type':'WebPage','@id':site+'#page','url':site,'name':t['title'],'description':t['desc'],
           'author':author,'inLanguage':lang,'mainEntity':{'@id':site+'#tool'},
-          'about':{'@id':dataset['@id']},'datePublished':CHECKED,'dateModified':'2026-12-30'}
+          'about':{'@id':dataset['@id']},'datePublished':CHECKED,'dateModified':EDITION}
     tool={'@type':'WebApplication','@id':site+'#tool','url':site,'name':t['heading'],
           'description':t['intro'],'inLanguage':lang,'isAccessibleForFree':True,
           'featureList':[t['change'],t['compare'],t['calendarFile']['save']],
@@ -59,14 +63,16 @@ def school_row(r,t):
     h=lambda key: esc(r[key])
     link=esc(t['open'])
     return f'''<tr id="row-{r['id']}" data-city="{r['id']}">
-<th scope="row"><strong>{h('name')}</strong><span>{h('institution')}</span>
-<small>{h('programme')}</small><a class="source" href="{h('source')}">{esc(t['source'])} ↗</a></th>
+<th scope="row"><strong><a class="permalink" href="#row-{r['id']}">{h('name')}</a></strong><span>{h('institution')}</span>
+<small>{h('programme')}</small><a class="source" href="{h('source')}">{esc(t['source'])} ↗</a>
+<small>{esc(t['reviewed'])} <time datetime="{h('checked')}">{h('reviewed')}</time></small></th>
 <td data-label="{esc(t['classes'])}"><time datetime="{h('teaching_end')}">{h('classLabel')}</time></td>
 <td data-label="{esc(t['exams'])}">{h('examLabel')}</td>
 <td data-label="{esc(t['nextDay'])}"><b>{r['nights']}</b></td>
-<td class="choices"><p>{h('note')}</p>
+<td class="choices"><p class="checkout">{esc(t['checkout'])} · <time datetime="{h('checkout_after_teaching')}">{h('oldOut')}</time> → <time datetime="{h('checkout_after_exams')}">{h('newOut')}</time></p>
+<p>{h('note')}</p>
 <button data-key="{r['id']}" type="button" class="action under" aria-label="{link} · {h('name')}">{link} ↑</button>
-<a href="{h('target')}" hreflang="{h('lang')}">{esc(t['find'])} ↗</a></td>
+<a href="{h('target')}" hreflang="{h('lang')}">{h('browse')} ↗</a></td>
 </tr>'''
 
 def amount(field,t,mark):
@@ -85,7 +91,7 @@ def page(tag):
     dates=[f'<link rel="alternate" hreflang="{language(k)}" href="{canonical(k)}">'for k in EDITIONS]
     dates.append(f'<link rel="alternate" hreflang="x-default" href="{BASE}">')
     links=''.join(f'<option value="{z["id"]}"'+(' selected'if r['id']==z['id']else'')+
-                  '>'+esc(z['name']+' · '+z['institution'])+'</option>'for z in rows)
+                  '>'+esc(z['name']+' · '+z['institution']+' · '+z['programme'])+'</option>'for z in rows)
     editions=''.join(f'<a data-edition lang="{language(k)}" hreflang="{language(k)}" href="{canonical(k)}"'+
                      (' aria-current="page"'if k==tag else'')+'>'+esc(edition[1])+'</a>'for k,edition in EDITIONS.items())
     js_t={k:t[k]for k in ('single','numbers','oneCost','cost','invalid','saving','tie','lose','noSaving',
@@ -111,7 +117,7 @@ def page(tag):
 {feed_metadata(tag)}
 <link rel="alternate" type="application/atom+xml" href="{SITE}studies.xml" title="CatCasa">
 <link rel="alternate" type="text/csv" href="{BASE}calendar.csv" title="{l('data')}">
-<link rel="stylesheet" href="{prefix}exam.css?v=20261230">
+<link rel="stylesheet" href="{prefix}exam.css?v=20270101a">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="CatCasa">
 <meta property="og:title" content="{l('title')}">
@@ -126,7 +132,7 @@ def page(tag):
 <meta name="twitter:image:alt" content="{chart}">
 <script type="application/ld+json">{inline(linked_data(tag,t,rows))}</script>
 <script id="cases" type="application/json">{inline(payload)}</script>
-<script defer src="{prefix}exam.js?v=20261230"></script>
+<script defer src="{prefix}exam.js?v=20270101a"></script>
 </head>
 <body>
 <header>
@@ -152,7 +158,7 @@ def page(tag):
 <p class="small">{l('help')}</p>
 <p id="exception">{h('note')}</p>
 <div class="row"><a id="official" href="{h('source')}">{l('source')} ↗</a>
-<a id="homes" href="{h('target')}" hreflang="{h('lang')}">{h('name')} · {l('find')} ↗</a></div>
+<a id="homes" href="{h('target')}" hreflang="{h('lang')}">{h('name')} · {h('browse')} ↗</a></div>
 <div class="action share"><button id="share" type="button" class="under">{l('share')}</button><span id="share-status" role="status"></span>
 <p>{l('badLink')}</p><code hidden id="share-url"></code></div>
 </div>

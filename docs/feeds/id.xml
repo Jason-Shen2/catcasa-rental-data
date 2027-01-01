@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2026-12-31T17:20:41Z</updated>
+  <updated>2027-01-01T03:20:00Z</updated>
   <category term="Hunian" />
+  <entry xml:lang="id">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/id/</id>
+    <title>Sewa berakhir sebelum ujian? Hitung tambahan malam dan biaya</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/id/" />
+    <updated>2027-01-01T03:20:00Z</updated>
+    <published>2026-12-29T12:55:00Z</published>
+    <summary>Lihat 24 kalender kampus di delapan negara. Hitung biaya menginap sampai ujian terakhir, bandingkan dua penawaran dan tanyakan perpanjangan dalam bahasa setempat.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Kalender akademik" />
+  </entry>
   <entry xml:lang="id">
     <id>https://jason-shen2.github.io/catcasa-rental-data/rent-library/id/</id>
     <title>Data sewa menurut kota dan jenis hunian | CatCasa</title>
@@ -88,19 +101,6 @@
       <uri>https://catcasa.io/</uri>
     </author>
     <category term="Anggaran" />
-  </entry>
-  <entry xml:lang="id">
-    <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/id/</id>
-    <title>Sewa berakhir sebelum ujian? Hitung tambahan malam dan biaya</title>
-    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/id/" />
-    <updated>2026-12-29T12:55:00Z</updated>
-    <published>2026-12-29T12:55:00Z</published>
-    <summary>Lihat 16 kalender kampus di delapan negara. Hitung biaya menginap sampai ujian terakhir, bandingkan dua penawaran dan tanyakan perpanjangan dalam bahasa setempat.</summary>
-    <author>
-      <name>CatCasa</name>
-      <uri>https://catcasa.io/</uri>
-    </author>
-    <category term="Kalender akademik" />
   </entry>
   <entry xml:lang="id">
     <id>https://jason-shen2.github.io/catcasa-rental-data/term-budget/id/</id>

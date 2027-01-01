@@ -9,11 +9,11 @@ def attach():
     page=f.read_text(encoding='utf8')
     editions=' · '.join(f'<a href="exam-rent/{path(k)}" lang="{language(k)}" hreflang="{language(k)}">{h(v[1])}</a>'for k,v in EDITIONS.items())
     intro=f'''<section class="block" id="exam-rent">
-<p class="kicker"><strong>Student housing · CatCasa</strong><time datetime="2026-12-29">29 Dec 2026</time></p>
+<p class="kicker"><strong>Student housing · CatCasa</strong><time datetime="2027-01-01">1 Jan 2027</time></p>
 <h2><a href="exam-rent/">Will your lease last through exams?</a></h2>
 <p>In the Tokyo spring example, regular undergraduate classes at Temple University Japan end on 12 April 2027. The exam period ends on 21 April. Moving checkout from 13 April to 22 April adds nine nights. A student whose last exam is on 15 April may need just three.</p>
 <p>Check the dates for your programme against the linked university calendar. Compare the full cost of a lease extension with the cost of moving for the last few nights.</p>
-<p><a href="exam-rent/#calendars">16 calendars in eight countries</a> · <a href="exam-rent/calendar.csv" download>Dates and calculations · CSV</a></p>
+<p><a href="exam-rent/#calendars">24 calendars in eight countries</a> · <a href="exam-rent/calendar.csv" download>Dates and calculations · CSV</a></p>
 <p>{editions}</p>
 </section>
 '''
@@ -34,12 +34,12 @@ def attach():
 <id>{canonical(k)}</id>
 <title>{h(t['title'])}</title>
 <link rel="alternate" type="text/html" href="{canonical(k)}"/>
-<updated>{STAMP}</updated>
+<updated>2027-01-01T03:20:00Z</updated>
 <published>{STAMP}</published>
 <summary>{h(t['desc'])}</summary>
 </entry>
 ''')
-        updated=max(STAMP,ET.fromstring(raw).find('{*}updated').text)
+        updated=max("2027-01-01T03:20:00Z",ET.fromstring(raw).find('{*}updated').text)
         raw=re.sub(r'<updated>[^<]+</updated>',f'<updated>{updated}</updated>',raw,count=1)
         raw=raw.replace('<entry ',''.join(news)+'<entry ',1)
     after=ids(raw)

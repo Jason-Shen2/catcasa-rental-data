@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T00:27:00Z</updated>
+  <updated>2027-01-01T03:20:00Z</updated>
   <category term="Vivienda" />
+  <entry xml:lang="es">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/es/</id>
+    <title>Alquiler y exámenes, ¿cuántas noches más necesitas?</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/es/" />
+    <updated>2027-01-01T03:20:00Z</updated>
+    <published>2026-12-29T12:55:00Z</published>
+    <summary>Consulta 24 calendarios de ocho países. Calcula las noches hasta el último examen, compara dos presupuestos y pide una prórroga en el idioma local.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Calendarios académicos" />
+  </entry>
   <entry xml:lang="es">
     <id>https://jason-shen2.github.io/catcasa-rental-data/room-board/es/</id>
     <title>Calculadora de residencia con pensión completa o piso de alquiler | CatCasa</title>
@@ -126,19 +139,6 @@
       <uri>https://catcasa.io/</uri>
     </author>
     <category term="Presupuesto" />
-  </entry>
-  <entry xml:lang="es">
-    <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/es/</id>
-    <title>Alquiler y exámenes, ¿cuántas noches más necesitas?</title>
-    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/es/" />
-    <updated>2026-12-29T12:55:00Z</updated>
-    <published>2026-12-29T12:55:00Z</published>
-    <summary>Consulta 16 calendarios de ocho países. Calcula las noches hasta el último examen, compara dos presupuestos y pide una prórroga en el idioma local.</summary>
-    <author>
-      <name>CatCasa</name>
-      <uri>https://catcasa.io/</uri>
-    </author>
-    <category term="Calendarios académicos" />
   </entry>
   <entry xml:lang="es">
     <id>https://jason-shen2.github.io/catcasa-rental-data/campus-lines/es/</id>

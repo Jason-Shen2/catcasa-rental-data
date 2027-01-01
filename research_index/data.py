@@ -14,6 +14,7 @@ from subscriptions.atom import ATOM, articles, COMBINED_ONLY
 
 HERE = Path(__file__).parent
 EXTRA = {
+    'leuven': ('BE', 'Leuven'), 'dresden': ('DE', 'Dresden'),
     'gaeta': ('IT', 'Gaeta'), 'alghero': ('IT', 'Alghero'),
     'montesilvano': ('IT', 'Montesilvano'), 'ostuni': ('IT', 'Ostuni'),
     'vimodrone': ('IT', 'Vimodrone'), 'mannheim': ('DE', 'Mannheim'),
@@ -26,13 +27,19 @@ EXONYMS = {
                 'ostuni':'奧斯圖尼','vimodrone':'維莫德羅內','mannheim':'曼海姆','fukuoka':'福岡'},
     'ja': {'mannheim':'マンハイム','fukuoka':'福岡'}, 'ko': {'fukuoka':'후쿠오카','mannheim':'만하임'}
 }
+for tag in EDITIONS:
+    keys = [q['city_filter'] for q in CASES]
+    extra_names = json.loads((HERE.parent/'exam_dates'/'locales'/(tag+'.json')).read_bytes())['cities']
+    for k in ('dresden','leuven'):
+        assert k in keys
+        EXONYMS.setdefault(tag,{})[k] = extra_names[k]
 for tag,items in EXONYMS.items():
-    items.update({k:n[tag] for k,n in JAPAN.items() if k!='tokyo'})
+    items.update({k:n.get(tag,n['en']) for k,n in JAPAN.items() if k!='tokyo'})
 # Only paths that have a landing page in the corresponding language.
 LOCAL = {
-    'de': 'berlin dusseldorf frankfurt-am-main hamburg munich paris vienna'.split(),
-    'es': 'barcelona bilbao madrid seville valencia'.split(),
-    'pt': ['lisbon','porto'], 'ja':list(JAPAN),
+    'de': 'berlin dresden dusseldorf frankfurt-am-main hamburg munich paris vienna'.split(),
+    'es': 'alicante barcelona bilbao madrid seville valencia'.split(),
+    'pt': ['aveiro','lisbon','porto'], 'ja':list(JAPAN),
 }
 ISO_TO_KEY = {language(k): k for k in EDITIONS}
 PRIORITY = ('room', 'studio', 'apartment')

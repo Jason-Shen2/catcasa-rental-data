@@ -65,7 +65,7 @@ When citing a result, include CatCasa, the study title and date, the area key, h
 
 ## Find studies and videos by city
 
-[Browse 206 areas](https://jason-shen2.github.io/catcasa-rental-data/#studies) · [Choose an example](research_index/README.md)
+[Browse 208 areas](https://jason-shen2.github.io/catcasa-rental-data/#studies) · [Choose an example](research_index/README.md)
 
 Choose a city and a language to open its rent table, deposits, university dates or transport comparisons where available. Sample dates and coverage vary by study. You can also follow a worked example in a [short rental video](https://catcasa.io/en/rent-atlas#rent-videos).
 
@@ -91,7 +91,7 @@ On 30 December 2026, 341 room ads in Bologna asked up to €800 per month. Of th
 
 [Calculate extra nights](https://jason-shen2.github.io/catcasa-rental-data/exam-rent/) · [按考试日期算续租晚数](https://jason-shen2.github.io/catcasa-rental-data/exam-rent/zh/) · [Calendar CSV](docs/exam-rent/calendar.csv) · [Method and scope](exam_dates/README.md)
 
-The regular undergraduate calendar at Temple University Japan has nine nights between checkout after classes and checkout after the spring exam period. A student can substitute their actual key return date and final exam to compare the cost of an extension with moving. The table covers 16 university calendars across eight countries. Check the official source in each row before booking.
+The regular undergraduate calendar at Temple University Japan has nine nights between checkout after classes and checkout after the spring exam period. A student can substitute their actual key return date and final exam to compare the cost of an extension with moving. The table covers 24 university calendars across eight countries. Check the official source in each row before booking.
 
 ## Rental data library
 

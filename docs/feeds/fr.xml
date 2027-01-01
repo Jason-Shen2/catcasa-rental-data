@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T00:27:00Z</updated>
+  <updated>2027-01-01T03:20:00Z</updated>
   <category term="Logement" />
+  <entry xml:lang="fr">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/fr/</id>
+    <title>Fin du bail et examens, combien de nuits faut-il prévoir en plus ?</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/fr/" />
+    <updated>2027-01-01T03:20:00Z</updated>
+    <published>2026-12-29T12:55:00Z</published>
+    <summary>Consultez 24 calendriers universitaires dans huit pays, calculez les nuits à couvrir, comparez deux devis et demandez une prolongation dans la langue du pays.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Calendriers universitaires" />
+  </entry>
   <entry xml:lang="fr">
     <id>https://jason-shen2.github.io/catcasa-rental-data/room-board/fr/</id>
     <title>Résidence en pension complète ou location étudiante ? Simulateur | CatCasa</title>
@@ -138,19 +151,6 @@
       <uri>https://catcasa.io/</uri>
     </author>
     <category term="Budget" />
-  </entry>
-  <entry xml:lang="fr">
-    <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/fr/</id>
-    <title>Fin du bail et examens, combien de nuits faut-il prévoir en plus ?</title>
-    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/fr/" />
-    <updated>2026-12-29T12:55:00Z</updated>
-    <published>2026-12-29T12:55:00Z</published>
-    <summary>Consultez 16 calendriers universitaires dans huit pays, calculez les nuits à couvrir, comparez deux devis et demandez une prolongation dans la langue du pays.</summary>
-    <author>
-      <name>CatCasa</name>
-      <uri>https://catcasa.io/</uri>
-    </author>
-    <category term="Calendriers universitaires" />
   </entry>
   <entry xml:lang="fr">
     <id>https://jason-shen2.github.io/catcasa-rental-data/campus-lines/fr/</id>

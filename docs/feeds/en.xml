@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T00:27:00Z</updated>
+  <updated>2027-01-01T03:20:00Z</updated>
   <category term="Housing" />
+  <entry xml:lang="en">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/</id>
+    <title>How many extra nights do you need for exams? Rental calculator</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/" />
+    <updated>2027-01-01T03:20:00Z</updated>
+    <published>2026-12-29T12:55:00Z</published>
+    <summary>Check 24 university calendars in eight countries. Compare your lease end with your last exam, price the extra nights and ask for an extension in the local language.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Academic calendars" />
+  </entry>
   <entry xml:lang="en">
     <id>https://jason-shen2.github.io/catcasa-rental-data/room-board/</id>
     <title>Room and board vs off-campus rent calculator | CatCasa</title>
@@ -163,19 +176,6 @@
       <uri>https://catcasa.io/</uri>
     </author>
     <category term="Budgeting" />
-  </entry>
-  <entry xml:lang="en">
-    <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/</id>
-    <title>How many extra nights do you need for exams? Rental calculator</title>
-    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/" />
-    <updated>2026-12-29T12:55:00Z</updated>
-    <published>2026-12-29T12:55:00Z</published>
-    <summary>Check 16 university calendars in eight countries. Compare your lease end with your last exam, price the extra nights and ask for an extension in the local language.</summary>
-    <author>
-      <name>CatCasa</name>
-      <uri>https://catcasa.io/</uri>
-    </author>
-    <category term="Academic calendars" />
   </entry>
   <entry xml:lang="en">
     <id>https://jason-shen2.github.io/catcasa-rental-data/campus-lines/</id>

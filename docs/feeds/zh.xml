@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T00:27:00Z</updated>
+  <updated>2027-01-01T03:20:00Z</updated>
   <category term="住房" />
+  <entry xml:lang="zh-Hans">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/zh/</id>
+    <title>大学考试前租约到期怎么办？续租晚数和费用计算器</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/zh/" />
+    <updated>2027-01-01T03:20:00Z</updated>
+    <published>2026-12-29T12:55:00Z</published>
+    <summary>查八国 24 份大学校历，按自己的最后一场考试和交钥匙日期算出还要住几晚，比较续租与临时搬家的花费，并用当地语言询价。</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="校历" />
+  </entry>
   <entry xml:lang="zh-Hans">
     <id>https://jason-shen2.github.io/catcasa-rental-data/room-board/zh/</id>
     <title>住校包餐和校外租房费用计算器 | CatCasa</title>
@@ -151,19 +164,6 @@
       <uri>https://catcasa.io/</uri>
     </author>
     <category term="租房预算" />
-  </entry>
-  <entry xml:lang="zh-Hans">
-    <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/zh/</id>
-    <title>大学考试前租约到期怎么办？续租晚数和费用计算器</title>
-    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/zh/" />
-    <updated>2026-12-29T12:55:00Z</updated>
-    <published>2026-12-29T12:55:00Z</published>
-    <summary>查八国 16 份大学校历，按自己的最后一场考试和交钥匙日期算出还要住几晚，比较续租与临时搬家的花费，并用当地语言询价。</summary>
-    <author>
-      <name>CatCasa</name>
-      <uri>https://catcasa.io/</uri>
-    </author>
-    <category term="校历" />
   </entry>
   <entry xml:lang="zh-Hans">
     <id>https://jason-shen2.github.io/catcasa-rental-data/campus-lines/zh/</id>

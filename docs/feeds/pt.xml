@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T00:27:00Z</updated>
+  <updated>2027-01-01T03:20:00Z</updated>
   <category term="Habitação" />
+  <entry xml:lang="pt-PT">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/pt/</id>
+    <title>Renda e exames, de quantas noites extra precisas?</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/pt/" />
+    <updated>2027-01-01T03:20:00Z</updated>
+    <published>2026-12-29T12:55:00Z</published>
+    <summary>Consulta 24 calendários em oito países. Calcula as noites até ao último exame, compara dois preços e pede para prolongar a estadia na língua local.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Calendários académicos" />
+  </entry>
   <entry xml:lang="pt-PT">
     <id>https://jason-shen2.github.io/catcasa-rental-data/room-board/pt/</id>
     <title>Residência com refeições ou quarto arrendado? Simulador | CatCasa</title>
@@ -126,19 +139,6 @@
       <uri>https://catcasa.io/</uri>
     </author>
     <category term="Orçamento" />
-  </entry>
-  <entry xml:lang="pt-PT">
-    <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/pt/</id>
-    <title>Renda e exames, de quantas noites extra precisas?</title>
-    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/pt/" />
-    <updated>2026-12-29T12:55:00Z</updated>
-    <published>2026-12-29T12:55:00Z</published>
-    <summary>Consulta 16 calendários em oito países. Calcula as noites até ao último exame, compara dois preços e pede para prolongar a estadia na língua local.</summary>
-    <author>
-      <name>CatCasa</name>
-      <uri>https://catcasa.io/</uri>
-    </author>
-    <category term="Calendários académicos" />
   </entry>
   <entry xml:lang="pt-PT">
     <id>https://jason-shen2.github.io/catcasa-rental-data/campus-lines/pt/</id>

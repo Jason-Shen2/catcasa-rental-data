@@ -9,8 +9,21 @@
     <name>CatCasa</name>
     <uri>https://catcasa.io/</uri>
   </author>
-  <updated>2027-01-01T00:27:00Z</updated>
+  <updated>2027-01-01T03:20:00Z</updated>
   <category term="Wohnen" />
+  <entry xml:lang="de">
+    <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/de/</id>
+    <title>Mietende vor den Prüfungen? Zusätzliche Nächte berechnen</title>
+    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/de/" />
+    <updated>2027-01-01T03:20:00Z</updated>
+    <published>2026-12-29T12:55:00Z</published>
+    <summary>24 Hochschulkalender aus acht Ländern. Berechne die Nächte bis zur letzten Prüfung, vergleiche zwei Angebote und frage in der Landessprache nach einer Verlängerung.</summary>
+    <author>
+      <name>CatCasa</name>
+      <uri>https://catcasa.io/</uri>
+    </author>
+    <category term="Semestertermine" />
+  </entry>
   <entry xml:lang="de">
     <id>https://jason-shen2.github.io/catcasa-rental-data/room-board/de/</id>
     <title>Wohnheim mit Verpflegung oder WG? Mietkostenrechner | CatCasa</title>
@@ -126,19 +139,6 @@
       <uri>https://catcasa.io/</uri>
     </author>
     <category term="Budgetplanung" />
-  </entry>
-  <entry xml:lang="de">
-    <id>https://jason-shen2.github.io/catcasa-rental-data/exam-rent/de/</id>
-    <title>Mietende vor den Prüfungen? Zusätzliche Nächte berechnen</title>
-    <link rel="alternate" type="text/html" href="https://jason-shen2.github.io/catcasa-rental-data/exam-rent/de/" />
-    <updated>2026-12-29T12:55:00Z</updated>
-    <published>2026-12-29T12:55:00Z</published>
-    <summary>16 Hochschulkalender aus acht Ländern. Berechne die Nächte bis zur letzten Prüfung, vergleiche zwei Angebote und frage in der Landessprache nach einer Verlängerung.</summary>
-    <author>
-      <name>CatCasa</name>
-      <uri>https://catcasa.io/</uri>
-    </author>
-    <category term="Semestertermine" />
   </entry>
   <entry xml:lang="de">
     <id>https://jason-shen2.github.io/catcasa-rental-data/campus-lines/de/</id>

@@ -36,8 +36,13 @@ def main():
     home=(DOCS/'index.html').read_text(encoding='utf8')
     csvfile=OUT/'calendar.csv'
     with csvfile.open(newline='',encoding='utf8')as f: rows=list(csv.DictReader(f))
-    assert len(rows)==len(set(x['source']for x in rows))==16
+    assert len(rows)==len(set(x['source']for x in rows))==24
     assert len({x['country']for x in rows})==8
+    assert [r['checked'] for r in rows]==['2026-12-29']*16+['2027-01-01']*8
+    assert {r['id']:int(r['nights']) for r in rows[16:]} == {
+        'alicante':25,'valencia':21,'modena':77,'aix-en-provence':28,
+        'aveiro':14,'dresden':21,'leuven':35,'yokohama':10,
+    }
     sizes={}
     for r in rows:
         days=[date.fromisoformat(r[k])for k in ('teaching_end','checkout_after_teaching','exam_start','exam_end','checkout_after_exams')]
@@ -64,7 +69,7 @@ def main():
         lang=tags('html')[0]['lang']
         assert lang not in langs and len(tags('h1'))==1
         langs.add(lang)
-        assert len(tags('tr'))==17
+        assert len(tags('tr'))==len(rows)+1
         assert csvfile.name in s and hashlib.sha256(csvfile.read_bytes()).hexdigest()in s
         m={a.get('name',a.get('property')):a.get('content')for a in tags('meta')}
         assert m['og:url']==expected and m['og:image']==expected+'calendar.png'
@@ -80,7 +85,7 @@ def main():
         anchors={urljoin(expected,a['href'])for a in tags('a')}
         assert urls<=anchors and {x['source']for x in rows}<=anchors
         city_links={u for u in anchors if u.startswith('https://catcasa.io/')}
-        assert len(city_links)==16
+        assert len(city_links)==24
         homes|=city_links
         assert all(a['href'][1:]in p.ids for a in tags('a')if a['href'].startswith('#'))
         g=json.loads(p.schema)['@graph']
@@ -89,11 +94,14 @@ def main():
         assert dataset['isBasedOn']==[x['source']for x in rows]
         assert dataset['distribution']['contentUrl']==BASE+'calendar.csv'
         assert dataset['@id']==BASE+'#calendar-data'
+        assert dataset['datePublished']=='2026-12-29'
+        assert dataset['dateModified']==dataset['version']=='2027-01-01'
+        assert all(expected+'#row-'+r['id'] in anchors for r in rows)
         cover=(file.parent/'calendar.png').read_bytes()
         assert cover[:8]==b'\x89PNG\r\n\x1a\n' and struct.unpack('>II',cover[16:24])==(1200,630)
         sizes[tag]=len(cover)
     assert len(langs)==len(titles)==len(meta)==12
-    assert len(homes)==71
+    assert len(homes)==108
     print(json.dumps(dict(calendars=len(rows),countries=8,editions=len(paths),home_links=len(homes),
           languages=sorted(langs),unique_titles=len(titles),unique_descriptions=len(meta),
           sitemap=len(sitemap),atom=len(feed),charts_1200x630=sizes),indent=2))

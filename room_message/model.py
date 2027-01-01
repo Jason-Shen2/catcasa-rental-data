@@ -58,4 +58,4 @@ def guides(k):
             if tag in row['versions']:
                 return tag
         raise ValueError(k)
-    return {key:[places[key][k],choice(row),REPLY[row['c']]] for key,row in areas.items()}
+    return {key:[places[key][k],choice(row),'nl' if key=='leuven' else REPLY[row['c']]] for key,row in areas.items()}

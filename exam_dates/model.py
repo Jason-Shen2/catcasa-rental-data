@@ -10,6 +10,7 @@ ROOT = HERE.parent
 BASE = SITE+'exam-rent/'
 OUT = DOCS/'exam-rent'
 CHECKED = '2026-12-29'
+EDITION = '2027-01-01'
 STAMP = CHECKED+'T12:55:00Z'
 CASES = json.loads((HERE/'calendars.json').read_text(encoding='utf8'))
 MESSAGES = json.loads((HERE/'messages.json').read_text(encoding='utf8'))
@@ -17,7 +18,8 @@ REQUEST = dict(ES='es', DE='de', IT='it', JP='ja', PT='pt', BE='fr', AT='de', FR
 START = dict(en='verona', zh='paris', it='novara', fr='lyon', de='mannheim',
              ja='fukuoka', pt='porto', es='madrid', nl='brussels', ko='tokyo', id='lisbon')
 START['zh-hant'] = 'barcelona'
-LINKED = frozenset(('pt/lisbon','pt/porto','es/barcelona','es/madrid','de/vienna','ja/fukuoka','ja/tokyo'))
+LINKED = frozenset(('pt/lisbon','pt/porto','es/barcelona','es/madrid','de/vienna','ja/fukuoka','ja/tokyo',
+                    'es/valencia','es/alicante','de/dresden','ja/yokohama','pt/aveiro'))
 FIELDS = ('id','country','institution','programme','teaching_end','exam_start','exam_end',
           'checkout_after_teaching','checkout_after_exams','nights','checked','source')
 
@@ -43,16 +45,17 @@ def label_date(tag, value):
     return d.strftime('%d.%m.%Y' if tag=='de' else '%d/%m/%Y')
 
 def entries():
-    assert len(CASES)==len({r['source'] for r in CASES})==len({r['id'] for r in CASES})==16
+    assert len(CASES)==len({r['source'] for r in CASES})==len({r['id'] for r in CASES})==24
     assert set(REQUEST)=={r['country'] for r in CASES}
     for r in CASES:
+        assert r.get('checked',CHECKED) in {CHECKED, EDITION}
         first, begin, final = [date.fromisoformat(r[k]) for k in ('teaching_end','exam_start','exam_end')]
         assert first < begin <= final and first.year==final.year==2027
         assert (final-first).days==r['nights']
         assert urlsplit(r['source']).scheme=='https' and urlsplit(r['source']).netloc
         assert re.fullmatch('[a-z-]+',r['id'])
         yield dict(r, checkout_after_teaching=(first+timedelta(days=1)).isoformat(),
-                   checkout_after_exams=(final+timedelta(days=1)).isoformat(), checked=CHECKED)
+                   checkout_after_exams=(final+timedelta(days=1)).isoformat(), checked=r.get('checked',CHECKED))
 
 def table():
     data=io.StringIO()
